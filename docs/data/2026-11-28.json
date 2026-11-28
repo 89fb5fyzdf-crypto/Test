@@ -1,11 +1,11 @@
 {
  "date": "2026-11-28",
- "generatedAt": "2026-11-28T13:33:45.333Z",
+ "generatedAt": "2026-11-28T18:12:18.044Z",
  "windowHours": 36,
  "counts": {
-  "articles": 29,
-  "raw": 83,
-  "media": 27
+  "articles": 34,
+  "raw": 88,
+  "media": 30
  },
  "scope": "fr",
  "lang": "fr",
@@ -28,22 +28,22 @@
   {
    "source": "Google News · \"French Tech\"",
    "ok": true,
-   "items": 16
+   "items": 14
   },
   {
    "source": "Google News · Bpifrance startup",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "source": "Google News · licorne française",
    "ok": true,
-   "items": 8
+   "items": 9
   },
   {
    "source": "Google News · Mistral AI",
    "ok": true,
-   "items": 23
+   "items": 31
   },
   {
    "source": "Google News · startup française levée de fonds",
@@ -93,97 +93,110 @@
  ],
  "items": [
   {
-   "id": "decryptage-intelligence-artificielle-non-l-europe-n-a-pas-encore-rate-le-train-d",
-   "title": "DÉCRYPTAGE. Intelligence artificielle : non, l’Europe n’a pas encore raté le train de l’IA",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXJEZnRNNGpRam0tMnFDNkhyaktEdElkMVpLWmpuTEZSdi1mcVZLandQcUpsZkEwUmFDRmVzUFRDamN3dXc3cGxaZGg1bk5EcnJJQ3JnME84WFR6YWwwT2R5MXowNEdrM1BmSUh2LXdMeWVnbUFudHYzcklSdlZYdjB4dHBKM2hIY0ozTTB5YlF4VFRqSlJlSks5dGNvU05IcnFsQzZUS3ZTdHpsWTlQRk12dnJUcGVhR3QwRnF3b0VIcGlSOFV6NFVCNEw?oc=5",
-   "summary": "",
+   "id": "agents-ia-dans-les-tpe-ou-placer-la-validation-humaine",
+   "title": "Agents IA dans les TPE : où placer la validation humaine ?",
+   "url": "https://www.maddyness.com/2026/11/27/agents-ia-tpe-validation-humaine/",
+   "summary": "Comment encadrer les agents IA en TPE ? Où placer la validation humaine pour maîtriser les actions automatisées et leurs risques.",
+   "image": "https://www.maddyness.com/app/uploads/2026/11/Illus-V5-90.png",
    "sources": [
-    "ladepeche.fr",
-    "Le Journal des Entreprises",
-    "Bpifrance | Presse"
+    "Maddyness",
+    "Ouest-France",
+    "Presse Agence"
    ],
    "articles": [
     {
-     "source": "ladepeche.fr",
-     "title": "DÉCRYPTAGE. Intelligence artificielle : non, l’Europe n’a pas encore raté le train de l’IA",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXJEZnRNNGpRam0tMnFDNkhyaktEdElkMVpLWmpuTEZSdi1mcVZLandQcUpsZkEwUmFDRmVzUFRDamN3dXc3cGxaZGg1bk5EcnJJQ3JnME84WFR6YWwwT2R5MXowNEdrM1BmSUh2LXdMeWVnbUFudHYzcklSdlZYdjB4dHBKM2hIY0ozTTB5YlF4VFRqSlJlSks5dGNvU05IcnFsQzZUS3ZTdHpsWTlQRk12dnJUcGVhR3QwRnF3b0VIcGlSOFV6NFVCNEw?oc=5"
+     "source": "Maddyness",
+     "title": "Agents IA dans les TPE : où placer la validation humaine ?",
+     "url": "https://www.maddyness.com/2026/11/27/agents-ia-tpe-validation-humaine/"
+    },
+    {
+     "source": "Ouest-France",
+     "title": "ChatGPT, Claude, Gemini, Vibe : quel assistant IA choisir pour son activité pro ?",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRGhSVkxvMUlPRDR2MDNfYTBfN2NQdzFnR20tLVYyQV9TV0tsY0NIcVRBQ25tZU9uRV9aS2EzLXFyMXA1cFpHcnF4bjdYOFRsU25SV0hlRzRTXzJqalJFb01nQUVLeDVlci13bUNfSXFhYkRnMDJ0VEpRNm9tcmV2dy1nbE9pN0Ntc01MNVktNFVfZkR4MFNCMVN6T0hLbzN1b0JUS0pQT2pwNEs5UzIteVJQdE9jUkwwME4wd24xSEhYdmdTenl0dl9LX0x3NVR1blR0NU9ldFA4RVF0U2tWeUpyNXIxbUVvc24wMktqVQ?oc=5"
+    },
+    {
+     "source": "Presse Agence",
+     "title": "LYON : IA dans les TPE - Claude détrône ChatGPT, selon une étude Dougs",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONl9JSmNkcG5kRkdEakxrdDVWNlVHZjdReUVqMmw1MnFzWkJBcnhqRFpkbldrYktGQ1NPM0R3UkE5NThZTkttWXdQMmdXSTMxMWNmcmI5Z0NSMnFFUV9Sd1RHck1FX25TeVBqVkxrd282cTNMRmhmRW5Db0JwbHZvNzdBc0NLV2Y1dXg3dVF5VUVLVHpZ?oc=5"
+    }
+   ],
+   "date": "2026-11-27T08:00:07.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 12
+  },
+  {
+   "id": "la-troisieme-edition-du-tour-de-france-de-nos-industries-organisee-par-bpifrance",
+   "title": "LA TROISIÈME ÉDITION DU « TOUR DE FRANCE DE NOS INDUSTRIES », ORGANISÉE PAR BPIFRANCE ET AVEC OPCO 2i A FAIT ÉTAPE CHEZ LE GROUPE SCHMIDT, DANS LE BAS-RHIN, POUR DONNER VISIBILITÉ ET FIERTÉ AUX ACTEURS QUI",
+   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNc3NBMkIwM055MTVtWFZvTWxGaTM4UVFNRll5TnpabHFjSXJNR0tBbmpNenFoUnotZko5MlRpWkFLOWs1OVF0N0NveC1WN1pqUF9Kak5GZUNNdTVDdWhnUVZhY0M3bmx5UXF3ek1yNHpIMmNIenV0X0JBTWVBVUQyZ0lyTHpNMldoM2FXdDhZWjY4eHMyN1ViM2Y4NUM1a29Xd0lJQXQ1d3BKZHp2U1J1dFJzc1p1RUZuUU1RNmR5cTQ5OUVOZkpUSFUxZEZtNU5oLXJEaXpHX29YeFNnYmYxRk55NkE1T2s3T2N4UHptNWd6RExPNjFvYThhRDRaU2JnNll0cW5PdmE3bWo3TmFVMEE2UnpVZ21oZnpPT3lZb1JmY1lGVWJsR044eFFJR0d6UUg4NmNDWFZDM09PZzhCRG5URmxrTFVzZjg0?oc=5",
+   "summary": "",
+   "sources": [
+    "Bpifrance | Presse",
+    "Le Journal des Entreprises"
+   ],
+   "articles": [
+    {
+     "source": "Bpifrance | Presse",
+     "title": "LA TROISIÈME ÉDITION DU « TOUR DE FRANCE DE NOS INDUSTRIES », ORGANISÉE PAR BPIFRANCE ET AVEC OPCO 2i A FAIT ÉTAPE CHEZ LE GROUPE SCHMIDT, DANS LE BAS-RHIN, POUR DONNER VISIBILITÉ ET FIERTÉ AUX ACTEURS QUI",
+     "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNc3NBMkIwM055MTVtWFZvTWxGaTM4UVFNRll5TnpabHFjSXJNR0tBbmpNenFoUnotZko5MlRpWkFLOWs1OVF0N0NveC1WN1pqUF9Kak5GZUNNdTVDdWhnUVZhY0M3bmx5UXF3ek1yNHpIMmNIenV0X0JBTWVBVUQyZ0lyTHpNMldoM2FXdDhZWjY4eHMyN1ViM2Y4NUM1a29Xd0lJQXQ1d3BKZHp2U1J1dFJzc1p1RUZuUU1RNmR5cTQ5OUVOZkpUSFUxZEZtNU5oLXJEaXpHX29YeFNnYmYxRk55NkE1T2s3T2N4UHptNWd6RExPNjFvYThhRDRaU2JnNll0cW5PdmE3bWo3TmFVMEE2UnpVZ21oZnpPT3lZb1JmY1lGVWJsR044eFFJR0d6UUg4NmNDWFZDM09PZzhCRG5URmxrTFVzZjg0?oc=5"
     },
     {
      "source": "Le Journal des Entreprises",
      "title": "​​​​​​​Intelligence artificielle : le Tour France Num fait étape à Arles",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTTdkbVNvWUtLeGUxZG55Zld2eUZUN21lUFBJbG9HdHh2ajNKeEJpTk1ZeUY2cmVIaW8ySGdIbGIweWotdjVjalhCQV84V0s2UmJtUFZxR3NMTE9WLVM1QzBtUG1XZDlSbFB1R0JSYkt0UGVIc2ZaMkVoVG4xSW52MzJoTDNlYmJMeDBZSFFYcVpaLXZpOUJTMjZhTGpqOGk3SUY2eWRFVXN2cmozZ1NtSHFnTDA3eE0t?oc=5"
-    },
-    {
-     "source": "Bpifrance | Presse",
-     "title": "LA TROISIÈME ÉDITION DU « TOUR DE FRANCE DE NOS INDUSTRIES », ORGANISÉE PAR BPIFRANCE ET AVEC OPCO 2i A FAIT ÉTAPE CHEZ LE GROUPE SCHMIDT, DANS LE BAS-RHIN, POUR DONNER VISIBILITÉ ET FIERTÉ AUX ACTEURS QUI",
-     "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNc3NBMkIwM055MTVtWFZvTWxGaTM4UVFNRll5TnpabHFjSXJNR0tBbmpNenFoUnotZko5MlRpWkFLOWs1OVF0N0NveC1WN1pqUF9Kak5GZUNNdTVDdWhnUVZhY0M3bmx5UXF3ek1yNHpIMmNIenV0X0JBTWVBVUQyZ0lyTHpNMldoM2FXdDhZWjY4eHMyN1ViM2Y4NUM1a29Xd0lJQXQ1d3BKZHp2U1J1dFJzc1p1RUZuUU1RNmR5cTQ5OUVOZkpUSFUxZEZtNU5oLXJEaXpHX29YeFNnYmYxRk55NkE1T2s3T2N4UHptNWd6RExPNjFvYThhRDRaU2JnNll0cW5PdmE3bWo3TmFVMEE2UnpVZ21oZnpPT3lZb1JmY1lGVWJsR044eFFJR0d6UUg4NmNDWFZDM09PZzhCRG5URmxrTFVzZjg0?oc=5"
     }
    ],
-   "date": "2026-11-27T05:31:00.000Z",
+   "date": "2026-11-27T08:06:19.000Z",
    "categories": [
     "IA",
     "Politique & écosystème"
    ],
-   "score": 13
+   "score": 10
   },
   {
-   "id": "qu-est-ce-que-le-match-act-qui-menace-l-industrie-europeenne-des-semi-conducteur",
-   "title": "Qu’est-ce que le MATCH Act, qui menace l’industrie européenne des semi-conducteurs ?",
-   "url": "https://www.frenchweb.fr/qu-est-ce-que-le-match-act-qui-menace-l-industrie-europeenne-des-semi-conducteurs/900000074?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Les Pays-Bas cherchent à faire écarter le MATCH Act, un projet de loi américain qui pourrait restreindre les ventes de machines ASML à la Chine et l’entretien du parc déjà installé. Washington veut freiner la production chinoise de puces avancées en obtenant de ses alliés des contrôles équivalents aux siens. Pour l’Europe, les conséquences pourraient remonter jusqu’aux fournisseurs d’ASML et touch",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/3dd3d93534da4b2e029f28c45c363cf237f1f6283e74be3caacc214cfa250794.png",
-   "sources": [
-    "FrenchWeb",
-    "frenchweb.fr"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "Qu’est-ce que le MATCH Act, qui menace l’industrie européenne des semi-conducteurs ?",
-     "url": "https://www.frenchweb.fr/qu-est-ce-que-le-match-act-qui-menace-l-industrie-europeenne-des-semi-conducteurs/900000074?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-    },
-    {
-     "source": "frenchweb.fr",
-     "title": "Qu’est-ce que le MATCH Act, qui menace l’industrie européenne des semi-conducteurs ?",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORjlVSGV4dmFmUWZIX2RfTkpGYnBscUtmTUttQUo4aFBTVGhKTkFwVzVDb2RndUU4dldsWkZhMXJ1RTJvMkJOWjBHNmV0dVZHazZOOExEYzNBLTJ5RkFkSmppQ2lQR3VWZzVweWtHOFhYaGpWaHlxem5lNGtBQm1mdWY5bWxrRk9UMXdYR181V3JxTkhORVVkLW55Sk9rMjlFaFh0OHIxQnNlak1NR2c0WGFGRld3YTQ?oc=5"
-    }
-   ],
-   "brief": {
-    "essentiel": "Les Pays-Bas cherchent à faire écarter le MATCH Act, un projet de loi américain qui pourrait restreindre les ventes de machines ASML à la Chine et l’entretien du parc déjà installé.",
-    "points": [
-     "Washington veut freiner la production chinoise de puces avancées en obtenant de ses alliés des contrôles équivalents aux siens.",
-     "Pour l’Europe, les conséquences pourraient remonter jusqu’aux fournisseurs d’ASML et touch"
-    ],
-    "facts": []
-   },
-   "date": "2026-11-27T06:09:50.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
-   "score": 9
-  },
-  {
-   "id": "thales-lumibird-jensen-huang-reinstalle-french-tech-nova-la-semaine-en-capital-r",
-   "title": "Thales-Lumibird, Jensen Huang réinstallé, French Tech Nova : la semaine en capital-risque",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZU9FYkJVa1NIMVNZTXR3NzZOVG5ybm5GNWFjaXd1cFpCaTdRd1JkeVF0dkJRNnBWWEllS0ZoTi1Za1pKZlN3SE5MeDRQWWNMUE5MZFJqOFM4ZWJqX1lIWHR2em01UVZxZmFjNVdvZ1AyRlVEVC1PRldBZzdJYlBQeURlQUlXaW94bHNtcl9halFySkYxVGFYY1ZOQnl6SWpJalhhQXlXaDJYZw?oc=5",
+   "id": "sur-les-marches-la-dette-francaise-reprend-son-souffle",
+   "title": "Sur les marchés, la dette française reprend son souffle",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYS1ZR3ZxZDgwbFBsNzRqRjBOWDI2RmpKbHBaTzV0Sm5WT2FpbWpHajRjX3p5YXgxRjd0MFNaLXAzS1Q0SHZoRWdfS0FyR2xITDJ1TEtSYW1malR4SndkYUZHdG9PQnJJUzlMNURfc08wOXZPc3JNSnZkekZGOWk5Z1h4MUtzZ0VZc0pZWGh0NklVNVdlaldzdzgzcktQNndENjEya0xhVGt4UEJfRkZhaXdLbU9ELXN2?oc=5",
    "summary": "",
    "sources": [
-    "Finyear",
-    "https://infos-media-nantes.fr/"
+    "Les Echos"
    ],
    "articles": [
     {
-     "source": "Finyear",
-     "title": "Thales-Lumibird, Jensen Huang réinstallé, French Tech Nova : la semaine en capital-risque",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZU9FYkJVa1NIMVNZTXR3NzZOVG5ybm5GNWFjaXd1cFpCaTdRd1JkeVF0dkJRNnBWWEllS0ZoTi1Za1pKZlN3SE5MeDRQWWNMUE5MZFJqOFM4ZWJqX1lIWHR2em01UVZxZmFjNVdvZ1AyRlVEVC1PRldBZzdJYlBQeURlQUlXaW94bHNtcl9halFySkYxVGFYY1ZOQnl6SWpJalhhQXlXaDJYZw?oc=5"
-    },
+     "source": "Les Echos",
+     "title": "Sur les marchés, la dette française reprend son souffle",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYS1ZR3ZxZDgwbFBsNzRqRjBOWDI2RmpKbHBaTzV0Sm5WT2FpbWpHajRjX3p5YXgxRjd0MFNaLXAzS1Q0SHZoRWdfS0FyR2xITDJ1TEtSYW1malR4SndkYUZHdG9PQnJJUzlMNURfc08wOXZPc3JNSnZkekZGOWk5Z1h4MUtzZ0VZc0pZWGh0NklVNVdlaldzdzgzcktQNndENjEya0xhVGt4UEJfRkZhaXdLbU9ELXN2?oc=5"
+    }
+   ],
+   "date": "2026-11-28T16:47:51.000Z",
+   "categories": [
+    "Rachats & IPO"
+   ],
+   "score": 9.9
+  },
+  {
+   "id": "french-tech-nova-ciblijob-et-modixia-integrent-la-promotion-2026",
+   "title": "French Tech Nova : CibliJob et Modixia intègrent la promotion 2026",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVzFnbmptemJET2d0Z1dJVXBNZE1NZDd4dU9pQTJTN0hhU0ZSQXVha00wVXFaNklKa2tvNTVkeVduckpETDVISDN3bTMzcVluTFlySkZuck1idndhUGNvdkFDRUctVDRHalplanpiTU5NeUtQQjhoaE44TUwwc3JvbS13?oc=5",
+   "summary": "",
+   "sources": [
+    "https://infos-media-nantes.fr/",
+    "Finyear"
+   ],
+   "articles": [
     {
      "source": "https://infos-media-nantes.fr/",
      "title": "French Tech Nova : CibliJob et Modixia intègrent la promotion 2026",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVzFnbmptemJET2d0Z1dJVXBNZE1NZDd4dU9pQTJTN0hhU0ZSQXVha00wVXFaNklKa2tvNTVkeVduckpETDVISDN3bTMzcVluTFlySkZuck1idndhUGNvdkFDRUctVDRHalplanpiTU5NeUtQQjhoaE44TUwwc3JvbS13?oc=5"
+    },
+    {
+     "source": "Finyear",
+     "title": "Thales-Lumibird, Jensen Huang réinstallé, French Tech Nova : la semaine en capital-risque",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZU9FYkJVa1NIMVNZTXR3NzZOVG5ybm5GNWFjaXd1cFpCaTdRd1JkeVF0dkJRNnBWWEllS0ZoTi1Za1pKZlN3SE5MeDRQWWNMUE5MZFJqOFM4ZWJqX1lIWHR2em01UVZxZmFjNVdvZ1AyRlVEVC1PRldBZzdJYlBQeURlQUlXaW94bHNtcl9halFySkYxVGFYY1ZOQnl6SWpJalhhQXlXaDJYZw?oc=5"
     }
    ],
-   "date": "2026-11-27T19:24:13.000Z",
+   "date": "2026-11-27T21:54:07.000Z",
    "categories": [
     "Politique & écosystème"
    ],
@@ -209,7 +222,28 @@
    "categories": [
     "Levées de fonds"
    ],
-   "score": 8.4
+   "score": 8.1
+  },
+  {
+   "id": "la-croissance-pire-que-prevu-l-economie-francaise-en-recession",
+   "title": "La croissance pire que prévu, l'économie française en récession",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT2R0VEtzNk9RWjJPSG1lZTNldjM2VmllMDBScGwwT0lMNnE1RW1McTVOc1VvNWJ5S085c25jSHVnaXpWMWlQM0JhcThsWTdWcExwYi1DTVRxTGdqTGM1Q2lZTUZlTi1ONTA3TURpdVhoQVZtZjJKMXFxcnFBZGNSUGtBMzlyOVJfVE5pei1uOEZyV2R6MTIxREswUndxZElFaU9LZU1sMlA2eHVJb0N6MklR?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "La croissance pire que prévu, l'économie française en récession",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT2R0VEtzNk9RWjJPSG1lZTNldjM2VmllMDBScGwwT0lMNnE1RW1McTVOc1VvNWJ5S085c25jSHVnaXpWMWlQM0JhcThsWTdWcExwYi1DTVRxTGdqTGM1Q2lZTUZlTi1ONTA3TURpdVhoQVZtZjJKMXFxcnFBZGNSUGtBMzlyOVJfVE5pei1uOEZyV2R6MTIxREswUndxZElFaU9LZU1sMlA2eHVJb0N6MklR?oc=5"
+    }
+   ],
+   "date": "2026-11-27T08:12:23.000Z",
+   "categories": [
+    "Rachats & IPO"
+   ],
+   "score": 8
   },
   {
    "id": "la-france-veut-des-licornes-mais-peut-elle-encore-financer-ses-chercheurs",
@@ -231,7 +265,7 @@
    "categories": [
     "Licornes & scale-ups"
    ],
-   "score": 7.6
+   "score": 7.2
   },
   {
    "id": "avec-french-tech-nova-l-etat-s-attaque-au-plafond-de-verre-des-startups",
@@ -253,7 +287,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 7.3
+   "score": 7
   },
   {
    "id": "mountain-leve-des-fonds-pour-deployer-l-ia-sur-des-microcontroleurs",
@@ -278,6 +312,33 @@
    "score": 7
   },
   {
+   "id": "sap-confirme-un-incident-de-securite-tandis-qu-un-scenario-de-10-000-suppression",
+   "title": "SAP confirme un incident de sécurité, tandis qu’un scénario de 10 000 suppressions de postes émerge",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XNkN3YTFFT2xaWVM3bmhNeEtiTVQ3RVFBbmVjOW1jc0J6WFY1bmFONENKVjlGMjJjZm96Y19SZnlFbG5pNi1rYl93ZjNNcHVRSWJEWmNieUVya2l5RWxkNHh5Y1JCeldkTmZaa0NWNFNMZw?oc=5",
+   "summary": "",
+   "sources": [
+    "business-times.fr",
+    "EmarketerZ"
+   ],
+   "articles": [
+    {
+     "source": "business-times.fr",
+     "title": "SAP confirme un incident de sécurité, tandis qu’un scénario de 10 000 suppressions de postes émerge",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XNkN3YTFFT2xaWVM3bmhNeEtiTVQ3RVFBbmVjOW1jc0J6WFY1bmFONENKVjlGMjJjZm96Y19SZnlFbG5pNi1rYl93ZjNNcHVRSWJEWmNieUVya2l5RWxkNHh5Y1JCeldkTmZaa0NWNFNMZw?oc=5"
+    },
+    {
+     "source": "EmarketerZ",
+     "title": "Suppressions de postes chez SAP liées à l’IA : 10 000 emplois envisagés",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYVIyTlVKT1lUNDQ5TGg4SWVNa0FwWDNnX0l1SXRTMUEwcDY4aUplRmtyQUFpZXJ4T0JOZERLY2hITTFwVFBVTVAtaTNCYzdrM3I5LXI5VGtDSG8xOHZfdjBNTmhTVXAyMTFxaXc0bFpkT3pJMFYwWVNtT0ZHNWp2UGVJYmJnMkVKVTcyME5QYktZX1J0QTNuQ3VmZw?oc=5"
+    }
+   ],
+   "date": "2026-11-27T13:16:42.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 6.9
+  },
+  {
    "id": "innovation-outre-mer-2026-neuf-entreprises-recompensees-lors-de-la-11eme-edition",
    "title": "Innovation Outre-Mer 2026 : neuf entreprises récompensées lors de la 11ème édition du concours à Station F",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdG5hNl95eTFaem1PQ1BhdS1aS2JzSHRuM1ZKQlRWekpSLW13amIxY3ZfQ1d5WmV5RHFXTjY1aDFWcjFvNm5rdkFneE9jNVl1cU92SWtDRFlWekxlenQ1MmVzX1QwNjNYUFpMTVpZeVFvTVpWTEd1Nmx3Z3BwdjM3UU1oZGRZLXZXQXNEeDFCeDRwaUJqNzlmc0Z6Qm1fOHlpOHlELXRzQ0o2QThVNWxFdlZTOUpNYlV0NWdoODkwSEZ3bHoxWWxXVzA1X08xVVBEcUh1NDUzcV95Ylgzcjl1MXFlbXN2emQy?oc=5",
@@ -296,7 +357,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6.9
+   "score": 6.5
   },
   {
    "id": "alors-que-la-souverainete-grimpe-a-77-seuls-8-des-actifs-utilisent-mistral-ai-le",
@@ -364,11 +425,31 @@
    "score": 6
   },
   {
+   "id": "huit-ia-soumises-au-vote-de-301-lois-francaises-se-situent-au-centre-gauche",
+   "title": "Huit IA soumises au vote de 301 lois françaises se situent au centre-gauche",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oM21wRFJ6RmtlbmE5UmRNOFkyS3RFNUNQLWprdzlmWkxibUVhY1IwVnBkZnh2aUVTYUUzb00xYTl5MjVKRHhCS3IxOURRTl96MDJacHZaSlVqbWFOS0pfNXhQSVZzT2o5c0VZWUpSZ0VKaXNCUGlN?oc=5",
+   "summary": "",
+   "sources": [
+    "Economie Matin"
+   ],
+   "articles": [
+    {
+     "source": "Economie Matin",
+     "title": "Huit IA soumises au vote de 301 lois françaises se situent au centre-gauche",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oM21wRFJ6RmtlbmE5UmRNOFkyS3RFNUNQLWprdzlmWkxibUVhY1IwVnBkZnh2aUVTYUUzb00xYTl5MjVKRHhCS3IxOURRTl96MDJacHZaSlVqbWFOS0pfNXhQSVZzT2o5c0VZWUpSZ0VKaXNCUGlN?oc=5"
+    }
+   ],
+   "date": "2026-11-28T14:05:28.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 5.7
+  },
+  {
    "id": "l-ancien-patron-d-amazon-france-rejoint-agryco-pour-en-faire-un-champion-europee",
    "title": "L’ancien patron d’Amazon France rejoint Agryco pour en faire un champion européen",
    "url": "https://www.maddyness.com/2026/11/27/lancien-patron-damazon-france-rejoint-agryco-pour-en-faire-un-champion-europeen/",
-   "summary": "Frédéric Duval, ex-patron d’Amazon France, rejoint Agryco. Le spécialiste de la distribution agricole en ligne vise un milliard d’euros de chiffre d’affaires d'ici dix ans.",
-   "image": "https://www.maddyness.com/app/uploads/2026/11/2026-11-27_Agryco_Frederic_Duval_Paolin_Pascot.jpg",
+   "summary": "",
    "sources": [
     "Maddyness"
    ],
@@ -386,24 +467,44 @@
    "score": 5
   },
   {
-   "id": "agents-ia-dans-les-tpe-ou-placer-la-validation-humaine",
-   "title": "Agents IA dans les TPE : où placer la validation humaine ?",
-   "url": "https://www.maddyness.com/2026/11/27/agents-ia-tpe-validation-humaine/",
-   "summary": "Comment encadrer les agents IA en TPE ? Où placer la validation humaine pour maîtriser les actions automatisées et leurs risques.",
-   "image": "https://www.maddyness.com/app/uploads/2026/11/Illus-V5-90.png",
+   "id": "investir-dans-neuralink-comment-acheter-des-actions-avant-l-introduction-en-bour",
+   "title": "Investir dans Neuralink | Comment acheter des actions avant l’introduction en Bourse",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNenhlemxOSjRpc0tDQzRvMWpFcEhlMms2cmRmQ3NDQ3dseHgzUUZsTktKdFN1cE1hMk5sUERxOUlEY0hwdmJ1UTdfYzI3R0JpZ1JMS0RLelVvZnRCRkJONlJfUE85bjJTa1NyMlptN0Y5OFFCcVpQakMtbVBwYkxneDQ0dlc?oc=5",
+   "summary": "",
    "sources": [
-    "Maddyness"
+    "Securities.io"
    ],
    "articles": [
     {
-     "source": "Maddyness",
-     "title": "Agents IA dans les TPE : où placer la validation humaine ?",
-     "url": "https://www.maddyness.com/2026/11/27/agents-ia-tpe-validation-humaine/"
+     "source": "Securities.io",
+     "title": "Investir dans Neuralink | Comment acheter des actions avant l’introduction en Bourse",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNenhlemxOSjRpc0tDQzRvMWpFcEhlMms2cmRmQ3NDQ3dseHgzUUZsTktKdFN1cE1hMk5sUERxOUlEY0hwdmJ1UTdfYzI3R0JpZ1JMS0RLelVvZnRCRkJONlJfUE85bjJTa1NyMlptN0Y5OFFCcVpQakMtbVBwYkxneDQ0dlc?oc=5"
     }
    ],
-   "date": "2026-11-27T08:00:07.000Z",
+   "date": "2026-11-27T13:00:00.000Z",
    "categories": [
-    "IA"
+    "Rachats & IPO"
+   ],
+   "score": 5
+  },
+  {
+   "id": "korben-leve-10-2-m-pour-developper-sa-plateforme-logicielle-dediee-a-la-robotiqu",
+   "title": "KORBEN lève 10,2 M€ pour développer sa plateforme logicielle dédiée à la robotique",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUGdYR3BGaXQ2S1FMbWQ1RVM5ZktBd19NUGNpNVhublJ6U0xvaDB6VkdMc1NRT0RtODhnS1JmNkVSUW4xRlo0UlFCd1N2N3BPYk1WRDVwcFZEN0hWR0ZTcGRxUUFjOXFjeTZoMTBYQ1AzdXNJT3UyNTRKaEZENXIyRncxbUFVUTg1SG5lb3gzdlZocHZpNFhaQzVaSGszYW1ReklWeUh1Qm1zSExUQ1Z3a3MyblRvNDhVYlNMT2tuX3JMei1HcHZFZg?oc=5",
+   "summary": "",
+   "sources": [
+    "Le Monde Informatique"
+   ],
+   "articles": [
+    {
+     "source": "Le Monde Informatique",
+     "title": "KORBEN lève 10,2 M€ pour développer sa plateforme logicielle dédiée à la robotique",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUGdYR3BGaXQ2S1FMbWQ1RVM5ZktBd19NUGNpNVhublJ6U0xvaDB6VkdMc1NRT0RtODhnS1JmNkVSUW4xRlo0UlFCd1N2N3BPYk1WRDVwcFZEN0hWR0ZTcGRxUUFjOXFjeTZoMTBYQ1AzdXNJT3UyNTRKaEZENXIyRncxbUFVUTg1SG5lb3gzdlZocHZpNFhaQzVaSGszYW1ReklWeUh1Qm1zSExUQ1Z3a3MyblRvNDhVYlNMT2tuX3JMei1HcHZFZg?oc=5"
+    }
+   ],
+   "date": "2026-11-27T13:47:14.000Z",
+   "categories": [
+    "Levées de fonds"
    ],
    "score": 5
   },
@@ -471,27 +572,6 @@
    "score": 5
   },
   {
-   "id": "korben-leve-10-2-m-pour-developper-sa-plateforme-logicielle-dediee-a-la-robotiqu",
-   "title": "KORBEN lève 10,2 M€ pour développer sa plateforme logicielle dédiée à la robotique",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUGdYR3BGaXQ2S1FMbWQ1RVM5ZktBd19NUGNpNVhublJ6U0xvaDB6VkdMc1NRT0RtODhnS1JmNkVSUW4xRlo0UlFCd1N2N3BPYk1WRDVwcFZEN0hWR0ZTcGRxUUFjOXFjeTZoMTBYQ1AzdXNJT3UyNTRKaEZENXIyRncxbUFVUTg1SG5lb3gzdlZocHZpNFhaQzVaSGszYW1ReklWeUh1Qm1zSExUQ1Z3a3MyblRvNDhVYlNMT2tuX3JMei1HcHZFZg?oc=5",
-   "summary": "",
-   "sources": [
-    "Le Monde Informatique"
-   ],
-   "articles": [
-    {
-     "source": "Le Monde Informatique",
-     "title": "KORBEN lève 10,2 M€ pour développer sa plateforme logicielle dédiée à la robotique",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUGdYR3BGaXQ2S1FMbWQ1RVM5ZktBd19NUGNpNVhublJ6U0xvaDB6VkdMc1NRT0RtODhnS1JmNkVSUW4xRlo0UlFCd1N2N3BPYk1WRDVwcFZEN0hWR0ZTcGRxUUFjOXFjeTZoMTBYQ1AzdXNJT3UyNTRKaEZENXIyRncxbUFVUTg1SG5lb3gzdlZocHZpNFhaQzVaSGszYW1ReklWeUh1Qm1zSExUQ1Z3a3MyblRvNDhVYlNMT2tuX3JMei1HcHZFZg?oc=5"
-    }
-   ],
-   "date": "2026-11-27T13:47:14.000Z",
-   "categories": [
-    "Levées de fonds"
-   ],
-   "score": 5
-  },
-  {
    "id": "j-ai-dit-adieu-aux-ecrans-de-telephone-fissures-et-aux-coques-hors-de-prix-depui",
    "title": "J'ai dit adieu aux écrans de téléphone fissurés et aux coques hors de prix depuis que je connais le Crosscall Stellar X5s",
    "url": "https://www.bfmtv.com/tech/bons-plans/j-ai-dit-adieu-aux-ecrans-de-telephone-fissures-et-aux-coques-hors-de-prix-depuis-que-je-connais-le-crosscall-stellar-x5s_AB-202611280106.html",
@@ -518,7 +598,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.9
+   "score": 4.5
   },
   {
    "id": "301-votes-legislatifs-soumis-a-huit-ia-un-resultat-groupe-autour-du-centre-gauch",
@@ -539,7 +619,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.7
+   "score": 4.3
   },
   {
    "id": "apres-10-ans-de-macronisme-la-tech-francaise-veut-sortir-du-cliche-de-la-startup",
@@ -558,7 +638,7 @@
    ],
    "date": "2026-11-27T10:56:11.000Z",
    "categories": [],
-   "score": 4.6
+   "score": 4.2
   },
   {
    "id": "elisa-rojas-licorne-noire-nantes-28-novembre-2026",
@@ -579,47 +659,7 @@
    "categories": [
     "Licornes & scale-ups"
    ],
-   "score": 4.4
-  },
-  {
-   "id": "la-start-up-timper-mise-sur-l-ia-pour-debloquer-la-promotion-immobiliere",
-   "title": "La start-up Timper mise sur l’IA pour débloquer la promotion immobilière",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYjBJRWdoVHZ6YVhRZW81Y3huTk05WVhjMndNODVvYnFlcldZaVlNbktSWnFXUXFpNnJhUXdOR3o0RFZaTFAxQ3dwMmswZktwZVEwbHg2S1Z2QmMwUGg2ZVNUTm9Bc3BmQ09MUW84S1pqbzE2MENFVkNNS1NpUzlBelFqaXYxa2NYX3JrTXZOYlk1SENManJzX1IxY1FSREJqdUJLTnV2TTFOQUdrQWpsaHZraXBEbzNSM280ZEp0N3R6dnhObTFZTGxB?oc=5",
-   "summary": "",
-   "sources": [
-    "L'Echo"
-   ],
-   "articles": [
-    {
-     "source": "L'Echo",
-     "title": "La start-up Timper mise sur l’IA pour débloquer la promotion immobilière",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYjBJRWdoVHZ6YVhRZW81Y3huTk05WVhjMndNODVvYnFlcldZaVlNbktSWnFXUXFpNnJhUXdOR3o0RFZaTFAxQ3dwMmswZktwZVEwbHg2S1Z2QmMwUGg2ZVNUTm9Bc3BmQ09MUW84S1pqbzE2MENFVkNNS1NpUzlBelFqaXYxa2NYX3JrTXZOYlk1SENManJzX1IxY1FSREJqdUJLTnV2TTFOQUdrQWpsaHZraXBEbzNSM280ZEp0N3R6dnhObTFZTGxB?oc=5"
-    }
-   ],
-   "date": "2026-11-28T03:57:44.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.2
-  },
-  {
-   "id": "la-region-ile-de-france-epinglee-pour-ses-delais-de-paiement-dans-le-cadre-de-se",
-   "title": "La Région Ile-de-France épinglée pour ses délais de paiement dans le cadre de ses marchés publics",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb19IYThzNWhQd3ZVeWw3aUw5bEJ6YndkZGxhS2tGZlRiZUVlaWRqNm42clFMWnpvaW5xVEVOQjJBTE9nOEIyWUdSZE9DVXRiak9lM3c0cl8xQVBLMjJGOUFJLTJkeEdWN0tGa3VaQmNIdzROQV80ZkNPd3A3V2FkekNYNWFEbmhCSTFhek1yTmRmakxoVTFKZUtRZXlTRDBKOVJMWGp0WEo0OEVCNUcyUG1IS1ZfSGVDeUpCNDFmZWkyUDZYbWwyN2lVeUlhc1U4d3B1bEVrZW54Rm0tVURZcWVUMFRvX3lHSUNZ?oc=5",
-   "summary": "",
-   "sources": [
-    "Les Echos"
-   ],
-   "articles": [
-    {
-     "source": "Les Echos",
-     "title": "La Région Ile-de-France épinglée pour ses délais de paiement dans le cadre de ses marchés publics",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb19IYThzNWhQd3ZVeWw3aUw5bEJ6YndkZGxhS2tGZlRiZUVlaWRqNm42clFMWnpvaW5xVEVOQjJBTE9nOEIyWUdSZE9DVXRiak9lM3c0cl8xQVBLMjJGOUFJLTJkeEdWN0tGa3VaQmNIdzROQV80ZkNPd3A3V2FkekNYNWFEbmhCSTFhek1yTmRmakxoVTFKZUtRZXlTRDBKOVJMWGp0WEo0OEVCNUcyUG1IS1ZfSGVDeUpCNDFmZWkyUDZYbWwyN2lVeUlhc1U4d3B1bEVrZW54Rm0tVURZcWVUMFRvX3lHSUNZ?oc=5"
-    }
-   ],
-   "date": "2026-11-27T12:00:09.000Z",
-   "categories": [],
-   "score": 4.2
+   "score": 4
   },
   {
    "id": "maddyness-distingue-les-100-personnalites-qui-faconnent-l-ia-francaise",
@@ -643,46 +683,112 @@
    "score": 4
   },
   {
-   "id": "chatgpt-claude-gemini-vibe-quel-assistant-ia-choisir-pour-son-activite-pro",
-   "title": "ChatGPT, Claude, Gemini, Vibe : quel assistant IA choisir pour son activité pro ?",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRGhSVkxvMUlPRDR2MDNfYTBfN2NQdzFnR20tLVYyQV9TV0tsY0NIcVRBQ25tZU9uRV9aS2EzLXFyMXA1cFpHcnF4bjdYOFRsU25SV0hlRzRTXzJqalJFb01nQUVLeDVlci13bUNfSXFhYkRnMDJ0VEpRNm9tcmV2dy1nbE9pN0Ntc01MNVktNFVfZkR4MFNCMVN6T0hLbzN1b0JUS0pQT2pwNEs5UzIteVJQdE9jUkwwME4wd24xSEhYdmdTenl0dl9LX0x3NVR1blR0NU9ldFA4RVF0U2tWeUpyNXIxbUVvc24wMktqVQ?oc=5",
+   "id": "nvidia-livraisons-suspendues-en-asie-du-sud-est",
+   "title": "Nvidia : livraisons suspendues en Asie du Sud-Est",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ18wUDlWSlF6c3lmYjR4ZXEzYWg4NjY1bU9SNG4wSHpaRE1sNVJRa3N0YTZIc3JBTklLM24xZ3AyUEhRVDQyalM4MnNPM2JxMy1KY24wV3Q1SFpwQ1BJMWZ4bE5sNWpiVDRfUmlpUGtZZFpVRHRmTndESkpmLWVpZ01qRVE4VU9USzZGVGM0ek9KdHlHR2F6MzNadw?oc=5",
    "summary": "",
    "sources": [
-    "Ouest-France"
+    "BlogNT",
+    "Le Figaro"
    ],
    "articles": [
     {
-     "source": "Ouest-France",
-     "title": "ChatGPT, Claude, Gemini, Vibe : quel assistant IA choisir pour son activité pro ?",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRGhSVkxvMUlPRDR2MDNfYTBfN2NQdzFnR20tLVYyQV9TV0tsY0NIcVRBQ25tZU9uRV9aS2EzLXFyMXA1cFpHcnF4bjdYOFRsU25SV0hlRzRTXzJqalJFb01nQUVLeDVlci13bUNfSXFhYkRnMDJ0VEpRNm9tcmV2dy1nbE9pN0Ntc01MNVktNFVfZkR4MFNCMVN6T0hLbzN1b0JUS0pQT2pwNEs5UzIteVJQdE9jUkwwME4wd24xSEhYdmdTenl0dl9LX0x3NVR1blR0NU9ldFA4RVF0U2tWeUpyNXIxbUVvc24wMktqVQ?oc=5"
+     "source": "BlogNT",
+     "title": "Nvidia : livraisons suspendues en Asie du Sud-Est",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ18wUDlWSlF6c3lmYjR4ZXEzYWg4NjY1bU9SNG4wSHpaRE1sNVJRa3N0YTZIc3JBTklLM24xZ3AyUEhRVDQyalM4MnNPM2JxMy1KY24wV3Q1SFpwQ1BJMWZ4bE5sNWpiVDRfUmlpUGtZZFpVRHRmTndESkpmLWVpZ01qRVE4VU9USzZGVGM0ek9KdHlHR2F6MzNadw?oc=5"
+    },
+    {
+     "source": "Le Figaro",
+     "title": "Patron cool ou manager toxique et insultant ? Le double visage du PDG de Nvidia Jensen Huang pointé du doigt par d’ex-salariés",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUUdEQkpPM1QtalZ3RzRUVFdpS0J5SllhXzVOY29IRU5WaVNwX3dHcVAxUHl1NHJBWWJFczNfbWZFT2s4b0NkMkdQRkZVckJLdi03Z2VfUnRLcEE2T2g5UWE2OHVVQVVfY3dBS0lTVmRyYUlmQldTTk81NTRPeWROQUhlNTlKTlk5eFBEMkZJcmIyV095Q0JpYllIN2o1NmphUkN4U3JkWkRNNFhjNzlmWnB0NUhRaGk0YkowWjNNaGxOekhxWF9Pd1FjV2hrMXVqa1dwdy1kcURQaHNSR3kwd1FTc3doX193QnZHNTBWRFg0UGhRMlBZaGJ3?oc=5"
     }
    ],
-   "date": "2026-11-27T11:01:10.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3
+   "date": "2026-11-27T07:30:05.000Z",
+   "categories": [],
+   "score": 4
   },
   {
-   "id": "le-carburant-de-l-ia-ce-sont-les-uvres-protegees-comment-l-intelligence-artifici",
-   "title": "“Le carburant de l’IA, ce sont les œuvres protégées” : comment l’intelligence artificielle bouleverse l’industrie musicale",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMGhrN0lqLXhxUGR1NFdkTUdpT2REbl95aTlVY2pVek0xM0VGUzZnSE05MnBYRV9QNFJBelhuM1VaeEF4OTlCUV9TOXdSOVJfeEpBcU55V0dJTWxXZlpSWUZQSmREWVhFX1JTa0ktcTZQTXl2LVQ2ZmJ3ZURUemYwTk5yRjVPaHE1WFZRZjhNNXlOa1drdkxiSlJTNkQ5V2pu?oc=5",
+   "id": "quelle-strategie-de-l-union-europeenne-pour-le-quantique",
+   "title": "Quelle stratégie de l'Union européenne pour le quantique ?",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdFl4eXYzN1VaTTZRYjFhR3NiWW1sNW9vNmN0WWM0ak96V21wN3ZpUDh1OWpjaUdHbDg2Sy1TbkFIZTREN2xWMWJWQnFOYXZ2d3A0bjJ2SmxRczJqRjdDWk1vY2xVOXlkX296QkdZd25rUWlINFYxaEtzVHQ1Y0Q0SU9ZazdUNzhJWk40eFJ3Q3g5NVZicGJGNkdaWkk5TXFHelpXLW1jUjRkd09iRzFabXp4U00?oc=5",
    "summary": "",
    "sources": [
-    "Le Populaire du Centre"
+    "L'Informaticien"
    ],
    "articles": [
     {
-     "source": "Le Populaire du Centre",
-     "title": "“Le carburant de l’IA, ce sont les œuvres protégées” : comment l’intelligence artificielle bouleverse l’industrie musicale",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMGhrN0lqLXhxUGR1NFdkTUdpT2REbl95aTlVY2pVek0xM0VGUzZnSE05MnBYRV9QNFJBelhuM1VaeEF4OTlCUV9TOXdSOVJfeEpBcU55V0dJTWxXZlpSWUZQSmREWVhFX1JTa0ktcTZQTXl2LVQ2ZmJ3ZURUemYwTk5yRjVPaHE1WFZRZjhNNXlOa1drdkxiSlJTNkQ5V2pu?oc=5"
+     "source": "L'Informaticien",
+     "title": "Quelle stratégie de l'Union européenne pour le quantique ?",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdFl4eXYzN1VaTTZRYjFhR3NiWW1sNW9vNmN0WWM0ak96V21wN3ZpUDh1OWpjaUdHbDg2Sy1TbkFIZTREN2xWMWJWQnFOYXZ2d3A0bjJ2SmxRczJqRjdDWk1vY2xVOXlkX296QkdZd25rUWlINFYxaEtzVHQ1Y0Q0SU9ZazdUNzhJWk40eFJ3Q3g5NVZicGJGNkdaWkk5TXFHelpXLW1jUjRkd09iRzFabXp4U00?oc=5"
     }
    ],
-   "date": "2026-11-27T05:20:00.000Z",
+   "date": "2026-11-27T14:58:34.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 4
+  },
+  {
+   "id": "akka-4-000-abonnes-35-deals-une-ia-nommee-daniel-interview-de-thomas-rebaud",
+   "title": "Akka : 4 000 abonnés, 35 deals, une IA nommée Daniel – Interview de Thomas Rebaud",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMmV3cFJMTExfaWJ2YjdLOEdLN09GUHExWDhWY01PQ1JhTU02QlFxRzl2MkxNdWVmamNoNHhWaEZjQWVhWEsxRWFhYi1YV1JTWmhTYW5wQWxuSzl2X25BTUpkUEJaemFQZlZ1bVRFNVV4WEVuQlE4OVFCaGVnQld6enliRk5ZMm9STW80MzZzLXdWLTBKNnZtLXJZVDk?oc=5",
+   "summary": "",
+   "sources": [
+    "Finyear"
+   ],
+   "articles": [
+    {
+     "source": "Finyear",
+     "title": "Akka : 4 000 abonnés, 35 deals, une IA nommée Daniel – Interview de Thomas Rebaud",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMmV3cFJMTExfaWJ2YjdLOEdLN09GUHExWDhWY01PQ1JhTU02QlFxRzl2MkxNdWVmamNoNHhWaEZjQWVhWEsxRWFhYi1YV1JTWmhTYW5wQWxuSzl2X25BTUpkUEJaemFQZlZ1bVRFNVV4WEVuQlE4OVFCaGVnQld6enliRk5ZMm9STW80MzZzLXdWLTBKNnZtLXJZVDk?oc=5"
+    }
+   ],
+   "date": "2026-11-27T14:36:58.000Z",
+   "categories": [
+    "IA",
+    "Talents & nominations"
+   ],
+   "score": 4
+  },
+  {
+   "id": "la-region-ile-de-france-epinglee-pour-ses-delais-de-paiement-dans-le-cadre-de-se",
+   "title": "La Région Ile-de-France épinglée pour ses délais de paiement dans le cadre de ses marchés publics",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb19IYThzNWhQd3ZVeWw3aUw5bEJ6YndkZGxhS2tGZlRiZUVlaWRqNm42clFMWnpvaW5xVEVOQjJBTE9nOEIyWUdSZE9DVXRiak9lM3c0cl8xQVBLMjJGOUFJLTJkeEdWN0tGa3VaQmNIdzROQV80ZkNPd3A3V2FkekNYNWFEbmhCSTFhek1yTmRmakxoVTFKZUtRZXlTRDBKOVJMWGp0WEo0OEVCNUcyUG1IS1ZfSGVDeUpCNDFmZWkyUDZYbWwyN2lVeUlhc1U4d3B1bEVrZW54Rm0tVURZcWVUMFRvX3lHSUNZ?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "La Région Ile-de-France épinglée pour ses délais de paiement dans le cadre de ses marchés publics",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb19IYThzNWhQd3ZVeWw3aUw5bEJ6YndkZGxhS2tGZlRiZUVlaWRqNm42clFMWnpvaW5xVEVOQjJBTE9nOEIyWUdSZE9DVXRiak9lM3c0cl8xQVBLMjJGOUFJLTJkeEdWN0tGa3VaQmNIdzROQV80ZkNPd3A3V2FkekNYNWFEbmhCSTFhek1yTmRmakxoVTFKZUtRZXlTRDBKOVJMWGp0WEo0OEVCNUcyUG1IS1ZfSGVDeUpCNDFmZWkyUDZYbWwyN2lVeUlhc1U4d3B1bEVrZW54Rm0tVURZcWVUMFRvX3lHSUNZ?oc=5"
+    }
+   ],
+   "date": "2026-11-27T12:00:09.000Z",
+   "categories": [],
+   "score": 4
+  },
+  {
+   "id": "la-start-up-timper-mise-sur-l-ia-pour-debloquer-la-promotion-immobiliere",
+   "title": "La start-up Timper mise sur l’IA pour débloquer la promotion immobilière",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYjBJRWdoVHZ6YVhRZW81Y3huTk05WVhjMndNODVvYnFlcldZaVlNbktSWnFXUXFpNnJhUXdOR3o0RFZaTFAxQ3dwMmswZktwZVEwbHg2S1Z2QmMwUGg2ZVNUTm9Bc3BmQ09MUW84S1pqbzE2MENFVkNNS1NpUzlBelFqaXYxa2NYX3JrTXZOYlk1SENManJzX1IxY1FSREJqdUJLTnV2TTFOQUdrQWpsaHZraXBEbzNSM280ZEp0N3R6dnhObTFZTGxB?oc=5",
+   "summary": "",
+   "sources": [
+    "L'Echo"
+   ],
+   "articles": [
+    {
+     "source": "L'Echo",
+     "title": "La start-up Timper mise sur l’IA pour débloquer la promotion immobilière",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYjBJRWdoVHZ6YVhRZW81Y3huTk05WVhjMndNODVvYnFlcldZaVlNbktSWnFXUXFpNnJhUXdOR3o0RFZaTFAxQ3dwMmswZktwZVEwbHg2S1Z2QmMwUGg2ZVNUTm9Bc3BmQ09MUW84S1pqbzE2MENFVkNNS1NpUzlBelFqaXYxa2NYX3JrTXZOYlk1SENManJzX1IxY1FSREJqdUJLTnV2TTFOQUdrQWpsaHZraXBEbzNSM280ZEp0N3R6dnhObTFZTGxB?oc=5"
+    }
+   ],
+   "date": "2026-11-28T03:57:44.000Z",
    "categories": [
     "IA"
    ],
-   "score": 3
+   "score": 3.8
   },
   {
    "id": "my-channel-de-google-un-brevet-de-videos-ia-rejete",
@@ -706,21 +812,21 @@
    "score": 3
   },
   {
-   "id": "suppressions-de-postes-chez-sap-liees-a-l-ia-10-000-emplois-envisages",
-   "title": "Suppressions de postes chez SAP liées à l’IA : 10 000 emplois envisagés",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYVIyTlVKT1lUNDQ5TGg4SWVNa0FwWDNnX0l1SXRTMUEwcDY4aUplRmtyQUFpZXJ4T0JOZERLY2hITTFwVFBVTVAtaTNCYzdrM3I5LXI5VGtDSG8xOHZfdjBNTmhTVXAyMTFxaXc0bFpkT3pJMFYwWVNtT0ZHNWp2UGVJYmJnMkVKVTcyME5QYktZX1J0QTNuQ3VmZw?oc=5",
+   "id": "geneve-envisage-un-chatbot-ia-pour-demystifier-l-assurance-maladie",
+   "title": "Genève envisage un chatbot IA pour démystifier l’assurance-maladie",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYUZyTlc5aklDLWNscW5vLVdWaU1CM1ZST0NDRzZ5VDhtS0l5Z05pa285OGJCMzNPYkRqTXdNU01iV0FNbUNUOXNBR0dWV29VOEQ5eFJQaDFQanZES01xb0NZNmMzcDgzVzU2cmNNRWdZVVZYRWg3RVZ5VkZ6N0NrdTBLYzRrc3drNUg0UXNhVjRla3dEaVNidW1acFEtVFY5UEdnNDVNSDNiVU0?oc=5",
    "summary": "",
    "sources": [
-    "EmarketerZ"
+    "ICTjournal"
    ],
    "articles": [
     {
-     "source": "EmarketerZ",
-     "title": "Suppressions de postes chez SAP liées à l’IA : 10 000 emplois envisagés",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYVIyTlVKT1lUNDQ5TGg4SWVNa0FwWDNnX0l1SXRTMUEwcDY4aUplRmtyQUFpZXJ4T0JOZERLY2hITTFwVFBVTVAtaTNCYzdrM3I5LXI5VGtDSG8xOHZfdjBNTmhTVXAyMTFxaXc0bFpkT3pJMFYwWVNtT0ZHNWp2UGVJYmJnMkVKVTcyME5QYktZX1J0QTNuQ3VmZw?oc=5"
+     "source": "ICTjournal",
+     "title": "Genève envisage un chatbot IA pour démystifier l’assurance-maladie",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYUZyTlc5aklDLWNscW5vLVdWaU1CM1ZST0NDRzZ5VDhtS0l5Z05pa285OGJCMzNPYkRqTXdNU01iV0FNbUNUOXNBR0dWV29VOEQ5eFJQaDFQanZES01xb0NZNmMzcDgzVzU2cmNNRWdZVVZYRWg3RVZ5VkZ6N0NrdTBLYzRrc3drNUg0UXNhVjRla3dEaVNidW1acFEtVFY5UEdnNDVNSDNiVU0?oc=5"
     }
    ],
-   "date": "2026-11-27T13:16:42.000Z",
+   "date": "2026-11-27T11:25:09.000Z",
    "categories": [
     "IA"
    ],
