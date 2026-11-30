@@ -1,11 +1,11 @@
 {
  "date": "2026-11-30",
- "generatedAt": "2026-11-30T09:52:44.621Z",
+ "generatedAt": "2026-11-30T13:52:50.316Z",
  "windowHours": 36,
  "counts": {
-  "articles": 13,
-  "raw": 22,
-  "media": 9
+  "articles": 20,
+  "raw": 35,
+  "media": 12
  },
  "scope": "eu",
  "lang": "en",
@@ -13,7 +13,7 @@
   {
    "source": "City AM",
    "ok": true,
-   "items": 2
+   "items": 3
   },
   {
    "source": "EU-Startups",
@@ -23,7 +23,7 @@
   {
    "source": "Financial Times",
    "ok": true,
-   "items": 1
+   "items": 0
   },
   {
    "source": "Google News · Europe scaleup mega round billion",
@@ -33,7 +33,7 @@
   {
    "source": "Google News · European startup raises Series",
    "ok": true,
-   "items": 13
+   "items": 21
   },
   {
    "source": "Google News · European unicorn valuation",
@@ -43,7 +43,7 @@
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 29
+   "items": 27
   },
   {
    "source": "Sifted",
@@ -58,7 +58,7 @@
   {
    "source": "Tech.eu (via Google News)",
    "ok": true,
-   "items": 4
+   "items": 9
   },
   {
    "source": "TechCrunch Europe",
@@ -72,6 +72,125 @@
   }
  ],
  "items": [
+  {
+   "id": "riverlane-hits-1-2bn-valuation-with-140m-series-d-backed-by-nvidia-and-amd",
+   "title": "Riverlane hits $1.2bn valuation with $140m Series D backed by NVIDIA and AMD",
+   "url": "https://www.uktech.news/news/riverlane-hits-1-2bn-valuation-with-140m-series-d-backed-by-nvidia-and-amd-20261130",
+   "summary": "The Cambridge quantum error correction company will use the funding to expand in the US and Asia-Pacific and push towards fault-tolerant quantum computers by the end of the decade",
+   "image": "https://www.uktech.news/wp-content/uploads/2026/11/Riverlane-team-1.webp",
+   "sources": [
+    "UKTN",
+    "Sifted",
+    "Tech.eu",
+    "Moomoo",
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "UKTN",
+     "title": "Riverlane hits $1.2bn valuation with $140m Series D backed by NVIDIA and AMD",
+     "url": "https://www.uktech.news/news/riverlane-hits-1-2bn-valuation-with-140m-series-d-backed-by-nvidia-and-amd-20261130"
+    },
+    {
+     "source": "Sifted",
+     "title": "Nvidia and AMD back quantum startup Riverlane in $140m Series D",
+     "url": "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/"
+    },
+    {
+     "source": "Tech.eu",
+     "title": "Riverlane secures $140M Series D to scale its quantum error correction technology",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTnpudk9sQWdXQkVycFhaanJzZUhvbE1RbHUtVTREYmRIa0otX2VKSENPQ0wyWXNPNTExenppNktWdGJQX1BPTVRYWnBTZHZZLWg4N3FybjNhNUdmakFuYjNXaHZjNXJNVXYtMG12Mmx4RG1uUDNXY01TaDh6akxNejdEczFhVXVPcy1ZSFVTQk96STd0MjlrX2VGTnVxMm12RGdCOURzc0V3Tktn?oc=5"
+    },
+    {
+     "source": "Moomoo",
+     "title": "NVIDIA and AMD join forces to back UK quantum computing startup Riverlane, which raises $140 million at a $1.2 billion valuation",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRDktSnUzbi0tYUY0aUpvY20xTm9EX21SMzlvWnFwaXdHNFF2ZFNvVDQ3ZWNwbG5WUzVxRGZqaHZfVGVXTExfdndtQnI1UVhvSnVXT1ZVTUFUWmtGZmtNNkh0elk3b2hHck9LbGwtTVFZdnQxdi1KaGo0dDM2YmFiTG1TMjRCakVnbkVqbXNjSnpWQnNURlZoWE1fNlJQTldG?oc=5"
+    },
+    {
+     "source": "EU-Startups",
+     "title": "NVIDIA- and AMD-backed Riverlane becomes the UK’s newest quantum unicorn with €128.43 million Series D",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTEhDX29OOGRkbHM3UFNHaUJidkRKVHFpZDFXZ3E0RnVOemM3VkVUMHFWS3NPVDBSLWRwS1NKNHFKMEt3ZlNsTGd6SFdtWUk1bVJZWURpRXVGTWw0LXF1V20weEgwcXN3ZGJjUGRmcklrV01TMnAzdUxWZ0Q0Ukg0S2RSa0lsZGlHbHg3OHo0dHJWZHBIVXVmQVNFTldOMVNCMVpsVVNaaWZKWGdnaHNWWjJrb0lxVFVRcjBsVG5TTjZuUlhvS2hjYzMtQThJOUFFdm1tOF84b1B6RmpvS1dzRk1fT19PeDQ?oc=5"
+    }
+   ],
+   "brief": {
+    "essentiel": "The round was led by Planet First Partners, with strategic investment from AMD Ventures, NVIDIA and US quantum computing company Rigetti Computing.",
+    "points": [
+     "The raise takes Riverlane’s total private funding to more than $250m since it was founded in 2016.",
+     "Fidelity International, Ten Eleven Ventures, Railpen, Liberty Global and Future Planet Capital also invested.",
+     "Existing backers Cambridge Innovation Capital, ETF Partners and Paeonia Group returned for the round.",
+     "Riverlane builds quantum error correction (QEC) technology, which detects and corrects the errors caused by noise in quantum computers."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "$1.2bn"
+     },
+     {
+      "key": "round",
+      "value": "Series D"
+     },
+     {
+      "key": "investors",
+      "value": "NVIDIA and AMD"
+     }
+    ]
+   },
+   "date": "2026-11-30T09:00:12.000Z",
+   "categories": [
+    "Funding",
+    "Unicorns & scale-ups"
+   ],
+   "score": 31.8
+  },
+  {
+   "id": "uk-ministry-of-defence-and-bridgepoint-unlock-500m-in-private-capital-to-close-d",
+   "title": "UK Ministry of Defence and Bridgepoint unlock £500M in private capital to close defence scaleup funding gap",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSkdpYUlRSFhEZmdvTzNRZ3RrX1ZVYWR0SXlwSkVQTlZNQnpNQjA3b2tua2duSnY1Y0ZUYXJWVXJmaTRpV29vNkJHYVFYMUlRVFF2eFo3em9tWE04WXRYSWNLNm1fOHNSMnJpSnN0NGduMl9VeFRnNkpFUXMyVGltVlRSNDNJenpQVDJfVmVHenVCVW1XUHZmOWRxb2VEeDJUeUc5U082aTlDSV9xMkVtWWVWVGNZcXZraXNwRVFpdlNuWmxQa21SNGd3cktZWmhKTmc?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu",
+    "UA.NEWS"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "UK Ministry of Defence and Bridgepoint unlock £500M in private capital to close defence scaleup funding gap",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSkdpYUlRSFhEZmdvTzNRZ3RrX1ZVYWR0SXlwSkVQTlZNQnpNQjA3b2tua2duSnY1Y0ZUYXJWVXJmaTRpV29vNkJHYVFYMUlRVFF2eFo3em9tWE04WXRYSWNLNm1fOHNSMnJpSnN0NGduMl9VeFRnNkpFUXMyVGltVlRSNDNJenpQVDJfVmVHenVCVW1XUHZmOWRxb2VEeDJUeUc5U082aTlDSV9xMkVtWWVWVGNZcXZraXNwRVFpdlNuWmxQa21SNGd3cktZWmhKTmc?oc=5"
+    },
+    {
+     "source": "UA.NEWS",
+     "title": "UK MoD and Bridgepoint to raise £500m for defence firms",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORFF2TnpzeGhYcTF6SENoQmw2MTkyNm1LR2FIemIwSTgwWUxDUWllbDlGSFJ1bVo3aER0TXlaSmhTc1UxeEhCZ3luY05HY0pWU251Njd5TGJwSkR1Vy1GSzZURndEQ3J2U0x6SC0yTk0zNTY1Tm5WSlZyMFdKczlwRl81Y3VyNVEyc1A5Z1JXX3lISC1uU3NBTC1jdkJrMFlxTkF5d2NZWU1OWVZWOGMyczQ3UnRITGF1cGZ2N3gtbUNZcTdC?oc=5"
+    }
+   ],
+   "date": "2026-11-30T09:31:25.000Z",
+   "categories": [
+    "Funding",
+    "Unicorns & scale-ups"
+   ],
+   "score": 23.7
+  },
+  {
+   "id": "six-snapshots-behind-czechia-s-18-1-billion-startup-value",
+   "title": "Six Snapshots Behind Czechia’s $18.1 Billion Startup Value",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTV9iMDhFbG1oZEtsT3VFRFR3UVpiSW81cUNTMTZ6alNENFFZaUhFekQ0TjhuZ3lHRVVKUHBvU2tnT3NobmZ1M1d1Q1RRcGpDV3hxbFU0WG1IcDVaRlE2WEtwa2xmNlVTOXNkT0ZUS21zVXVjSW91UW9VQ2U5N2dzekkyeW9qVFBwQlVhVnU3dw?oc=5",
+   "summary": "",
+   "sources": [
+    "The Recursive"
+   ],
+   "articles": [
+    {
+     "source": "The Recursive",
+     "title": "Six Snapshots Behind Czechia’s $18.1 Billion Startup Value",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTV9iMDhFbG1oZEtsT3VFRFR3UVpiSW81cUNTMTZ6alNENFFZaUhFekQ0TjhuZ3lHRVVKUHBvU2tnT3NobmZ1M1d1Q1RRcGpDV3hxbFU0WG1IcDVaRlE2WEtwa2xmNlVTOXNkT0ZUS21zVXVjSW91UW9VQ2U5N2dzekkyeW9qVFBwQlVhVnU3dw?oc=5"
+    }
+   ],
+   "date": "2026-11-30T11:37:29.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 18.8
+  },
   {
    "id": "european-tech-weekly-recap-over-559m-invested-across-60-deals",
    "title": "European tech weekly recap: Over €559M invested across 60+ deals",
@@ -91,60 +210,33 @@
    "categories": [
     "Funding"
    ],
-   "score": 18.9
+   "score": 18.6
   },
   {
-   "id": "nvidia-and-amd-back-quantum-startup-riverlane-in-140m-series-d",
-   "title": "Nvidia and AMD back quantum startup Riverlane in $140m Series D",
-   "url": "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/",
+   "id": "uk-sets-out-to-close-its-defencetech-funding-gap-with-598-million-to-support-5-0",
+   "title": "UK sets out to close its DefenceTech funding gap with €598 million to support 5,000 jobs",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUmgzWmd0ZE5IVXRVZDRrVXljSFRmRm51dlJYakdnb1VtNjZhNkVJQzQzakJmSll5UXRkN3FpaERGQ3l0OVlSNEJrT2tHQnBlWU10M3JlcWw2ZmNkQzF6MUJpNEh0SnpYclpzVTdROUdyYjdJRXkwbHVhZ3J5TWRGQjZ6NHVhc0lFdWVpc1BiMkV4VnZQWTFLaTVzczdidXNVM1dhMGltcVdPbkVsaE5aY1YyN2lXQU52bVlqV25kU0ZYdw?oc=5",
    "summary": "",
    "sources": [
-    "Sifted",
-    "Tech.eu"
+    "EU-Startups"
    ],
    "articles": [
     {
-     "source": "Sifted",
-     "title": "Nvidia and AMD back quantum startup Riverlane in $140m Series D",
-     "url": "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/"
-    },
-    {
-     "source": "Tech.eu",
-     "title": "Riverlane secures $140M Series D to scale its quantum error correction technology",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTnpudk9sQWdXQkVycFhaanJzZUhvbE1RbHUtVTREYmRIa0otX2VKSENPQ0wyWXNPNTExenppNktWdGJQX1BPTVRYWnBTZHZZLWg4N3FybjNhNUdmakFuYjNXaHZjNXJNVXYtMG12Mmx4RG1uUDNXY01TaDh6akxNejdEczFhVXVPcy1ZSFVTQk96STd0MjlrX2VGTnVxMm12RGdCOURzc0V3Tktn?oc=5"
+     "source": "EU-Startups",
+     "title": "UK sets out to close its DefenceTech funding gap with €598 million to support 5,000 jobs",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUmgzWmd0ZE5IVXRVZDRrVXljSFRmRm51dlJYakdnb1VtNjZhNkVJQzQzakJmSll5UXRkN3FpaERGQ3l0OVlSNEJrT2tHQnBlWU10M3JlcWw2ZmNkQzF6MUJpNEh0SnpYclpzVTdROUdyYjdJRXkwbHVhZ3J5TWRGQjZ6NHVhc0lFdWVpc1BiMkV4VnZQWTFLaTVzczdidXNVM1dhMGltcVdPbkVsaE5aY1YyN2lXQU52bVlqV25kU0ZYdw?oc=5"
     }
    ],
-   "date": "2026-11-30T09:00:12.000Z",
+   "date": "2026-11-30T11:31:33.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 17.9
+   "score": 16.8
   },
   {
-   "id": "uk-mod-and-bridgepoint-to-raise-500m-for-defence-firms",
-   "title": "UK MoD and Bridgepoint to raise £500m for defence firms",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORFF2TnpzeGhYcTF6SENoQmw2MTkyNm1LR2FIemIwSTgwWUxDUWllbDlGSFJ1bVo3aER0TXlaSmhTc1UxeEhCZ3luY05HY0pWU251Njd5TGJwSkR1Vy1GSzZURndEQ3J2U0x6SC0yTk0zNTY1Tm5WSlZyMFdKczlwRl81Y3VyNVEyc1A5Z1JXX3lISC1uU3NBTC1jdkJrMFlxTkF5d2NZWU1OWVZWOGMyczQ3UnRITGF1cGZ2N3gtbUNZcTdC?oc=5",
-   "summary": "",
-   "sources": [
-    "UA.NEWS"
-   ],
-   "articles": [
-    {
-     "source": "UA.NEWS",
-     "title": "UK MoD and Bridgepoint to raise £500m for defence firms",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORFF2TnpzeGhYcTF6SENoQmw2MTkyNm1LR2FIemIwSTgwWUxDUWllbDlGSFJ1bVo3aER0TXlaSmhTc1UxeEhCZ3luY05HY0pWU251Njd5TGJwSkR1Vy1GSzZURndEQ3J2U0x6SC0yTk0zNTY1Tm5WSlZyMFdKczlwRl81Y3VyNVEyc1A5Z1JXX3lISC1uU3NBTC1jdkJrMFlxTkF5d2NZWU1OWVZWOGMyczQ3UnRITGF1cGZ2N3gtbUNZcTdC?oc=5"
-    }
-   ],
-   "date": "2026-11-30T09:31:25.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 17
-  },
-  {
-   "id": "eifo-backs-granite-with-1-5m-to-build-a-more-resilient-european-ai-infrastructur",
-   "title": "EIFO backs Granite with €1.5M to build a more resilient European AI infrastructure",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd3Z5ZjBuQVAySGV5VEVzR1pJZDA3em5tenlVZ0NjdGU2eXVSTEc0clhhRnVnWDhNUFNkcWRsUTZOUUxKTUdtclp3eC1ZcGI2WDEzOFhVRHM1czdJYlUxczBPdzUtQmRYUkV1eUg1cFgxUTFiOWk2aExyX1pQNTROWWZCNGQwMGpnN3hhOXppeXdkNHpROG1rMzJDM3ZJMjJjRlp6WjFCUDJrUmh6UjF5VQ?oc=5",
+   "id": "denmark-s-eifo-commits-34-2m-to-help-deeptech-startups-bridge-the-lab-to-market-",
+   "title": "Denmark’s EIFO commits €34.2M to help deeptech startups bridge the lab-to-market gap",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeFNxdXZIN05iVG1rWHJjRS1qUGJObWwwazluSVcwZ18zZUoyUm1HZ2lfSER3MDdSVFRmUXRDQXdtVVFycWdROTZydHZINTNGeW1DbGYyUmUyc0ZST1hrRlFLV0ZvM2thU3Fyc3l4NWQxRVh4bWtTcjNBNjljS0lncjkwNm04akJTelBGQVZaV1FoaGNYaUxhbEkwdVpqbFJMaVBabzRYTzhZTXppNUNjdTBR?oc=5",
    "summary": "",
    "sources": [
     "Tech.eu"
@@ -152,8 +244,8 @@
    "articles": [
     {
      "source": "Tech.eu",
-     "title": "EIFO backs Granite with €1.5M to build a more resilient European AI infrastructure",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd3Z5ZjBuQVAySGV5VEVzR1pJZDA3em5tenlVZ0NjdGU2eXVSTEc0clhhRnVnWDhNUFNkcWRsUTZOUUxKTUdtclp3eC1ZcGI2WDEzOFhVRHM1czdJYlUxczBPdzUtQmRYUkV1eUg1cFgxUTFiOWk2aExyX1pQNTROWWZCNGQwMGpnN3hhOXppeXdkNHpROG1rMzJDM3ZJMjJjRlp6WjFCUDJrUmh6UjF5VQ?oc=5"
+     "title": "Denmark’s EIFO commits €34.2M to help deeptech startups bridge the lab-to-market gap",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeFNxdXZIN05iVG1rWHJjRS1qUGJObWwwazluSVcwZ18zZUoyUm1HZ2lfSER3MDdSVFRmUXRDQXdtVVFycWdROTZydHZINTNGeW1DbGYyUmUyc0ZST1hrRlFLV0ZvM2thU3Fyc3l4NWQxRVh4bWtTcjNBNjljS0lncjkwNm04akJTelBGQVZaV1FoaGNYaUxhbEkwdVpqbFJMaVBabzRYTzhZTXppNUNjdTBR?oc=5"
     }
    ],
    "date": "2026-11-30T08:53:39.000Z",
@@ -161,12 +253,39 @@
     "Funding",
     "AI"
    ],
-   "score": 11.9
+   "score": 14
   },
   {
-   "id": "tech-eu-european-startup-funding-and-technology-news",
-   "title": "Tech.eu - European Startup, Funding and Technology News",
-   "url": "https://news.google.com/rss/articles/CBMiMkFVX3lxTE1ERnplLWMxQkJsRzFjZVZDMkVvZ0FtamlUUlgtYnd2OTJ3VXdwUnhKY2V3?oc=5",
+   "id": "bugbiome-raises-2-5m-to-advance-microbial-crop-protection-solutions",
+   "title": "BugBiome raises £2.5M to advance microbial crop protection solutions",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeXE2WTkyRjNwREZTMW9XUnJMNXpUaDN5aW5NTXk4N0hDTmVEbFVGV2tUNjBxSEJIajlQUmJPZXc0c1hEUzc1alJyQUNKX3F3N2pzTWVuVG03dTZWT3hkN1ZLdEFXc0czX3I5NU9HUGlkUXl2S29DbjlaZl9yTkFQVTBpamtjVUdCSjM5cnFZeHB3YWRPek1lUS14TFM?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu",
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "BugBiome raises £2.5M to advance microbial crop protection solutions",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeXE2WTkyRjNwREZTMW9XUnJMNXpUaDN5aW5NTXk4N0hDTmVEbFVGV2tUNjBxSEJIajlQUmJPZXc0c1hEUzc1alJyQUNKX3F3N2pzTWVuVG03dTZWT3hkN1ZLdEFXc0czX3I5NU9HUGlkUXl2S29DbjlaZl9yTkFQVTBpamtjVUdCSjM5cnFZeHB3YWRPek1lUS14TFM?oc=5"
+    },
+    {
+     "source": "EU-Startups",
+     "title": "UK’s BugBiome secures nearly €3 million to harness microbes for safer pest control",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb2NFa2J3SEJLOXNOamloMWU2d21ZNVJ4Vko2cmZqaXVsQ0tpSElidUdLeDlyTDNXTS02UzZsWTZ2bmRuYnFHZWFYUFlncURDbE5ScVEyTTU2UnFjSHE5Yk5wRFhBQkljTGNKNlNsdG50U3VjbERuRGdjZE04OEtQUWZKV0NmOXFCSGgtdy1iWmtoLUc1QUhGcU1yNGhCOHdHclZ1YlZHcUJEQjgxLXpvS19TbFZKTTlRRXc?oc=5"
+    }
+   ],
+   "date": "2026-11-30T07:06:41.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 11.7
+  },
+  {
+   "id": "now-vision-secures-2m-in-pre-seed-funding-for-ai-powered-construction-site-monit",
+   "title": "Now Vision secures €2M in pre-seed funding for AI-powered construction site monitoring",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZGpMMjRUSExGdkl2YVVWOHNDWHZ2NWQ5M0hmazNZTUhsT2E2RU9DQ1JTMjFOaGdEc1AzVGFiOHN1ZzVVUzF3MmNmZEgxSEh1V19xNjZ3SmppQkJ2c0RqTEdvTTBBeUlITEpDeUZGbklIRnZrdVp6MWhuZDFka1RRM1BqeGJyQlRYY3I5UXNIeU9LNXZqNzZSU2JHZWRwVmNad29jcDFUcjA4bEM2SWwzRzBzTFZLMVU?oc=5",
    "summary": "",
    "sources": [
     "Tech.eu"
@@ -174,15 +293,123 @@
    "articles": [
     {
      "source": "Tech.eu",
-     "title": "Tech.eu - European Startup, Funding and Technology News",
-     "url": "https://news.google.com/rss/articles/CBMiMkFVX3lxTE1ERnplLWMxQkJsRzFjZVZDMkVvZ0FtamlUUlgtYnd2OTJ3VXdwUnhKY2V3?oc=5"
+     "title": "Now Vision secures €2M in pre-seed funding for AI-powered construction site monitoring",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZGpMMjRUSExGdkl2YVVWOHNDWHZ2NWQ5M0hmazNZTUhsT2E2RU9DQ1JTMjFOaGdEc1AzVGFiOHN1ZzVVUzF3MmNmZEgxSEh1V19xNjZ3SmppQkJ2c0RqTEdvTTBBeUlITEpDeUZGbklIRnZrdVp6MWhuZDFka1RRM1BqeGJyQlRYY3I5UXNIeU9LNXZqNzZSU2JHZWRwVmNad29jcDFUcjA4bEM2SWwzRzBzTFZLMVU?oc=5"
     }
    ],
-   "date": "2026-11-30T09:00:52.000Z",
+   "date": "2026-11-30T10:25:23.000Z",
    "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 10.7
+  },
+  {
+   "id": "dutch-fund-backs-ukrainian-counter-drone-start-up",
+   "title": "Dutch Fund Backs Ukrainian Counter-Drone Start-Up",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSEptYXZSTnRvUHJ3QWR6RHRlNDQyNzZFUmZPTS1mOW42RlZNVTBtOVJIRlNpS3VtNlBrWmV0b0dxYkFxaTFTbXVlbVBlRWR1VzM3YVpmLW8yaFI5SEVfbGJSbGJPcE56V05Nbk1jY1lOc1lWaUtyVXFHcUNxTGY2U1Y0Wi1ya0VFTjU2Nk5XTWs?oc=5",
+   "summary": "",
+   "sources": [
+    "Wisevoter"
+   ],
+   "articles": [
+    {
+     "source": "Wisevoter",
+     "title": "Dutch Fund Backs Ukrainian Counter-Drone Start-Up",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSEptYXZSTnRvUHJ3QWR6RHRlNDQyNzZFUmZPTS1mOW42RlZNVTBtOVJIRlNpS3VtNlBrWmV0b0dxYkFxaTFTbXVlbVBlRWR1VzM3YVpmLW8yaFI5SEVfbGJSbGJPcE56V05Nbk1jY1lOc1lWaUtyVXFHcUNxTGY2U1Y0Wi1ya0VFTjU2Nk5XTWs?oc=5"
+    }
+   ],
+   "date": "2026-11-30T12:44:45.000Z",
+   "categories": [
+    "Funding",
     "Policy & ecosystem"
    ],
-   "score": 7.9
+   "score": 9.9
+  },
+  {
+   "id": "ace-waves-raises-10m-to-expand-ai-support-agents-to-uk-us",
+   "title": "Ace Waves Raises $10M to Expand AI Support Agents to UK, US",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXowbmlnMmo5ZmZ0R2FEc1VhdUR5blNoYTc0Y1VRV3YwZ042UjV6b2hQLWF2cHdnQzhXbXRGZVNuYkROM1Ywa0JETGthNUVCY01rRXZUNlR2b1JuTlk4VFBKd25IV1MzM1lLWk01c092dE1TRmFmUW52UVJkaURWV216dlBDemRsVG5lUmU2Vm5Fa1ZORVZMbkNjcVpvR0M0ZGgyMUNrTXIwR2liR1JUZ0VfVWNQN1N0V2c?oc=5",
+   "summary": "",
+   "sources": [
+    "The Recursive"
+   ],
+   "articles": [
+    {
+     "source": "The Recursive",
+     "title": "Ace Waves Raises $10M to Expand AI Support Agents to UK, US",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXowbmlnMmo5ZmZ0R2FEc1VhdUR5blNoYTc0Y1VRV3YwZ042UjV6b2hQLWF2cHdnQzhXbXRGZVNuYkROM1Ywa0JETGthNUVCY01rRXZUNlR2b1JuTlk4VFBKd25IV1MzM1lLWk01c092dE1TRmFmUW52UVJkaURWV216dlBDemRsVG5lUmU2Vm5Fa1ZORVZMbkNjcVpvR0M0ZGgyMUNrTXIwR2liR1JUZ0VfVWNQN1N0V2c?oc=5"
+    }
+   ],
+   "date": "2026-11-30T11:47:59.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 9.8
+  },
+  {
+   "id": "ex-adyen-staffers-get-1-5-million-for-payment-infrastructure-startup",
+   "title": "Ex-Adyen staffers get €1.5 Million for payment infrastructure startup",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFRCY2pITktuM2JXcXpybnZQVFJFc2pKdFNTQnpIRWwwamh3VFU3TTFINmJxdjhMaUVCSGNlUDZtbmk4Wl9CV1psNkM0YkIxeWlVNzVGQk82UGVRMFN2Qm1HdV9lcElBeDNvb3o2d0d6SVkxS2lTRTVCX3dTclYtRmlLTDZudDVROUZEdVFRbkhGTTd4cDhvNnpvWTFpUFk?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Ex-Adyen staffers get €1.5 Million for payment infrastructure startup",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFRCY2pITktuM2JXcXpybnZQVFJFc2pKdFNTQnpIRWwwamh3VFU3TTFINmJxdjhMaUVCSGNlUDZtbmk4Wl9CV1psNkM0YkIxeWlVNzVGQk82UGVRMFN2Qm1HdV9lcElBeDNvb3o2d0d6SVkxS2lTRTVCX3dTclYtRmlLTDZudDVROUZEdVFRbkhGTTd4cDhvNnpvWTFpUFk?oc=5"
+    }
+   ],
+   "date": "2026-11-30T10:18:31.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 8.7
+  },
+  {
+   "id": "why-europe-s-climate-tech-startups-struggle-to-raise-growth-capital",
+   "title": "Why Europe’s Climate Tech Startups Struggle To Raise Growth Capital",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQUdyVkZYQ0xKeV9aU3A4Y1g1R1RnWHAyZEpiNUlGOUhKWDhUNzVWUmozNU1aSkthVklCMC1qRkt2elAyN0R5Ql9Jb1Q4MlIwWEdIcl9kblBIbTIwaWdvVEJlTlRLVmJ5NFppNFFhdTRHOG5BRDNXUzFXak9yYTJzXzVvU01MVGEwbUhLXzRZeXFzMnB6QnZJamtVWjN5WkhrWkY5LXlyREpnMUUtN3pmTlpGSnI4S01lZTFUUldSQS1sZ3puN042VFdXQnZraFVPSUh3QlVYWlFHLUZR?oc=5",
+   "summary": "",
+   "sources": [
+    "Forbes"
+   ],
+   "articles": [
+    {
+     "source": "Forbes",
+     "title": "Why Europe’s Climate Tech Startups Struggle To Raise Growth Capital",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQUdyVkZYQ0xKeV9aU3A4Y1g1R1RnWHAyZEpiNUlGOUhKWDhUNzVWUmozNU1aSkthVklCMC1qRkt2elAyN0R5Ql9Jb1Q4MlIwWEdIcl9kblBIbTIwaWdvVEJlTlRLVmJ5NFppNFFhdTRHOG5BRDNXUzFXak9yYTJzXzVvU01MVGEwbUhLXzRZeXFzMnB6QnZJamtVWjN5WkhrWkY5LXlyREpnMUUtN3pmTlpGSnI4S01lZTFUUldSQS1sZ3puN042VFdXQnZraFVPSUh3QlVYWlFHLUZR?oc=5"
+    }
+   ],
+   "date": "2026-11-30T13:46:39.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 8
+  },
+  {
+   "id": "weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-th",
+   "title": "Weekly funding round-up! All of the European startup funding rounds we tracked this week (Nov.23 – Nov.27)",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYnJiLV84aTVkTUZ3YXk1TVFPRzIxTVNrUTFCUVltazlNWmZ5N295UGtpOU8tS3kwVkx4OWdCclB4QUNheFRMNzRMWDdkbE1PbDJ0NVRrNUF5YkV0OFJFR0FpTkZrWEthQzIzaTdJYXZnRTFGOXNseDF2SGJkT3lLdkstbll4aHVwQV9oNWpSVlN1M3J0TzRuUjhIRkJJd0NJVHVsV29iZFl0dTZubmsxamdvZXkyY3JaRlpsNGRfUkZjQ0ZIc2xGVzlNMGdOUVhuMklMYQ?oc=5",
+   "summary": "",
+   "sources": [
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
+     "title": "Weekly funding round-up! All of the European startup funding rounds we tracked this week (Nov.23 – Nov.27)",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYnJiLV84aTVkTUZ3YXk1TVFPRzIxTVNrUTFCUVltazlNWmZ5N295UGtpOU8tS3kwVkx4OWdCclB4QUNheFRMNzRMWDdkbE1PbDJ0NVRrNUF5YkV0OFJFR0FpTkZrWEthQzIzaTdJYXZnRTFGOXNseDF2SGJkT3lLdkstbll4aHVwQV9oNWpSVlN1M3J0TzRuUjhIRkJJd0NJVHVsV29iZFl0dTZubmsxamdvZXkyY3JaRlpsNGRfUkZjQ0ZIc2xGVzlNMGdOUVhuMklMYQ?oc=5"
+    }
+   ],
+   "date": "2026-11-30T11:54:43.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 7.8
   },
   {
    "id": "european-commission-proposes-50b-sovereign-fund-to-take-direct-stakes-in-ai-and-",
@@ -204,7 +431,7 @@
     "AI",
     "Policy & ecosystem"
    ],
-   "score": 7.9
+   "score": 7.6
   },
   {
    "id": "exclusive-amsterdam-s-briqs-raises-1-5-million-to-enable-own-brand-merchant-fina",
@@ -225,70 +452,28 @@
    "categories": [
     "Funding"
    ],
-   "score": 7.9
+   "score": 7.5
   },
   {
-   "id": "uk-s-bugbiome-secures-nearly-3-million-to-harness-microbes-for-safer-pest-contro",
-   "title": "UK’s BugBiome secures nearly €3 million to harness microbes for safer pest control",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb2NFa2J3SEJLOXNOamloMWU2d21ZNVJ4Vko2cmZqaXVsQ0tpSElidUdLeDlyTDNXTS02UzZsWTZ2bmRuYnFHZWFYUFlncURDbE5ScVEyTTU2UnFjSHE5Yk5wRFhBQkljTGNKNlNsdG50U3VjbERuRGdjZE04OEtQUWZKV0NmOXFCSGgtdy1iWmtoLUc1QUhGcU1yNGhCOHdHclZ1YlZHcUJEQjgxLXpvS19TbFZKTTlRRXc?oc=5",
+   "id": "from-managed-to-self-driving-infrastructure-aiven-s-bet-on-the-agentic-ai-era",
+   "title": "From managed to self-driving infrastructure: Aiven’s bet on the agentic AI era",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeHU5Rlo5MURaUFpNOFFfNk1EaV9zWmY5OF9PQnFXWDJGSXpUX0U0NE53LWtiQVFuTGlrcW95cXNHN0NmbGhXeTRkeGhqREc2TDQ0NndjLVMzTVlReVZMSG93dGN1YlY5VFBIQ25qNUtpT2NrYUw4VXgwS3RjUWtEOHJnS0YzazVKSVFPQ3ZJS084VkNyeHJRLTNndlRqWmVETnlqWTZKMA?oc=5",
    "summary": "",
    "sources": [
-    "EU-Startups"
+    "Tech.eu"
    ],
    "articles": [
     {
-     "source": "EU-Startups",
-     "title": "UK’s BugBiome secures nearly €3 million to harness microbes for safer pest control",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb2NFa2J3SEJLOXNOamloMWU2d21ZNVJ4Vko2cmZqaXVsQ0tpSElidUdLeDlyTDNXTS02UzZsWTZ2bmRuYnFHZWFYUFlncURDbE5ScVEyTTU2UnFjSHE5Yk5wRFhBQkljTGNKNlNsdG50U3VjbERuRGdjZE04OEtQUWZKV0NmOXFCSGgtdy1iWmtoLUc1QUhGcU1yNGhCOHdHclZ1YlZHcUJEQjgxLXpvS19TbFZKTTlRRXc?oc=5"
+     "source": "Tech.eu",
+     "title": "From managed to self-driving infrastructure: Aiven’s bet on the agentic AI era",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeHU5Rlo5MURaUFpNOFFfNk1EaV9zWmY5OF9PQnFXWDJGSXpUX0U0NE53LWtiQVFuTGlrcW95cXNHN0NmbGhXeTRkeGhqREc2TDQ0NndjLVMzTVlReVZMSG93dGN1YlY5VFBIQ25qNUtpT2NrYUw4VXgwS3RjUWtEOHJnS0YzazVKSVFPQ3ZJS084VkNyeHJRLTNndlRqWmVETnlqWTZKMA?oc=5"
     }
    ],
-   "date": "2026-11-30T07:06:41.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 7.8
-  },
-  {
-   "id": "ace-waves-raises-10-million-to-expand-across-the-us-and-uk",
-   "title": "Ace Waves raises $10 million to expand across the US and UK",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUWFEWlh5Y1B1Ynl1ZkRKSzQxM2JxWEpYVUhILVVLWHBMME9mQXhpUmJRRjBCY3FBamhsQmNuazlRcmdTVWlNUDJNUGtkc1VveXBxX1A3c3JvNndOSmNRa3NxcUZ2ZlBYLU5OU3dUeVRfUjA1UTdxbDdWRDk5QkhxS05kSFhaYnFMbVo3dGNJaWlIWFlGQ1lEOS1YOTJBWVFCQ3VvTHl6aHU3dHFrVGVndF9xQVdrT1lLV0Z4eTAxMGJBS2hmU0E1Ylpn?oc=5",
-   "summary": "",
-   "sources": [
-    "GlobeNewswire"
-   ],
-   "articles": [
-    {
-     "source": "GlobeNewswire",
-     "title": "Ace Waves raises $10 million to expand across the US and UK",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUWFEWlh5Y1B1Ynl1ZkRKSzQxM2JxWEpYVUhILVVLWHBMME9mQXhpUmJRRjBCY3FBamhsQmNuazlRcmdTVWlNUDJNUGtkc1VveXBxX1A3c3JvNndOSmNRa3NxcUZ2ZlBYLU5OU3dUeVRfUjA1UTdxbDdWRDk5QkhxS05kSFhaYnFMbVo3dGNJaWlIWFlGQ1lEOS1YOTJBWVFCQ3VvTHl6aHU3dHFrVGVndF9xQVdrT1lLV0Z4eTAxMGJBS2hmU0E1Ylpn?oc=5"
-    }
-   ],
-   "date": "2026-11-30T07:00:00.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 7.8
-  },
-  {
-   "id": "female-founders-lose-out-as-ai-gold-rush-sucks-life-out-of-uk-fundraising-market",
-   "title": "Female founders lose out as AI gold rush ‘sucks life’ out of UK fundraising market",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ0pSRnVtdG5Ic2xWWFNSSWNGVmFhMWJOSFpIcnh2Y2thZ295VXdaM1NMLTlKcjFXT1h6Y0NhTkJZamZkU2NtMkVIampJQUpOeUx2d2xGM00wTzktQ0gzVXNWbWxGZFZaYm8wb3c2a1d6dEFvNmV2OHVISnJNU1dRY0VoQ3Y?oc=5",
-   "summary": "",
-   "sources": [
-    "Financial Times"
-   ],
-   "articles": [
-    {
-     "source": "Financial Times",
-     "title": "Female founders lose out as AI gold rush ‘sucks life’ out of UK fundraising market",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ0pSRnVtdG5Ic2xWWFNSSWNGVmFhMWJOSFpIcnh2Y2thZ295VXdaM1NMLTlKcjFXT1h6Y0NhTkJZamZkU2NtMkVIampJQUpOeUx2d2xGM00wTzktQ0gzVXNWbWxGZFZaYm8wb3c2a1d6dEFvNmV2OHVISnJNU1dRY0VoQ3Y?oc=5"
-    }
-   ],
-   "date": "2026-11-30T05:01:02.000Z",
+   "date": "2026-11-30T13:01:07.000Z",
    "categories": [
     "AI"
    ],
-   "score": 7.6
+   "score": 6.9
   },
   {
    "id": "who-were-the-top-10-fintech-unicorns-in-europe-in-2026",
@@ -309,14 +494,13 @@
    "categories": [
     "Unicorns & scale-ups"
    ],
-   "score": 6.7
+   "score": 6.4
   },
   {
    "id": "ai-has-solved-maths-greatest-problem-what-next",
    "title": "AI has solved maths' greatest problem. What next?",
    "url": "https://sifted.eu/articles/anthropic-maths-solved-ai-what-next/",
-   "summary": "Extremely powerful AI tools are going to lead to exhilarating, disruptive and unnerving times, writes Sifted founder John Thornhill.",
-   "image": "https://images.sifted.eu/cdn-cgi/image/width=1600,quality=75,fit=cover,format=auto/wp-content/uploads/2025/02/12101528/john-thornhill-headshot-for-column.jpeg",
+   "summary": "",
    "sources": [
     "Sifted"
    ],
@@ -331,12 +515,12 @@
    "categories": [
     "AI"
    ],
-   "score": 6.6
+   "score": 6.3
   },
   {
    "id": "titanium-3d-printing-adopter-stark-future-becomes-europe-s-first-electric-motorc",
    "title": "Titanium 3D printing adopter Stark Future becomes Europe’s first electric motorcycle unicorn",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORF9pNXM2M0RvQ1g0ekRzQm9yREhxQ3VfZUJiMlFqUHZIT0pPc3R3NHdBdXdESEEyRGhjUXY3MDVqdElZdXd6U0xnM3BsRVJMTnVtTXVTSUZEOWhGSWhLalRrSlNqRWF5WlpGcGZHMVU0amNIOEVuc3ZmN0Z5M0pibDlDTVJnVkVfamJVMjhDMGtYOVVsWnhXeGMwcjY2RzRlUkd5a0tOLXAyNGtyREQ2WjVGRmdIcXpvcGVaZmRB0gHDAUFVX3lxTE92aGJQRnBKWEJ3b05iZnR5WE00Y1J5OTJ5WVFpRXpsVGV6ZjJCZlBBWjNNRnBLMVU2elJPSDUwVkdrQlE3VnJLelVrOWxWNDdtZXBsdkRJMDd0eVBQWlRfaEVUYlE4VGE5R2NVdHVqaGRlVm5VSWtJT3kxVjRNaFp0b3FHbEhNVjV2ZGJaNXBWb0V2UE1vblZxVHVvTDZFX1NVOFYzV24zSkVJQWVDOEtzRkhVM3Y5aERpUTB6MGNlSk5ZYw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdmhiUEZwSlhCd29OYmZ0eVhNNGNSeTkyeVlRaUV6bFRlemYyQmZQQVozTUZwSzFVNnpST0g1MFZHa0JRN1ZyS3pVazlsVjQ3bWVwbHZESTA3dHlQUFpUX2hFVGJROFRhOUdjVXR1amhkZVZuVUlrSU95MVY0TWhadG9xR2xITVY1dmRiWjVwVm9FdlBNb25WcVR1b0w2RV9TVThWM1duM0pFSUFlQzhLc0ZIVTN2OWhEaVEwejBjZUpOWWPSAcMBQVVfeXFMT3ZoYlBGcEpYQndvTmJmdHlYTTRjUnk5MnlZUWlFemxUZXpmMkJmUEFaM01GcEsxVTZ6Uk9INTBWR2tCUTdWckt6VWs5bFY0N21lcGx2REkwN3R5UFBaVF9oRVRiUThUYTlHY1V0dWpoZGVWblVJa0lPeTFWNE1oWnRvcUdsSE1WNXZkYlo1cFZvRXZQTW9uVnFUdW9MNkVfU1U4VjNXbjNKRUlBZUM4S3NGSFUzdjloRGlRMHowY2VKTllj?oc=5",
    "summary": "",
    "sources": [
     "VoxelMatters"
@@ -345,14 +529,33 @@
     {
      "source": "VoxelMatters",
      "title": "Titanium 3D printing adopter Stark Future becomes Europe’s first electric motorcycle unicorn",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORF9pNXM2M0RvQ1g0ekRzQm9yREhxQ3VfZUJiMlFqUHZIT0pPc3R3NHdBdXdESEEyRGhjUXY3MDVqdElZdXd6U0xnM3BsRVJMTnVtTXVTSUZEOWhGSWhLalRrSlNqRWF5WlpGcGZHMVU0amNIOEVuc3ZmN0Z5M0pibDlDTVJnVkVfamJVMjhDMGtYOVVsWnhXeGMwcjY2RzRlUkd5a0tOLXAyNGtyREQ2WjVGRmdIcXpvcGVaZmRB0gHDAUFVX3lxTE92aGJQRnBKWEJ3b05iZnR5WE00Y1J5OTJ5WVFpRXpsVGV6ZjJCZlBBWjNNRnBLMVU2elJPSDUwVkdrQlE3VnJLelVrOWxWNDdtZXBsdkRJMDd0eVBQWlRfaEVUYlE4VGE5R2NVdHVqaGRlVm5VSWtJT3kxVjRNaFp0b3FHbEhNVjV2ZGJaNXBWb0V2UE1vblZxVHVvTDZFX1NVOFYzV24zSkVJQWVDOEtzRkhVM3Y5aERpUTB6MGNlSk5ZYw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdmhiUEZwSlhCd29OYmZ0eVhNNGNSeTkyeVlRaUV6bFRlemYyQmZQQVozTUZwSzFVNnpST0g1MFZHa0JRN1ZyS3pVazlsVjQ3bWVwbHZESTA3dHlQUFpUX2hFVGJROFRhOUdjVXR1amhkZVZuVUlrSU95MVY0TWhadG9xR2xITVY1dmRiWjVwVm9FdlBNb25WcVR1b0w2RV9TVThWM1duM0pFSUFlQzhLc0ZIVTN2OWhEaVEwejBjZUpOWWPSAcMBQVVfeXFMT3ZoYlBGcEpYQndvTmJmdHlYTTRjUnk5MnlZUWlFemxUZXpmMkJmUEFaM01GcEsxVTZ6Uk9INTBWR2tCUTdWckt6VWs5bFY0N21lcGx2REkwN3R5UFBaVF9oRVRiUThUYTlHY1V0dWpoZGVWblVJa0lPeTFWNE1oWnRvcUdsSE1WNXZkYlo1cFZvRXZQTW9uVnFUdW9MNkVfU1U4VjNXbjNKRUlBZUM4S3NGSFUzdjloRGlRMHowY2VKTllj?oc=5"
     }
    ],
-   "date": "2026-11-29T15:16:48.000Z",
+   "date": "2026-11-29T15:11:52.000Z",
    "categories": [
     "Unicorns & scale-ups"
    ],
-   "score": 5.5
+   "score": 5.1
+  },
+  {
+   "id": "exclusive-aria-contractor-in-court-over-24-000-downloaded-files",
+   "title": "Exclusive: ARIA contractor in court over 24,000 downloaded files",
+   "url": "https://sifted.eu/articles/exclusive-aria-legal-battle/",
+   "summary": "",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "Exclusive: ARIA contractor in court over 24,000 downloaded files",
+     "url": "https://sifted.eu/articles/exclusive-aria-legal-battle/"
+    }
+   ],
+   "date": "2026-11-30T11:53:15.000Z",
+   "categories": [],
+   "score": 4.8
   }
  ]
 }
