@@ -1,11 +1,11 @@
 {
  "date": "2026-11-30",
- "generatedAt": "2026-11-30T13:52:42.518Z",
+ "generatedAt": "2026-11-30T18:23:12.487Z",
  "windowHours": 36,
  "counts": {
-  "articles": 36,
-  "raw": 83,
-  "media": 35
+  "articles": 45,
+  "raw": 96,
+  "media": 36
  },
  "scope": "fr",
  "lang": "fr",
@@ -28,27 +28,27 @@
   {
    "source": "Google News · \"French Tech\"",
    "ok": true,
-   "items": 11
+   "items": 9
   },
   {
    "source": "Google News · Bpifrance startup",
    "ok": true,
-   "items": 3
+   "items": 2
   },
   {
    "source": "Google News · licorne française",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "source": "Google News · Mistral AI",
    "ok": true,
-   "items": 20
+   "items": 25
   },
   {
    "source": "Google News · startup française levée de fonds",
    "ok": true,
-   "items": 8
+   "items": 10
   },
   {
    "source": "Google News · Station F",
@@ -68,7 +68,7 @@
   {
    "source": "Les Echos (start-up)",
    "ok": true,
-   "items": 95
+   "items": 100
   },
   {
    "source": "Maddyness",
@@ -100,6 +100,7 @@
    "sources": [
     "BFM",
     "Kingofgeek",
+    "Yahoo Actualités",
     "Bladi.net",
     "La Nouvelle Tribune"
    ],
@@ -113,6 +114,11 @@
      "source": "Kingofgeek",
      "title": "Harmattan AI : pourquoi cette licorne française des drones mise sur le Maroc",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yYnJnVVQ0anM5eENVT2JVaEhxWFdhZnBDZlJOX0x5WWt4a3gzNGs2NndpaWhuNUY2QzFtSGozOFhqUkxsUU9Xc3RWZnlyMmVRSXJTQTE5S180ZWtCRjdsUTF0VmJ1TUh1aVkxNmc1bmhmeURGZlF3?oc=5"
+    },
+    {
+     "source": "Yahoo Actualités",
+     "title": "L’armée française bientôt en retard sur les autres nations ? Le PDG d’Harmattan AI appelle à plus d’investissements",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQTIzNE03ZXFtYzRfcE5ScWFKaUJJcEdqcWRqWHFrMllzMzRvWXB2TkZYSi1lM1ZWNG5Va0RZVURkR0hiV0p0SDZGRmFtdDVIWEJoX2g0OF9WbWlFUUQ5Vmh3ekJDeU90UkNwdjhZMlcycGU0dzh1QWpHZ19Md3dZSnV5ZTh0VVkzTWNJenlJUWI4Z0VfTXpLNHF3?oc=5"
     },
     {
      "source": "Bladi.net",
@@ -130,46 +136,7 @@
     "Licornes & scale-ups",
     "IA"
    ],
-   "score": 17.9
-  },
-  {
-   "id": "que-rapportent-vraiment-les-data-centers-a-la-france",
-   "title": "Que rapportent vraiment les data centers à la France ?",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzhUOWpwcUlhN1MxR1FNOVJ4WUEzNkZmUmt4RGFLSkpQWnBDSFg3b04yQlBpdDhkcEhsN1VEbW9FeTN5dnhIb2swdXFPamdHLVI4eEdMaUtMcm03YjdsTzkyamgtWnlIQnp6cGVyYUFNVy1oX0h4OWNpaFVOZ2lwWEMtWHR0NUJTSXpUMmZqcy1GQW04UklpVzQwb2MwME41S09lM2c4WEIzcHdQTzhuVVpLZENWOWxSRTRYSmZBdw?oc=5",
-   "summary": "",
-   "sources": [
-    "Les Echos",
-    "Le Monde.fr",
-    "Traders Union",
-    "Breizh-info.com"
-   ],
-   "articles": [
-    {
-     "source": "Les Echos",
-     "title": "Que rapportent vraiment les data centers à la France ?",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzhUOWpwcUlhN1MxR1FNOVJ4WUEzNkZmUmt4RGFLSkpQWnBDSFg3b04yQlBpdDhkcEhsN1VEbW9FeTN5dnhIb2swdXFPamdHLVI4eEdMaUtMcm03YjdsTzkyamgtWnlIQnp6cGVyYUFNVy1oX0h4OWNpaFVOZ2lwWEMtWHR0NUJTSXpUMmZqcy1GQW04UklpVzQwb2MwME41S09lM2c4WEIzcHdQTzhuVVpLZENWOWxSRTRYSmZBdw?oc=5"
-    },
-    {
-     "source": "Le Monde.fr",
-     "title": "IA : l’essor exponentiel des data centers en Ile-de-France devient un enjeu énergétique et environnemental majeur",
-     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQMGNkblAtMUkxZi1YVXB1RjkyRU1pUkVkS2JyRHFfbHpnQjRkVUpHSVpEZ2VpM1IxT1JqZEpmb2NBRTdzZEZ6WnpPdl9ETERpS3JzSWZsX09JNHJETmRGajlFYkFtTVVBcDFqVzlIYXYxYU92YndrY2JOaUpjUkVpNjNDUU9GMlNLanNFdlRJbFVnSE15cV9fOG9RaVkwU0NncnR1WXpWVDdkNTJzazg4UmJpeWlIanFlMFBnYy1vRjFnT1lWUTRJUzVuUjdyamRvQUNpUV9BMnFyOGNaV0p3TnV1a0pBY1Z3RXdIQmxmUFhYRzhaNEc2VkE5Uk5RXzRJcjllNldpWEJZdDB0c0xFTU1jdVdCRnc?oc=5"
-    },
-    {
-     "source": "Traders Union",
-     "title": "L’Ile-de-France alerte sur l’essor des data centers d’IA et ses risques énergétiques",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZy04ckxseHRwSFRLU1pHMUZUb1pXaDlOSGJRSFY5WUp0bHlOdTRPYi1QSHBYTVZFMFQ2dm5HUmRRVG1kUFpyYkUyWEItdU9WM2ViOHhxTFhuSUlzR2Z2MmM0RVJBSmxockxWaFZMOHFwZWRJekhpWUJ2M0I4SS1qN0puaVZTbGgyTnkyS0dsSEpQVndkWGdBV1RlSXNRX3NWR2JxemN2dw?oc=5"
-    },
-    {
-     "source": "Breizh-info.com",
-     "title": "Centres de donnée Data centers : seuls 9 % des capacités réservées en France portées par des acteurs françaiss : jusqu'à 117 TWh en 2050, le Shift Project alerte sur une course à l'électricité sans pilote",
-     "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPZWppOWRTa0RRMVlRZlFRVldCZmJ1V0VORjdKYklmVW9hR3JibjNkQTIwRHJSQWFfUExFYjVXcTg3X1dmVWdQenB5ZFhzQkIwSHI5c0FkclRuU0FOMXpOTDJLb0pJSUpsNnlMOTd2RWZRZnNzc1B4UDZNaENRLXFIZU9nVHEwdG95UWszUmV3c3pmeXp5RGVZdkpYUXJ5dldoRUpBdVEwTkxPR2FvSnV5cTZLWElGQW54RFE3eTl5aVlHTkIzdFJSczNlbHA3b2Jwc25qOWFZQW5SOW1Eb0R4Mk1CNkltMGxNSHNvbnlGY1I3RE1CQUNOazJsRDV4czd1RFhwNjNBOWZoVzJ0N2ZTcHNlVVpON3V4cERHc1pUZjRQUlI1TFFNQzBJX2c1YkRHUUxvb3N0c0pJdXQ2TmdicVd5S0RfSHNBRGVwV2tEa2JCUTJaTDlFLQ?oc=5"
-    }
-   ],
-   "date": "2026-11-29T05:23:39.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 16.3
+   "score": 20.6
   },
   {
    "id": "french-tech-la-start-up-synapse-medicine-bientot-rachetee-par-equasens",
@@ -192,6 +159,39 @@
     "Politique & écosystème"
    ],
    "score": 11
+  },
+  {
+   "id": "mistral-small-4-dans-firefox-3-modeles-au-choix",
+   "title": "Mistral Small 4 dans Firefox : 3 modèles au choix",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVmVIZUFTMnJpdjlmWWlkYjFUcGFYS0JyTlZrc1NsX3lmUXBYUkRCSDFaSXJkWFI2MW5wdG1yR0VTYkozdktRZ19ZZzkxYmVVSFF5a29SVUl3WExjVWMxMHB2TFR6dF9FVDNkODlCVDFra2lUeUhsd0tzcnVXNTcyQ3AwZEVUTl85MEE?oc=5",
+   "summary": "",
+   "sources": [
+    "shattered.io",
+    "Brief IA",
+    "Frandroid"
+   ],
+   "articles": [
+    {
+     "source": "shattered.io",
+     "title": "Mistral Small 4 dans Firefox : 3 modèles au choix",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVmVIZUFTMnJpdjlmWWlkYjFUcGFYS0JyTlZrc1NsX3lmUXBYUkRCSDFaSXJkWFI2MW5wdG1yR0VTYkozdktRZ19ZZzkxYmVVSFF5a29SVUl3WExjVWMxMHB2TFR6dF9FVDNkODlCVDFra2lUeUhsd0tzcnVXNTcyQ3AwZEVUTl85MEE?oc=5"
+    },
+    {
+     "source": "Brief IA",
+     "title": "Mistral publie Clipstral, son modèle de recherche multimodale",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVThEWGNDWEVoN251U0pCMmFMajJsZGdvYmhvRG5aNXBvRGFWTHduckc4b0ppdm96SldmcW5DWklfVndQLTcyYWpCRnBpeGRkaVJnUVc1RkNudFZMSWVNZDcyNkJaYnQyMVZuWVd2WnNJTDl6R1JMV040SjB0ZnpKMjdLaTh1djZKbGNfRzdzbUx4RzdqNEE?oc=5"
+    },
+    {
+     "source": "Frandroid",
+     "title": "GTA 6 sur PC, Samsung One UI 9 et Mistral – Le récap des actus tech de la semaine",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWFI4NTRHYlZJR0VHWUtXcF9lS0JRRUhwaGwzMnU4NF9DLW15M2RpanVaOWpuSkFtQVJyX0RBWGhXR1ByUXRoODMxSjBmM1BsbEYxU2lVdVJVS3BGTnhaSXZ1UFVwWTZtLWJzbXhyTE5lQUxVNU5JcUxKZjVRTWtOS3l1SEphckMzSXdXNDNIQmFnZi14VHJHX0o1MzFQUS1IdVF3SHdfRUREQmUtVmU4VWNOUTJ4SkhnS3hjVFRTaERWYTE0Zy1Za0U2T0hsQQ?oc=5"
+    }
+   ],
+   "date": "2026-11-29T11:00:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 10.9
   },
   {
    "id": "decode-mediadays-imagine-summit-les-27-rendez-vous-tech-de-decembre-2026",
@@ -222,7 +222,124 @@
     "Rachats & IPO",
     "IA"
    ],
-   "score": 10.7
+   "score": 10.3
+  },
+  {
+   "id": "que-rapportent-vraiment-les-data-centers-a-la-france",
+   "title": "Que rapportent vraiment les data centers à la France ?",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzhUOWpwcUlhN1MxR1FNOVJ4WUEzNkZmUmt4RGFLSkpQWnBDSFg3b04yQlBpdDhkcEhsN1VEbW9FeTN5dnhIb2swdXFPamdHLVI4eEdMaUtMcm03YjdsTzkyamgtWnlIQnp6cGVyYUFNVy1oX0h4OWNpaFVOZ2lwWEMtWHR0NUJTSXpUMmZqcy1GQW04UklpVzQwb2MwME41S09lM2c4WEIzcHdQTzhuVVpLZENWOWxSRTRYSmZBdw?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos",
+    "Le Monde.fr"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Que rapportent vraiment les data centers à la France ?",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzhUOWpwcUlhN1MxR1FNOVJ4WUEzNkZmUmt4RGFLSkpQWnBDSFg3b04yQlBpdDhkcEhsN1VEbW9FeTN5dnhIb2swdXFPamdHLVI4eEdMaUtMcm03YjdsTzkyamgtWnlIQnp6cGVyYUFNVy1oX0h4OWNpaFVOZ2lwWEMtWHR0NUJTSXpUMmZqcy1GQW04UklpVzQwb2MwME41S09lM2c4WEIzcHdQTzhuVVpLZENWOWxSRTRYSmZBdw?oc=5"
+    },
+    {
+     "source": "Le Monde.fr",
+     "title": "IA : l’essor exponentiel des data centers en Ile-de-France devient un enjeu énergétique et environnemental majeur",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQMGNkblAtMUkxZi1YVXB1RjkyRU1pUkVkS2JyRHFfbHpnQjRkVUpHSVpEZ2VpM1IxT1JqZEpmb2NBRTdzZEZ6WnpPdl9ETERpS3JzSWZsX09JNHJETmRGajlFYkFtTVVBcDFqVzlIYXYxYU92YndrY2JOaUpjUkVpNjNDUU9GMlNLanNFdlRJbFVnSE15cV9fOG9RaVkwU0NncnR1WXpWVDdkNTJzazg4UmJpeWlIanFlMFBnYy1vRjFnT1lWUTRJUzVuUjdyamRvQUNpUV9BMnFyOGNaV0p3TnV1a0pBY1Z3RXdIQmxmUFhYRzhaNEc2VkE5Uk5RXzRJcjllNldpWEJZdDB0c0xFTU1jdVdCRnc?oc=5"
+    }
+   ],
+   "date": "2026-11-29T09:00:10.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 9.9
+  },
+  {
+   "id": "pourquoi-l-elysee-revoit-nettement-a-la-baisse-ses-ambitions-de-production-de-vo",
+   "title": "Pourquoi l'Elysée revoit nettement à la baisse ses ambitions de production de voitures électriques en France d'ici à 2030",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPRjh1VFZXeXhCMUozUGFLNmdVMm9mVWhSYzNuNjFZSzFhWDhXdzRMOHlzNXNORVJIbHRYNlhxbjBIRk4xSDR3U2RFejVnbnRhenl1UVRLVzhRSjJJQUVKT0l0cjlLeENQNE1uSXByVDdqRlFheEhUbTlkTjFxdnZRN3pSOEFSamd4S0VaTXJyQW1ySUNfODJKTWxOdnU1cEM4Z3FyVnowMUhlQnFfamdVM3Frd3M1TWRIOEhUTUtKUlZPTXUxNTl0dVM4QVd3cmRJYlEzN2UwR280MHFiWFlid1dmU2hwQ194YVdhLXQ1TDNPTE9ramNxTXEtQ1NLQmhtSG1ra3RtRlZPcXdocXc?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Pourquoi l'Elysée revoit nettement à la baisse ses ambitions de production de voitures électriques en France d'ici à 2030",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPRjh1VFZXeXhCMUozUGFLNmdVMm9mVWhSYzNuNjFZSzFhWDhXdzRMOHlzNXNORVJIbHRYNlhxbjBIRk4xSDR3U2RFejVnbnRhenl1UVRLVzhRSjJJQUVKT0l0cjlLeENQNE1uSXByVDdqRlFheEhUbTlkTjFxdnZRN3pSOEFSamd4S0VaTXJyQW1ySUNfODJKTWxOdnU1cEM4Z3FyVnowMUhlQnFfamdVM3Frd3M1TWRIOEhUTUtKUlZPTXUxNTl0dVM4QVd3cmRJYlEzN2UwR280MHFiWFlid1dmU2hwQ194YVdhLXQ1TDNPTE9ramNxTXEtQ1NLQmhtSG1ra3RtRlZPcXdocXc?oc=5"
+    }
+   ],
+   "date": "2026-11-30T18:16:25.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 9
+  },
+  {
+   "id": "elections-en-espagne-l-union-des-droites-enflamme-la-campagne-presidentielle-fra",
+   "title": "Elections en Espagne : « l'union des droites » enflamme la campagne présidentielle française",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT0JaVjFvdDBOZ01BTnpuTHNUUVlVZlllRURrNkJEZnNnR1NKR3V5VTZhQ0I0T2daWjhqX3VpQWdsbUJUM2lvejhtUVV6ZGRZRUlibU05TkQ2ZDJJeGlPRTMtTUViLUJlbWpKR0gzUFNtQkRfLUx3SVBUOG5qQjYtTlpZdUR2LXNBRWIzUndRRmpmMFJ2OWtGQXdqSE5TVUhDM194dWNFR0dJUjZfYTRDdkd0d3lvSm5Kc3ZEMXFnbzRoQ2pCbjJJazJtQlU0T3BHTzhpNG9xUXFjdGgyQmc4VjFSSTc?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Elections en Espagne : « l'union des droites » enflamme la campagne présidentielle française",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT0JaVjFvdDBOZ01BTnpuTHNUUVlVZlllRURrNkJEZnNnR1NKR3V5VTZhQ0I0T2daWjhqX3VpQWdsbUJUM2lvejhtUVV6ZGRZRUlibU05TkQ2ZDJJeGlPRTMtTUViLUJlbWpKR0gzUFNtQkRfLUx3SVBUOG5qQjYtTlpZdUR2LXNBRWIzUndRRmpmMFJ2OWtGQXdqSE5TVUhDM194dWNFR0dJUjZfYTRDdkd0d3lvSm5Kc3ZEMXFnbzRoQ2pCbjJJazJtQlU0T3BHTzhpNG9xUXFjdGgyQmc4VjFSSTc?oc=5"
+    }
+   ],
+   "date": "2026-11-30T15:35:58.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 8.8
+  },
+  {
+   "id": "france-2030-ce-programme-d-investissements-que-macron-voudrait-voir-prolonge-env",
+   "title": "France 2030, ce programme d'investissements que Macron voudrait voir prolongé envers et contre tout",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOV2ZCdmQ1R2NoeFRDaU5aX2hvYUlmN1BsNTlIemxlRTFSWDBoVklMaDhvS2h3UkpfcU4tajh6RzRlUEM2VlJ5QUd3MFZHRmJRM0RydHpLWE1tdFJHWVVydW9Sd05EcWRKMGlrcVh1NGNqNGFsSUd0MUFpSDBnMi11VXFOcFhnYmYtMk5yTlZuZ2tUVURpZjBWTlo2TkRXNjBLNDJLUlhfbmJvckJ2Y0ZwRTdaZllLUVRvRzNVOWRHNXZoX3lzcUdzSF9jTDB0SWJqcUhURWZZWnZCd1Z5bjhaU0VoN1BLbC1jNmY5ZjhR?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "France 2030, ce programme d'investissements que Macron voudrait voir prolongé envers et contre tout",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOV2ZCdmQ1R2NoeFRDaU5aX2hvYUlmN1BsNTlIemxlRTFSWDBoVklMaDhvS2h3UkpfcU4tajh6RzRlUEM2VlJ5QUd3MFZHRmJRM0RydHpLWE1tdFJHWVVydW9Sd05EcWRKMGlrcVh1NGNqNGFsSUd0MUFpSDBnMi11VXFOcFhnYmYtMk5yTlZuZ2tUVURpZjBWTlo2TkRXNjBLNDJLUlhfbmJvckJ2Y0ZwRTdaZllLUVRvRzNVOWRHNXZoX3lzcUdzSF9jTDB0SWJqcUhURWZZWnZCd1Z5bjhaU0VoN1BLbC1jNmY5ZjhR?oc=5"
+    }
+   ],
+   "date": "2026-11-30T16:24:46.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 8.8
+  },
+  {
+   "id": "meta-cede-sur-les-signalements-et-les-recours-les-enquetes-europeennes-se-poursu",
+   "title": "META cède sur les signalements et les recours, les enquêtes européennes se poursuivent",
+   "url": "https://www.frenchweb.fr/breaking-news/meta-cede-sur-les-signalements-et-les-recours-les-enquetes-europeennes-se-poursuivent/fbfce8fb-d3bb-4e97-954b-00fb7de38ea8?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "summary": "META cède sur les signalements et les recours, les enquêtes européennes se poursuivent",
+   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
+   "sources": [
+    "FrenchWeb"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "META cède sur les signalements et les recours, les enquêtes européennes se poursuivent",
+     "url": "https://www.frenchweb.fr/breaking-news/meta-cede-sur-les-signalements-et-les-recours-les-enquetes-europeennes-se-poursuivent/fbfce8fb-d3bb-4e97-954b-00fb7de38ea8?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
+    }
+   ],
+   "brief": {
+    "essentiel": "META cède sur les signalements et les recours, les enquêtes européennes se poursuivent",
+    "points": [],
+    "facts": []
+   },
+   "date": "2026-11-30T14:37:33.000Z",
+   "categories": [
+    "Rachats & IPO"
+   ],
+   "score": 8.7
   },
   {
    "id": "french-tech-les-experts-comptables-face-au-defi-de-l-ia-30-11",
@@ -244,7 +361,7 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 8.5
+   "score": 8.1
   },
   {
    "id": "monext-payplug-lyra-quelles-alternatives-francaises-et-europeennes-a-stripe-et-p",
@@ -270,7 +387,34 @@
    ],
    "date": "2026-11-30T07:01:56.000Z",
    "categories": [],
-   "score": 8.4
+   "score": 8.1
+  },
+  {
+   "id": "avec-ariane-l-etat-pourra-imposer-des-outils-numeriques-communs-a-ses-ministeres",
+   "title": "Avec Ariane, l’État pourra imposer des outils numériques communs à ses ministères",
+   "url": "https://www.frenchweb.fr/breaking-news/avec-ariane-l-etat-pourra-imposer-des-outils-numeriques-communs-a-ses-ministeres/6de0187f-0bdc-4dee-b760-701cf167b117?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "summary": "Avec Ariane, l’État pourra imposer des outils numériques communs à ses ministères",
+   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
+   "sources": [
+    "FrenchWeb"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "Avec Ariane, l’État pourra imposer des outils numériques communs à ses ministères",
+     "url": "https://www.frenchweb.fr/breaking-news/avec-ariane-l-etat-pourra-imposer-des-outils-numeriques-communs-a-ses-ministeres/6de0187f-0bdc-4dee-b760-701cf167b117?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
+    }
+   ],
+   "brief": {
+    "essentiel": "Avec Ariane, l’État pourra imposer des outils numériques communs à ses ministères",
+    "points": [],
+    "facts": []
+   },
+   "date": "2026-11-30T14:52:02.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 7.7
   },
   {
    "id": "cloudera-assemble-donnees-ia-et-clouds-souverains-dans-une-nouvelle-offre",
@@ -292,7 +436,7 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 7.7
+   "score": 7.3
   },
   {
    "id": "quand-vos-campagnes-sont-terminees-les-conversations-elles-continuent",
@@ -325,34 +469,7 @@
    },
    "date": "2026-11-30T06:47:17.000Z",
    "categories": [],
-   "score": 7.4
-  },
-  {
-   "id": "mistral-small-4-dans-firefox-3-modeles-au-choix",
-   "title": "Mistral Small 4 dans Firefox : 3 modèles au choix",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVmVIZUFTMnJpdjlmWWlkYjFUcGFYS0JyTlZrc1NsX3lmUXBYUkRCSDFaSXJkWFI2MW5wdG1yR0VTYkozdktRZ19ZZzkxYmVVSFF5a29SVUl3WExjVWMxMHB2TFR6dF9FVDNkODlCVDFra2lUeUhsd0tzcnVXNTcyQ3AwZEVUTl85MEE?oc=5",
-   "summary": "",
-   "sources": [
-    "shattered.io",
-    "Frandroid"
-   ],
-   "articles": [
-    {
-     "source": "shattered.io",
-     "title": "Mistral Small 4 dans Firefox : 3 modèles au choix",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVmVIZUFTMnJpdjlmWWlkYjFUcGFYS0JyTlZrc1NsX3lmUXBYUkRCSDFaSXJkWFI2MW5wdG1yR0VTYkozdktRZ19ZZzkxYmVVSFF5a29SVUl3WExjVWMxMHB2TFR6dF9FVDNkODlCVDFra2lUeUhsd0tzcnVXNTcyQ3AwZEVUTl85MEE?oc=5"
-    },
-    {
-     "source": "Frandroid",
-     "title": "GTA 6 sur PC, Samsung One UI 9 et Mistral – Le récap des actus tech de la semaine",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWFI4NTRHYlZJR0VHWUtXcF9lS0JRRUhwaGwzMnU4NF9DLW15M2RpanVaOWpuSkFtQVJyX0RBWGhXR1ByUXRoODMxSjBmM1BsbEYxU2lVdVJVS3BGTnhaSXZ1UFVwWTZtLWJzbXhyTE5lQUxVNU5JcUxKZjVRTWtOS3l1SEphckMzSXdXNDNIQmFnZi14VHJHX0o1MzFQUS1IdVF3SHdfRUREQmUtVmU4VWNOUTJ4SkhnS3hjVFRTaERWYTE0Zy1Za0U2T0hsQQ?oc=5"
-    }
-   ],
-   "date": "2026-11-29T11:00:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 7.2
+   "score": 7
   },
   {
    "id": "des-qu-on-a-une-bonne-idee-on-n-en-parle-pas-comment-la-peur-du-plagiat-contamin",
@@ -373,7 +490,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6.9
+   "score": 6.5
   },
   {
    "id": "la-premiere-licorne-francaise-dans-l-armement-presse-la-france-d-accelerer-la-ro",
@@ -390,39 +507,17 @@
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeVgtMlhaS3pEenRpZFJiLWw0d2JoOUNSSG9XQVRmYjhTR3dJdWZ3MVByS0s1aWt0Z0xELTN6ODUyMW9LLVJHWU9UazJ3LVZLUkdTSWwteFdVTGtJMFZqYlZZRmtxaDIzeFFyalF4YjNrNExlRnA4MkJaaXBqZk8yb2JfSzlFejA5Zy1PLTRzemQ3SzF6aWxDY0syOGRRRWhjZ0FnTnZkajNxdnlnTkJ3Qi1HdXpRbnY1ei15R0g1TmdLbFl2aGNyVmgzbHFlbHVUdThtbS1oaHI?oc=5"
     }
    ],
-   "date": "2026-11-30T12:11:15.000Z",
+   "date": "2026-11-30T12:13:31.000Z",
    "categories": [
     "Licornes & scale-ups"
    ],
-   "score": 6.9
-  },
-  {
-   "id": "a-station-f-raphael-varane-et-outre-mer-network-veulent-transformer-les-talents-",
-   "title": "À Station F, Raphaël Varane et Outre-Mer Network veulent transformer les talents sportifs ultramarins en entrepreneurs",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZmFZMzJ2bFNBV0VaMWJTbFJKcDluUWF6R2VhWXdRZ2lMMFR5NkhEWUdGeklqTlBlNWJHei16b2xQNTBsalFEc1Z4aUJ6M3hkTk9Gd1dSYjhVdkJjUXdRbzdmeWxwUVV1MXFrODIzQ0ZCSUxwVXJ6ei1YZWNfdVBZT2tBejFEWmdkbEhzVVVmOVVXRzh4N0xGRGF5UkNsZEtYeENxQ1pocXFpN3E2dG1yTXFDR1FQbGdjcXFNanZTOG93V1MxdTJaeTN2YUJTS1YxOVZXNzVYWEd3dXM5NnNPR3lQOEoxVy1TVWtpUmt3?oc=5",
-   "summary": "",
-   "sources": [
-    "franceguyane.fr"
-   ],
-   "articles": [
-    {
-     "source": "franceguyane.fr",
-     "title": "À Station F, Raphaël Varane et Outre-Mer Network veulent transformer les talents sportifs ultramarins en entrepreneurs",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZmFZMzJ2bFNBV0VaMWJTbFJKcDluUWF6R2VhWXdRZ2lMMFR5NkhEWUdGeklqTlBlNWJHei16b2xQNTBsalFEc1Z4aUJ6M3hkTk9Gd1dSYjhVdkJjUXdRbzdmeWxwUVV1MXFrODIzQ0ZCSUxwVXJ6ei1YZWNfdVBZT2tBejFEWmdkbEhzVVVmOVVXRzh4N0xGRGF5UkNsZEtYeENxQ1pocXFpN3E2dG1yTXFDR1FQbGdjcXFNanZTOG93V1MxdTJaeTN2YUJTS1YxOVZXNzVYWEd3dXM5NnNPR3lQOEoxVy1TVWtpUmt3?oc=5"
-    }
-   ],
-   "date": "2026-11-30T09:55:13.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
-   "score": 6.7
+   "score": 6.5
   },
   {
    "id": "ia-au-travail-l-adoption-gagne-du-terrain-mais-qui-accompagne-les-salaries",
    "title": "IA au travail : l’adoption gagne du terrain, mais qui accompagne les salariés ?",
    "url": "https://www.maddyness.com/2026/11/30/ia-travail-accompagnement-salaries/",
-   "summary": "Une étude HP 2026 montre les attentes des salariés en matière de transparence, de formation et d’équipement en IA. Mais qui les accompagne ?",
-   "image": "https://www.maddyness.com/app/uploads/2026/11/BAN_1920x410_HP-1-scaled.png",
+   "summary": "",
    "sources": [
     "Maddyness"
    ],
@@ -437,28 +532,7 @@
    "categories": [
     "IA"
    ],
-   "score": 6.6
-  },
-  {
-   "id": "entreprises-soutenues-emplois-crees-l-impact-de-bpifrance-mis-en-lumiere",
-   "title": "Entreprises soutenues, emplois créés : l’impact de Bpifrance mis en lumière",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONFRSQUt6emp6OXotTThCeE55TzI2Y3dRQThVcWM2TG5HUDJzNVI0cld2YTcwT09IbWZzZzF2Sk9vZjMyYW1ONHFtSVZ1ZHFKSlR6dW03Y042bm83ZG93NG4zWUhhZ2F0ejM5b3NmU0dNakFjZ08zdnU3OUV2emdIVGFSaWZYNTU4LUJDa2hfM2wxTlNuN3RYanNXSkY2bnZqSGEwWnktNG4teW45SWdyVUVwbFluUWc?oc=5",
-   "summary": "",
-   "sources": [
-    "Bpifrance"
-   ],
-   "articles": [
-    {
-     "source": "Bpifrance",
-     "title": "Entreprises soutenues, emplois créés : l’impact de Bpifrance mis en lumière",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONFRSQUt6emp6OXotTThCeE55TzI2Y3dRQThVcWM2TG5HUDJzNVI0cld2YTcwT09IbWZzZzF2Sk9vZjMyYW1ONHFtSVZ1ZHFKSlR6dW03Y042bm83ZG93NG4zWUhhZ2F0ejM5b3NmU0dNakFjZ08zdnU3OUV2emdIVGFSaWZYNTU4LUJDa2hfM2wxTlNuN3RYanNXSkY2bnZqSGEwWnktNG4teW45SWdyVUVwbFluUWc?oc=5"
-    }
-   ],
-   "date": "2026-11-30T09:30:36.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
-   "score": 6.6
+   "score": 6.2
   },
   {
    "id": "french-tech-2030-onze-start-up-alpines-choisies-pour-changer-d-echelle",
@@ -479,7 +553,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6.4
+   "score": 6
   },
   {
    "id": "l-economie-francaise-est-entree-en-recession-apres-que-son-pib-a-recule-de-0-2-a",
@@ -503,6 +577,25 @@
    "score": 6
   },
   {
+   "id": "le-groupe-adp-ne-croit-plus-en-france-le-plan-du-patron-des-aeroports-parisiens-",
+   "title": "« Le groupe ADP ne croît plus en France » : le plan du patron des aéroports parisiens pour remettre Orly et Roissy au centre du jeu",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNaWktV0hWUEc1elU4SnZvcEhVNzFFTDRucjZUeUdHSVlxWkxFbGZYNUJTLWxEa1FkYUZUSTZwS1lfbk5OZnNmRE1YLV9icDVHb0lBcE0xeVFlNTJfbkRYa3JwOHIySkRxdEtpM2x2Z0ZXQkk2b2xnUWVjTTVsR3pUdHR0RnJqRnBHdG1yYUhua0lZcWpiYlcxaGxwci0xYXNMTHdjUEFHbEhCdHZJVjBTWnM5YU5SckFjaFNWZlVrbl8wb002VTRvclNWNUdVYzZlUDZSVGhGMGZrRFVVd25seHBDMFQta3FtN3RzQVRHVlZBMFhoRDdYZjBaYXc0clF3bFhQbFZWZ21JUkFKOWVNQ0RkUDl5OGM?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "« Le groupe ADP ne croît plus en France » : le plan du patron des aéroports parisiens pour remettre Orly et Roissy au centre du jeu",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNaWktV0hWUEc1elU4SnZvcEhVNzFFTDRucjZUeUdHSVlxWkxFbGZYNUJTLWxEa1FkYUZUSTZwS1lfbk5OZnNmRE1YLV9icDVHb0lBcE0xeVFlNTJfbkRYa3JwOHIySkRxdEtpM2x2Z0ZXQkk2b2xnUWVjTTVsR3pUdHR0RnJqRnBHdG1yYUhua0lZcWpiYlcxaGxwci0xYXNMTHdjUEFHbEhCdHZJVjBTWnM5YU5SckFjaFNWZlVrbl8wb002VTRvclNWNUdVYzZlUDZSVGhGMGZrRFVVd25seHBDMFQta3FtN3RzQVRHVlZBMFhoRDdYZjBaYXc0clF3bFhQbFZWZ21JUkFKOWVNQ0RkUDl5OGM?oc=5"
+    }
+   ],
+   "date": "2026-11-30T11:27:28.000Z",
+   "categories": [],
+   "score": 5.9
+  },
+  {
    "id": "les-reponses-des-ia-creent-un-mouvement-de-panique-aupres-des-centres-antipoison",
    "title": "Les réponses des IA créent un mouvement de panique auprès des centres antipoison en France",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1pDTlRRc2tLYVF3X1lfeG1rXzJBU3FnLThMV3NQbXg3RGJPdk5meHJaM2lXRDl1S3UtU0xQSVpEWUkzcmVScDlWTjVyWW1sa0ltZUw3VTlwak05dnlTRDUtVFhvRzdqX3RydENSdUJVNldjX2RZTGE4bjgtQWJPQ3IwTzluX3pWd2NQVmRoeHJ1Sm9JOTcyOFFaZ1lkd2VydlNsNTZkNVlENGU0S0pkVkRpWktZcWRYS2VFZUhkdEEydDg?oc=5",
@@ -517,32 +610,11 @@
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1pDTlRRc2tLYVF3X1lfeG1rXzJBU3FnLThMV3NQbXg3RGJPdk5meHJaM2lXRDl1S3UtU0xQSVpEWUkzcmVScDlWTjVyWW1sa0ltZUw3VTlwak05dnlTRDUtVFhvRzdqX3RydENSdUJVNldjX2RZTGE4bjgtQWJPQ3IwTzluX3pWd2NQVmRoeHJ1Sm9JOTcyOFFaZ1lkd2VydlNsNTZkNVlENGU0S0pkVkRpWktZcWRYS2VFZUhkdEEydDg?oc=5"
     }
    ],
-   "date": "2026-11-30T11:32:04.000Z",
+   "date": "2026-11-30T12:02:05.000Z",
    "categories": [
     "IA"
    ],
-   "score": 5.8
-  },
-  {
-   "id": "nokia-france-ai-summit-il-n-y-a-pas-d-ia-sans-infrastructure-la-filiere-francais",
-   "title": "Nokia France AI Summit : « Il n’y a pas d’IA sans infrastructure », la filière française sommée de passer à l’exécution",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1USHBDMml0YVNydWdFNlhrczlSS2JIUDU5V19NM2pHZnBFOHRuTjdlV0NPSUpHekNlc0s0QUxmSF9yTGctSFFjUkJhdXNfSHFvbkdYRzVwalBvVHRqYTZmS2FOSTBWWVZ0U3dNZktIYjNzaVJYVFRr?oc=5",
-   "summary": "",
-   "sources": [
-    "Ecran Mobile"
-   ],
-   "articles": [
-    {
-     "source": "Ecran Mobile",
-     "title": "Nokia France AI Summit : « Il n’y a pas d’IA sans infrastructure », la filière française sommée de passer à l’exécution",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1USHBDMml0YVNydWdFNlhrczlSS2JIUDU5V19NM2pHZnBFOHRuTjdlV0NPSUpHekNlc0s0QUxmSF9yTGctSFFjUkJhdXNfSHFvbkdYRzVwalBvVHRqYTZmS2FOSTBWWVZ0U3dNZktIYjNzaVJYVFRr?oc=5"
-    }
-   ],
-   "date": "2026-11-30T10:30:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 5.7
+   "score": 5.5
   },
   {
    "id": "dentsu-france-devrait-terminer-l-annee-en-croissance-de-l-ordre-de-3",
@@ -569,7 +641,28 @@
    "categories": [
     "Talents & nominations"
    ],
-   "score": 5.7
+   "score": 5.3
+  },
+  {
+   "id": "nokia-france-ai-summit-il-n-y-a-pas-d-ia-sans-infrastructure-la-filiere-francais",
+   "title": "Nokia France AI Summit : « Il n’y a pas d’IA sans infrastructure », la filière française sommée de passer à l’exécution",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1USHBDMml0YVNydWdFNlhrczlSS2JIUDU5V19NM2pHZnBFOHRuTjdlV0NPSUpHekNlc0s0QUxmSF9yTGctSFFjUkJhdXNfSHFvbkdYRzVwalBvVHRqYTZmS2FOSTBWWVZ0U3dNZktIYjNzaVJYVFRr?oc=5",
+   "summary": "",
+   "sources": [
+    "Ecran Mobile"
+   ],
+   "articles": [
+    {
+     "source": "Ecran Mobile",
+     "title": "Nokia France AI Summit : « Il n’y a pas d’IA sans infrastructure », la filière française sommée de passer à l’exécution",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1USHBDMml0YVNydWdFNlhrczlSS2JIUDU5V19NM2pHZnBFOHRuTjdlV0NPSUpHekNlc0s0QUxmSF9yTGctSFFjUkJhdXNfSHFvbkdYRzVwalBvVHRqYTZmS2FOSTBWWVZ0U3dNZktIYjNzaVJYVFRr?oc=5"
+    }
+   ],
+   "date": "2026-11-30T10:30:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 5.3
   },
   {
    "id": "espagne-israel-la-chute-de-pedro-sanchez-le-plus-antisemite-premier-ministre",
@@ -590,26 +683,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 5.5
-  },
-  {
-   "id": "c-est-vu-comme-une-contrainte-plutot-qu-un-levier-de-croissance-la-gouvernance-t",
-   "title": "« C'est vu comme une contrainte plutôt qu'un levier de croissance » : la gouvernance, talon d'Achille des start-up françaises",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNd0pidElQTTBWUUdmSldsQkNLcV9Wc2xIbUt5ZlJWS0RtYncyVGluSWJ2SDJlTmg4aEFpbGQ3dEN2V2RTdGdXU3VYc2hvdXdyMzZ4djZxRTZiYU9EREFheXgteE5QUjJtdjNiVnJIRVhucUJpbnVKa0hLSWxXak45TUQza0cxRWp0SnFwdkttQUYxQ2RjdEFSS2dSS0xPX0NjLXY5U1JwU2RaSjFSaXdDajFJbFA4UEZkQV9CdENaWGNvYzJmMTNHUm85RHN1dk1PanhWX1RweUhITUtMV3R1RjNoZ183aFlUc0VKaUJyeXB4Q2tBZGhTZHRNSQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Les Echos"
-   ],
-   "articles": [
-    {
-     "source": "Les Echos",
-     "title": "« C'est vu comme une contrainte plutôt qu'un levier de croissance » : la gouvernance, talon d'Achille des start-up françaises",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNd0pidElQTTBWUUdmSldsQkNLcV9Wc2xIbUt5ZlJWS0RtYncyVGluSWJ2SDJlTmg4aEFpbGQ3dEN2V2RTdGdXU3VYc2hvdXdyMzZ4djZxRTZiYU9EREFheXgteE5QUjJtdjNiVnJIRVhucUJpbnVKa0hLSWxXak45TUQza0cxRWp0SnFwdkttQUYxQ2RjdEFSS2dSS0xPX0NjLXY5U1JwU2RaSjFSaXdDajFJbFA4UEZkQV9CdENaWGNvYzJmMTNHUm85RHN1dk1PanhWX1RweUhITUtMV3R1RjNoZ183aFlUc0VKaUJyeXB4Q2tBZGhTZHRNSQ?oc=5"
-    }
-   ],
-   "date": "2026-11-30T07:00:08.000Z",
-   "categories": [],
-   "score": 5.4
+   "score": 5.1
   },
   {
    "id": "mon-innovation-mon-territoire-initiative-exemplaire-de-la-french-tech-basque",
@@ -629,35 +703,6 @@
    "date": "2026-11-29T15:12:24.000Z",
    "categories": [
     "Politique & écosystème"
-   ],
-   "score": 5.1
-  },
-  {
-   "id": "que-peut-on-esperer-de-motherbrain-la-filiale-d-ubisoft-lancee-en-pleine-tourmen",
-   "title": "Que peut-on espérer de Motherbrain, la filiale d'Ubisoft lancée en pleine tourmente pour sauver les jeux vidéo de l'éditeur grâce à l'IA?",
-   "url": "https://www.bfmtv.com/tech/gaming/que-peut-on-esperer-de-motherbrain-la-filiale-d-ubisoft-lancee-en-pleine-tourmente-pour-sauver-les-jeux-video-de-l-editeur-grace-a-l-ia_AV-202611300479.html",
-   "summary": "Lors de ses résultats semestriels le 19 novembre dernier, Ubisoft a officialisé l’existence de Motherbrain, une filiale chargée d’injecter des technologies d’intelligence artificielle dans ses prochains titres. Une annonce censée incarner le futur du jeu vidéo, mais qui intervient en pleine tempête sociale et financière pour l’éditeur français.",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/m43-Ovkc52aoRF-XlH2OEGeB0Fo=/8x2:2040x1145/800x0/images/Demo-de-NEO-NPC-d-Ubisoft-1832503.jpg",
-   "sources": [
-    "BFM Tech"
-   ],
-   "articles": [
-    {
-     "source": "BFM Tech",
-     "title": "Que peut-on espérer de Motherbrain, la filiale d'Ubisoft lancée en pleine tourmente pour sauver les jeux vidéo de l'éditeur grâce à l'IA?",
-     "url": "https://www.bfmtv.com/tech/gaming/que-peut-on-esperer-de-motherbrain-la-filiale-d-ubisoft-lancee-en-pleine-tourmente-pour-sauver-les-jeux-video-de-l-editeur-grace-a-l-ia_AV-202611300479.html"
-    }
-   ],
-   "brief": {
-    "essentiel": "Lors de ses résultats semestriels le 19 novembre dernier, Ubisoft a officialisé l’existence de Motherbrain, une filiale chargée d’injecter des technologies d’intelligence artificielle dans ses prochains titres.",
-    "points": [
-     "Une annonce censée incarner le futur du jeu vidéo, mais qui intervient en pleine tempête sociale et financière pour l’éditeur français."
-    ],
-    "facts": []
-   },
-   "date": "2026-11-30T13:19:43.000Z",
-   "categories": [
-    "IA"
    ],
    "score": 5
   },
@@ -704,6 +749,158 @@
    "score": 5
   },
   {
+   "id": "fundtruck-decouvrez-la-startup-qui-remporte-l-edition-2026",
+   "title": "Fundtruck : découvrez la startup qui remporte l’édition 2026",
+   "url": "https://www.maddyness.com/2026/11/30/fundtruck-decouvrez-la-startup-qui-remporte-ledition-2026/",
+   "summary": "",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "Fundtruck : découvrez la startup qui remporte l’édition 2026",
+     "url": "https://www.maddyness.com/2026/11/30/fundtruck-decouvrez-la-startup-qui-remporte-ledition-2026/"
+    }
+   ],
+   "date": "2026-11-30T16:10:07.000Z",
+   "categories": [],
+   "score": 4.8
+  },
+  {
+   "id": "hypairion-l-etat-veut-garder-la-main-sur-l-ia-du-rafale",
+   "title": "HypAIRion, l’État veut garder la main sur l’IA du Rafale",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa0x0MWRzWnlCQnd3eDQyaXFOdVdSaGF0dGI1UVByZEtGMEdxSXdUOTNKUDB5cVlEWEtzME5TSXZwbG1TMTB2X1FuYlRCWUgwY3BnRHV1LVFaQzB6ZW1vRW5mbkxsXzlsTTJTaXRZTE5acU5MWGRHTFVJUHU2SGZ6TFZXMjJVVW9NNS04ZDlvQ2kzM3VnbVBYdjF3U2poaEJBeTBCeEVoRW5yMGM3QTdFcnVQQTBiUEx3dzdfTXdqb29UMVJaeU52a0tvVWxCaFVMZ1pvTFRNNU4?oc=5",
+   "summary": "",
+   "sources": [
+    "Portail de l'IE"
+   ],
+   "articles": [
+    {
+     "source": "Portail de l'IE",
+     "title": "HypAIRion, l’État veut garder la main sur l’IA du Rafale",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa0x0MWRzWnlCQnd3eDQyaXFOdVdSaGF0dGI1UVByZEtGMEdxSXdUOTNKUDB5cVlEWEtzME5TSXZwbG1TMTB2X1FuYlRCWUgwY3BnRHV1LVFaQzB6ZW1vRW5mbkxsXzlsTTJTaXRZTE5acU5MWGRHTFVJUHU2SGZ6TFZXMjJVVW9NNS04ZDlvQ2kzM3VnbVBYdjF3U2poaEJBeTBCeEVoRW5yMGM3QTdFcnVQQTBiUEx3dzdfTXdqb29UMVJaeU52a0tvVWxCaFVMZ1pvTFRNNU4?oc=5"
+    }
+   ],
+   "date": "2026-11-30T16:04:06.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.8
+  },
+  {
+   "id": "character-ai-42-etats-contre-la-vente-aux-encheres-des-chats-de-21-millions-de-c",
+   "title": "Character.AI, 42 États contre la vente aux enchères des chats de 21 millions de comptes",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR05LTVlLaHF1S3QyT1czaXJaMDk4X0xuNGF2aFpxb3RRUnVqb0U4dENQd3FQM3ZtMnRreXBINlgyRG9hWnpua1ZjdzF4SmZtdW9wN25MeU4wOE5HR0I2MHN4cWFtblBxNktyZ3lTQWJvdWkzbkFOWXViS1lHZllPZ0hyaUZoRTllYjNyT1hYSzdZeEpW?oc=5",
+   "summary": "",
+   "sources": [
+    "Pasquale Pillitteri"
+   ],
+   "articles": [
+    {
+     "source": "Pasquale Pillitteri",
+     "title": "Character.AI, 42 États contre la vente aux enchères des chats de 21 millions de comptes",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR05LTVlLaHF1S3QyT1czaXJaMDk4X0xuNGF2aFpxb3RRUnVqb0U4dENQd3FQM3ZtMnRreXBINlgyRG9hWnpua1ZjdzF4SmZtdW9wN25MeU4wOE5HR0I2MHN4cWFtblBxNktyZ3lTQWJvdWkzbkFOWXViS1lHZllPZ0hyaUZoRTllYjNyT1hYSzdZeEpW?oc=5"
+    }
+   ],
+   "date": "2026-11-30T15:31:28.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.8
+  },
+  {
+   "id": "mistral-multimodal-embed-alias-contrastral",
+   "title": "Mistral Multimodal Embed, alias Contrastral",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJWDRqdzZmZndXVDVFOHFQWVp0UFRUM1JTQWRXeGRiS1RXY1NZOHRuS1MxZFVUSXV0MUo5YTFNXy1ETEZKNHBHeGJhN1UzRlNpRXRkQ3FjX254WDhwR3BoQ1h3?oc=5",
+   "summary": "",
+   "sources": [
+    "mistral.ai"
+   ],
+   "articles": [
+    {
+     "source": "mistral.ai",
+     "title": "Mistral Multimodal Embed, alias Contrastral",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJWDRqdzZmZndXVDVFOHFQWVp0UFRUM1JTQWRXeGRiS1RXY1NZOHRuS1MxZFVUSXV0MUo5YTFNXy1ETEZKNHBHeGJhN1UzRlNpRXRkQ3FjX254WDhwR3BoQ1h3?oc=5"
+    }
+   ],
+   "date": "2026-11-30T14:20:28.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.7
+  },
+  {
+   "id": "le-112-peut-il-savoir-plus-tot-quand-envoyer-des-renforts-le-retour-d-experience",
+   "title": "Le 112 peut-il savoir plus tôt quand envoyer des renforts ? Le retour d’expérience néerlandais",
+   "url": "https://www.frenchweb.fr/breaking-news/le-112-peut-il-savoir-plus-tot-quand-envoyer-des-renforts-le-retour-d-experience-neerlandais/c3647320-ebf9-4495-b348-2b941d2a77b6?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "summary": "Le 112 peut-il savoir plus tôt quand envoyer des renforts ? Le retour d’expérience néerlandais",
+   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
+   "sources": [
+    "FrenchWeb"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "Le 112 peut-il savoir plus tôt quand envoyer des renforts ? Le retour d’expérience néerlandais",
+     "url": "https://www.frenchweb.fr/breaking-news/le-112-peut-il-savoir-plus-tot-quand-envoyer-des-renforts-le-retour-d-experience-neerlandais/c3647320-ebf9-4495-b348-2b941d2a77b6?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
+    }
+   ],
+   "date": "2026-11-30T14:55:16.000Z",
+   "categories": [],
+   "score": 4.7
+  },
+  {
+   "id": "que-peut-on-esperer-de-motherbrain-la-filiale-d-ubisoft-lancee-en-pleine-tourmen",
+   "title": "Que peut-on espérer de Motherbrain, la filiale d'Ubisoft lancée en pleine tourmente pour sauver les jeux vidéo de l'éditeur grâce à l'IA?",
+   "url": "https://www.bfmtv.com/tech/gaming/que-peut-on-esperer-de-motherbrain-la-filiale-d-ubisoft-lancee-en-pleine-tourmente-pour-sauver-les-jeux-video-de-l-editeur-grace-a-l-ia_AV-202611300479.html",
+   "summary": "Lors de ses résultats semestriels le 19 novembre dernier, Ubisoft a officialisé l’existence de Motherbrain, une filiale chargée d’injecter des technologies d’intelligence artificielle dans ses prochains titres. Une annonce censée incarner le futur du jeu vidéo, mais qui intervient en pleine tempête sociale et financière pour l’éditeur français.",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/m43-Ovkc52aoRF-XlH2OEGeB0Fo=/8x2:2040x1145/800x0/images/Demo-de-NEO-NPC-d-Ubisoft-1832503.jpg",
+   "sources": [
+    "BFM Tech"
+   ],
+   "articles": [
+    {
+     "source": "BFM Tech",
+     "title": "Que peut-on espérer de Motherbrain, la filiale d'Ubisoft lancée en pleine tourmente pour sauver les jeux vidéo de l'éditeur grâce à l'IA?",
+     "url": "https://www.bfmtv.com/tech/gaming/que-peut-on-esperer-de-motherbrain-la-filiale-d-ubisoft-lancee-en-pleine-tourmente-pour-sauver-les-jeux-video-de-l-editeur-grace-a-l-ia_AV-202611300479.html"
+    }
+   ],
+   "brief": {
+    "essentiel": "Lors de ses résultats semestriels le 19 novembre dernier, Ubisoft a officialisé l’existence de Motherbrain, une filiale chargée d’injecter des technologies d’intelligence artificielle dans ses prochains titres.",
+    "points": [
+     "Une annonce censée incarner le futur du jeu vidéo, mais qui intervient en pleine tempête sociale et financière pour l’éditeur français."
+    ],
+    "facts": []
+   },
+   "date": "2026-11-30T13:19:43.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.6
+  },
+  {
+   "id": "openai-et-anthropic-ne-sont-pas-nos-competiteurs-comment-sierra-veut-imposer-les",
+   "title": "« OpenAI et Anthropic ne sont pas nos compétiteurs » : comment Sierra veut imposer les agents IA pour la relation client",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRU5NLTZBQ1REdGFqUzVDQVRuOFJVejR2dm4zQWxnVXdla0ZrcWl4d0VzMzZLaTRXX3lJOVc4enF6TW9TVzBsekdPUVZYR2ZubHpjbEI2QnZHRmc4Ymt3Zm55b2F4dmhaQlhyRTVfWVNrdWlqTU9fdEllX09IRHZQNVU5Q0VINWpTVEZKcmE3UzA3aEZpRE1raGIxcnFXSXBzREYxUUtaSl9GMW4xWUZrZ1lraGRxUnVNM1diTXpoZ0JtaEdtWU5xNkRFQWZTUVlXYkE3ZGZKSHRUaGJJd1JOR0MzZkdPREJZZ3BRUTgxR0t1V3c?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "« OpenAI et Anthropic ne sont pas nos compétiteurs » : comment Sierra veut imposer les agents IA pour la relation client",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRU5NLTZBQ1REdGFqUzVDQVRuOFJVejR2dm4zQWxnVXdla0ZrcWl4d0VzMzZLaTRXX3lJOVc4enF6TW9TVzBsekdPUVZYR2ZubHpjbEI2QnZHRmc4Ymt3Zm55b2F4dmhaQlhyRTVfWVNrdWlqTU9fdEllX09IRHZQNVU5Q0VINWpTVEZKcmE3UzA3aEZpRE1raGIxcnFXSXBzREYxUUtaSl9GMW4xWUZrZ1lraGRxUnVNM1diTXpoZ0JtaEdtWU5xNkRFQWZTUVlXYkE3ZGZKSHRUaGJJd1JOR0MzZkdPREJZZ3BRUTgxR0t1V3c?oc=5"
+    }
+   ],
+   "date": "2026-11-30T14:05:52.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.6
+  },
+  {
    "id": "a-clamecy-l-entrepreneur-hubert-pedurand-veut-essayer-de-faire-la-passerelle-ent",
    "title": "À Clamecy, l’entrepreneur Hubert Pédurand veut “essayer de faire la passerelle entre l’IA et la réindustrialisation”",
    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVDY1NGtWUENWQlllSnV6OVpGZ0VlN0xoR1RNM2ktVEFsZF9FSGVnZ3RacmF1eXhCTXdwZU5VUUdCYVlnYU00VFdvWW9EdjFsYTRGT2thZzI2NjM2a3lldFdtUUt0dXB6RjB6Qzh4RE4tb3VDWS1YaFlJMUdBYUp6d252dG1lZWlBeDloOHZpNEQ1SGl2amoyUTlDU1k1MDdtamhTUmxHNWhFbkhkTnhFWkNrckZVeDRPNm5jcUxMc1ZOTzJpOHpidlljdnVOZGFPQjhWT1FaZHFUVVhQVERYRUVmVUFNci02X1dseEtRX01tS05XNzFRU0hhVQ?oc=5",
@@ -722,7 +919,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.9
+   "score": 4.6
   },
   {
    "id": "artprice-by-artmarket-com-confronte-au-plus-grand-choc-anthropologique-de-l-hist",
@@ -740,48 +937,6 @@
     }
    ],
    "date": "2026-11-30T10:07:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.7
-  },
-  {
-   "id": "sillage-l-outil-ia-qui-revolutionne-la-prospection-b2b-en-analysant-les-reseaux-",
-   "title": "Sillage, l’outil IA qui révolutionne la prospection B2B en analysant les réseaux sociaux",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzVjRhdVpsM2hlTGhFNUJ3LWcxQmxxQlVZamRnWHpWMXl1QmktOXU3RmdJcTdfWTlLbEdYT1IwWkRpdFB6VWJsaDhSeUFONGZEM0tiM3Q0WTlhNUhTR3hOWXdlbDBJdjMtekJTTnV4MFA?oc=5",
-   "summary": "",
-   "sources": [
-    "https://horticulture-abadie-pyrenees.com/"
-   ],
-   "articles": [
-    {
-     "source": "https://horticulture-abadie-pyrenees.com/",
-     "title": "Sillage, l’outil IA qui révolutionne la prospection B2B en analysant les réseaux sociaux",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzVjRhdVpsM2hlTGhFNUJ3LWcxQmxxQlVZamRnWHpWMXl1QmktOXU3RmdJcTdfWTlLbEdYT1IwWkRpdFB6VWJsaDhSeUFONGZEM0tiM3Q0WTlhNUhTR3hOWXdlbDBJdjMtekJTTnV4MFA?oc=5"
-    }
-   ],
-   "date": "2026-11-30T09:34:55.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.6
-  },
-  {
-   "id": "doliprane-lysopaine-toplexil-comment-opella-a-multiplie-par-30-sa-production-de-",
-   "title": "Doliprane, Lysopaïne, Toplexil... Comment Opella a multiplié par 30 sa production de contenus marketing grâce à l’IA générative, sans que les créatifs ne perdent le contrôle",
-   "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNd0EzZ3dTcTlqUDVFX2hmalIwT05pR1NsMlVMNlAwS21DbjV3QlhjX0tXUzNkYTZZMUNOLUJBOEwxU0Npd1BFOGlzazJRcDRROEVCaDR0SjJxUEZqM3NkQWZsREhiNjdBVEdNTVpQdDc5TTFSOHFxYzhOUUpELXREbzJmTHlFSl9qcTFyN3NrQW9vSTZhQ1NmVWRsM3MxTFN5aTB0cHBtV094SWJlWWQwWmluaUp3TnZJMWNYT3B5TzVUREh3VFotZkYyY1lnaUFtWUwtdm5Vb3F6TThMVXI5dEs5N2ltNTFXb0N4WkpGVlBOR0hrbFZKdnFmZnItUGltMjJqelhPbFVpa2ZQOXBKcVM0QmxZaXdfcGxIUDdWYWJfcjVrZHE4ZjhFZ3RoMi1EU25oQTc1ckpDbm85dXhwdnJvbkVyMWtsUWwtT21WcTdNR01RRUx0Njg2MU9nZkR2YVZKei1xU1hpY2xCYnRuQmJWRUdqSjZFZUE1ZlBNMFNhUQ?oc=5",
-   "summary": "",
-   "sources": [
-    "L'Usine Digitale"
-   ],
-   "articles": [
-    {
-     "source": "L'Usine Digitale",
-     "title": "Doliprane, Lysopaïne, Toplexil... Comment Opella a multiplié par 30 sa production de contenus marketing grâce à l’IA générative, sans que les créatifs ne perdent le contrôle",
-     "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNd0EzZ3dTcTlqUDVFX2hmalIwT05pR1NsMlVMNlAwS21DbjV3QlhjX0tXUzNkYTZZMUNOLUJBOEwxU0Npd1BFOGlzazJRcDRROEVCaDR0SjJxUEZqM3NkQWZsREhiNjdBVEdNTVpQdDc5TTFSOHFxYzhOUUpELXREbzJmTHlFSl9qcTFyN3NrQW9vSTZhQ1NmVWRsM3MxTFN5aTB0cHBtV094SWJlWWQwWmluaUp3TnZJMWNYT3B5TzVUREh3VFotZkYyY1lnaUFtWUwtdm5Vb3F6TThMVXI5dEs5N2ltNTFXb0N4WkpGVlBOR0hrbFZKdnFmZnItUGltMjJqelhPbFVpa2ZQOXBKcVM0QmxZaXdfcGxIUDdWYWJfcjVrZHE4ZjhFZ3RoMi1EU25oQTc1ckpDbm85dXhwdnJvbkVyMWtsUWwtT21WcTdNR01RRUx0Njg2MU9nZkR2YVZKei1xU1hpY2xCYnRuQmJWRUdqSjZFZUE1ZlBNMFNhUQ?oc=5"
-    }
-   ],
-   "date": "2026-11-30T05:00:01.000Z",
    "categories": [
     "IA"
    ],
@@ -809,6 +964,67 @@
    "score": 4
   },
   {
+   "id": "doliprane-lysopaine-toplexil-comment-opella-a-multiplie-par-30-sa-production-de-",
+   "title": "Doliprane, Lysopaïne, Toplexil... Comment Opella a multiplié par 30 sa production de contenus marketing grâce à l’IA générative, sans que les créatifs ne perdent le contrôle",
+   "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNd0EzZ3dTcTlqUDVFX2hmalIwT05pR1NsMlVMNlAwS21DbjV3QlhjX0tXUzNkYTZZMUNOLUJBOEwxU0Npd1BFOGlzazJRcDRROEVCaDR0SjJxUEZqM3NkQWZsREhiNjdBVEdNTVpQdDc5TTFSOHFxYzhOUUpELXREbzJmTHlFSl9qcTFyN3NrQW9vSTZhQ1NmVWRsM3MxTFN5aTB0cHBtV094SWJlWWQwWmluaUp3TnZJMWNYT3B5TzVUREh3VFotZkYyY1lnaUFtWUwtdm5Vb3F6TThMVXI5dEs5N2ltNTFXb0N4WkpGVlBOR0hrbFZKdnFmZnItUGltMjJqelhPbFVpa2ZQOXBKcVM0QmxZaXdfcGxIUDdWYWJfcjVrZHE4ZjhFZ3RoMi1EU25oQTc1ckpDbm85dXhwdnJvbkVyMWtsUWwtT21WcTdNR01RRUx0Njg2MU9nZkR2YVZKei1xU1hpY2xCYnRuQmJWRUdqSjZFZUE1ZlBNMFNhUQ?oc=5",
+   "summary": "",
+   "sources": [
+    "L'Usine Digitale"
+   ],
+   "articles": [
+    {
+     "source": "L'Usine Digitale",
+     "title": "Doliprane, Lysopaïne, Toplexil... Comment Opella a multiplié par 30 sa production de contenus marketing grâce à l’IA générative, sans que les créatifs ne perdent le contrôle",
+     "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNd0EzZ3dTcTlqUDVFX2hmalIwT05pR1NsMlVMNlAwS21DbjV3QlhjX0tXUzNkYTZZMUNOLUJBOEwxU0Npd1BFOGlzazJRcDRROEVCaDR0SjJxUEZqM3NkQWZsREhiNjdBVEdNTVpQdDc5TTFSOHFxYzhOUUpELXREbzJmTHlFSl9qcTFyN3NrQW9vSTZhQ1NmVWRsM3MxTFN5aTB0cHBtV094SWJlWWQwWmluaUp3TnZJMWNYT3B5TzVUREh3VFotZkYyY1lnaUFtWUwtdm5Vb3F6TThMVXI5dEs5N2ltNTFXb0N4WkpGVlBOR0hrbFZKdnFmZnItUGltMjJqelhPbFVpa2ZQOXBKcVM0QmxZaXdfcGxIUDdWYWJfcjVrZHE4ZjhFZ3RoMi1EU25oQTc1ckpDbm85dXhwdnJvbkVyMWtsUWwtT21WcTdNR01RRUx0Njg2MU9nZkR2YVZKei1xU1hpY2xCYnRuQmJWRUdqSjZFZUE1ZlBNMFNhUQ?oc=5"
+    }
+   ],
+   "date": "2026-11-30T05:00:01.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.9
+  },
+  {
+   "id": "agenda-tech-decembre-2026-en-france-et-en-europe",
+   "title": "Agenda tech décembre 2026 en France et en Europe",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSlNiZXo4UVNZaWVQRXhzcGJtMWE4YVJSS0RWaVhvVllaVkEtYVNLM2RMQWcyTk9ZUmxtbkRRQnEwTnlyUTR2NkhqUGhqU0tMNmpQWHFqSnljT0R4R2lUMDlpWktTbWgyVTBrc2tqTWFudXEtWnVSbTR4cjFuUmVLLUpQWWNNN245Qy1nRlhITXZKWkZheWViTU1qZVFWT0JGNmxmQW9Zd0RWcHM?oc=5",
+   "summary": "",
+   "sources": [
+    "frenchweb.fr"
+   ],
+   "articles": [
+    {
+     "source": "frenchweb.fr",
+     "title": "Agenda tech décembre 2026 en France et en Europe",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSlNiZXo4UVNZaWVQRXhzcGJtMWE4YVJSS0RWaVhvVllaVkEtYVNLM2RMQWcyTk9ZUmxtbkRRQnEwTnlyUTR2NkhqUGhqU0tMNmpQWHFqSnljT0R4R2lUMDlpWktTbWgyVTBrc2tqTWFudXEtWnVSbTR4cjFuUmVLLUpQWWNNN245Qy1nRlhITXZKWkZheWViTU1qZVFWT0JGNmxmQW9Zd0RWcHM?oc=5"
+    }
+   ],
+   "date": "2026-11-30T10:24:07.000Z",
+   "categories": [],
+   "score": 3.3
+  },
+  {
+   "id": "entreprendre-au-feminin-dans-l-ia-et-la-cybersecurite-ou-en-sommes-nous",
+   "title": "Entreprendre au féminin dans l’IA et la Cybersécurité : où en sommes-nous ?",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkozYkxDYXV0ZTZGTlFuZktNMTZiVW04Q18tMUx4R2JlelE4ejM0QWxJRWFKVUFfZlBhY1ZzQ2l3WktlSGxkakhidVgtT0d4RzIwcFdjbHIxemkydGZaRnpjd3dqeHlzaEd5Mll4R3hkalpoOXpWbldHRkY3bmJaYkxmV3dMakhDZTd0RTdjUXl5ZW96bGhHVjlrMUpaSEtUS2FETFpfa1RTYUthSkYzVW1ORlgzX1R5c296Sw?oc=5",
+   "summary": "",
+   "sources": [
+    "French Tech Bordeaux"
+   ],
+   "articles": [
+    {
+     "source": "French Tech Bordeaux",
+     "title": "Entreprendre au féminin dans l’IA et la Cybersécurité : où en sommes-nous ?",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkozYkxDYXV0ZTZGTlFuZktNMTZiVW04Q18tMUx4R2JlelE4ejM0QWxJRWFKVUFfZlBhY1ZzQ2l3WktlSGxkakhidVgtT0d4RzIwcFdjbHIxemkydGZaRnpjd3dqeHlzaEd5Mll4R3hkalpoOXpWbldHRkY3bmJaYkxmV3dMakhDZTd0RTdjUXl5ZW96bGhHVjlrMUpaSEtUS2FETFpfa1RTYUthSkYzVW1ORlgzX1R5c296Sw?oc=5"
+    }
+   ],
+   "date": "2026-11-29T11:01:01.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
    "id": "une-simple-ligne-de-code-peut-tuer-votre-startup-ce-que-les-investisseurs-survei",
    "title": "Une simple ligne de code peut tuer votre startup : ce que les investisseurs surveillent désormais face à l'IA",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX0RwUk9xNHdDcndkdmlIclVfeGtMXzJfTGxYakVrSFRJNVRZNjlxUU44SW1BZ3Bic1JvaGo5dVJKMEREcXhlM2pIRl9VR0tEZjFSTjdNZ2RuUnJjd1l1LU1hcGctblJ6YzA2VHNiU1E3TmktdWkyejdpcXBpVU8yb1drdGR2cVYybC1zR1A2R0R1MzRTcG5hakxUVm5SMjRCRnBZTmY2QnRYWFJacUdYeG1PaXJuMHZDZUtpRHFmTmY1ZTB6VFdyMnl6VWZLQ2c4VWxZ?oc=5",
@@ -827,7 +1043,28 @@
    "categories": [
     "IA"
    ],
-   "score": 3.3
+   "score": 3
+  },
+  {
+   "id": "economie-et-marche-de-l-ia",
+   "title": "Économie et marché de l'IA",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkUjJXNWpZMGsxZXFhS1JzYzk2dnR3T2hsUzFBUVphb1FRbVhyLVBQUTAxZUc3eWkyZFZjVFJ2RFJtcDN2c3l4dlNEX21DLVZLRTNOcEVVMHNIbXZHRGdVZkdPbw?oc=5",
+   "summary": "",
+   "sources": [
+    "ActuIA"
+   ],
+   "articles": [
+    {
+     "source": "ActuIA",
+     "title": "Économie et marché de l'IA",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkUjJXNWpZMGsxZXFhS1JzYzk2dnR3T2hsUzFBUVphb1FRbVhyLVBQUTAxZUc3eWkyZFZjVFJ2RFJtcDN2c3l4dlNEX21DLVZLRTNOcEVVMHNIbXZHRGdVZkdPbw?oc=5"
+    }
+   ],
+   "date": "2026-11-29T17:56:13.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
   },
   {
    "id": "quand-l-ia-fait-deborder-le-standard-des-centres-antipoison",
@@ -848,7 +1085,7 @@
    "categories": [
     "IA"
    ],
-   "score": 3.1
+   "score": 3
   },
   {
    "id": "redevance-bbc-le-royaume-uni-envisage-de-faire-payer-les-foyers-qui-regardent-ne",
@@ -873,48 +1110,6 @@
    },
    "date": "2026-11-29T14:51:42.000Z",
    "categories": [],
-   "score": 3.1
-  },
-  {
-   "id": "entreprendre-au-feminin-dans-l-ia-et-la-cybersecurite-ou-en-sommes-nous",
-   "title": "Entreprendre au féminin dans l’IA et la Cybersécurité : où en sommes-nous ?",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkozYkxDYXV0ZTZGTlFuZktNMTZiVW04Q18tMUx4R2JlelE4ejM0QWxJRWFKVUFfZlBhY1ZzQ2l3WktlSGxkakhidVgtT0d4RzIwcFdjbHIxemkydGZaRnpjd3dqeHlzaEd5Mll4R3hkalpoOXpWbldHRkY3bmJaYkxmV3dMakhDZTd0RTdjUXl5ZW96bGhHVjlrMUpaSEtUS2FETFpfa1RTYUthSkYzVW1ORlgzX1R5c296Sw?oc=5",
-   "summary": "",
-   "sources": [
-    "French Tech Bordeaux"
-   ],
-   "articles": [
-    {
-     "source": "French Tech Bordeaux",
-     "title": "Entreprendre au féminin dans l’IA et la Cybersécurité : où en sommes-nous ?",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkozYkxDYXV0ZTZGTlFuZktNMTZiVW04Q18tMUx4R2JlelE4ejM0QWxJRWFKVUFfZlBhY1ZzQ2l3WktlSGxkakhidVgtT0d4RzIwcFdjbHIxemkydGZaRnpjd3dqeHlzaEd5Mll4R3hkalpoOXpWbldHRkY3bmJaYkxmV3dMakhDZTd0RTdjUXl5ZW96bGhHVjlrMUpaSEtUS2FETFpfa1RTYUthSkYzVW1ORlgzX1R5c296Sw?oc=5"
-    }
-   ],
-   "date": "2026-11-29T11:01:01.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3
-  },
-  {
-   "id": "economie-et-marche-de-l-ia",
-   "title": "Économie et marché de l'IA",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkUjJXNWpZMGsxZXFhS1JzYzk2dnR3T2hsUzFBUVphb1FRbVhyLVBQUTAxZUc3eWkyZFZjVFJ2RFJtcDN2c3l4dlNEX21DLVZLRTNOcEVVMHNIbXZHRGdVZkdPbw?oc=5",
-   "summary": "",
-   "sources": [
-    "ActuIA"
-   ],
-   "articles": [
-    {
-     "source": "ActuIA",
-     "title": "Économie et marché de l'IA",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkUjJXNWpZMGsxZXFhS1JzYzk2dnR3T2hsUzFBUVphb1FRbVhyLVBQUTAxZUc3eWkyZFZjVFJ2RFJtcDN2c3l4dlNEX21DLVZLRTNOcEVVMHNIbXZHRGdVZkdPbw?oc=5"
-    }
-   ],
-   "date": "2026-11-29T13:03:43.000Z",
-   "categories": [
-    "IA"
-   ],
    "score": 3
   },
   {
@@ -934,7 +1129,7 @@
    ],
    "date": "2026-11-30T05:24:20.000Z",
    "categories": [],
-   "score": 2.3
+   "score": 1.9
   }
  ]
 }

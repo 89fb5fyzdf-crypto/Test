@@ -1,11 +1,11 @@
 {
  "date": "2026-11-30",
- "generatedAt": "2026-11-30T13:52:50.316Z",
+ "generatedAt": "2026-11-30T18:23:23.926Z",
  "windowHours": 36,
  "counts": {
-  "articles": 20,
-  "raw": 35,
-  "media": 12
+  "articles": 22,
+  "raw": 42,
+  "media": 13
  },
  "scope": "eu",
  "lang": "en",
@@ -13,7 +13,7 @@
   {
    "source": "City AM",
    "ok": true,
-   "items": 3
+   "items": 4
   },
   {
    "source": "EU-Startups",
@@ -33,17 +33,17 @@
   {
    "source": "Google News · European startup raises Series",
    "ok": true,
-   "items": 21
+   "items": 23
   },
   {
    "source": "Google News · European unicorn valuation",
    "ok": true,
-   "items": 6
+   "items": 7
   },
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 27
+   "items": 28
   },
   {
    "source": "Sifted",
@@ -58,7 +58,7 @@
   {
    "source": "Tech.eu (via Google News)",
    "ok": true,
-   "items": 9
+   "items": 13
   },
   {
    "source": "TechCrunch Europe",
@@ -82,8 +82,9 @@
     "UKTN",
     "Sifted",
     "Tech.eu",
+    "EU-Startups",
     "Moomoo",
-    "EU-Startups"
+    "electronics.economictimes.indiatimes.com"
    ],
    "articles": [
     {
@@ -102,14 +103,19 @@
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTnpudk9sQWdXQkVycFhaanJzZUhvbE1RbHUtVTREYmRIa0otX2VKSENPQ0wyWXNPNTExenppNktWdGJQX1BPTVRYWnBTZHZZLWg4N3FybjNhNUdmakFuYjNXaHZjNXJNVXYtMG12Mmx4RG1uUDNXY01TaDh6akxNejdEczFhVXVPcy1ZSFVTQk96STd0MjlrX2VGTnVxMm12RGdCOURzc0V3Tktn?oc=5"
     },
     {
+     "source": "EU-Startups",
+     "title": "NVIDIA- and AMD-backed Riverlane becomes the UK’s newest quantum unicorn with €128.43 million Series D",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTEhDX29OOGRkbHM3UFNHaUJidkRKVHFpZDFXZ3E0RnVOemM3VkVUMHFWS3NPVDBSLWRwS1NKNHFKMEt3ZlNsTGd6SFdtWUk1bVJZWURpRXVGTWw0LXF1V20weEgwcXN3ZGJjUGRmcklrV01TMnAzdUxWZ0Q0Ukg0S2RSa0lsZGlHbHg3OHo0dHJWZHBIVXVmQVNFTldOMVNCMVpsVVNaaWZKWGdnaHNWWjJrb0lxVFVRcjBsVG5TTjZuUlhvS2hjYzMtQThJOUFFdm1tOF84b1B6RmpvS1dzRk1fT19PeDQ?oc=5"
+    },
+    {
      "source": "Moomoo",
      "title": "NVIDIA and AMD join forces to back UK quantum computing startup Riverlane, which raises $140 million at a $1.2 billion valuation",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRDktSnUzbi0tYUY0aUpvY20xTm9EX21SMzlvWnFwaXdHNFF2ZFNvVDQ3ZWNwbG5WUzVxRGZqaHZfVGVXTExfdndtQnI1UVhvSnVXT1ZVTUFUWmtGZmtNNkh0elk3b2hHck9LbGwtTVFZdnQxdi1KaGo0dDM2YmFiTG1TMjRCakVnbkVqbXNjSnpWQnNURlZoWE1fNlJQTldG?oc=5"
     },
     {
-     "source": "EU-Startups",
-     "title": "NVIDIA- and AMD-backed Riverlane becomes the UK’s newest quantum unicorn with €128.43 million Series D",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTEhDX29OOGRkbHM3UFNHaUJidkRKVHFpZDFXZ3E0RnVOemM3VkVUMHFWS3NPVDBSLWRwS1NKNHFKMEt3ZlNsTGd6SFdtWUk1bVJZWURpRXVGTWw0LXF1V20weEgwcXN3ZGJjUGRmcklrV01TMnAzdUxWZ0Q0Ukg0S2RSa0lsZGlHbHg3OHo0dHJWZHBIVXVmQVNFTldOMVNCMVpsVVNaaWZKWGdnaHNWWjJrb0lxVFVRcjBsVG5TTjZuUlhvS2hjYzMtQThJOUFFdm1tOF84b1B6RmpvS1dzRk1fT19PeDQ?oc=5"
+     "source": "electronics.economictimes.indiatimes.com",
+     "title": "Nvidea-backed UK quantum start-up Riverlane valued at $1.2 billion after fund raising",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSndFNzB1RVZuUTNOdl85U0pnSVRxOUFpUWNuQmI1NzhxMVc0Q2Vnb2N4Rm5GUFV1OE01LWUyMmxfM0RkYXQ1YkcyOWRycUl1dGxFSjVGNmNneXdNSGJlOVFPS0h1VzdVSlhPV0RwRS1ra0s5c1pQQ3Q4d0plQmNsc1RwblYwNTZJcjRoQzloVjRNRlV4UWp2NGNreHNWNG4wOC11LXV3TUg2b1NqM0ZsX2FYWXFBRFJQTEM2SmpaRTRWb0wzWF9CTkpZZ1RkZWVGTk40SXVXQkp1M3c5VlJfM1docVZpaklBWTFBVFFoaEZhUWN1LWlYY9IB_gFBVV95cUxPQ2ZOenY3MUdoam5FVjZkWEZEcjNNenphakNFc0JVS0xwOEp0eC1xblNpOEtCQUtXNnVONmhvMGFBa0RoMWxxakJ1WUhvY1oyTkVJYnBZbnN4aXZ6V1FVUjZBTklMM1RTQlFzbmgzbG12RzdCeDZaN1R1amowTHBMaUloQ1k1c3luZWliUGcyQlB6Q3V5UDJtaHV6YUM2MFp4SkFTa1FGU1NfNnl5c3FOVFRCSGNHWjh5UGNaOENUVVBkcWhfUWU2VUdCLVpQQTROYmVUS240NFpTa3hnOEZHVkFVdVZrUjUzLVVFTzFLeTRqaXVnZ25raGZlVXRaUQ?oc=5"
     }
    ],
    "brief": {
@@ -118,7 +124,7 @@
      "The raise takes Riverlane’s total private funding to more than $250m since it was founded in 2016.",
      "Fidelity International, Ten Eleven Ventures, Railpen, Liberty Global and Future Planet Capital also invested.",
      "Existing backers Cambridge Innovation Capital, ETF Partners and Paeonia Group returned for the round.",
-     "Riverlane builds quantum error correction (QEC) technology, which detects and corrects the errors caused by noise in quantum computers."
+     "Riverlane will use the new funding to develop and roll out its products, expand operations in the US and Asia-Pacific, and grow its team of QEC scientists and engineers."
     ],
     "facts": [
      {
@@ -130,17 +136,22 @@
       "value": "Series D"
      },
      {
+      "key": "valuation",
+      "value": "$1.2 billion"
+     },
+     {
       "key": "investors",
       "value": "NVIDIA and AMD"
      }
     ]
    },
-   "date": "2026-11-30T09:00:12.000Z",
+   "date": "2026-11-30T09:00:15.000Z",
    "categories": [
     "Funding",
-    "Unicorns & scale-ups"
+    "Unicorns & scale-ups",
+    "Policy & ecosystem"
    ],
-   "score": 31.8
+   "score": 35.5
   },
   {
    "id": "uk-ministry-of-defence-and-bridgepoint-unlock-500m-in-private-capital-to-close-d",
@@ -168,7 +179,7 @@
     "Funding",
     "Unicorns & scale-ups"
    ],
-   "score": 23.7
+   "score": 23.3
   },
   {
    "id": "six-snapshots-behind-czechia-s-18-1-billion-startup-value",
@@ -189,7 +200,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 18.8
+   "score": 18.4
   },
   {
    "id": "european-tech-weekly-recap-over-559m-invested-across-60-deals",
@@ -206,11 +217,33 @@
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZnNpVmJ6WmQxX2pGQ2ZsNFU4QTVqTTZiazJFVDlkT0VSM1Bjdy1QZ04yTGttWFI1SVJSeVVmUE9mdXZyd3NhNkJ5OV83YUdpZGthWnYydFBhWThYVzVQaW11QU5nRFBfV3BwdU5DLU5VSTJZbHY0MHpJS2NPU2dWZjJCbXpuQlhFR3dyc005ZTN3WTBTTFUw?oc=5"
     }
    ],
-   "date": "2026-11-30T08:30:04.000Z",
+   "date": "2026-11-30T08:30:55.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 18.6
+   "score": 18.2
+  },
+  {
+   "id": "invest-in-women-taskforce-raises-140m-in-new-funding-amid-female-founder-investm",
+   "title": "Invest in Women Taskforce raises £140M in new funding, amid female founder investment drought",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQR2ZOZDlRR3ByTGN0SnlrUWZDUnV5X3p3ZDV1RURGX0p4Si1ZRENiSnBOc2hPRFR2T0FpXy1GMlJZcnEwTTk3ODFQdXZOazZ2d2xFdHJsNV9kSVNWX3RNb0M1VmVLUDZnMGotcUV4aXpUdWN3bGtNcUtrbjZoWXZpaU9pQTltNEgxX3MzakJGNm5nUmJoUEFXWDVPdVJlZ0ZjX1hkUkRxWjlvNGZHWVdCaml4ZzlSSkdsZzBDeXdMcHN6Y0xQY1BwZDlCUjRnSzNh?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Invest in Women Taskforce raises £140M in new funding, amid female founder investment drought",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQR2ZOZDlRR3ByTGN0SnlrUWZDUnV5X3p3ZDV1RURGX0p4Si1ZRENiSnBOc2hPRFR2T0FpXy1GMlJZcnEwTTk3ODFQdXZOazZ2d2xFdHJsNV9kSVNWX3RNb0M1VmVLUDZnMGotcUV4aXpUdWN3bGtNcUtrbjZoWXZpaU9pQTltNEgxX3MzakJGNm5nUmJoUEFXWDVPdVJlZ0ZjX1hkUkRxWjlvNGZHWVdCaml4ZzlSSkdsZzBDeXdMcHN6Y0xQY1BwZDlCUjRnSzNh?oc=5"
+    }
+   ],
+   "date": "2026-11-30T13:55:17.000Z",
+   "categories": [
+    "Funding",
+    "Policy & ecosystem"
+   ],
+   "score": 17.6
   },
   {
    "id": "uk-sets-out-to-close-its-defencetech-funding-gap-with-598-million-to-support-5-0",
@@ -231,7 +264,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 16.8
+   "score": 16.4
   },
   {
    "id": "denmark-s-eifo-commits-34-2m-to-help-deeptech-startups-bridge-the-lab-to-market-",
@@ -248,12 +281,12 @@
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeFNxdXZIN05iVG1rWHJjRS1qUGJObWwwazluSVcwZ18zZUoyUm1HZ2lfSER3MDdSVFRmUXRDQXdtVVFycWdROTZydHZINTNGeW1DbGYyUmUyc0ZST1hrRlFLV0ZvM2thU3Fyc3l4NWQxRVh4bWtTcjNBNjljS0lncjkwNm04akJTelBGQVZaV1FoaGNYaUxhbEkwdVpqbFJMaVBabzRYTzhZTXppNUNjdTBR?oc=5"
     }
    ],
-   "date": "2026-11-30T08:53:39.000Z",
+   "date": "2026-11-30T08:55:39.000Z",
    "categories": [
     "Funding",
     "AI"
    ],
-   "score": 14
+   "score": 13.6
   },
   {
    "id": "bugbiome-raises-2-5m-to-advance-microbial-crop-protection-solutions",
@@ -280,7 +313,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 11.7
+   "score": 11.3
   },
   {
    "id": "now-vision-secures-2m-in-pre-seed-funding-for-ai-powered-construction-site-monit",
@@ -297,12 +330,34 @@
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZGpMMjRUSExGdkl2YVVWOHNDWHZ2NWQ5M0hmazNZTUhsT2E2RU9DQ1JTMjFOaGdEc1AzVGFiOHN1ZzVVUzF3MmNmZEgxSEh1V19xNjZ3SmppQkJ2c0RqTEdvTTBBeUlITEpDeUZGbklIRnZrdVp6MWhuZDFka1RRM1BqeGJyQlRYY3I5UXNIeU9LNXZqNzZSU2JHZWRwVmNad29jcDFUcjA4bEM2SWwzRzBzTFZLMVU?oc=5"
     }
    ],
-   "date": "2026-11-30T10:25:23.000Z",
+   "date": "2026-11-30T10:30:23.000Z",
    "categories": [
     "Funding",
     "AI"
    ],
-   "score": 10.7
+   "score": 10.3
+  },
+  {
+   "id": "ace-waves-raises-10m-to-expand-ai-support-agents-to-uk-us",
+   "title": "Ace Waves Raises $10M to Expand AI Support Agents to UK, US",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXowbmlnMmo5ZmZ0R2FEc1VhdUR5blNoYTc0Y1VRV3YwZ042UjV6b2hQLWF2cHdnQzhXbXRGZVNuYkROM1Ywa0JETGthNUVCY01rRXZUNlR2b1JuTlk4VFBKd25IV1MzM1lLWk01c092dE1TRmFmUW52UVJkaURWV216dlBDemRsVG5lUmU2Vm5Fa1ZORVZMbkNjcVpvR0M0ZGgyMUNrTXIwR2liR1JUZ0VfVWNQN1N0V2c?oc=5",
+   "summary": "",
+   "sources": [
+    "The Recursive"
+   ],
+   "articles": [
+    {
+     "source": "The Recursive",
+     "title": "Ace Waves Raises $10M to Expand AI Support Agents to UK, US",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXowbmlnMmo5ZmZ0R2FEc1VhdUR5blNoYTc0Y1VRV3YwZ042UjV6b2hQLWF2cHdnQzhXbXRGZVNuYkROM1Ywa0JETGthNUVCY01rRXZUNlR2b1JuTlk4VFBKd25IV1MzM1lLWk01c092dE1TRmFmUW52UVJkaURWV216dlBDemRsVG5lUmU2Vm5Fa1ZORVZMbkNjcVpvR0M0ZGgyMUNrTXIwR2liR1JUZ0VfVWNQN1N0V2c?oc=5"
+    }
+   ],
+   "date": "2026-11-30T11:47:30.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 9.5
   },
   {
    "id": "dutch-fund-backs-ukrainian-counter-drone-start-up",
@@ -324,29 +379,7 @@
     "Funding",
     "Policy & ecosystem"
    ],
-   "score": 9.9
-  },
-  {
-   "id": "ace-waves-raises-10m-to-expand-ai-support-agents-to-uk-us",
-   "title": "Ace Waves Raises $10M to Expand AI Support Agents to UK, US",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXowbmlnMmo5ZmZ0R2FEc1VhdUR5blNoYTc0Y1VRV3YwZ042UjV6b2hQLWF2cHdnQzhXbXRGZVNuYkROM1Ywa0JETGthNUVCY01rRXZUNlR2b1JuTlk4VFBKd25IV1MzM1lLWk01c092dE1TRmFmUW52UVJkaURWV216dlBDemRsVG5lUmU2Vm5Fa1ZORVZMbkNjcVpvR0M0ZGgyMUNrTXIwR2liR1JUZ0VfVWNQN1N0V2c?oc=5",
-   "summary": "",
-   "sources": [
-    "The Recursive"
-   ],
-   "articles": [
-    {
-     "source": "The Recursive",
-     "title": "Ace Waves Raises $10M to Expand AI Support Agents to UK, US",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXowbmlnMmo5ZmZ0R2FEc1VhdUR5blNoYTc0Y1VRV3YwZ042UjV6b2hQLWF2cHdnQzhXbXRGZVNuYkROM1Ywa0JETGthNUVCY01rRXZUNlR2b1JuTlk4VFBKd25IV1MzM1lLWk01c092dE1TRmFmUW52UVJkaURWV216dlBDemRsVG5lUmU2Vm5Fa1ZORVZMbkNjcVpvR0M0ZGgyMUNrTXIwR2liR1JUZ0VfVWNQN1N0V2c?oc=5"
-    }
-   ],
-   "date": "2026-11-30T11:47:59.000Z",
-   "categories": [
-    "Funding",
-    "AI"
-   ],
-   "score": 9.8
+   "score": 9.5
   },
   {
    "id": "ex-adyen-staffers-get-1-5-million-for-payment-infrastructure-startup",
@@ -363,15 +396,36 @@
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFRCY2pITktuM2JXcXpybnZQVFJFc2pKdFNTQnpIRWwwamh3VFU3TTFINmJxdjhMaUVCSGNlUDZtbmk4Wl9CV1psNkM0YkIxeWlVNzVGQk82UGVRMFN2Qm1HdV9lcElBeDNvb3o2d0d6SVkxS2lTRTVCX3dTclYtRmlLTDZudDVROUZEdVFRbkhGTTd4cDhvNnpvWTFpUFk?oc=5"
     }
    ],
-   "date": "2026-11-30T10:18:31.000Z",
+   "date": "2026-11-30T10:20:22.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 8.7
+   "score": 8.3
   },
   {
-   "id": "why-europe-s-climate-tech-startups-struggle-to-raise-growth-capital",
-   "title": "Why Europe’s Climate Tech Startups Struggle To Raise Growth Capital",
+   "id": "nesprit-doubles-down-on-central-and-eastern-european-climatetech-with-second-fun",
+   "title": "Nesprit doubles down on Central and Eastern European climatetech with second fund",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVEFSdGhhai1EWnRkSmNrXzNZU3dJLTNKeXA3MXdrTHlQREZMQll5amlQR3RhLUc3LVlIbTdNM09yTkhmWk9rZTVGOG1HeGJ0TTFkSTZuZDJMUWVUTzBGWk5kaE5VZEloNjFwVTdaRDNQdVVLd1EwT2dJT1dUMUM3cUlEXzJaMXlRc2haLXVUcVdndmNpWkYyV2c2RTZXWVpjejdvTEk4OEN6TUZGZ1E?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Nesprit doubles down on Central and Eastern European climatetech with second fund",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVEFSdGhhai1EWnRkSmNrXzNZU3dJLTNKeXA3MXdrTHlQREZMQll5amlQR3RhLUc3LVlIbTdNM09yTkhmWk9rZTVGOG1HeGJ0TTFkSTZuZDJMUWVUTzBGWk5kaE5VZEloNjFwVTdaRDNQdVVLd1EwT2dJT1dUMUM3cUlEXzJaMXlRc2haLXVUcVdndmNpWkYyV2c2RTZXWVpjejdvTEk4OEN6TUZGZ1E?oc=5"
+    }
+   ],
+   "date": "2026-11-30T15:28:01.000Z",
+   "categories": [
+    "Policy & ecosystem"
+   ],
+   "score": 7.8
+  },
+  {
+   "id": "europe-has-twice-as-many-climate-tech-startups-as-the-u-s-why-is-growth-capital-",
+   "title": "Europe Has Twice As Many Climate Tech Startups As The U.S. Why Is Growth Capital Harder To Raise?",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQUdyVkZYQ0xKeV9aU3A4Y1g1R1RnWHAyZEpiNUlGOUhKWDhUNzVWUmozNU1aSkthVklCMC1qRkt2elAyN0R5Ql9Jb1Q4MlIwWEdIcl9kblBIbTIwaWdvVEJlTlRLVmJ5NFppNFFhdTRHOG5BRDNXUzFXak9yYTJzXzVvU01MVGEwbUhLXzRZeXFzMnB6QnZJamtVWjN5WkhrWkY5LXlyREpnMUUtN3pmTlpGSnI4S01lZTFUUldSQS1sZ3puN042VFdXQnZraFVPSUh3QlVYWlFHLUZR?oc=5",
    "summary": "",
    "sources": [
@@ -380,7 +434,7 @@
    "articles": [
     {
      "source": "Forbes",
-     "title": "Why Europe’s Climate Tech Startups Struggle To Raise Growth Capital",
+     "title": "Europe Has Twice As Many Climate Tech Startups As The U.S. Why Is Growth Capital Harder To Raise?",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQUdyVkZYQ0xKeV9aU3A4Y1g1R1RnWHAyZEpiNUlGOUhKWDhUNzVWUmozNU1aSkthVklCMC1qRkt2elAyN0R5Ql9Jb1Q4MlIwWEdIcl9kblBIbTIwaWdvVEJlTlRLVmJ5NFppNFFhdTRHOG5BRDNXUzFXak9yYTJzXzVvU01MVGEwbUhLXzRZeXFzMnB6QnZJamtVWjN5WkhrWkY5LXlyREpnMUUtN3pmTlpGSnI4S01lZTFUUldSQS1sZ3puN042VFdXQnZraFVPSUh3QlVYWlFHLUZR?oc=5"
     }
    ],
@@ -388,7 +442,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 8
+   "score": 7.6
   },
   {
    "id": "weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-th",
@@ -409,7 +463,28 @@
    "categories": [
     "Funding"
    ],
-   "score": 7.8
+   "score": 7.5
+  },
+  {
+   "id": "exclusive-amsterdam-s-briqs-raises-1-5-million-to-enable-own-brand-merchant-fina",
+   "title": "EXCLUSIVE: Amsterdam’s Briqs raises €1.5 million to enable own-brand merchant financing for payment companies",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPa19WYWEzUWVKSkdsRkw5a2ZXeHR6dl9Kem1JSV9YTV9hLURTREVXRWpzSzRCLVFHcmxveUkzeGpfd1NHNjVZUUFFd3lPaEZGUWRpN3ZCaXY5YjdQdW5rdHBfVnhYQi1KMFVFVE9RdHA1cXBCQ1dxdEFPQ3ktclY5Y293Z3RjSG16bzNJbThRdWoxaUxnTXo4cWNpckRsX3VIX21sY28wUzVtZ0lqUmdDbnRvUV9VeFlkWkNjYzBQU01Kc0JCZE10NlEtaTByOUJ4VEVVRjdrNzJnaVl0?oc=5",
+   "summary": "",
+   "sources": [
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
+     "title": "EXCLUSIVE: Amsterdam’s Briqs raises €1.5 million to enable own-brand merchant financing for payment companies",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPa19WYWEzUWVKSkdsRkw5a2ZXeHR6dl9Kem1JSV9YTV9hLURTREVXRWpzSzRCLVFHcmxveUkzeGpfd1NHNjVZUUFFd3lPaEZGUWRpN3ZCaXY5YjdQdW5rdHBfVnhYQi1KMFVFVE9RdHA1cXBCQ1dxdEFPQ3ktclY5Y293Z3RjSG16bzNJbThRdWoxaUxnTXo4cWNpckRsX3VIX21sY28wUzVtZ0lqUmdDbnRvUV9VeFlkWkNjYzBQU01Kc0JCZE10NlEtaTByOUJ4VEVVRjdrNzJnaVl0?oc=5"
+    }
+   ],
+   "date": "2026-11-30T08:15:28.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 7.2
   },
   {
    "id": "european-commission-proposes-50b-sovereign-fund-to-take-direct-stakes-in-ai-and-",
@@ -431,28 +506,7 @@
     "AI",
     "Policy & ecosystem"
    ],
-   "score": 7.6
-  },
-  {
-   "id": "exclusive-amsterdam-s-briqs-raises-1-5-million-to-enable-own-brand-merchant-fina",
-   "title": "EXCLUSIVE: Amsterdam’s Briqs raises €1.5 million to enable own-brand merchant financing for payment companies",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPa19WYWEzUWVKSkdsRkw5a2ZXeHR6dl9Kem1JSV9YTV9hLURTREVXRWpzSzRCLVFHcmxveUkzeGpfd1NHNjVZUUFFd3lPaEZGUWRpN3ZCaXY5YjdQdW5rdHBfVnhYQi1KMFVFVE9RdHA1cXBCQ1dxdEFPQ3ktclY5Y293Z3RjSG16bzNJbThRdWoxaUxnTXo4cWNpckRsX3VIX21sY28wUzVtZ0lqUmdDbnRvUV9VeFlkWkNjYzBQU01Kc0JCZE10NlEtaTByOUJ4VEVVRjdrNzJnaVl0?oc=5",
-   "summary": "",
-   "sources": [
-    "EU-Startups"
-   ],
-   "articles": [
-    {
-     "source": "EU-Startups",
-     "title": "EXCLUSIVE: Amsterdam’s Briqs raises €1.5 million to enable own-brand merchant financing for payment companies",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPa19WYWEzUWVKSkdsRkw5a2ZXeHR6dl9Kem1JSV9YTV9hLURTREVXRWpzSzRCLVFHcmxveUkzeGpfd1NHNjVZUUFFd3lPaEZGUWRpN3ZCaXY5YjdQdW5rdHBfVnhYQi1KMFVFVE9RdHA1cXBCQ1dxdEFPQ3ktclY5Y293Z3RjSG16bzNJbThRdWoxaUxnTXo4cWNpckRsX3VIX21sY28wUzVtZ0lqUmdDbnRvUV9VeFlkWkNjYzBQU01Kc0JCZE10NlEtaTByOUJ4VEVVRjdrNzJnaVl0?oc=5"
-    }
-   ],
-   "date": "2026-11-30T08:15:28.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 7.5
+   "score": 7.2
   },
   {
    "id": "from-managed-to-self-driving-infrastructure-aiven-s-bet-on-the-agentic-ai-era",
@@ -473,7 +527,7 @@
    "categories": [
     "AI"
    ],
-   "score": 6.9
+   "score": 6.6
   },
   {
    "id": "who-were-the-top-10-fintech-unicorns-in-europe-in-2026",
@@ -494,7 +548,7 @@
    "categories": [
     "Unicorns & scale-ups"
    ],
-   "score": 6.4
+   "score": 6
   },
   {
    "id": "ai-has-solved-maths-greatest-problem-what-next",
@@ -515,7 +569,7 @@
    "categories": [
     "AI"
    ],
-   "score": 6.3
+   "score": 5.9
   },
   {
    "id": "titanium-3d-printing-adopter-stark-future-becomes-europe-s-first-electric-motorc",
@@ -536,7 +590,7 @@
    "categories": [
     "Unicorns & scale-ups"
    ],
-   "score": 5.1
+   "score": 5
   },
   {
    "id": "exclusive-aria-contractor-in-court-over-24-000-downloaded-files",
@@ -555,7 +609,7 @@
    ],
    "date": "2026-11-30T11:53:15.000Z",
    "categories": [],
-   "score": 4.8
+   "score": 4.5
   }
  ]
 }
