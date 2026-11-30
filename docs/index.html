@@ -7,6 +7,23 @@
   <meta name="description" content="The key French and European tech news, four times a day.">
   <meta name="theme-color" content="#000000" id="theme-color">
   <meta name="color-scheme" content="dark light">
+  <!-- Application installable (écran d'accueil) : plein écran, icône, écrans de démarrage -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Radar">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="apple-touch-startup-image" href="icons/splash-1320x2868.png" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="icons/splash-1206x2622.png" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="icons/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="icons/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="icons/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="icons/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="icons/splash-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="icons/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="icons/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="icons/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
   <script>
     // Thème (sombre par défaut) et ouverture du jour, décidés avant l'affichage.
     try {
@@ -118,10 +135,29 @@
   <footer class="wrap foot">
     <p><span>Updated four times a day: 9:30, 13:30, 18:30 and 21:30 (Paris time).</span> <span id="updated"></span></p>
     <div class="foot-actions">
+      <button id="install" class="theme-btn glass" type="button" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M5 7l3 3 3-3M3 12.5h10"/></svg>Install app</button>
       <button id="replay" class="theme-btn glass" type="button">Replay intro</button>
       <button id="theme" class="theme-btn glass" type="button"></button>
     </div>
   </footer>
+
+  <p id="offline" class="offline glass" role="status" hidden>Offline · showing the last saved briefing</p>
+
+  <!-- Comment installer l'app (iPhone : via le bouton Partager de Safari) -->
+  <dialog id="install-sheet" class="sheet glass install-sheet" aria-labelledby="install-title">
+    <div class="sheet-scroll">
+      <button class="close glass" id="install-close" aria-label="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8"/></svg></button>
+      <img class="install-icon" src="icons/icon-180.png" alt="" width="72" height="72">
+      <h2 class="s-title" id="install-title">Add Radar to your Home Screen</h2>
+      <p class="s-text">Radar then opens full screen like an app, and you can read the last briefing even offline. It's free: no App Store needed.</p>
+      <ol class="install-steps">
+        <li><span class="n">1</span><span>In Safari, tap the <b>Share</b> button <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 10V2M5 5l3-3 3 3M4 8H3v6h10V8h-1"/></svg> in the toolbar.</span></li>
+        <li><span class="n">2</span><span>Scroll down and tap <b>Add to Home Screen</b>.</span></li>
+        <li><span class="n">3</span><span>Tap <b>Add</b>. Radar appears on your Home Screen.</span></li>
+      </ol>
+      <p class="s-note">On iPhone, this works from Safari only.</p>
+    </div>
+  </dialog>
 
   <dialog id="sheet" class="sheet glass" aria-labelledby="sheet-title">
     <div class="sheet-scroll">

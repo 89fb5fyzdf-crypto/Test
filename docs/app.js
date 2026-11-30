@@ -88,15 +88,20 @@ async function init() {
 
   // Onglet resté ouvert ou page restaurée depuis le cache : si une veille plus récente existe
   // et qu'on regardait la plus récente, on passe à la nouvelle.
+  // Une collecte a eu lieu depuis (nouveau jour ou nouvelle mise à jour du jour) : si l'on
+  // regardait la veille la plus récente, on recharge. Indispensable pour l'app installée, qui
+  // n'a pas de bouton « recharger ».
   const refresh = async () => {
     if (document.visibilityState !== 'visible') return;
     try {
-      const latest = (await getJSON(`${SCOPES[state.scope].base}index.json`)).days[0]?.date;
+      const index = await getJSON(`${SCOPES[state.scope].base}index.json`);
+      if (index.updatedAt === state.updatedAt) return;
       const wasLatest = !state.day || state.day.date === state.days[0]?.date;
-      if (latest && latest !== state.days[0]?.date && wasLatest) await loadScope();
+      if (wasLatest) await loadScope();
       if (state.view === 'funding') { await loadFunding(); renderFunding(); }
     } catch {}
   };
+  window.addEventListener('online', refresh);
   document.addEventListener('visibilitychange', refresh);
   window.addEventListener('pageshow', (e) => { if (e.persisted) refresh(); });
 
@@ -108,7 +113,9 @@ async function init() {
 // sinon le jour le plus récent.
 async function loadScope(preferredDate) {
   try {
-    state.days = (await getJSON(`${SCOPES[state.scope].base}index.json`)).days;
+    const index = await getJSON(`${SCOPES[state.scope].base}index.json`);
+    state.days = index.days;
+    state.updatedAt = index.updatedAt;
   } catch { state.days = []; }
   $('#day').innerHTML = state.days.map((d) => `<option value="${d.date}">${fmtDay(d.date)}</option>`).join('');
   if (!state.days.length) return renderEmpty();
@@ -507,6 +514,43 @@ function setupIntro() {
   intro.focus({ preventScroll: true });
 }
 
+// ---------- Application installable ----------
+// Service worker (lecture hors connexion), bouton « Install app » et indicateur hors connexion.
+function setupApp() {
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+  const standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  document.documentElement.classList.toggle('standalone', standalone);
+  const btn = $('#install');
+  if (!standalone) {
+    // Android / Chrome : la vraie fenêtre d'installation du navigateur.
+    let deferred = null;
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferred = e;
+      btn.hidden = false;
+    });
+    // iPhone / iPad (Safari) : pas de fenêtre d'installation, on explique la marche à suivre.
+    const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    if (ios) btn.hidden = false;
+    btn.onclick = async () => {
+      if (deferred) { deferred.prompt(); await deferred.userChoice; deferred = null; btn.hidden = !ios; return; }
+      document.body.classList.add('locked');
+      $('#install-sheet').showModal();
+    };
+    const sheet = $('#install-sheet');
+    $('#install-close').onclick = () => sheet.close();
+    sheet.addEventListener('click', (e) => { if (e.target === sheet) sheet.close(); });
+    sheet.addEventListener('close', () => document.body.classList.remove('locked'));
+    window.addEventListener('appinstalled', () => { btn.hidden = true; });
+  }
+  const offline = $('#offline');
+  const paint = () => { offline.hidden = navigator.onLine; };
+  window.addEventListener('online', paint);
+  window.addEventListener('offline', paint);
+  paint();
+}
+
 setupTheme();
 setupIntro();
+setupApp();
 init();

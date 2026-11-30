@@ -18,6 +18,10 @@ Site en ligne : https://89fb5fyzdf-crypto.github.io/Test/
 
 Toute modification de `config/`, `scripts/` ou `docs/` sur `main` relance une collecte et republie le site.
 
+## Application installable
+
+Radar s'installe gratuitement sur l'écran d'accueil (iPhone : Safari → Partager → « Sur l'écran d'accueil » ; le bouton « Install app » en bas de page l'explique). Il s'ouvre alors en plein écran avec son icône et un écran de démarrage, se met à jour seul à chaque retour dans l'app après une collecte, et affiche la dernière veille consultée même hors connexion (`docs/sw.js`, `docs/manifest.webmanifest`, `docs/icons/`).
+
 ## Page Funding
 
 Le bouton « Funding » sous le titre affiche le suivi des levées de fonds de l'édition choisie (France ou Europe) : période (7, 30 ou 90 jours), tri par date ou par montant, filtre par tour (Seed, Series A…), recherche par entreprise ou investisseur, et total levé.
