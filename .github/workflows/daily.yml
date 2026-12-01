@@ -22,8 +22,11 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # 1) Collecte, enregistrement des données et préparation du site
   screen:
     runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.when.outputs.run }}
     steps:
       - name: Vérifier l'horaire
         id: when
@@ -54,6 +57,7 @@ jobs:
           git config user.email "radar-bot@users.noreply.github.com"
           git add docs/data
           git diff --cached --quiet || git commit -m "Veille du $(TZ=Europe/Paris date '+%F à %H:%M')"
+          git pull --rebase --quiet || true
           git push
       - uses: actions/configure-pages@v5
         if: steps.when.outputs.run == 'yes'
@@ -61,9 +65,24 @@ jobs:
         if: steps.when.outputs.run == 'yes'
         with:
           path: docs
-      - id: deploy
-        if: steps.when.outputs.run == 'yes'
-        uses: actions/deploy-pages@v4
+
+  # 2) Publication sur GitHub Pages, dans une tâche séparée : publier dans la même tâche que
+  #    l'envoi échouait de temps en temps (« No artifacts named github-pages were found »).
+  #    En cas de raté, nouvelle tentative 30 secondes plus tard.
+  deploy:
+    needs: screen
+    if: needs.screen.outputs.run == 'yes'
+    runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.retry.outputs.page_url || steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Patienter avant une nouvelle tentative
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - id: retry
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
