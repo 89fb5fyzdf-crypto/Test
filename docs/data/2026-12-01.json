@@ -1,11 +1,11 @@
 {
  "date": "2026-12-01",
- "generatedAt": "2026-12-01T10:59:41.956Z",
+ "generatedAt": "2026-12-01T14:39:12.186Z",
  "windowHours": 36,
  "counts": {
-  "articles": 59,
-  "raw": 113,
-  "media": 46
+  "articles": 57,
+  "raw": 121,
+  "media": 48
  },
  "scope": "fr",
  "lang": "fr",
@@ -28,22 +28,22 @@
   {
    "source": "Google News · \"French Tech\"",
    "ok": true,
-   "items": 12
+   "items": 15
   },
   {
    "source": "Google News · Bpifrance startup",
    "ok": true,
-   "items": 2
+   "items": 3
   },
   {
    "source": "Google News · licorne française",
    "ok": true,
-   "items": 9
+   "items": 8
   },
   {
    "source": "Google News · Mistral AI",
    "ok": true,
-   "items": 45
+   "items": 33
   },
   {
    "source": "Google News · startup française levée de fonds",
@@ -53,7 +53,7 @@
   {
    "source": "Google News · Station F",
    "ok": true,
-   "items": 19
+   "items": 15
   },
   {
    "source": "Journal du Net",
@@ -101,9 +101,11 @@
    "sources": [
     "FrenchWeb",
     "Maddyness",
+    "Journal du Net",
+    "Génération NT",
     "FrenchWeb.fr",
-    "J'aime les startups",
-    "BFM"
+    "Presse-citron",
+    "J'aime les startups"
    ],
    "articles": [
     {
@@ -117,24 +119,35 @@
      "url": "https://www.maddyness.com/2026/12/01/quantique-quandela-leve-130-millions-deuros-pour-changer-de-dimension/"
     },
     {
+     "source": "Journal du Net",
+     "title": "Quandela annonce une levée de fonds de 130 millions d'euros",
+     "url": "https://www.journaldunet.com/web-tech/1559483-quandela-annonce-une-levee-de-fonds-de-130-millions-d-euros/"
+    },
+    {
+     "source": "Génération NT",
+     "title": "Quandela : 130 millions d'euros pour fabriquer ses puces quantiques européennes à grande échelle",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcHV2SG9maGNNWG1VWjRiT3RJRG00dVpPSmtlQzY3aWNKTF9LcVotWm5IUVVHcDg3cGoxeWFBaGJOcmRLa01RQVN3Y1l6Qzk1U0Z5am5YU1k0NThYUDRib2RhaTN4SHNMdlhTYlBudnM4N0hCV3RvTUkyczFGdTZDZURrMlpYNFhnV2w4TFFoMEZMN2Q3MGVGNTBwR3BNdjZxWnRZZkhSc2dxeEst0gGsAUFVX3lxTE1wdXZIb2ZoY01YbVVaNGJPdElEbTR1Wk9Ka2VDNjdpY0pMX0txWi1abkhRVUdwODdwajF5YUFoYk5yZEtrTVFBU3djWXpDOTVTRnlqblhTWTQ1OFhQNGJvZGFpM3hIc0x2WFNiUG52czg3SEJXdG9NSTJzMUZ1NkNlRGsyWlg0WGdXbDhMUWgwRkw3ZDcwZUY1MHBHcE12NnFadFlmSFJzZ3F4Sy0?oc=5"
+    },
+    {
      "source": "FrenchWeb.fr",
      "title": "QUANDELA lève 130 millions d’euros. Jusqu’où ce tour peut-il l’emmener ?",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWm9saW5EWVAyMURuSzhIS2xHUXJRTTI4NXFibTJtVlBrS3FlN21xak1EZERoTjE4LWRwM3VSWlNhZjl0Q2xMM0VoMmE1QjNZWHJUaTJBbl9vaU9NOFZGS0huYkJ6cXM3OXRtUHhDMmw5QjFKWTI3amZjUHMwTHJWVlNnMXBneDRkU3lYclNpOVVHUVFDSjlZcGY3MXJwaGxDWGdrTFZWVQ?oc=5"
     },
     {
+     "source": "Presse-citron",
+     "title": "Elle révolutionne l’informatique quantique grâce à la lumière : la pépite française Quandela lève 130 millions et dévoile une feuille de route très audacieuse",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPYlpobjVkOWFqVmJzeE9uMnJoMUh3M0RUSHBwR0FwRGZkZVAza0hQOEpaaVRoVmlJR3k3Qzg2bGZ3LV8xclhkR0g5cllmOVgwVVlidlRCN0N5QzFCM2JZRFFFaE9kWldUbEVYVGwzb3ZCOUVuU3NyX1FfaTgtdTFyeE5rTmtGOWM0ZWlDZmxSdWtDN0xXN1VGUUE5NjFUR0FyMU5udUFJazRMY09ZS2wwc1ZBRTNTUkpzWmVPQkFhaEp1QzBzSHptM3lQb19lZnhad0FMdzBUREt6V29EV2V3Uy1Iajg1WGlscGdYRElEVzJWRER2UElDTWlSVTFDOC1udlA2R1hXZUZBdTVPdlI0ZmNDY1c?oc=5"
+    },
+    {
      "source": "J'aime les startups",
      "title": "Quandela lève 130 millions d’euros pour industrialiser ses ordinateurs quantiques photoniques",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZHpJZ1FrelRxUkRWYWVSZlJYNU1JUk5VeWV5ZGV3MlJHSGRRSG9LY1V0UXI2SFRacFJHZk9XTFBDUFNDbG43QnlUVngtQ2ptcHB2M0VQUk1zdjlBVE93YjItd21EbVdyT3BKUDAwdWNfdDRGNmNqMWNqd3RwUGdPVUtqZ3h2SkE?oc=5"
-    },
-    {
-     "source": "BFM",
-     "title": "French Tech : Quandela, des ordinateurs quantiques via la photonique - 01/12",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaFRkYkJrZ2NMYjlpNlh4dktTU04tdGVPdmdncjBRZHlZM2c2eG5uYnloMHRxVWtPdjBWNmV5ckV1Y19GX1hyY1J3Q2xJUlhfdV9vRjQxSmdtVEI1SURvWFQ0OTRoNW1TdlQ4bkJfMlBFYURGc1VSUUtZUTlUTlZvWkFiMk0yZ3lzSlJYTTBaazJGSk1DZFVHSGJKNDFGaHo5WE9OXzZIa013Y0N1NTM1QWxWR0ZpMkRYRkM0OGllU2FWOG9sYnJZLVExQnY5bGdhMGZRNDRZZ2x6UHpIQnlGbm1Ua29LUE9HOWZsdGlWbw?oc=5"
     }
    ],
    "brief": {
     "essentiel": "Accès réservé — consultez les conditions sur FrenchWeb Après avoir livré cinq ordinateurs quantiques, QUANDELA veut produire ses composants en série et démontrer d’ici 2029 qu’elle peut corriger les erreurs de calcul à mesure que ses machines gagnent en complexité.",
     "points": [
+     "La start-up française franchit une étape clé dans la course mondiale à l'ordinateur quantique grâce à une levée de fonds de 130 millions d'euros.",
      "Pour ses investisseurs, la question est de savoir si les 130 millions d’euros lui donnent le temps d’apporter cette preuve avant de de"
     ],
     "facts": [
@@ -147,28 +160,35 @@
    "date": "2026-12-01T07:00:48.000Z",
    "categories": [
     "Levées de fonds",
-    "Rachats & IPO",
-    "Politique & écosystème"
+    "Rachats & IPO"
    ],
-   "score": 29
+   "score": 28.8
   },
   {
-   "id": "clipstral-mistral-ouvre-un-modele-d-embeddings-multimodal",
-   "title": "Clipstral : Mistral ouvre un modèle d’embeddings multimodal",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcnVMY0NSeVpWanhrQ0MwMWVZcW9IdlY3MnpudXhaajVITjFLRFRfaHM1S2tNV0tGMDRPVktULXNULTV4aDJxZmRXUlU1LS03YUJJcDNLYXpIX3VuakNVYWpnUVN6LWI4TmlRcUN5N1RyZEp6X2dwUEptVGlqYkpqMGJxOFFUVlRrTGtDMmREUE1YRmNNMW9WdFZxRDRkM2h2UDlCZnBaV3o4Zw?oc=5",
+   "id": "mistral-lance-clipstral-cette-ia-peut-retrouver-une-image-a-partir-d-une-simple-",
+   "title": "Mistral lance Clipstral : cette IA peut retrouver une image à partir d’une simple phrase",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80VDZhUWFHMWk0WTNCWFNaclNraE0wNW9mOTlSSkZJbHRfZWZVZDc0MktpY0lMckJhdC1tby1kelg3WWNCV1g3LXAzWm9LbEhsbllBeW9MRTk5WmREQ0hCZFo3MEZKZ1B4bEpWNGtJTTFRRENYb3ZtRA?oc=5",
    "summary": "",
    "sources": [
+    "lebigdata.fr",
     "Ecran Mobile",
     "Pasquale Pillitteri",
     "shattered.io",
+    "NeoTeo",
     "Meteora Web",
     "Brief IA",
-    "Root-Nation.com"
+    "Root-Nation.com",
+    "AlexiTauzin.com"
    ],
    "articles": [
     {
+     "source": "lebigdata.fr",
+     "title": "Mistral lance Clipstral : cette IA peut retrouver une image à partir d’une simple phrase",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80VDZhUWFHMWk0WTNCWFNaclNraE0wNW9mOTlSSkZJbHRfZWZVZDc0MktpY0lMckJhdC1tby1kelg3WWNCV1g3LXAzWm9LbEhsbllBeW9MRTk5WmREQ0hCZFo3MEZKZ1B4bEpWNGtJTTFRRENYb3ZtRA?oc=5"
+    },
+    {
      "source": "Ecran Mobile",
-     "title": "Clipstral : Mistral ouvre un modèle d’embeddings multimodal",
+     "title": "Mistral ouvre Clipstral, un modèle d’embeddings image, vidéo et texte",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcnVMY0NSeVpWanhrQ0MwMWVZcW9IdlY3MnpudXhaajVITjFLRFRfaHM1S2tNV0tGMDRPVktULXNULTV4aDJxZmRXUlU1LS03YUJJcDNLYXpIX3VuakNVYWpnUVN6LWI4TmlRcUN5N1RyZEp6X2dwUEptVGlqYkpqMGJxOFFUVlRrTGtDMmREUE1YRmNNMW9WdFZxRDRkM2h2UDlCZnBaV3o4Zw?oc=5"
     },
     {
@@ -180,6 +200,11 @@
      "source": "shattered.io",
      "title": "Mistral Clipstral : 1,24 Md de paramètres, Apache 2.0",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdi1FZERIV1RQV2lwLWlJYnNGekxzclMyZmRVZ2l5eVNUSm5LTGJjZmI4aEd2aVlINTluS1ZFRzNiUjEtdnl4dEhYcWRLNGZXeDAwdDgxMHVucnl1ZlZNSUhqN0c1NzdEeEJnaGFIelE2ZHNkSzJMUVpKMHRxSjN3QTFRUjgxSnNCbjNzTkRrdw?oc=5"
+    },
+    {
+     "source": "NeoTeo",
+     "title": "Sortie de Clipstral : le modèle multimodal de Mistral",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY2Z6Z0hxdlhPU2NVQkdwZklYNHJ6N0ZpVFlfV3BWODFQMjZISEoxOHplb2s5SENCbklCbXcwLWlwTEIyMjlvdUc1NzlMT0hRNW1XMThJZlpzVkJEVzlvVE1rNGVEbGRUVGJfNnBiZHJmMkJ2eWV2eHprcUY2Zk1LTlNjTjNRUQ?oc=5"
     },
     {
      "source": "Meteora Web",
@@ -195,53 +220,18 @@
      "source": "Root-Nation.com",
      "title": "Mistral lance le modèle d’IA Clipstral pour effectuer des recherches dans les textes, les images et les vidéos",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVEluQlpILXpfdUZ0LTBpSTlZbmZ1NDFKeTlVdkttaHhaMXNqODRaSktrXzNTOEdWLW1MU1RLZU5WaE51NmljMG1xeml6bHVTdHU4R29pMERYZ3dXWEdYNE9SeGE3b3ZhRFRIRGhRM1RMUV9YRW5aYldFRkszZzliN0p5NE1ZSWlpZ0RhZWplOTJ3Tl9xODRkM2xB?oc=5"
+    },
+    {
+     "source": "AlexiTauzin.com",
+     "title": "Clipstral Mistral : retrouver une vidéo avec une phrase",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JV1Z3WE56eXpwNE8zRXB4blJOUlFrVW5iRjdGWnB3QzRFcDZKS1hJZWs1ZkNYY3NJejRRQzFJQ3pRYnNOV2kzNkNwVEVtQlIxVHRmQw?oc=5"
     }
    ],
    "date": "2026-11-30T14:53:39.000Z",
    "categories": [
     "IA"
    ],
-   "score": 19.7
-  },
-  {
-   "id": "sur-le-plateau-de-saclay-edouard-philippe-esquisse-ses-propositions-en-matiere-d",
-   "title": "Sur le plateau de Saclay, Édouard Philippe esquisse ses propositions en matière d’IA",
-   "url": "https://www.maddyness.com/2026/12/01/sur-le-plateau-de-saclay-edouard-philippe-esquisse-ses-propositions-en-matiere-dia/",
-   "summary": "En déplacement hier dans l’Essonne, Édouard Philippe, candidat à la présidentielle, a détaillé sa vision de l’intelligence artificielle.",
-   "image": "https://www.maddyness.com/app/uploads/2026/11/image1-1-scaled.jpeg",
-   "sources": [
-    "Maddyness",
-    "Brief IA",
-    "franceguyane.fr",
-    "Les Nouvelles Calédoniennes"
-   ],
-   "articles": [
-    {
-     "source": "Maddyness",
-     "title": "Sur le plateau de Saclay, Édouard Philippe esquisse ses propositions en matière d’IA",
-     "url": "https://www.maddyness.com/2026/12/01/sur-le-plateau-de-saclay-edouard-philippe-esquisse-ses-propositions-en-matiere-dia/"
-    },
-    {
-     "source": "Brief IA",
-     "title": "Édouard Philippe présente ses propositions pour l’IA à Saclay",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNHEtME5wNVZBemdSMHc1SWppWDMtc2kxZC1zaDFuMmlic1BCVDBIQXZtN2Ixc005cVJNSzIxUzlhc1pUSms0THY4WmI4dGNkcDlzSU5ZQjFnMzNLV2FVRVNsUHZ6NzdmSTBPOHhMT2ZJd3p3SHJYdGMxTVVzMzBDc0t6LWdQRmZfQVAzRlZSOGZTNFJuSU1n?oc=5"
-    },
-    {
-     "source": "franceguyane.fr",
-     "title": "Raphaël Varane et Outre-Mer Network veulent transformer les talents sportifs ultramarins en entrepreneurs",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZmFZMzJ2bFNBV0VaMWJTbFJKcDluUWF6R2VhWXdRZ2lMMFR5NkhEWUdGeklqTlBlNWJHei16b2xQNTBsalFEc1Z4aUJ6M3hkTk9Gd1dSYjhVdkJjUXdRbzdmeWxwUVV1MXFrODIzQ0ZCSUxwVXJ6ei1YZWNfdVBZT2tBejFEWmdkbEhzVVVmOVVXRzh4N0xGRGF5UkNsZEtYeENxQ1pocXFpN3E2dG1yTXFDR1FQbGdjcXFNanZTOG93V1MxdTJaeTN2YUJTS1YxOVZXNzVYWEd3dXM5NnNPR3lQOEoxVy1TVWtpUmt3?oc=5"
-    },
-    {
-     "source": "Les Nouvelles Calédoniennes",
-     "title": "Philippe Gadet, un entrepreneur calédonien primé au concours Innovation Outre-Mer à Paris",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV2R6MjBHU3EyZzl3bGQ0RlFyeWlscGcwa2RjUkJuUDB6cHlaaTZwWTQ2bmhQNnZjaEs3eGRGVlBpaEI4dy1GZnNaeHVkc3V4dURZSHFnUjQ2LVZNRDRLMTMxMDJmTUMwU0c1eUVkU3ZIcmdBYWhyaWdJNVJrTE5yN3UteHQ3RlB5Vy1CSWpEX0RMQ0hYNGVSUDJwb09QTlE0ZlQ0RDI4TmdYaWRnYzcyQnh4S0dfdw?oc=5"
-    }
-   ],
-   "date": "2026-11-30T09:55:13.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 16.6
+   "score": 19.8
   },
   {
    "id": "crypto-blockchain-industries-investit-0-26-m-de-facon-indirecte-dans-mistral-ai",
@@ -250,6 +240,7 @@
    "summary": "",
    "sources": [
     "Idéal Investisseur",
+    "Investing.com France",
     "Zonebourse Suisse",
     "Boursorama"
    ],
@@ -258,6 +249,11 @@
      "source": "Idéal Investisseur",
      "title": "Crypto Blockchain Industries investit 0,26 M€ de façon indirecte dans Mistral AI",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM0ttclhOZTNlQU9pM0NoTWlHbDBDeGV3dDYxNmhQaVpycG1kM04tWEJYS3R5WXpoREN0UlFqZEVkUWRfc2NUNWFPcnNja1hWREZYa2xQTFpRak5ZblhzdWRaclBNeEYzRmZWejJtUGdsSEVvc1lJcnBZSVlIcDRXMDhzaFE3d0Z2RGVyX1p1ZHJBT1RwampCZlZpdFVPb2FkbHZiQUhwcjBlNEtDQW1iY3BWdFZsWWdtU2x3M0ZqQjNHU0VaNGFwTnAyWW9zQQ?oc=5"
+    },
+    {
+     "source": "Investing.com France",
+     "title": "CBI investit 260 000 euros dans Mistral AI via des véhicules luxembourgeois",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR2dONU8xVjZRZ0VaeDM0TUhkaXNBdEtsY3FpMFJUREc2X2RYWm5UQVVfOXBNZFgwVFloUjdNMW83QTVUTDRRemRVZ3NDOUhNRDN5WFdXR1ZsY282Y0dCU3ZLbkNyOFFPNVZVVlplUzdwUXEyZzNLRzBod1pDVXBVSVdOck1kaEpvRVNNLTZoYS1kUlRHQ0dWeFBSakhfX1RRVlZabXpyWDAyOTB3WUwxUzU1X19PY2dJQjNsam1pZFNuR1g1Zld5TWt0YkNkdw?oc=5"
     },
     {
      "source": "Zonebourse Suisse",
@@ -275,7 +271,117 @@
     "Levées de fonds",
     "IA"
    ],
-   "score": 14.8
+   "score": 17.7
+  },
+  {
+   "id": "sur-le-plateau-de-saclay-edouard-philippe-esquisse-ses-propositions-en-matiere-d",
+   "title": "Sur le plateau de Saclay, Édouard Philippe esquisse ses propositions en matière d’IA",
+   "url": "https://www.maddyness.com/2026/12/01/sur-le-plateau-de-saclay-edouard-philippe-esquisse-ses-propositions-en-matiere-dia/",
+   "summary": "En déplacement hier dans l’Essonne, Édouard Philippe, candidat à la présidentielle, a détaillé sa vision de l’intelligence artificielle.",
+   "image": "https://www.maddyness.com/app/uploads/2026/11/image1-1-scaled.jpeg",
+   "sources": [
+    "Maddyness",
+    "franceguyane.fr",
+    "Les Nouvelles Calédoniennes",
+    "Brief IA"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "Sur le plateau de Saclay, Édouard Philippe esquisse ses propositions en matière d’IA",
+     "url": "https://www.maddyness.com/2026/12/01/sur-le-plateau-de-saclay-edouard-philippe-esquisse-ses-propositions-en-matiere-dia/"
+    },
+    {
+     "source": "franceguyane.fr",
+     "title": "Raphaël Varane et Outre-Mer Network veulent transformer les talents sportifs ultramarins en entrepreneurs",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZmFZMzJ2bFNBV0VaMWJTbFJKcDluUWF6R2VhWXdRZ2lMMFR5NkhEWUdGeklqTlBlNWJHei16b2xQNTBsalFEc1Z4aUJ6M3hkTk9Gd1dSYjhVdkJjUXdRbzdmeWxwUVV1MXFrODIzQ0ZCSUxwVXJ6ei1YZWNfdVBZT2tBejFEWmdkbEhzVVVmOVVXRzh4N0xGRGF5UkNsZEtYeENxQ1pocXFpN3E2dG1yTXFDR1FQbGdjcXFNanZTOG93V1MxdTJaeTN2YUJTS1YxOVZXNzVYWEd3dXM5NnNPR3lQOEoxVy1TVWtpUmt3?oc=5"
+    },
+    {
+     "source": "Les Nouvelles Calédoniennes",
+     "title": "Philippe Gadet, un entrepreneur calédonien primé au concours Innovation Outre-Mer à Paris",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV2R6MjBHU3EyZzl3bGQ0RlFyeWlscGcwa2RjUkJuUDB6cHlaaTZwWTQ2bmhQNnZjaEs3eGRGVlBpaEI4dy1GZnNaeHVkc3V4dURZSHFnUjQ2LVZNRDRLMTMxMDJmTUMwU0c1eUVkU3ZIcmdBYWhyaWdJNVJrTE5yN3UteHQ3RlB5Vy1CSWpEX0RMQ0hYNGVSUDJwb09QTlE0ZlQ0RDI4TmdYaWRnYzcyQnh4S0dfdw?oc=5"
+    },
+    {
+     "source": "Brief IA",
+     "title": "Édouard Philippe présente ses propositions pour l’IA à Saclay",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNHEtME5wNVZBemdSMHc1SWppWDMtc2kxZC1zaDFuMmlic1BCVDBIQXZtN2Ixc005cVJNSzIxUzlhc1pUSms0THY4WmI4dGNkcDlzSU5ZQjFnMzNLV2FVRVNsUHZ6NzdmSTBPOHhMT2ZJd3p3SHJYdGMxTVVzMzBDc0t6LWdQRmZfQVAzRlZSOGZTNFJuSU1n?oc=5"
+    }
+   ],
+   "date": "2026-11-30T09:55:13.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 16.3
+  },
+  {
+   "id": "superintelligence-qui-pourra-dire-a-openai-xai-et-anthropic-d-arreter-l-entraine",
+   "title": "Superintelligence : qui pourra dire à OPENAI, XAI et ANTHROPIC d’arrêter l’entraînement ?",
+   "url": "https://www.frenchweb.fr/superintelligence-qui-pourra-dire-a-openai-d-arreter-l-entrainement/900000082?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "summary": "Accès réservé — consultez les conditions sur FrenchWeb OPENAI veut fixer des seuils au-delà desquels les laboratoires devront démontrer qu’ils maîtrisent les risques de leurs modèles. Dario Amodei propose de donner à une agence publique le pouvoir de bloquer un entraînement. MISTRAL soutient les mécanismes d’arrêt, tandis qu’Arthur Mensch alerte sur le risque de règles écrites à l’avantage des act",
+   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/c36a7d04daf67e52e333e0a6cd6d6e32c4fad2fd0a60e0b0e7ff073d23408c58.png",
+   "sources": [
+    "FrenchWeb",
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "Superintelligence : qui pourra dire à OPENAI, XAI et ANTHROPIC d’arrêter l’entraînement ?",
+     "url": "https://www.frenchweb.fr/superintelligence-qui-pourra-dire-a-openai-d-arreter-l-entrainement/900000082?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+    },
+    {
+     "source": "Les Echos",
+     "title": "« OpenAI et Anthropic ne sont pas nos compétiteurs » : comment Sierra veut imposer les agents IA pour la relation client",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRU5NLTZBQ1REdGFqUzVDQVRuOFJVejR2dm4zQWxnVXdla0ZrcWl4d0VzMzZLaTRXX3lJOVc4enF6TW9TVzBsekdPUVZYR2ZubHpjbEI2QnZHRmc4Ymt3Zm55b2F4dmhaQlhyRTVfWVNrdWlqTU9fdEllX09IRHZQNVU5Q0VINWpTVEZKcmE3UzA3aEZpRE1raGIxcnFXSXBzREYxUUtaSl9GMW4xWUZrZ1lraGRxUnVNM1diTXpoZ0JtaEdtWU5xNkRFQWZTUVlXYkE3ZGZKSHRUaGJJd1JOR0MzZkdPREJZZ3BRUTgxR0t1V3c?oc=5"
+    }
+   ],
+   "brief": {
+    "essentiel": "Accès réservé — consultez les conditions sur FrenchWeb OPENAI veut fixer des seuils au-delà desquels les laboratoires devront démontrer qu’ils maîtrisent les risques de leurs modèles.",
+    "points": [
+     "Son directeur général, Dario Amodei, veut que le Congrès donne à une autorité fédérale le pouvoir d’imposer des reports similaires aux laboratoires les plus avancés.",
+     "MISTRAL soutient les mécanismes d’arrêt, tandis qu’Arthur Mensch alerte sur le risque de règles écrites à l’avantage des act",
+     "Accès réservé — consultez les conditions sur FrenchWeb Le développeur de Claude a repoussé d’au moins six semaines le préentraînement de son prochain modèle pour en renforcer la sécurité.",
+     "Dario Amodei propose de donner à une agence publique le pouvoir de bloquer un entraînement."
+    ],
+    "facts": []
+   },
+   "date": "2026-11-30T14:05:52.000Z",
+   "categories": [
+    "IA",
+    "Talents & nominations"
+   ],
+   "score": 10.8
+  },
+  {
+   "id": "demission-de-donald-trump-revanche-du-stock-picking-ou-la-france-erigee-en-nouve",
+   "title": "Démission de Donald Trump, revanche du stock picking ou la France érigée en nouvelle Silicon Valley… les prévisions « choc » de Saxo Bank pour les marchés en 2027",
+   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPcnMtOG5zUGpnSVNYVFVDWnJjd2pUSWdjUFV1T2c2QWdjTXdTemFkZ3ptc1ZFZ0tEbTNKcEhSRGV0bkNDTjJxeEJTdC1EVXNNWW8xd3ZvNDFJWGxicTlWVFI1a1NLc0lGSDBpUXRrMlRXekFLM211Ry1XTUdHNjJ2VXExMXRpSTR4RUk0SVR3RjR1T0RVLWVIUmhxSUJGTmNZX0NRQUJXOV9sUWgwREJEaDNIeVBpZktCSWFKMGtWNUdpeWJXWnk3dmR6SUNsbUdpRHRkeGxVUXBnRlZLLXRpWDRCWWZaVl9Yd1Q0dEdGU0VVSlVyYVZ1RnMtd0dTOUV4Zi1CQzVLU2hnUk4tVG5CRlpySDZqSk1DN0VObzRncVE0MkNPN3FqcHhPV1hXbTdrSC01Z3NuTkgycXQ1dnR6Smk1aExKLS0zZExR?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos",
+    "BFM Bourse",
+    "Zonebourse Suisse"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Démission de Donald Trump, revanche du stock picking ou la France érigée en nouvelle Silicon Valley… les prévisions « choc » de Saxo Bank pour les marchés en 2027",
+     "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPcnMtOG5zUGpnSVNYVFVDWnJjd2pUSWdjUFV1T2c2QWdjTXdTemFkZ3ptc1ZFZ0tEbTNKcEhSRGV0bkNDTjJxeEJTdC1EVXNNWW8xd3ZvNDFJWGxicTlWVFI1a1NLc0lGSDBpUXRrMlRXekFLM211Ry1XTUdHNjJ2VXExMXRpSTR4RUk0SVR3RjR1T0RVLWVIUmhxSUJGTmNZX0NRQUJXOV9sUWgwREJEaDNIeVBpZktCSWFKMGtWNUdpeWJXWnk3dmR6SUNsbUdpRHRkeGxVUXBnRlZLLXRpWDRCWWZaVl9Yd1Q0dEdGU0VVSlVyYVZ1RnMtd0dTOUV4Zi1CQzVLU2hnUk4tVG5CRlpySDZqSk1DN0VObzRncVE0MkNPN3FqcHhPV1hXbTdrSC01Z3NuTkgycXQ1dnR6Smk1aExKLS0zZExR?oc=5"
+    },
+    {
+     "source": "BFM Bourse",
+     "title": "Marché : Trump qui démissionne, la France qui devient la nouvelle Silicon Valley et l'inflation qui tombe à zéro... les prévisions extravagantes de Saxo Banque pour 2027",
+     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOam1UUVpYQnM2c3NWaXpDTTVNc1Znd3RBM1Y2UjdrVDlQOUQ5Nkt6OUdIZF9TRmc2MVVvWWN2Q0FBZUJ3OS1kWFdaR2ZDR3BZd0djcGxZSjVjOG8xWkM1SXFiQzYxZEItZzVENVpRVFoybERiZm81XzluUy14TVllakhMa2hIWkVHakhVd0NCeW1QaWQ1NUp0dkR4c05YaUtsSHZMRVlBbWt5MmpxS3Q3ZHRBYW1JaDRKdk8yakEzZlc1Y3Frb3h4aG5Bd0RoOWU0SUNGMzZLVzhPdkFkc0ZYN2R0UGxoalhYUldVR0FoSEJDQmRLTDZza2swOEpuOTRrS19GVWlDeXJhN21QdzZSUlBzbHI4QkEwWktzTmJvS2ZjT0N6YnMwdEdTdk1ObUF0VkFoQ0NaVDFvekpKUXFVYjFTTGxqNl9yNGc?oc=5"
+    },
+    {
+     "source": "Zonebourse Suisse",
+     "title": "Quand le monde bascule soudainement : les prévisions \"chocs\" de Saxo pour 2027",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd0laY1dkSlEtVjVVM1ZINm05RkF3TVNxTHRjZ2g5UXFCM1VRR19ZNElwbTZhUW4xLWhUTVZBdWFZcmpJWVZSRFdDUXBvd0Utb3dfd01VUU94TFJrREhOVTZ0NDNheGZPWFRpS25wRldyN0ZvN0Ntc0tjNFBGZTBQLXZIWUY4U0RFdkszbjd2cENQUFR3UFFqNHJGYkF4ZTM2bEtpU05oUXhhTzZRLUxCdGtCWjZwTFctbGJQWHhWeVB2N2NES1FLdVp2S2hxcHM?oc=5"
+    }
+   ],
+   "date": "2026-12-01T08:31:22.000Z",
+   "categories": [],
+   "score": 9.8
   },
   {
    "id": "une-licorne-francaise-de-l-armement-vise-une-production-de-55-000-systemes-de-de",
@@ -302,7 +408,7 @@
    "categories": [
     "Licornes & scale-ups"
    ],
-   "score": 9.7
+   "score": 9.4
   },
   {
    "id": "decode-mediadays-imagine-summit-les-27-rendez-vous-tech-de-decembre-2026",
@@ -361,40 +467,7 @@
    "categories": [
     "IA"
    ],
-   "score": 8.8
-  },
-  {
-   "id": "gta-vi-comment-la-france-est-devenue-le-deuxieme-marche-mondial-du-jeu-sur-ps5",
-   "title": "GTA VI : comment la France est devenue le deuxième marché mondial du jeu sur PS5",
-   "url": "https://www.frenchweb.fr/gta-vi-comment-la-france-est-devenue-le-deuxieme-marche-mondial-du-jeu-sur-ps5/900000080?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Accès réservé — consultez les conditions sur FrenchWeb Selon les estimations d’Alinea Analytics, la France a été le deuxième marché mondial de GTA VI sur PS5 à l’issue du premier week-end, avec environ 3 millions d’exemplaires vendus. Le succès historique de la série dans l’Hexagone, le million de boîtes écoulées en trois jours et le regain d’activité sur PlayStation éclairent l’ampleur de ce lanc",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/f112bce5c06bba07545b205607380781f76e073f4258574829f7c1b67aa5db6c.png",
-   "sources": [
-    "FrenchWeb",
-    "FrenchWeb.fr"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "GTA VI : comment la France est devenue le deuxième marché mondial du jeu sur PS5",
-     "url": "https://www.frenchweb.fr/gta-vi-comment-la-france-est-devenue-le-deuxieme-marche-mondial-du-jeu-sur-ps5/900000080?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-    },
-    {
-     "source": "FrenchWeb.fr",
-     "title": "GTA VI : comment la France est devenue le deuxième marché mondial du jeu sur PS5",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV3pidklSNWFBeUZrcEZMX0R3X2VQVzd3VTZiVXA2R3pzbENERlJ5bml5Ykp3S09nZTU1Z2lYUTUxQjM3YW5MZUxJUFZ4RGdmVVduYjZKT2NlY1owQ2JxMjRuUXVHWUNHWFJ5U3JHSDVZTVNzcWFMa0JjWUlNRVV0YVdjMHhoWkdGYXBkNk56ZFNSdFdKTDBtbmRoV21rd2dvcm9KckRLQmlBQm9pcmtLUmxVdw?oc=5"
-    }
-   ],
-   "brief": {
-    "essentiel": "Accès réservé — consultez les conditions sur FrenchWeb Selon les estimations d’Alinea Analytics, la France a été le deuxième marché mondial de GTA VI sur PS5 à l’issue du premier week-end, avec environ 3 millions d’exemplaires vendus.",
-    "points": [
-     "Le succès historique de la série dans l’Hexagone, le million de boîtes écoulées en trois jours et le regain d’activité sur PlayStation éclairent l’ampleur de ce lanc"
-    ],
-    "facts": []
-   },
-   "date": "2026-12-01T08:49:33.000Z",
-   "categories": [],
-   "score": 8.8
+   "score": 8.5
   },
   {
    "id": "de-l-elysee-au-grand-palais-la-folle-semaine-de-l-intelligence-artificielle-a-pa",
@@ -416,7 +489,71 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 8.7
+   "score": 8.4
+  },
+  {
+   "id": "la-france-compte-desormais-trois-champions-du-quantique-ayant-depasse-les-100-mi",
+   "title": "La France compte désormais trois champions du quantique ayant dépassé les 100 millions d'euros de financement et domine ainsi le classement européen",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVDZzZjBnSnlMS00zMU4xWjZSS2RhclFzSnFaYkVCSWVnSHlMMlp2QnU3Y0VaTDZsZEdVeGhLX1NsUTZCQTlRZTR5SkF4dGlBQkROcWY4UzRZZUxmcmxtWXZMSS1CMTVtUlBVUHI2eF9mQmNlSWI4N2Z4RGZHYTJDR2dfMzU0Z0ktSWVJcWFXNXhZdnJucHE0bHJHQzJoRDYwS2FzUURXb0FjOXFjVzNCT3drVDdZcENXWG42MjJ0anVuSGJLVVI4R29rQkdydVc4d3JCRTEwbWdOalJuQmdWRlpWeWNhUlN4RDNGVk0yRVV4c2VNSjhuX000c1ZKZE45TGJIWG0tbFR2UQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Media24.fr"
+   ],
+   "articles": [
+    {
+     "source": "Media24.fr",
+     "title": "La France compte désormais trois champions du quantique ayant dépassé les 100 millions d'euros de financement et domine ainsi le classement européen",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVDZzZjBnSnlMS00zMU4xWjZSS2RhclFzSnFaYkVCSWVnSHlMMlp2QnU3Y0VaTDZsZEdVeGhLX1NsUTZCQTlRZTR5SkF4dGlBQkROcWY4UzRZZUxmcmxtWXZMSS1CMTVtUlBVUHI2eF9mQmNlSWI4N2Z4RGZHYTJDR2dfMzU0Z0ktSWVJcWFXNXhZdnJucHE0bHJHQzJoRDYwS2FzUURXb0FjOXFjVzNCT3drVDdZcENXWG42MjJ0anVuSGJLVVI4R29rQkdydVc4d3JCRTEwbWdOalJuQmdWRlpWeWNhUlN4RDNGVk0yRVV4c2VNSjhuX000c1ZKZE45TGJIWG0tbFR2UQ?oc=5"
+    }
+   ],
+   "date": "2026-12-01T14:32:34.000Z",
+   "categories": [
+    "Levées de fonds"
+   ],
+   "score": 8
+  },
+  {
+   "id": "paris-et-hauts-de-seine-epicentres-de-l-essor-de-l-ia-en-ile-de-france",
+   "title": "Paris et Hauts-de-Seine, épicentres de l'essor de l'IA en Ile-de-France",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUTNwdzNoWG5Dbkd2VEl4YmE0aFhFZ3JuSjVtYUdTbHlXdUlkSUh4dTBfS2I1TXF2MzR0U2ttR1hqMjRBNlZ0YVAzcmpmMjlrX1FkVmlRSW1obWxGMVFnbWthc2hyZzQ5YmV4SVN6Slk0UEZIN21MaG1qNnlxM0VQU245d2Vua2VmeW9yTjQ5X25BekRnTkhUVXpGNnhTQjlFbHl2blhLc0lfV3JsYzJTUURvU1BIckV1WWtJNV90VFZWVVlM?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Paris et Hauts-de-Seine, épicentres de l'essor de l'IA en Ile-de-France",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUTNwdzNoWG5Dbkd2VEl4YmE0aFhFZ3JuSjVtYUdTbHlXdUlkSUh4dTBfS2I1TXF2MzR0U2ttR1hqMjRBNlZ0YVAzcmpmMjlrX1FkVmlRSW1obWxGMVFnbWthc2hyZzQ5YmV4SVN6Slk0UEZIN21MaG1qNnlxM0VQU245d2Vua2VmeW9yTjQ5X25BekRnTkhUVXpGNnhTQjlFbHl2blhLc0lfV3JsYzJTUURvU1BIckV1WWtJNV90VFZWVVlM?oc=5"
+    }
+   ],
+   "date": "2026-11-30T16:55:39.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 8
+  },
+  {
+   "id": "ia-souveraine-et-si-ovhcloud-devenait-notre-champion",
+   "title": "IA souveraine : et si OVHcloud devenait notre champion ?",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbXI3aUxrWjBDcTJpaWJ1RmVrS2p4RUNQdXF4R1V1VndVZlRWbjFKR0VKbkJpZG1uRk5QUmVoUFJZdXNITDdmSjVPQWU2SWYxSUo2T256dzVnMHZyYzZWRkJJX3NMdXdWVGpxYURIcVEzYzNlVi10RjgwdVBwZlEzaUpB?oc=5",
+   "summary": "",
+   "sources": [
+    "La Chronique Agora"
+   ],
+   "articles": [
+    {
+     "source": "La Chronique Agora",
+     "title": "IA souveraine : et si OVHcloud devenait notre champion ?",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbXI3aUxrWjBDcTJpaWJ1RmVrS2p4RUNQdXF4R1V1VndVZlRWbjFKR0VKbkJpZG1uRk5QUmVoUFJZdXNITDdmSjVPQWU2SWYxSUo2T256dzVnMHZyYzZWRkJJX3NMdXdWVGpxYURIcVEzYzNlVi10RjgwdVBwZlEzaUpB?oc=5"
+    }
+   ],
+   "date": "2026-12-01T11:15:40.000Z",
+   "categories": [
+    "IA",
+    "Politique & écosystème"
+   ],
+   "score": 7.7
   },
   {
    "id": "technologies-souveraines-quelles-opportunites-l-essor-du-secteur-ouvre-t-il-aux-",
@@ -438,29 +575,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 7.8
-  },
-  {
-   "id": "les-propositions-de-l-envoye-special-ia-de-l-union-europeenne-pour-donner-un-nou",
-   "title": "Les propositions de «l’envoyé spécial IA» de l’Union européenne pour donner un nouveau souffle à l’IA industrielle",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQQXJFNk5LOXVaQm5aaDNCcVlFQV9XUHdrMG4tbHZQQzRPTlVjRmhXakd6eEFvWDJseTFyeGpqektvZTdKOXJhNGM2d1l5TmdQM1NJcVN5RkkxQWxCcHlGcVFXUHZfZlliaXZhVkw3cjl1cGFVaERRSDdRSzZKaGxOS1UxeHdfTGQwaVJwTXV5WlZ4Snd1TjE2MVdUWjF5VHFvWklUejRfVVE3R3VpbjJsVkUxMzZoMzd5d2E1Z3VjTmFQZ003VmVtb1YwMnQzTFIwVWNsY1F5ZnZ2c3RRRnExV2czRVhraHVXaXNMSlhabGo1eVo3UzEzNXlFU0xzZGFWYklYM09vZFFZa21iQ2Mxcnpjem5zWG5TNEdrQkRLZWgxUGc?oc=5",
-   "summary": "",
-   "sources": [
-    "L'Usine Nouvelle"
-   ],
-   "articles": [
-    {
-     "source": "L'Usine Nouvelle",
-     "title": "Les propositions de «l’envoyé spécial IA» de l’Union européenne pour donner un nouveau souffle à l’IA industrielle",
-     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQQXJFNk5LOXVaQm5aaDNCcVlFQV9XUHdrMG4tbHZQQzRPTlVjRmhXakd6eEFvWDJseTFyeGpqektvZTdKOXJhNGM2d1l5TmdQM1NJcVN5RkkxQWxCcHlGcVFXUHZfZlliaXZhVkw3cjl1cGFVaERRSDdRSzZKaGxOS1UxeHdfTGQwaVJwTXV5WlZ4Snd1TjE2MVdUWjF5VHFvWklUejRfVVE3R3VpbjJsVkUxMzZoMzd5d2E1Z3VjTmFQZ003VmVtb1YwMnQzTFIwVWNsY1F5ZnZ2c3RRRnExV2czRVhraHVXaXNMSlhabGo1eVo3UzEzNXlFU0xzZGFWYklYM09vZFFZa21iQ2Mxcnpjem5zWG5TNEdrQkRLZWgxUGc?oc=5"
-    }
-   ],
-   "date": "2026-12-01T08:30:00.000Z",
-   "categories": [
-    "IA",
-    "Politique & écosystème"
-   ],
-   "score": 7.8
+   "score": 7.5
   },
   {
    "id": "et-si-une-intelligence-artificielle-se-presentait-a-la-presidentielle-de-2027",
@@ -482,37 +597,28 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 7.6
+   "score": 7.3
   },
   {
-   "id": "anthropic-reporte-l-entrainement-de-son-prochain-modele-et-veut-donner-a-washing",
-   "title": "ANTHROPIC reporte l’entraînement de son prochain modèle et veut donner à Washington le pouvoir de freiner la course à l’IA",
-   "url": "https://www.frenchweb.fr/anthropic-reporte-l-entrainement-de-son-prochain-modele-et-veut-donner-a-washington-le-pouvoir-de-freiner-la-course-a-l-ia/900000079?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Accès réservé — consultez les conditions sur FrenchWeb Le développeur de Claude a repoussé d’au moins six semaines le préentraînement de son prochain modèle pour en renforcer la sécurité. Son directeur général, Dario Amodei, veut que le Congrès donne à une autorité fédérale le pouvoir d’imposer des reports similaires aux laboratoires les plus avancés.",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/c711752b87c85e420224888f7384ce9d6c8428999feaa66b19bfc8663bdc205d.png",
+   "id": "pourquoi-l-elysee-revoit-nettement-a-la-baisse-ses-ambitions-de-production-de-vo",
+   "title": "Pourquoi l'Elysée revoit nettement à la baisse ses ambitions de production de voitures électriques en France d'ici à 2030",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPRjh1VFZXeXhCMUozUGFLNmdVMm9mVWhSYzNuNjFZSzFhWDhXdzRMOHlzNXNORVJIbHRYNlhxbjBIRk4xSDR3U2RFejVnbnRhenl1UVRLVzhRSjJJQUVKT0l0cjlLeENQNE1uSXByVDdqRlFheEhUbTlkTjFxdnZRN3pSOEFSamd4S0VaTXJyQW1ySUNfODJKTWxOdnU1cEM4Z3FyVnowMUhlQnFfamdVM3Frd3M1TWRIOEhUTUtKUlZPTXUxNTl0dVM4QVd3cmRJYlEzN2UwR280MHFiWFlid1dmU2hwQ194YVdhLXQ1TDNPTE9ramNxTXEtQ1NLQmhtSG1ra3RtRlZPcXdocXc?oc=5",
+   "summary": "",
    "sources": [
-    "FrenchWeb"
+    "Les Echos"
    ],
    "articles": [
     {
-     "source": "FrenchWeb",
-     "title": "ANTHROPIC reporte l’entraînement de son prochain modèle et veut donner à Washington le pouvoir de freiner la course à l’IA",
-     "url": "https://www.frenchweb.fr/anthropic-reporte-l-entrainement-de-son-prochain-modele-et-veut-donner-a-washington-le-pouvoir-de-freiner-la-course-a-l-ia/900000079?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+     "source": "Les Echos",
+     "title": "Pourquoi l'Elysée revoit nettement à la baisse ses ambitions de production de voitures électriques en France d'ici à 2030",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPRjh1VFZXeXhCMUozUGFLNmdVMm9mVWhSYzNuNjFZSzFhWDhXdzRMOHlzNXNORVJIbHRYNlhxbjBIRk4xSDR3U2RFejVnbnRhenl1UVRLVzhRSjJJQUVKT0l0cjlLeENQNE1uSXByVDdqRlFheEhUbTlkTjFxdnZRN3pSOEFSamd4S0VaTXJyQW1ySUNfODJKTWxOdnU1cEM4Z3FyVnowMUhlQnFfamdVM3Frd3M1TWRIOEhUTUtKUlZPTXUxNTl0dVM4QVd3cmRJYlEzN2UwR280MHFiWFlid1dmU2hwQ194YVdhLXQ1TDNPTE9ramNxTXEtQ1NLQmhtSG1ra3RtRlZPcXdocXc?oc=5"
     }
    ],
-   "brief": {
-    "essentiel": "Accès réservé — consultez les conditions sur FrenchWeb Le développeur de Claude a repoussé d’au moins six semaines le préentraînement de son prochain modèle pour en renforcer la sécurité.",
-    "points": [
-     "Son directeur général, Dario Amodei, veut que le Congrès donne à une autorité fédérale le pouvoir d’imposer des reports similaires aux laboratoires les plus avancés."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-01T06:17:06.000Z",
+   "date": "2026-11-30T18:16:25.000Z",
    "categories": [
-    "IA",
-    "Talents & nominations"
+    "Politique & écosystème"
    ],
-   "score": 7.6
+   "score": 7.3
   },
   {
    "id": "france-2030-ce-programme-d-investissements-que-macron-voudrait-voir-prolonge-env",
@@ -533,7 +639,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 7.5
+   "score": 7.1
   },
   {
    "id": "elections-en-espagne-l-union-des-droites-enflamme-la-campagne-presidentielle-fra",
@@ -554,7 +660,55 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 7.4
+   "score": 7.1
+  },
+  {
+   "id": "french-tech-les-experts-comptables-face-au-defi-de-l-ia-30-11",
+   "title": "French Tech : Les experts comptables face au défi de l'IA - 30/11",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVW9DazlGZkRaTmRaaXpxUHZSOXA1Qm8zM1dOaWJaOHd3clhwcEZjUlQtckZqSUNOTnJSaExwUFBOT3IzaWtEd0hXYkRwNXFaVlJLRDdJOE1kOGU2RWhfcFlRWTJ4ZU5yZ2JOUTFMN0JKdFp5c0I2bUVDU3NjNU1Ed21yOWV6VWJYVDlqWUdJY2F3dGQ4bDVXd0MxRWNvSFE0OXRBeUc5b3g2VllzWlFGVnkycVphOGZQV215bw?oc=5",
+   "summary": "",
+   "sources": [
+    "Orange Actualités"
+   ],
+   "articles": [
+    {
+     "source": "Orange Actualités",
+     "title": "French Tech : Les experts comptables face au défi de l'IA - 30/11",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVW9DazlGZkRaTmRaaXpxUHZSOXA1Qm8zM1dOaWJaOHd3clhwcEZjUlQtckZqSUNOTnJSaExwUFBOT3IzaWtEd0hXYkRwNXFaVlJLRDdJOE1kOGU2RWhfcFlRWTJ4ZU5yZ2JOUTFMN0JKdFp5c0I2bUVDU3NjNU1Ed21yOWV6VWJYVDlqWUdJY2F3dGQ4bDVXd0MxRWNvSFE0OXRBeUc5b3g2VllzWlFGVnkycVphOGZQV215bw?oc=5"
+    }
+   ],
+   "date": "2026-11-30T07:36:32.000Z",
+   "categories": [
+    "IA",
+    "Politique & écosystème"
+   ],
+   "score": 7
+  },
+  {
+   "id": "monext-payplug-lyra-quelles-alternatives-francaises-et-europeennes-a-stripe-et-p",
+   "title": "Monext, PayPlug, Lyra : quelles alternatives françaises et européennes à Stripe et PayPal en 2026 ?",
+   "url": "https://www.frenchweb.fr/monext-payplug-lyra-quelles-alternatives-francaises-et-europeennes-a-stripe-et-paypal-en-2026/900000076?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "summary": "Accès réservé — consultez les conditions sur FrenchWeb",
+   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/8356902aad3c56468256f9243b572a1a07e6cd229b785da79927a83767c885c1.png",
+   "sources": [
+    "FrenchWeb",
+    "FrenchWeb.fr"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "Monext, PayPlug, Lyra : quelles alternatives françaises et européennes à Stripe et PayPal en 2026 ?",
+     "url": "https://www.frenchweb.fr/monext-payplug-lyra-quelles-alternatives-francaises-et-europeennes-a-stripe-et-paypal-en-2026/900000076?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+    },
+    {
+     "source": "FrenchWeb.fr",
+     "title": "Monext, PayPlug, Lyra : quelles alternatives françaises et européennes à Stripe et PayPal en 2026 ?",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ0lMVmhmYWp2UFQtZHJMSXNvbVdpZnpBNEFqQjk5MzJ0NFpNTl9ReGhDYVkwNS10eEJtQmRHY2xtRmFVODJLZnNEYUxKbm10OHk4MlgzR05IYjBTSzYzdHBxWkFZSE11QlBCaWJBQzVBTTltYkxxemRqdTJMMDh2VmlmZWFLQlNoV1ZzcGNrYnVwOFduTW9XLS1HLWdhdFFWUXBJT3BkekhIQWdDNnhPaFBsMWdPZGhjQ1p3UFZCLXlkZzhRaDZz?oc=5"
+    }
+   ],
+   "date": "2026-11-30T07:01:56.000Z",
+   "categories": [],
+   "score": 7
   },
   {
    "id": "meta-cede-sur-les-signalements-et-les-recours-les-enquetes-europeennes-se-poursu",
@@ -581,101 +735,118 @@
    "categories": [
     "Rachats & IPO"
    ],
-   "score": 7.3
+   "score": 7
   },
   {
-   "id": "monext-payplug-lyra-quelles-alternatives-francaises-et-europeennes-a-stripe-et-p",
-   "title": "Monext, PayPlug, Lyra : quelles alternatives françaises et européennes à Stripe et PayPal en 2026 ?",
-   "url": "https://www.frenchweb.fr/monext-payplug-lyra-quelles-alternatives-francaises-et-europeennes-a-stripe-et-paypal-en-2026/900000076?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Accès réservé — consultez les conditions sur FrenchWeb",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/8356902aad3c56468256f9243b572a1a07e6cd229b785da79927a83767c885c1.png",
+   "id": "victor-douek-quitte-sellsy-matteo-romano-prend-la-direction-de-teamsystem-france",
+   "title": "Victor Douek quitte SELLSY, Matteo Romano prend la direction de TEAMSYSTEM France",
+   "url": "https://www.frenchweb.fr/breaking-news/victor-douek-quitte-sellsy-matteo-romano-prend-la-direction-de-teamsystem-france/1c964830-d734-4f7c-b189-b5a55b07ec49?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "summary": "Victor Douek quitte SELLSY, Matteo Romano prend la direction de TEAMSYSTEM France",
+   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
    "sources": [
-    "FrenchWeb",
-    "frenchweb.fr"
+    "FrenchWeb"
    ],
    "articles": [
     {
      "source": "FrenchWeb",
-     "title": "Monext, PayPlug, Lyra : quelles alternatives françaises et européennes à Stripe et PayPal en 2026 ?",
-     "url": "https://www.frenchweb.fr/monext-payplug-lyra-quelles-alternatives-francaises-et-europeennes-a-stripe-et-paypal-en-2026/900000076?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-    },
-    {
-     "source": "frenchweb.fr",
-     "title": "Monext, PayPlug, Lyra : quelles alternatives françaises et européennes à Stripe et PayPal en 2026 ?",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ0lMVmhmYWp2UFQtZHJMSXNvbVdpZnpBNEFqQjk5MzJ0NFpNTl9ReGhDYVkwNS10eEJtQmRHY2xtRmFVODJLZnNEYUxKbm10OHk4MlgzR05IYjBTSzYzdHBxWkFZSE11QlBCaWJBQzVBTTltYkxxemRqdTJMMDh2VmlmZWFLQlNoV1ZzcGNrYnVwOFduTW9XLS1HLWdhdFFWUXBJT3BkekhIQWdDNnhPaFBsMWdPZGhjQ1p3UFZCLXlkZzhRaDZz?oc=5"
+     "title": "Victor Douek quitte SELLSY, Matteo Romano prend la direction de TEAMSYSTEM France",
+     "url": "https://www.frenchweb.fr/breaking-news/victor-douek-quitte-sellsy-matteo-romano-prend-la-direction-de-teamsystem-france/1c964830-d734-4f7c-b189-b5a55b07ec49?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
     }
    ],
-   "date": "2026-11-30T07:01:56.000Z",
-   "categories": [],
-   "score": 7
+   "brief": {
+    "essentiel": "Victor Douek quitte SELLSY, Matteo Romano prend la direction de TEAMSYSTEM France",
+    "points": [],
+    "facts": []
+   },
+   "date": "2026-12-01T13:54:36.000Z",
+   "categories": [
+    "Talents & nominations"
+   ],
+   "score": 6.9
   },
   {
-   "id": "french-tech-les-experts-comptables-face-au-defi-de-l-ia-30-11",
-   "title": "French Tech : Les experts comptables face au défi de l'IA - 30/11",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVW9DazlGZkRaTmRaaXpxUHZSOXA1Qm8zM1dOaWJaOHd3clhwcEZjUlQtckZqSUNOTnJSaExwUFBOT3IzaWtEd0hXYkRwNXFaVlJLRDdJOE1kOGU2RWhfcFlRWTJ4ZU5yZ2JOUTFMN0JKdFp5c0I2bUVDU3NjNU1Ed21yOWV6VWJYVDlqWUdJY2F3dGQ4bDVXd0MxRWNvSFE0OXRBeUc5b3g2VllzWlFGVnkycVphOGZQV215bw?oc=5",
+   "id": "la-french-tech-pyrenees-adour-met-l-accent-sur-le-numerique-responsable",
+   "title": "La French Tech Pyrénées Adour met l’accent sur le numérique responsable",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNWN4RlJDeFNQZEhLNm1lMHl3cnNEUjdnRUxHYnBSR09rOW96N2ZDZjVkQmVuLVVZc0RIWTU1bzRMUjZRYU9JS25rbmJ3d19OZlZYWFY3OVdNN084RnlCYlZTenJoQjVPaWcyX1p0WlhVUWxGLVZZdDVka2tMeFUxeTBiaGxfWm9aQ3R4ZFhoUy05eEZhck52T3BmNk1OVmRoODFMM3RsT1F1cHRoMG1ocnhtdw?oc=5",
    "summary": "",
    "sources": [
-    "Orange Actualités"
+    "La Vie Économique du Sud-Ouest"
    ],
    "articles": [
     {
-     "source": "Orange Actualités",
-     "title": "French Tech : Les experts comptables face au défi de l'IA - 30/11",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVW9DazlGZkRaTmRaaXpxUHZSOXA1Qm8zM1dOaWJaOHd3clhwcEZjUlQtckZqSUNOTnJSaExwUFBOT3IzaWtEd0hXYkRwNXFaVlJLRDdJOE1kOGU2RWhfcFlRWTJ4ZU5yZ2JOUTFMN0JKdFp5c0I2bUVDU3NjNU1Ed21yOWV6VWJYVDlqWUdJY2F3dGQ4bDVXd0MxRWNvSFE0OXRBeUc5b3g2VllzWlFGVnkycVphOGZQV215bw?oc=5"
+     "source": "La Vie Économique du Sud-Ouest",
+     "title": "La French Tech Pyrénées Adour met l’accent sur le numérique responsable",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNWN4RlJDeFNQZEhLNm1lMHl3cnNEUjdnRUxHYnBSR09rOW96N2ZDZjVkQmVuLVVZc0RIWTU1bzRMUjZRYU9JS25rbmJ3d19OZlZYWFY3OVdNN084RnlCYlZTenJoQjVPaWcyX1p0WlhVUWxGLVZZdDVka2tMeFUxeTBiaGxfWm9aQ3R4ZFhoUy05eEZhck52T3BmNk1OVmRoODFMM3RsT1F1cHRoMG1ocnhtdw?oc=5"
     }
    ],
-   "date": "2026-11-30T07:36:32.000Z",
+   "date": "2026-12-01T12:30:00.000Z",
    "categories": [
-    "IA",
     "Politique & écosystème"
    ],
-   "score": 7
-  },
-  {
-   "id": "demission-de-donald-trump-revanche-du-stock-picking-ou-la-france-erigee-en-nouve",
-   "title": "Démission de Donald Trump, revanche du stock picking ou la France érigée en nouvelle Silicon Valley… les prévisions « choc » de Saxo Bank pour les marchés en 2027",
-   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPcnMtOG5zUGpnSVNYVFVDWnJjd2pUSWdjUFV1T2c2QWdjTXdTemFkZ3ptc1ZFZ0tEbTNKcEhSRGV0bkNDTjJxeEJTdC1EVXNNWW8xd3ZvNDFJWGxicTlWVFI1a1NLc0lGSDBpUXRrMlRXekFLM211Ry1XTUdHNjJ2VXExMXRpSTR4RUk0SVR3RjR1T0RVLWVIUmhxSUJGTmNZX0NRQUJXOV9sUWgwREJEaDNIeVBpZktCSWFKMGtWNUdpeWJXWnk3dmR6SUNsbUdpRHRkeGxVUXBnRlZLLXRpWDRCWWZaVl9Yd1Q0dEdGU0VVSlVyYVZ1RnMtd0dTOUV4Zi1CQzVLU2hnUk4tVG5CRlpySDZqSk1DN0VObzRncVE0MkNPN3FqcHhPV1hXbTdrSC01Z3NuTkgycXQ1dnR6Smk1aExKLS0zZExR?oc=5",
-   "summary": "",
-   "sources": [
-    "Les Echos",
-    "BFM Bourse"
-   ],
-   "articles": [
-    {
-     "source": "Les Echos",
-     "title": "Démission de Donald Trump, revanche du stock picking ou la France érigée en nouvelle Silicon Valley… les prévisions « choc » de Saxo Bank pour les marchés en 2027",
-     "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPcnMtOG5zUGpnSVNYVFVDWnJjd2pUSWdjUFV1T2c2QWdjTXdTemFkZ3ptc1ZFZ0tEbTNKcEhSRGV0bkNDTjJxeEJTdC1EVXNNWW8xd3ZvNDFJWGxicTlWVFI1a1NLc0lGSDBpUXRrMlRXekFLM211Ry1XTUdHNjJ2VXExMXRpSTR4RUk0SVR3RjR1T0RVLWVIUmhxSUJGTmNZX0NRQUJXOV9sUWgwREJEaDNIeVBpZktCSWFKMGtWNUdpeWJXWnk3dmR6SUNsbUdpRHRkeGxVUXBnRlZLLXRpWDRCWWZaVl9Yd1Q0dEdGU0VVSlVyYVZ1RnMtd0dTOUV4Zi1CQzVLU2hnUk4tVG5CRlpySDZqSk1DN0VObzRncVE0MkNPN3FqcHhPV1hXbTdrSC01Z3NuTkgycXQ1dnR6Smk1aExKLS0zZExR?oc=5"
-    },
-    {
-     "source": "BFM Bourse",
-     "title": "Marché : Trump qui démissionne, la France qui devient la nouvelle Silicon Valley et l'inflation qui tombe à zéro... les prévisions extravagantes de Saxo Banque pour 2027",
-     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOam1UUVpYQnM2c3NWaXpDTTVNc1Znd3RBM1Y2UjdrVDlQOUQ5Nkt6OUdIZF9TRmc2MVVvWWN2Q0FBZUJ3OS1kWFdaR2ZDR3BZd0djcGxZSjVjOG8xWkM1SXFiQzYxZEItZzVENVpRVFoybERiZm81XzluUy14TVllakhMa2hIWkVHakhVd0NCeW1QaWQ1NUp0dkR4c05YaUtsSHZMRVlBbWt5MmpxS3Q3ZHRBYW1JaDRKdk8yakEzZlc1Y3Frb3h4aG5Bd0RoOWU0SUNGMzZLVzhPdkFkc0ZYN2R0UGxoalhYUldVR0FoSEJDQmRLTDZza2swOEpuOTRrS19GVWlDeXJhN21QdzZSUlBzbHI4QkEwWktzTmJvS2ZjT0N6YnMwdEdTdk1ObUF0VkFoQ0NaVDFvekpKUXFVYjFTTGxqNl9yNGc?oc=5"
-    }
-   ],
-   "date": "2026-12-01T08:31:22.000Z",
-   "categories": [],
    "score": 6.8
   },
   {
-   "id": "l-edhec-lance-une-campagne-de-levee-de-fonds-pour-accelerer-ses-ambitions",
-   "title": "L'EDHEC lance une campagne de levée de fonds pour accélérer ses ambitions",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYjBBSTRnSVBjWGZBZWd5N1JoelVsNHZHUXI4MzQ4RkN1bVZTTmQ0dmpBRDI2elpOR19sTHRoOE9vQWs5RVdyeWtaSlljcGQzSG5VOGpadGRZRlhGNk04V0Y0NDJfNUxlbG9pZTZOa2dQaUFCRDZMN0ZDLW5PTWgzbXBLOUd0c0E5UWJtUGl6MFMtQTMwSTJOUmxpMjNSTUJUVFFHRVlmRGo4T1BaSmlMelFB?oc=5",
+   "id": "je-choisis-la-french-tech-edf-x-michelin-x-sncf-edf-pulse-lab-lyon-3-decembre-20",
+   "title": "Je Choisis La French Tech : EDF X Michelin X SNCF, EDF Pulse Lab, Lyon – 3 décembre 2026",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNXNZTjNFMDAzc1psbnRnT3JCOVpmbXdfVXRMYTVwdTBQZFRac2ZQZUlNLUZ5NVNDUGVSVkxiRjBtQWQ5Y3RpV2xtWXVNYTVxZTdKUHJvSnNMYXlPdXlsX3dKOEJlb0hYVWl2XzNKcFEtTkE4dXUyaVltVWZpLURnb0pxMElXLTU4aHRDQUhWSjBoR012akYzRUFyanc5QzVpcm1ILTItMGRpd3JnTWNUa3ZBbEZGaU0?oc=5",
    "summary": "",
    "sources": [
-    "La Gazette France"
+    "Unidivers"
    ],
    "articles": [
     {
-     "source": "La Gazette France",
-     "title": "L'EDHEC lance une campagne de levée de fonds pour accélérer ses ambitions",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYjBBSTRnSVBjWGZBZWd5N1JoelVsNHZHUXI4MzQ4RkN1bVZTTmQ0dmpBRDI2elpOR19sTHRoOE9vQWs5RVdyeWtaSlljcGQzSG5VOGpadGRZRlhGNk04V0Y0NDJfNUxlbG9pZTZOa2dQaUFCRDZMN0ZDLW5PTWgzbXBLOUd0c0E5UWJtUGl6MFMtQTMwSTJOUmxpMjNSTUJUVFFHRVlmRGo4T1BaSmlMelFB?oc=5"
+     "source": "Unidivers",
+     "title": "Je Choisis La French Tech : EDF X Michelin X SNCF, EDF Pulse Lab, Lyon – 3 décembre 2026",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNXNZTjNFMDAzc1psbnRnT3JCOVpmbXdfVXRMYTVwdTBQZFRac2ZQZUlNLUZ5NVNDUGVSVkxiRjBtQWQ5Y3RpV2xtWXVNYTVxZTdKUHJvSnNMYXlPdXlsX3dKOEJlb0hYVWl2XzNKcFEtTkE4dXUyaVltVWZpLURnb0pxMElXLTU4aHRDQUhWSjBoR012akYzRUFyanc5QzVpcm1ILTItMGRpd3JnTWNUa3ZBbEZGaU0?oc=5"
     }
    ],
-   "date": "2026-12-01T07:27:08.000Z",
+   "date": "2026-12-01T10:50:47.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 6.7
+  },
+  {
+   "id": "elysia-bioscience-leve-2-7-m-pour-accelerer-sa-croissance",
+   "title": "Elysia Bioscience lève 2,7 M€ pour accélérer sa croissance",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTW9pbm1kNWZPQ1JsbWFYX0dIanNYNUMzUTVuclBTdVE1Uy1scGxNdEhvbngtdGhCbGVmcWNvTU1VYzFNNVNPNFFzOUgzcENIMTUwb0E4elg2NFBnQVV6MWFWUTVyRDhwQU8yOXhFUkdpOUMtZ3dGVEFtOGZiWkpxWEhYdm1SOFlJT2h4eEJIMWx5cDdocldfMklZYnZHNm14T2RHdHNfU0NrNjhpZnc?oc=5",
+   "summary": "",
+   "sources": [
+    "French Tech Bordeaux"
+   ],
+   "articles": [
+    {
+     "source": "French Tech Bordeaux",
+     "title": "Elysia Bioscience lève 2,7 M€ pour accélérer sa croissance",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTW9pbm1kNWZPQ1JsbWFYX0dIanNYNUMzUTVuclBTdVE1Uy1scGxNdEhvbngtdGhCbGVmcWNvTU1VYzFNNVNPNFFzOUgzcENIMTUwb0E4elg2NFBnQVV6MWFWUTVyRDhwQU8yOXhFUkdpOUMtZ3dGVEFtOGZiWkpxWEhYdm1SOFlJT2h4eEJIMWx5cDdocldfMklZYnZHNm14T2RHdHNfU0NrNjhpZnc?oc=5"
+    }
+   ],
+   "date": "2026-12-01T11:10:14.000Z",
    "categories": [
     "Levées de fonds"
    ],
    "score": 6.7
+  },
+  {
+   "id": "french-tech-quandela-des-ordinateurs-quantiques-via-la-photonique-01-12",
+   "title": "French Tech : Quandela, des ordinateurs quantiques via la photonique - 01/12",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaFRkYkJrZ2NMYjlpNlh4dktTU04tdGVPdmdncjBRZHlZM2c2eG5uYnloMHRxVWtPdjBWNmV5ckV1Y19GX1hyY1J3Q2xJUlhfdV9vRjQxSmdtVEI1SURvWFQ0OTRoNW1TdlQ4bkJfMlBFYURGc1VSUUtZUTlUTlZvWkFiMk0yZ3lzSlJYTTBaazJGSk1DZFVHSGJKNDFGaHo5WE9OXzZIa013Y0N1NTM1QWxWR0ZpMkRYRkM0OGllU2FWOG9sYnJZLVExQnY5bGdhMGZRNDRZZ2x6UHpIQnlGbm1Ua29LUE9HOWZsdGlWbw?oc=5",
+   "summary": "",
+   "sources": [
+    "BFM"
+   ],
+   "articles": [
+    {
+     "source": "BFM",
+     "title": "French Tech : Quandela, des ordinateurs quantiques via la photonique - 01/12",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaFRkYkJrZ2NMYjlpNlh4dktTU04tdGVPdmdncjBRZHlZM2c2eG5uYnloMHRxVWtPdjBWNmV5ckV1Y19GX1hyY1J3Q2xJUlhfdV9vRjQxSmdtVEI1SURvWFQ0OTRoNW1TdlQ4bkJfMlBFYURGc1VSUUtZUTlUTlZvWkFiMk0yZ3lzSlJYTTBaazJGSk1DZFVHSGJKNDFGaHo5WE9OXzZIa013Y0N1NTM1QWxWR0ZpMkRYRkM0OGllU2FWOG9sYnJZLVExQnY5bGdhMGZRNDRZZ2x6UHpIQnlGbm1Ua29LUE9HOWZsdGlWbw?oc=5"
+    }
+   ],
+   "date": "2026-12-01T07:34:54.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 6.4
   },
   {
    "id": "avec-ariane-l-etat-pourra-imposer-des-outils-numeriques-communs-a-ses-ministeres",
@@ -702,71 +873,56 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6.3
-  },
-  {
-   "id": "cloudera-assemble-donnees-ia-et-clouds-souverains-dans-une-nouvelle-offre",
-   "title": "Cloudera assemble données, IA et clouds souverains dans une nouvelle offre",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPay1iQ3Y3Z2tGUzBSWEo5aDQ0N3lEV0xVVVJ4b2M0Q1Y1MlVqT0w2bThMMFBJSkZyYmpMNW45WnJjNXlYdTYxdlBUSElybjdhVU5WRzBFUDg0S21tRkpKSGFNN09qT1pyMmhrMkRmcEhmcXlGRzZhbnFQLUNuUmVQck4tWEdfaVBZOFJidVI2dHJ6WG52STdycDFoem51Q09jbUUwU3NmRUl6Zmp1Mk1HcdIBtgFBVV95cUxNZm5CSHZiYndZNl9QeWNwZlVZMFI2SUdvemxNVkpBRGVHVDJMZC1LZVEyVDlub2k4MjhwUmItM0VMTmxpeEZqRkRqYnhmem5qckVRM0pNVHp5Vlk2cVFoS3ZiaXVNdHUyR1p2Umhxc3gyRGtsTGd4c1pyTEVBWGx2M0hqeUNPa0hvSV8zbTc1alVkV1dmeWVkT1BYakJnd0h2S09wRFFNWkZoa0k3aENaZEY0SElydw?oc=5",
-   "summary": "",
-   "sources": [
-    "ChannelBiz |"
-   ],
-   "articles": [
-    {
-     "source": "ChannelBiz |",
-     "title": "Cloudera assemble données, IA et clouds souverains dans une nouvelle offre",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPay1iQ3Y3Z2tGUzBSWEo5aDQ0N3lEV0xVVVJ4b2M0Q1Y1MlVqT0w2bThMMFBJSkZyYmpMNW45WnJjNXlYdTYxdlBUSElybjdhVU5WRzBFUDg0S21tRkpKSGFNN09qT1pyMmhrMkRmcEhmcXlGRzZhbnFQLUNuUmVQck4tWEdfaVBZOFJidVI2dHJ6WG52STdycDFoem51Q09jbUUwU3NmRUl6Zmp1Mk1HcdIBtgFBVV95cUxNZm5CSHZiYndZNl9QeWNwZlVZMFI2SUdvemxNVkpBRGVHVDJMZC1LZVEyVDlub2k4MjhwUmItM0VMTmxpeEZqRkRqYnhmem5qckVRM0pNVHp5Vlk2cVFoS3ZiaXVNdHUyR1p2Umhxc3gyRGtsTGd4c1pyTEVBWGx2M0hqeUNPa0hvSV8zbTc1alVkV1dmeWVkT1BYakJnd0h2S09wRFFNWkZoa0k3aENaZEY0SElydw?oc=5"
-    }
-   ],
-   "date": "2026-11-30T10:23:49.000Z",
-   "categories": [
-    "IA",
-    "Politique & écosystème"
-   ],
    "score": 6
   },
   {
-   "id": "la-premiere-licorne-francaise-dans-l-armement-presse-la-france-d-accelerer-la-ro",
-   "title": "La première licorne française dans l'armement presse la France d'accélérer la robotisation de ses armées",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeVgtMlhaS3pEenRpZFJiLWw0d2JoOUNSSG9XQVRmYjhTR3dJdWZ3MVByS0s1aWt0Z0xELTN6ODUyMW9LLVJHWU9UazJ3LVZLUkdTSWwteFdVTGtJMFZqYlZZRmtxaDIzeFFyalF4YjNrNExlRnA4MkJaaXBqZk8yb2JfSzlFejA5Zy1PLTRzemQ3SzF6aWxDY0syOGRRRWhjZ0FnTnZkajNxdnlnTkJ3Qi1HdXpRbnY1ei15R0g1TmdLbFl2aGNyVmgzbHFlbHVUdThtbS1oaHI?oc=5",
-   "summary": "",
+   "id": "antoine-jouteau-quitte-banijay-gaming-apres-trois-mois-julien-brun-lui-succede",
+   "title": "Antoine Jouteau quitte BANIJAY GAMING après trois mois, Julien Brun lui succède",
+   "url": "https://www.frenchweb.fr/breaking-news/antoine-jouteau-quitte-banijay-gaming-apres-trois-mois-julien-brun-lui-succede/bbde9a8e-c96e-4d4b-b14f-4a7deb603776?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "summary": "Antoine Jouteau quitte BANIJAY GAMING après trois mois, Julien Brun lui succède",
+   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
    "sources": [
-    "Epoch Times"
+    "FrenchWeb"
    ],
    "articles": [
     {
-     "source": "Epoch Times",
-     "title": "La première licorne française dans l'armement presse la France d'accélérer la robotisation de ses armées",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeVgtMlhaS3pEenRpZFJiLWw0d2JoOUNSSG9XQVRmYjhTR3dJdWZ3MVByS0s1aWt0Z0xELTN6ODUyMW9LLVJHWU9UazJ3LVZLUkdTSWwteFdVTGtJMFZqYlZZRmtxaDIzeFFyalF4YjNrNExlRnA4MkJaaXBqZk8yb2JfSzlFejA5Zy1PLTRzemQ3SzF6aWxDY0syOGRRRWhjZ0FnTnZkajNxdnlnTkJ3Qi1HdXpRbnY1ei15R0g1TmdLbFl2aGNyVmgzbHFlbHVUdThtbS1oaHI?oc=5"
+     "source": "FrenchWeb",
+     "title": "Antoine Jouteau quitte BANIJAY GAMING après trois mois, Julien Brun lui succède",
+     "url": "https://www.frenchweb.fr/breaking-news/antoine-jouteau-quitte-banijay-gaming-apres-trois-mois-julien-brun-lui-succede/bbde9a8e-c96e-4d4b-b14f-4a7deb603776?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
     }
    ],
-   "date": "2026-11-30T12:13:31.000Z",
+   "date": "2026-12-01T11:36:04.000Z",
    "categories": [
-    "Licornes & scale-ups"
+    "Talents & nominations"
    ],
-   "score": 5.1
+   "score": 5.7
   },
   {
-   "id": "des-qu-on-a-une-bonne-idee-on-n-en-parle-pas-comment-la-peur-du-plagiat-contamin",
-   "title": "«Dès qu’on a une bonne idée, on n’en parle pas» : comment la peur du plagiat contamine les entrepreneurs de la French Tech",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMkIxZlZuWG9aVGlLTHZ1M2hrOHJFYmFsYTJzM3dYQURORUktQXRJVWVjUjl4Ymg1R01vaUNqRVg2LVFfVHhtY3JLOGtYeG8zal9nMWtEOW9XYmZBNzlyaXVRT2d3SEIwOG9mTHVHcmRMVmxVRXFjeFBMZUlqWl91RGtudWNSZHV0cVIzZHc1ZEhwcE9KNEZSSlVQNHNab1JLT0NqWUluWW52X18xNmEzenRGMXowcWRvc3l6R3piS3JtVW5IX2VfejFvc21yLUk4elBfdlgyRFZKcDNudkRJaUJYdVRnaE1PbWFocmdLcm56LWxTaXlPSWYyVkh5NzJzd1FaYlMwRHA?oc=5",
-   "summary": "",
+   "id": "gta-vi-comment-la-france-est-devenue-le-deuxieme-marche-mondial-du-jeu-sur-ps5",
+   "title": "GTA VI : comment la France est devenue le deuxième marché mondial du jeu sur PS5",
+   "url": "https://www.frenchweb.fr/gta-vi-comment-la-france-est-devenue-le-deuxieme-marche-mondial-du-jeu-sur-ps5/900000080?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "summary": "Accès réservé — consultez les conditions sur FrenchWeb Selon les estimations d’Alinea Analytics, la France a été le deuxième marché mondial de GTA VI sur PS5 à l’issue du premier week-end, avec environ 3 millions d’exemplaires vendus. Le succès historique de la série dans l’Hexagone, le million de boîtes écoulées en trois jours et le regain d’activité sur PlayStation éclairent l’ampleur de ce lanc",
+   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/f112bce5c06bba07545b205607380781f76e073f4258574829f7c1b67aa5db6c.png",
    "sources": [
-    "Le Figaro"
+    "FrenchWeb"
    ],
    "articles": [
     {
-     "source": "Le Figaro",
-     "title": "«Dès qu’on a une bonne idée, on n’en parle pas» : comment la peur du plagiat contamine les entrepreneurs de la French Tech",
-     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMkIxZlZuWG9aVGlLTHZ1M2hrOHJFYmFsYTJzM3dYQURORUktQXRJVWVjUjl4Ymg1R01vaUNqRVg2LVFfVHhtY3JLOGtYeG8zal9nMWtEOW9XYmZBNzlyaXVRT2d3SEIwOG9mTHVHcmRMVmxVRXFjeFBMZUlqWl91RGtudWNSZHV0cVIzZHc1ZEhwcE9KNEZSSlVQNHNab1JLT0NqWUluWW52X18xNmEzenRGMXowcWRvc3l6R3piS3JtVW5IX2VfejFvc21yLUk4elBfdlgyRFZKcDNudkRJaUJYdVRnaE1PbWFocmdLcm56LWxTaXlPSWYyVkh5NzJzd1FaYlMwRHA?oc=5"
+     "source": "FrenchWeb",
+     "title": "GTA VI : comment la France est devenue le deuxième marché mondial du jeu sur PS5",
+     "url": "https://www.frenchweb.fr/gta-vi-comment-la-france-est-devenue-le-deuxieme-marche-mondial-du-jeu-sur-ps5/900000080?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
     }
    ],
-   "date": "2026-11-30T12:05:07.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
-   "score": 5.1
+   "brief": {
+    "essentiel": "Accès réservé — consultez les conditions sur FrenchWeb Selon les estimations d’Alinea Analytics, la France a été le deuxième marché mondial de GTA VI sur PS5 à l’issue du premier week-end, avec environ 3 millions d’exemplaires vendus.",
+    "points": [
+     "Le succès historique de la série dans l’Hexagone, le million de boîtes écoulées en trois jours et le regain d’activité sur PlayStation éclairent l’ampleur de ce lanc"
+    ],
+    "facts": []
+   },
+   "date": "2026-12-01T08:49:33.000Z",
+   "categories": [],
+   "score": 5.5
   },
   {
    "id": "ia-au-travail-l-adoption-gagne-du-terrain-mais-qui-accompagne-les-salaries",
@@ -811,6 +967,68 @@
    "score": 5
   },
   {
+   "id": "des-qu-on-a-une-bonne-idee-on-n-en-parle-pas-comment-la-peur-du-plagiat-contamin",
+   "title": "«Dès qu’on a une bonne idée, on n’en parle pas» : comment la peur du plagiat contamine les entrepreneurs de la French Tech",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMkIxZlZuWG9aVGlLTHZ1M2hrOHJFYmFsYTJzM3dYQURORUktQXRJVWVjUjl4Ymg1R01vaUNqRVg2LVFfVHhtY3JLOGtYeG8zal9nMWtEOW9XYmZBNzlyaXVRT2d3SEIwOG9mTHVHcmRMVmxVRXFjeFBMZUlqWl91RGtudWNSZHV0cVIzZHc1ZEhwcE9KNEZSSlVQNHNab1JLT0NqWUluWW52X18xNmEzenRGMXowcWRvc3l6R3piS3JtVW5IX2VfejFvc21yLUk4elBfdlgyRFZKcDNudkRJaUJYdVRnaE1PbWFocmdLcm56LWxTaXlPSWYyVkh5NzJzd1FaYlMwRHA?oc=5",
+   "summary": "",
+   "sources": [
+    "Le Figaro"
+   ],
+   "articles": [
+    {
+     "source": "Le Figaro",
+     "title": "«Dès qu’on a une bonne idée, on n’en parle pas» : comment la peur du plagiat contamine les entrepreneurs de la French Tech",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMkIxZlZuWG9aVGlLTHZ1M2hrOHJFYmFsYTJzM3dYQURORUktQXRJVWVjUjl4Ymg1R01vaUNqRVg2LVFfVHhtY3JLOGtYeG8zal9nMWtEOW9XYmZBNzlyaXVRT2d3SEIwOG9mTHVHcmRMVmxVRXFjeFBMZUlqWl91RGtudWNSZHV0cVIzZHc1ZEhwcE9KNEZSSlVQNHNab1JLT0NqWUluWW52X18xNmEzenRGMXowcWRvc3l6R3piS3JtVW5IX2VfejFvc21yLUk4elBfdlgyRFZKcDNudkRJaUJYdVRnaE1PbWFocmdLcm56LWxTaXlPSWYyVkh5NzJzd1FaYlMwRHA?oc=5"
+    }
+   ],
+   "date": "2026-11-30T12:05:07.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 5
+  },
+  {
+   "id": "la-premiere-licorne-francaise-dans-l-armement-presse-la-france-d-accelerer-la-ro",
+   "title": "La première licorne française dans l'armement presse la France d'accélérer la robotisation de ses armées",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeVgtMlhaS3pEenRpZFJiLWw0d2JoOUNSSG9XQVRmYjhTR3dJdWZ3MVByS0s1aWt0Z0xELTN6ODUyMW9LLVJHWU9UazJ3LVZLUkdTSWwteFdVTGtJMFZqYlZZRmtxaDIzeFFyalF4YjNrNExlRnA4MkJaaXBqZk8yb2JfSzlFejA5Zy1PLTRzemQ3SzF6aWxDY0syOGRRRWhjZ0FnTnZkajNxdnlnTkJ3Qi1HdXpRbnY1ei15R0g1TmdLbFl2aGNyVmgzbHFlbHVUdThtbS1oaHI?oc=5",
+   "summary": "",
+   "sources": [
+    "Epoch Times"
+   ],
+   "articles": [
+    {
+     "source": "Epoch Times",
+     "title": "La première licorne française dans l'armement presse la France d'accélérer la robotisation de ses armées",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeVgtMlhaS3pEenRpZFJiLWw0d2JoOUNSSG9XQVRmYjhTR3dJdWZ3MVByS0s1aWt0Z0xELTN6ODUyMW9LLVJHWU9UazJ3LVZLUkdTSWwteFdVTGtJMFZqYlZZRmtxaDIzeFFyalF4YjNrNExlRnA4MkJaaXBqZk8yb2JfSzlFejA5Zy1PLTRzemQ3SzF6aWxDY0syOGRRRWhjZ0FnTnZkajNxdnlnTkJ3Qi1HdXpRbnY1ei15R0g1TmdLbFl2aGNyVmgzbHFlbHVUdThtbS1oaHI?oc=5"
+    }
+   ],
+   "date": "2026-11-30T12:13:31.000Z",
+   "categories": [
+    "Licornes & scale-ups"
+   ],
+   "score": 5
+  },
+  {
+   "id": "avec-12-000-voisins-relais-pickme-change-d-echelle-et-signe-avec-amazon",
+   "title": "Avec 12 000 voisins-relais, PICKME change d’échelle et signe avec AMAZON",
+   "url": "https://www.frenchweb.fr/breaking-news/avec-12-000-voisins-relais-pickme-change-d-echelle-et-signe-avec-amazon/2736a956-de5a-4a30-b0aa-4072327abd98?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "summary": "Avec 12 000 voisins-relais, PICKME change d’échelle et signe avec AMAZON",
+   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
+   "sources": [
+    "FrenchWeb"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "Avec 12 000 voisins-relais, PICKME change d’échelle et signe avec AMAZON",
+     "url": "https://www.frenchweb.fr/breaking-news/avec-12-000-voisins-relais-pickme-change-d-echelle-et-signe-avec-amazon/2736a956-de5a-4a30-b0aa-4072327abd98?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
+    }
+   ],
+   "date": "2026-12-01T11:24:59.000Z",
+   "categories": [],
+   "score": 4.7
+  },
+  {
    "id": "personne-n-est-a-l-abri-les-fondateurs-de-start-up-face-au-spectre-du-grand-remp",
    "title": "« Personne n’est à l’abri » : les fondateurs de start-up face au spectre du « grand remplacement » par l’IA",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRVpuZGl6bWtaUm9rSkZuOGdIeFgyTkVrS0NiNHFzSzIwZXhNQlFVdXF6X2ZXUHJoVlE5Q3BxSEhjNTdHRXZYYTNrWjA4cHpKTWctaWM3Q04tOWJqUmFScWV0VEQtUDV1THY0UmVlRTNNT2NfNmJxMkxwX0tOQ2dyRnV2bVJpdGl2ZXRtNDNBRFZibUFCQXVkMFNOZXFhNkh3dmlGU0w3Q2lMMUxMV1BPNmtsZ1NjOVpxRDR3NUE4b1NXaTk3ay15QmlIcjc5andXeHdmSGt3VzAzSlRCZ1hJYmV1Z1lTQW9nVXF3WGVB?oc=5",
@@ -829,28 +1047,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.9
-  },
-  {
-   "id": "ai-act-a-partir-de-demain-chatgpt-gemini-et-claude-vont-devoir-signer-tout-ce-qu",
-   "title": "AI Act : à partir de demain, ChatGPT, Gemini et Claude vont devoir signer tout ce qu'ils produisent",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbUtWdDQ0YnowbDktek9ua3ZWNWo5R25uNGo3azk4VTVidTZDd3ViVXVMR1kzZ1ByYnhuN2JhaU5Rb1RDYi1ZYlFyV0pKal9JSnhJOTNHeUN6ajg5bVgxbXBhRVJuUjBTRjlvaC1jV3dWOWE5dDFRRlZUY0F6R2tkRzZpc3laMVdXYmVFY2drNnJsYkk1eHdBSVF4Q0V5T1ZTajlnN3owanFNUmFQN0h4TTI1Yi02aE1senYwV1I0SUNVTFNPdDkxMW04VlIwX3hvbWc?oc=5",
-   "summary": "",
-   "sources": [
-    "Journal du Geek"
-   ],
-   "articles": [
-    {
-     "source": "Journal du Geek",
-     "title": "AI Act : à partir de demain, ChatGPT, Gemini et Claude vont devoir signer tout ce qu'ils produisent",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbUtWdDQ0YnowbDktek9ua3ZWNWo5R25uNGo3azk4VTVidTZDd3ViVXVMR1kzZ1ByYnhuN2JhaU5Rb1RDYi1ZYlFyV0pKal9JSnhJOTNHeUN6ajg5bVgxbXBhRVJuUjBTRjlvaC1jV3dWOWE5dDFRRlZUY0F6R2tkRzZpc3laMVdXYmVFY2drNnJsYkk1eHdBSVF4Q0V5T1ZTajlnN3owanFNUmFQN0h4TTI1Yi02aE1senYwV1I0SUNVTFNPdDkxMW04VlIwX3hvbWc?oc=5"
-    }
-   ],
-   "date": "2026-12-01T10:04:01.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.9
+   "score": 4.6
   },
   {
    "id": "les-prochaines-grandes-entreprises-seront-lancees-par-des-createurs-de-contenu",
@@ -869,28 +1066,28 @@
    ],
    "date": "2026-12-01T08:00:24.000Z",
    "categories": [],
-   "score": 4.8
+   "score": 4.4
   },
   {
-   "id": "historique-de-recherche-google-un-choix-sur-l-ia",
-   "title": "Historique de recherche Google : un choix sur l’IA",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaWVzVGNEOUl4OVUyRGhaODBqZnljUEh5OFNhQmhlSUFtUVlfRjFjdmhHa3FscVFLRFBLcE16LVllQTJLSFEwVnBrbkFMUnRCRWI4SmIwNDBBVHladlFNb1dnMGRCUGh1akZnaHI4XzNKRkdvYjVqTU5EeHgtMXJiNTVGdy1YZnl5bDA5dEJyaGlDNGhkQ2JyT2VHQkhKQQ?oc=5",
+   "id": "bordeaux-fait-partie-des-trois-metropoles-pilotes-de-l-assistant-ia-d-aqqi",
+   "title": "Bordeaux fait partie des trois métropoles pilotes de l'assistant IA d'AQQI",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN3NCNGdNXzJEUEk1VTZtazhXQkozV0NWVmdDaTFYX0lTdGdIRlIyVUpqOTVNTFhZZWVha01pcnNwV04xOGNaOGN4dDRFNUdVSzFfSTFac19SRHZFYUVHVk9jd2d4aElVWFc1LXMwTWp6bDdndHRWUHRubmRZVFdZeEU0OVBNbE0waVZ2SnhVYkF4WkZJa2VfeVZ4UHJIdG9RRVBRcHk1ZHcyMmU2Nmp4ZC0zZTFzUQ?oc=5",
    "summary": "",
    "sources": [
-    "BlogNT"
+    "AquitaineOnLine"
    ],
    "articles": [
     {
-     "source": "BlogNT",
-     "title": "Historique de recherche Google : un choix sur l’IA",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaWVzVGNEOUl4OVUyRGhaODBqZnljUEh5OFNhQmhlSUFtUVlfRjFjdmhHa3FscVFLRFBLcE16LVllQTJLSFEwVnBrbkFMUnRCRWI4SmIwNDBBVHladlFNb1dnMGRCUGh1akZnaHI4XzNKRkdvYjVqTU5EeHgtMXJiNTVGdy1YZnl5bDA5dEJyaGlDNGhkQ2JyT2VHQkhKQQ?oc=5"
+     "source": "AquitaineOnLine",
+     "title": "Bordeaux fait partie des trois métropoles pilotes de l'assistant IA d'AQQI",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN3NCNGdNXzJEUEk1VTZtazhXQkozV0NWVmdDaTFYX0lTdGdIRlIyVUpqOTVNTFhZZWVha01pcnNwV04xOGNaOGN4dDRFNUdVSzFfSTFac19SRHZFYUVHVk9jd2d4aElVWFc1LXMwTWp6bDdndHRWUHRubmRZVFdZeEU0OVBNbE0waVZ2SnhVYkF4WkZJa2VfeVZ4UHJIdG9RRVBRcHk1ZHcyMmU2Nmp4ZC0zZTFzUQ?oc=5"
     }
    ],
-   "date": "2026-12-01T08:15:00.000Z",
+   "date": "2026-12-01T07:01:00.000Z",
    "categories": [
     "IA"
    ],
-   "score": 4.8
+   "score": 4.4
   },
   {
    "id": "annecy-stephane-devulder-l-ia-nous-aide-a-mieux-identifier-un-produit",
@@ -911,7 +1108,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.6
+   "score": 4.3
   },
   {
    "id": "l-ia-au-dela-des-modeles-investir-dans-toute-la-chaine-de-valeur",
@@ -928,16 +1125,16 @@
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOG9yT2pQSDFwbEJxYmN0T1pnVWxTUEdjYjJQNWpVNjB2RFpPRGxYdFRQbDBwVXZWbm1FY1FNYjVCcXlFOTJVc1pzSjluTnBKaFZCY0sxMzNMOTBIWnY2SU9PS1JzWndkT252QWw5ak81NWZLVk90ZUo2WGcxcTRmaDhWQldzeTA1YTJFeGRkaGxuSmx2OUFzbVQzbjc?oc=5"
     }
    ],
-   "date": "2026-12-01T05:18:42.000Z",
+   "date": "2026-12-01T06:01:28.000Z",
    "categories": [
     "IA"
    ],
-   "score": 4.5
+   "score": 4.3
   },
   {
-   "id": "aeroports-de-paris-alstom-s-empare-en-solo-du-juteux-marche-des-navettes-automat",
-   "title": "Aéroports de Paris : Alstom s'empare en solo du juteux marché des navettes automatiques de Roissy",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU3l3Mk5xT0E5MGJ0eTJHQTQyU0N3ZURmbFlwNjI1Z204MkdYdmNNV2dFdndpUWlIRmM1QXB2WTQybDRfRExMTmZXcUh4UG1pZC02ejl6VG9HQ1B3MUZKVkQ0UUpfQVAtVlFMeW01dGpJOTAzUjV1UTNEZDdkMzd4VHpCYmNxcHRuWGlrbTBfM3FqdlM5NWVPZEJlZDc0OFd3cUc1cVVUNGh3aTd2SmlQQjdDWVZHb0pNYTVmdVUzdWkyQXhXMmpQbms0ekg1YnNpZjRsZ3diczUtc0JpNVV4SW9FemxWRTRESVYtaFpUbW1QVXJ1SEZR?oc=5",
+   "id": "le-groupe-adp-ne-croit-plus-en-france-le-plan-du-patron-des-aeroports-parisiens-",
+   "title": "« Le groupe ADP ne croît plus en France » : le plan du patron des aéroports parisiens pour remettre Orly et Roissy au centre du jeu",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNaWktV0hWUEc1elU4SnZvcEhVNzFFTDRucjZUeUdHSVlxWkxFbGZYNUJTLWxEa1FkYUZUSTZwS1lfbk5OZnNmRE1YLV9icDVHb0lBcE0xeVFlNTJfbkRYa3JwOHIySkRxdEtpM2x2Z0ZXQkk2b2xnUWVjTTVsR3pUdHR0RnJqRnBHdG1yYUhua0lZcWpiYlcxaGxwci0xYXNMTHdjUEFHbEhCdHZJVjBTWnM5YU5SckFjaFNWZlVrbl8wb002VTRvclNWNUdVYzZlUDZSVGhGMGZrRFVVd25seHBDMFQta3FtN3RzQVRHVlZBMFhoRDdYZjBaYXc0clF3bFhQbFZWZ21JUkFKOWVNQ0RkUDl5OGM?oc=5",
    "summary": "",
    "sources": [
     "Les Echos"
@@ -945,13 +1142,13 @@
    "articles": [
     {
      "source": "Les Echos",
-     "title": "Aéroports de Paris : Alstom s'empare en solo du juteux marché des navettes automatiques de Roissy",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU3l3Mk5xT0E5MGJ0eTJHQTQyU0N3ZURmbFlwNjI1Z204MkdYdmNNV2dFdndpUWlIRmM1QXB2WTQybDRfRExMTmZXcUh4UG1pZC02ejl6VG9HQ1B3MUZKVkQ0UUpfQVAtVlFMeW01dGpJOTAzUjV1UTNEZDdkMzd4VHpCYmNxcHRuWGlrbTBfM3FqdlM5NWVPZEJlZDc0OFd3cUc1cVVUNGh3aTd2SmlQQjdDWVZHb0pNYTVmdVUzdWkyQXhXMmpQbms0ekg1YnNpZjRsZ3diczUtc0JpNVV4SW9FemxWRTRESVYtaFpUbW1QVXJ1SEZR?oc=5"
+     "title": "« Le groupe ADP ne croît plus en France » : le plan du patron des aéroports parisiens pour remettre Orly et Roissy au centre du jeu",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNaWktV0hWUEc1elU4SnZvcEhVNzFFTDRucjZUeUdHSVlxWkxFbGZYNUJTLWxEa1FkYUZUSTZwS1lfbk5OZnNmRE1YLV9icDVHb0lBcE0xeVFlNTJfbkRYa3JwOHIySkRxdEtpM2x2Z0ZXQkk2b2xnUWVjTTVsR3pUdHR0RnJqRnBHdG1yYUhua0lZcWpiYlcxaGxwci0xYXNMTHdjUEFHbEhCdHZJVjBTWnM5YU5SckFjaFNWZlVrbl8wb002VTRvclNWNUdVYzZlUDZSVGhGMGZrRFVVd25seHBDMFQta3FtN3RzQVRHVlZBMFhoRDdYZjBaYXc0clF3bFhQbFZWZ21JUkFKOWVNQ0RkUDl5OGM?oc=5"
     }
    ],
    "date": "2026-11-30T11:27:28.000Z",
    "categories": [],
-   "score": 4.5
+   "score": 4.2
   },
   {
    "id": "chutes-apnee-epilepsie-quand-la-chambre-devient-un-outil-de-surveillance-medical",
@@ -978,28 +1175,47 @@
    },
    "date": "2026-12-01T05:26:07.000Z",
    "categories": [],
-   "score": 4.5
+   "score": 4.2
   },
   {
-   "id": "clipstral-mistral-retrouver-une-video-avec-une-phrase",
-   "title": "Clipstral Mistral : retrouver une vidéo avec une phrase",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JV1Z3WE56eXpwNE8zRXB4blJOUlFrVW5iRjdGWnB3QzRFcDZKS1hJZWs1ZkNYY3NJejRRQzFJQ3pRYnNOV2kzNkNwVEVtQlIxVHRmQw?oc=5",
+   "id": "c-est-vu-comme-une-contrainte-plutot-qu-un-levier-de-croissance-la-gouvernance-t",
+   "title": "« C'est vu comme une contrainte plutôt qu'un levier de croissance » : la gouvernance, talon d'Achille des start-up françaises",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNd0pidElQTTBWUUdmSldsQkNLcV9Wc2xIbUt5ZlJWS0RtYncyVGluSWJ2SDJlTmg4aEFpbGQ3dEN2V2RTdGdXU3VYc2hvdXdyMzZ4djZxRTZiYU9EREFheXgteE5QUjJtdjNiVnJIRVhucUJpbnVKa0hLSWxXak45TUQza0cxRWp0SnFwdkttQUYxQ2RjdEFSS2dSS0xPX0NjLXY5U1JwU2RaSjFSaXdDajFJbFA4UEZkQV9CdENaWGNvYzJmMTNHUm85RHN1dk1PanhWX1RweUhITUtMV3R1RjNoZ183aFlUc0VKaUJyeXB4Q2tBZGhTZHRNSQ?oc=5",
    "summary": "",
    "sources": [
-    "AlexiTauzin.com"
+    "Les Echos"
    ],
    "articles": [
     {
-     "source": "AlexiTauzin.com",
-     "title": "Clipstral Mistral : retrouver une vidéo avec une phrase",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JV1Z3WE56eXpwNE8zRXB4blJOUlFrVW5iRjdGWnB3QzRFcDZKS1hJZWs1ZkNYY3NJejRRQzFJQ3pRYnNOV2kzNkNwVEVtQlIxVHRmQw?oc=5"
+     "source": "Les Echos",
+     "title": "« C'est vu comme une contrainte plutôt qu'un levier de croissance » : la gouvernance, talon d'Achille des start-up françaises",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNd0pidElQTTBWUUdmSldsQkNLcV9Wc2xIbUt5ZlJWS0RtYncyVGluSWJ2SDJlTmg4aEFpbGQ3dEN2V2RTdGdXU3VYc2hvdXdyMzZ4djZxRTZiYU9EREFheXgteE5QUjJtdjNiVnJIRVhucUJpbnVKa0hLSWxXak45TUQza0cxRWp0SnFwdkttQUYxQ2RjdEFSS2dSS0xPX0NjLXY5U1JwU2RaSjFSaXdDajFJbFA4UEZkQV9CdENaWGNvYzJmMTNHUm85RHN1dk1PanhWX1RweUhITUtMV3R1RjNoZ183aFlUc0VKaUJyeXB4Q2tBZGhTZHRNSQ?oc=5"
     }
    ],
-   "date": "2026-12-01T02:37:19.000Z",
+   "date": "2026-11-30T07:00:08.000Z",
+   "categories": [],
+   "score": 4
+  },
+  {
+   "id": "l-armee-francaise-bientot-en-retard-sur-les-autres-nations-le-pdg-d-harmattan-ai",
+   "title": "L’armée française bientôt en retard sur les autres nations ? Le PDG d’Harmattan AI appelle à plus d’investissements",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcnAtNVVzSkxSdU5EMGw2ZjZmY3U1UnZITTZtU1ZJVENKeGZZcHdoRFA2bmh1dWlwUWhELUhaTGJxdlhZVm9qamFHaV9WVjdlREpVaXl4alRDTGZyc19LZU5rTG1IcEtqOEdmLU1WR2NveWVXa1N5T2RsYjZpYWRFbG4tS0xXVlBnUHdRLWRZNjc3Zw?oc=5",
+   "summary": "",
+   "sources": [
+    "Yahoo Actualités"
+   ],
+   "articles": [
+    {
+     "source": "Yahoo Actualités",
+     "title": "L’armée française bientôt en retard sur les autres nations ? Le PDG d’Harmattan AI appelle à plus d’investissements",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcnAtNVVzSkxSdU5EMGw2ZjZmY3U1UnZITTZtU1ZJVENKeGZZcHdoRFA2bmh1dWlwUWhELUhaTGJxdlhZVm9qamFHaV9WVjdlREpVaXl4alRDTGZyc19LZU5rTG1IcEtqOEdmLU1WR2NveWVXa1N5T2RsYjZpYWRFbG4tS0xXVlBnUHdRLWRZNjc3Zw?oc=5"
+    }
+   ],
+   "date": "2026-11-30T12:07:36.000Z",
    "categories": [
     "IA"
    ],
-   "score": 4.3
+   "score": 4
   },
   {
    "id": "espagne-israel-la-chute-de-pedro-sanchez-le-plus-antisemite-premier-ministre",
@@ -1019,6 +1235,27 @@
    "date": "2026-11-30T07:31:33.000Z",
    "categories": [
     "Politique & écosystème"
+   ],
+   "score": 4
+  },
+  {
+   "id": "nokia-france-ai-summit-il-n-y-a-pas-d-ia-sans-infrastructure-la-filiere-francais",
+   "title": "Nokia France AI Summit : « Il n’y a pas d’IA sans infrastructure », la filière française sommée de passer à l’exécution",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1USHBDMml0YVNydWdFNlhrczlSS2JIUDU5V19NM2pHZnBFOHRuTjdlV0NPSUpHekNlc0s0QUxmSF9yTGctSFFjUkJhdXNfSHFvbkdYRzVwalBvVHRqYTZmS2FOSTBWWVZ0U3dNZktIYjNzaVJYVFRr?oc=5",
+   "summary": "",
+   "sources": [
+    "Ecran Mobile"
+   ],
+   "articles": [
+    {
+     "source": "Ecran Mobile",
+     "title": "Nokia France AI Summit : « Il n’y a pas d’IA sans infrastructure », la filière française sommée de passer à l’exécution",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1USHBDMml0YVNydWdFNlhrczlSS2JIUDU5V19NM2pHZnBFOHRuTjdlV0NPSUpHekNlc0s0QUxmSF9yTGctSFFjUkJhdXNfSHFvbkdYRzVwalBvVHRqYTZmS2FOSTBWWVZ0U3dNZktIYjNzaVJYVFRr?oc=5"
+    }
+   ],
+   "date": "2026-11-30T10:30:00.000Z",
+   "categories": [
+    "IA"
    ],
    "score": 4
   },
@@ -1050,69 +1287,6 @@
    "score": 4
   },
   {
-   "id": "nokia-france-ai-summit-il-n-y-a-pas-d-ia-sans-infrastructure-la-filiere-francais",
-   "title": "Nokia France AI Summit : « Il n’y a pas d’IA sans infrastructure », la filière française sommée de passer à l’exécution",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1USHBDMml0YVNydWdFNlhrczlSS2JIUDU5V19NM2pHZnBFOHRuTjdlV0NPSUpHekNlc0s0QUxmSF9yTGctSFFjUkJhdXNfSHFvbkdYRzVwalBvVHRqYTZmS2FOSTBWWVZ0U3dNZktIYjNzaVJYVFRr?oc=5",
-   "summary": "",
-   "sources": [
-    "Ecran Mobile"
-   ],
-   "articles": [
-    {
-     "source": "Ecran Mobile",
-     "title": "Nokia France AI Summit : « Il n’y a pas d’IA sans infrastructure », la filière française sommée de passer à l’exécution",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1USHBDMml0YVNydWdFNlhrczlSS2JIUDU5V19NM2pHZnBFOHRuTjdlV0NPSUpHekNlc0s0QUxmSF9yTGctSFFjUkJhdXNfSHFvbkdYRzVwalBvVHRqYTZmS2FOSTBWWVZ0U3dNZktIYjNzaVJYVFRr?oc=5"
-    }
-   ],
-   "date": "2026-11-30T10:30:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4
-  },
-  {
-   "id": "les-reponses-des-ia-creent-un-mouvement-de-panique-aupres-des-centres-antipoison",
-   "title": "Les réponses des IA créent un mouvement de panique auprès des centres antipoison en France",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1pDTlRRc2tLYVF3X1lfeG1rXzJBU3FnLThMV3NQbXg3RGJPdk5meHJaM2lXRDl1S3UtU0xQSVpEWUkzcmVScDlWTjVyWW1sa0ltZUw3VTlwak05dnlTRDUtVFhvRzdqX3RydENSdUJVNldjX2RZTGE4bjgtQWJPQ3IwTzluX3pWd2NQVmRoeHJ1Sm9JOTcyOFFaZ1lkd2VydlNsNTZkNVlENGU0S0pkVkRpWktZcWRYS2VFZUhkdEEydDg?oc=5",
-   "summary": "",
-   "sources": [
-    "RTBF"
-   ],
-   "articles": [
-    {
-     "source": "RTBF",
-     "title": "Les réponses des IA créent un mouvement de panique auprès des centres antipoison en France",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1pDTlRRc2tLYVF3X1lfeG1rXzJBU3FnLThMV3NQbXg3RGJPdk5meHJaM2lXRDl1S3UtU0xQSVpEWUkzcmVScDlWTjVyWW1sa0ltZUw3VTlwak05dnlTRDUtVFhvRzdqX3RydENSdUJVNldjX2RZTGE4bjgtQWJPQ3IwTzluX3pWd2NQVmRoeHJ1Sm9JOTcyOFFaZ1lkd2VydlNsNTZkNVlENGU0S0pkVkRpWktZcWRYS2VFZUhkdEEydDg?oc=5"
-    }
-   ],
-   "date": "2026-11-30T03:02:06.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4
-  },
-  {
-   "id": "wall-street-termine-en-hausse-le-rebond-de-l-ia-continue",
-   "title": "Wall Street termine en hausse, le rebond de l'IA continue",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaGx3eFpwTDlqMmI5Q09IeHF4ekJNWW9IN0phdjgtLWZWelVLSVBSV3hnc1dyUU9pci1DZS0tTHMwal80d3hTaUpJM0RYclNHRTBpM2dpRXI4eVJiWDgwbDBEeFRtdUFQaC1oa09WQjlhTTRtZm9RWkFSdzFKajZhZUNxOHlUaW1xNnc2ekpISlZKUU04cmRfcVhHNmxDTTJXT1N5dmt1Z0oyS29IZndHMmxPQzZlajUwQkJhVnpoTEFFdmtf?oc=5",
-   "summary": "",
-   "sources": [
-    "Les Echos"
-   ],
-   "articles": [
-    {
-     "source": "Les Echos",
-     "title": "Wall Street termine en hausse, le rebond de l'IA continue",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaGx3eFpwTDlqMmI5Q09IeHF4ekJNWW9IN0phdjgtLWZWelVLSVBSV3hnc1dyUU9pci1DZS0tTHMwal80d3hTaUpJM0RYclNHRTBpM2dpRXI4eVJiWDgwbDBEeFRtdUFQaC1oa09WQjlhTTRtZm9RWkFSdzFKajZhZUNxOHlUaW1xNnc2ekpISlZKUU04cmRfcVhHNmxDTTJXT1N5dmt1Z0oyS29IZndHMmxPQzZlajUwQkJhVnpoTEFFdmtf?oc=5"
-    }
-   ],
-   "date": "2026-11-30T21:19:35.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.9
-  },
-  {
    "id": "un-modele-de-1-7-milliard-de-parametres-lfm3-1-7b-de-liquid-ai-domine-le-classem",
    "title": "Un modèle de 1,7 milliard de paramètres, LFM3-1.7B de Liquid AI, domine le classement des IA locales sur smartphone",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMUduX2xQUmszV19tSjdaSmk5R0ZFTUVfNjVZRjR0YjJ6YkZTdVFsQTExNDdYOElld0xOTU1ONzNpdFFpSk8yTklkTUFEb3c2VnVMRWFtRF90TnlBSmJjZC10T25vTVpTZ0hPckNzUnVWY0ppY2d0SzIwUnBobVF1dW8weUl2cjUxQjg4dGNSS2xBTFg5UUxaeXl5dUc2WVZLLTNpV2JPcUpid0J5dTFNZ29lX3l3VjJyV0phbzdGVS1oQ1Jfejh3TTRxb2Z0V2hKV0dFLWpDSnpLbF9nZUprVkNJRWNiOUk?oc=5",
@@ -1131,91 +1305,7 @@
    "categories": [
     "IA"
    ],
-   "score": 3.8
-  },
-  {
-   "id": "de-la-beta-de-chatgpt-aux-agents-autonomes-comment-l-ia-generative-a-bouleverse-",
-   "title": "De la bêta de ChatGPT aux agents autonomes, comment l’IA générative a bouleversé l’industrie technologique en quatre ans",
-   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxONU1rSktLQnhadW81VDY2OUxUQnMxYUdnQ0RocWd6c0QyejF1Z1NIeFdISzg3Qi15eEJ3OWVkeFBPMXJtUTdlMmVCd2ZPeDY2WVRFb0ZrV2Z1LUE1Z3h2elVnb1pUOUVEUXMtTlFXdllYMW5QUFM1Zk9xUUxSTm02WHdyNEV2WWJLcmxDVjc5Q3gtaHczeWk5WW1GZ2JZcVdwQ0tjNlRuVTRSNkY3UVFBSGYtblYzUDJYZkpDRks3N3FHeVR3U2p4OHRxU0JfUnZ5M0d6bjF3NTg4MHhTQ1RjT0NRemNVZjhWeXZmeE9TcEJZSDJKUTQ5MzdtZUx2cjdaQ29nNl9qQUFsNEQzTmpESVUzTFpOaWVhT2ZmWWdxRmNuOXNjb1RKZXFYNUVNV2stWVlQeUFxRQ?oc=5",
-   "summary": "",
-   "sources": [
-    "L'Usine Digitale"
-   ],
-   "articles": [
-    {
-     "source": "L'Usine Digitale",
-     "title": "De la bêta de ChatGPT aux agents autonomes, comment l’IA générative a bouleversé l’industrie technologique en quatre ans",
-     "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxONU1rSktLQnhadW81VDY2OUxUQnMxYUdnQ0RocWd6c0QyejF1Z1NIeFdISzg3Qi15eEJ3OWVkeFBPMXJtUTdlMmVCd2ZPeDY2WVRFb0ZrV2Z1LUE1Z3h2elVnb1pUOUVEUXMtTlFXdllYMW5QUFM1Zk9xUUxSTm02WHdyNEV2WWJLcmxDVjc5Q3gtaHczeWk5WW1GZ2JZcVdwQ0tjNlRuVTRSNkY3UVFBSGYtblYzUDJYZkpDRks3N3FHeVR3U2p4OHRxU0JfUnZ5M0d6bjF3NTg4MHhTQ1RjT0NRemNVZjhWeXZmeE9TcEJZSDJKUTQ5MzdtZUx2cjdaQ29nNl9qQUFsNEQzTmpESVUzTFpOaWVhT2ZmWWdxRmNuOXNjb1RKZXFYNUVNV2stWVlQeUFxRQ?oc=5"
-    }
-   ],
-   "date": "2026-11-30T19:21:31.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.7
-  },
-  {
-   "id": "laurent-campagnolo-l-intelligence-artificielle-accelere-la-destruction-creatrice",
-   "title": "Laurent Campagnolo : L’intelligence artificielle accélère la destruction créatrice et laisse moins de temps aux entreprises qu’avant pour se réinventer",
-   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOZ2hNd2pyTEdFcGEtV3FJR1hydFJkdWdEZ3hBdXF2X1U5bm9hWlFiYzI3b0VFU2JZY09tdXo3ZnNNcE9sREJnZllFdlRUS25fbDFEYzctakFqNkp5elFBcmpXczRONXBURTRMMTNvV1lyaE9BTExHSXdSMnV1cEZycFh4VUdqQjkwU2M0cWJhZ1FrUWttVEVsaVNpcFNmTkZEVGhOc1czdWplWEN1V3pwQW92RTEzdkZCNVhsNExBeDcyeS1odU01MWNlVXJBaTBWY2FMaWd2eV9JX3JFcy04bFRqVlFsb09fM1RBR2UwT1FEcHJ5MExXQjh0aGU1SkNyR1lWYWdZOWtIaFEteGxTcHdIV3ZJeVVyVVhGcVJKNDdwdnMtemRMdkxkX2NtM0RlS0Jv?oc=5",
-   "summary": "",
-   "sources": [
-    "Opinion Internationale"
-   ],
-   "articles": [
-    {
-     "source": "Opinion Internationale",
-     "title": "Laurent Campagnolo : L’intelligence artificielle accélère la destruction créatrice et laisse moins de temps aux entreprises qu’avant pour se réinventer",
-     "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOZ2hNd2pyTEdFcGEtV3FJR1hydFJkdWdEZ3hBdXF2X1U5bm9hWlFiYzI3b0VFU2JZY09tdXo3ZnNNcE9sREJnZllFdlRUS25fbDFEYzctakFqNkp5elFBcmpXczRONXBURTRMMTNvV1lyaE9BTExHSXdSMnV1cEZycFh4VUdqQjkwU2M0cWJhZ1FrUWttVEVsaVNpcFNmTkZEVGhOc1czdWplWEN1V3pwQW92RTEzdkZCNVhsNExBeDcyeS1odU01MWNlVXJBaTBWY2FMaWd2eV9JX3JFcy04bFRqVlFsb09fM1RBR2UwT1FEcHJ5MExXQjh0aGU1SkNyR1lWYWdZOWtIaFEteGxTcHdIV3ZJeVVyVVhGcVJKNDdwdnMtemRMdkxkX2NtM0RlS0Jv?oc=5"
-    }
-   ],
-   "date": "2026-11-30T19:40:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.7
-  },
-  {
-   "id": "libratech-ai-c-est-quoi-libra-a-quel-prix-et-comment-l-essayer",
-   "title": "Libratech AI, c'est quoi Libra, à quel prix et comment l'essayer",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd1ZtdU94anVieGNfUVU4MkJkS0VnX1Y3ME1LaTJ5emxZeExLT2xERnlJWVNoWF92cjBoMm1nbUJKN09Yb2M1THo2UzdwWDBmMk14R3lCSk92NV9pLWVZMUZGdGw4WTFCTWxsWW5FeXMyem1yMm9aZFJ5LVVDQlAteTZSRmd4LVRZ?oc=5",
-   "summary": "",
-   "sources": [
-    "Pasquale Pillitteri"
-   ],
-   "articles": [
-    {
-     "source": "Pasquale Pillitteri",
-     "title": "Libratech AI, c'est quoi Libra, à quel prix et comment l'essayer",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd1ZtdU94anVieGNfUVU4MkJkS0VnX1Y3ME1LaTJ5emxZeExLT2xERnlJWVNoWF92cjBoMm1nbUJKN09Yb2M1THo2UzdwWDBmMk14R3lCSk92NV9pLWVZMUZGdGw4WTFCTWxsWW5FeXMyem1yMm9aZFJ5LVVDQlAteTZSRmd4LVRZ?oc=5"
-    }
-   ],
-   "date": "2026-11-30T19:38:21.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.7
-  },
-  {
-   "id": "apple-annonce-des-accords-avec-ap-bbc-et-cnn-pour-l-actualite-dans-siri-ai",
-   "title": "Apple annonce des accords avec AP, BBC et CNN pour l'actualité dans Siri AI",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbEVsd3pVUjI2VjVUR0U0M2hpRXFiaUM2VmdGZlhyYmp1V1RIdmluUUtMYUg0Zkd6VHB2dm1td2pRMFU1T21ZMWhKRnVlLWR3cVE5X1dtamlLVDFKbHpsTC1UdHhBSlVCS0otWWdCczI5ZThVVWVfNlZFME1UTHA5SEF3?oc=5",
-   "summary": "",
-   "sources": [
-    "Pasquale Pillitteri"
-   ],
-   "articles": [
-    {
-     "source": "Pasquale Pillitteri",
-     "title": "Apple annonce des accords avec AP, BBC et CNN pour l'actualité dans Siri AI",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbEVsd3pVUjI2VjVUR0U0M2hpRXFiaUM2VmdGZlhyYmp1V1RIdmluUUtMYUg0Zkd6VHB2dm1td2pRMFU1T21ZMWhKRnVlLWR3cVE5X1dtamlLVDFKbHpsTC1UdHhBSlVCS0otWWdCczI5ZThVVWVfNlZFME1UTHA5SEF3?oc=5"
-    }
-   ],
-   "date": "2026-11-30T19:18:15.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.7
+   "score": 3.5
   },
   {
    "id": "fundtruck-decouvrez-la-startup-qui-remporte-l-edition-2026",
@@ -1234,7 +1324,28 @@
    ],
    "date": "2026-11-30T16:10:07.000Z",
    "categories": [],
-   "score": 3.4
+   "score": 3.1
+  },
+  {
+   "id": "hypairion-l-etat-veut-garder-la-main-sur-l-ia-du-rafale",
+   "title": "HypAIRion, l’État veut garder la main sur l’IA du Rafale",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa0x0MWRzWnlCQnd3eDQyaXFOdVdSaGF0dGI1UVByZEtGMEdxSXdUOTNKUDB5cVlEWEtzME5TSXZwbG1TMTB2X1FuYlRCWUgwY3BnRHV1LVFaQzB6ZW1vRW5mbkxsXzlsTTJTaXRZTE5acU5MWGRHTFVJUHU2SGZ6TFZXMjJVVW9NNS04ZDlvQ2kzM3VnbVBYdjF3U2poaEJBeTBCeEVoRW5yMGM3QTdFcnVQQTBiUEx3dzdfTXdqb29UMVJaeU52a0tvVWxCaFVMZ1pvTFRNNU4?oc=5",
+   "summary": "",
+   "sources": [
+    "Portail de l'IE"
+   ],
+   "articles": [
+    {
+     "source": "Portail de l'IE",
+     "title": "HypAIRion, l’État veut garder la main sur l’IA du Rafale",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa0x0MWRzWnlCQnd3eDQyaXFOdVdSaGF0dGI1UVByZEtGMEdxSXdUOTNKUDB5cVlEWEtzME5TSXZwbG1TMTB2X1FuYlRCWUgwY3BnRHV1LVFaQzB6ZW1vRW5mbkxsXzlsTTJTaXRZTE5acU5MWGRHTFVJUHU2SGZ6TFZXMjJVVW9NNS04ZDlvQ2kzM3VnbVBYdjF3U2poaEJBeTBCeEVoRW5yMGM3QTdFcnVQQTBiUEx3dzdfTXdqb29UMVJaeU52a0tvVWxCaFVMZ1pvTFRNNU4?oc=5"
+    }
+   ],
+   "date": "2026-11-30T16:04:06.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.1
   },
   {
    "id": "cloudera-lance-maui-pour-piloter-anywhere-cloud-par-l-ia",
@@ -1255,111 +1366,7 @@
    "categories": [
     "IA"
    ],
-   "score": 3.4
-  },
-  {
-   "id": "character-ai-42-etats-contre-la-vente-aux-encheres-des-chats-de-21-millions-de-c",
-   "title": "Character.AI, 42 États contre la vente aux enchères des chats de 21 millions de comptes",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR05LTVlLaHF1S3QyT1czaXJaMDk4X0xuNGF2aFpxb3RRUnVqb0U4dENQd3FQM3ZtMnRreXBINlgyRG9hWnpua1ZjdzF4SmZtdW9wN25MeU4wOE5HR0I2MHN4cWFtblBxNktyZ3lTQWJvdWkzbkFOWXViS1lHZllPZ0hyaUZoRTllYjNyT1hYSzdZeEpW?oc=5",
-   "summary": "",
-   "sources": [
-    "Pasquale Pillitteri"
-   ],
-   "articles": [
-    {
-     "source": "Pasquale Pillitteri",
-     "title": "Character.AI, 42 États contre la vente aux enchères des chats de 21 millions de comptes",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR05LTVlLaHF1S3QyT1czaXJaMDk4X0xuNGF2aFpxb3RRUnVqb0U4dENQd3FQM3ZtMnRreXBINlgyRG9hWnpua1ZjdzF4SmZtdW9wN25MeU4wOE5HR0I2MHN4cWFtblBxNktyZ3lTQWJvdWkzbkFOWXViS1lHZllPZ0hyaUZoRTllYjNyT1hYSzdZeEpW?oc=5"
-    }
-   ],
-   "date": "2026-11-30T15:31:28.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.4
-  },
-  {
-   "id": "openai-et-anthropic-ne-sont-pas-nos-competiteurs-comment-sierra-veut-imposer-les",
-   "title": "« OpenAI et Anthropic ne sont pas nos compétiteurs » : comment Sierra veut imposer les agents IA pour la relation client",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRU5NLTZBQ1REdGFqUzVDQVRuOFJVejR2dm4zQWxnVXdla0ZrcWl4d0VzMzZLaTRXX3lJOVc4enF6TW9TVzBsekdPUVZYR2ZubHpjbEI2QnZHRmc4Ymt3Zm55b2F4dmhaQlhyRTVfWVNrdWlqTU9fdEllX09IRHZQNVU5Q0VINWpTVEZKcmE3UzA3aEZpRE1raGIxcnFXSXBzREYxUUtaSl9GMW4xWUZrZ1lraGRxUnVNM1diTXpoZ0JtaEdtWU5xNkRFQWZTUVlXYkE3ZGZKSHRUaGJJd1JOR0MzZkdPREJZZ3BRUTgxR0t1V3c?oc=5",
-   "summary": "",
-   "sources": [
-    "Les Echos"
-   ],
-   "articles": [
-    {
-     "source": "Les Echos",
-     "title": "« OpenAI et Anthropic ne sont pas nos compétiteurs » : comment Sierra veut imposer les agents IA pour la relation client",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRU5NLTZBQ1REdGFqUzVDQVRuOFJVejR2dm4zQWxnVXdla0ZrcWl4d0VzMzZLaTRXX3lJOVc4enF6TW9TVzBsekdPUVZYR2ZubHpjbEI2QnZHRmc4Ymt3Zm55b2F4dmhaQlhyRTVfWVNrdWlqTU9fdEllX09IRHZQNVU5Q0VINWpTVEZKcmE3UzA3aEZpRE1raGIxcnFXSXBzREYxUUtaSl9GMW4xWUZrZ1lraGRxUnVNM1diTXpoZ0JtaEdtWU5xNkRFQWZTUVlXYkE3ZGZKSHRUaGJJd1JOR0MzZkdPREJZZ3BRUTgxR0t1V3c?oc=5"
-    }
-   ],
-   "date": "2026-11-30T14:05:52.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.3
-  },
-  {
-   "id": "mistral-multimodal-embed-alias-contrastral",
-   "title": "Mistral Multimodal Embed, alias Contrastral",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJWDRqdzZmZndXVDVFOHFQWVp0UFRUM1JTQWRXeGRiS1RXY1NZOHRuS1MxZFVUSXV0MUo5YTFNXy1ETEZKNHBHeGJhN1UzRlNpRXRkQ3FjX254WDhwR3BoQ1h3?oc=5",
-   "summary": "",
-   "sources": [
-    "mistral.ai"
-   ],
-   "articles": [
-    {
-     "source": "mistral.ai",
-     "title": "Mistral Multimodal Embed, alias Contrastral",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJWDRqdzZmZndXVDVFOHFQWVp0UFRUM1JTQWRXeGRiS1RXY1NZOHRuS1MxZFVUSXV0MUo5YTFNXy1ETEZKNHBHeGJhN1UzRlNpRXRkQ3FjX254WDhwR3BoQ1h3?oc=5"
-    }
-   ],
-   "date": "2026-11-30T14:20:28.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.3
-  },
-  {
-   "id": "le-112-peut-il-savoir-plus-tot-quand-envoyer-des-renforts-le-retour-d-experience",
-   "title": "Le 112 peut-il savoir plus tôt quand envoyer des renforts ? Le retour d’expérience néerlandais",
-   "url": "https://www.frenchweb.fr/breaking-news/le-112-peut-il-savoir-plus-tot-quand-envoyer-des-renforts-le-retour-d-experience-neerlandais/c3647320-ebf9-4495-b348-2b941d2a77b6?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "summary": "Le 112 peut-il savoir plus tôt quand envoyer des renforts ? Le retour d’expérience néerlandais",
-   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
-   "sources": [
-    "FrenchWeb"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "Le 112 peut-il savoir plus tôt quand envoyer des renforts ? Le retour d’expérience néerlandais",
-     "url": "https://www.frenchweb.fr/breaking-news/le-112-peut-il-savoir-plus-tot-quand-envoyer-des-renforts-le-retour-d-experience-neerlandais/c3647320-ebf9-4495-b348-2b941d2a77b6?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
-    }
-   ],
-   "date": "2026-11-30T14:55:16.000Z",
-   "categories": [],
-   "score": 3.3
-  },
-  {
-   "id": "a-clamecy-l-entrepreneur-hubert-pedurand-veut-essayer-de-faire-la-passerelle-ent",
-   "title": "À Clamecy, l’entrepreneur Hubert Pédurand veut “essayer de faire la passerelle entre l’IA et la réindustrialisation”",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVDY1NGtWUENWQlllSnV6OVpGZ0VlN0xoR1RNM2ktVEFsZF9FSGVnZ3RacmF1eXhCTXdwZU5VUUdCYVlnYU00VFdvWW9EdjFsYTRGT2thZzI2NjM2a3lldFdtUUt0dXB6RjB6Qzh4RE4tb3VDWS1YaFlJMUdBYUp6d252dG1lZWlBeDloOHZpNEQ1SGl2amoyUTlDU1k1MDdtamhTUmxHNWhFbkhkTnhFWkNrckZVeDRPNm5jcUxMc1ZOTzJpOHpidlljdnVOZGFPQjhWT1FaZHFUVVhQVERYRUVmVUFNci02X1dseEtRX01tS05XNzFRU0hhVQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Le Journal du Centre"
-   ],
-   "articles": [
-    {
-     "source": "Le Journal du Centre",
-     "title": "À Clamecy, l’entrepreneur Hubert Pédurand veut “essayer de faire la passerelle entre l’IA et la réindustrialisation”",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVDY1NGtWUENWQlllSnV6OVpGZ0VlN0xoR1RNM2ktVEFsZF9FSGVnZ3RacmF1eXhCTXdwZU5VUUdCYVlnYU00VFdvWW9EdjFsYTRGT2thZzI2NjM2a3lldFdtUUt0dXB6RjB6Qzh4RE4tb3VDWS1YaFlJMUdBYUp6d252dG1lZWlBeDloOHZpNEQ1SGl2amoyUTlDU1k1MDdtamhTUmxHNWhFbkhkTnhFWkNrckZVeDRPNm5jcUxMc1ZOTzJpOHpidlljdnVOZGFPQjhWT1FaZHFUVVhQVERYRUVmVUFNci02X1dseEtRX01tS05XNzFRU0hhVQ?oc=5"
-    }
-   ],
-   "date": "2026-11-30T13:00:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.2
+   "score": 3.1
   },
   {
    "id": "sillage-l-outil-ia-qui-revolutionne-la-prospection-b2b-en-analysant-les-reseaux-",
@@ -1404,6 +1411,27 @@
    "score": 3
   },
   {
+   "id": "mistral-multimodal-embed-alias-contrastral",
+   "title": "Mistral Multimodal Embed, alias Contrastral",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJWDRqdzZmZndXVDVFOHFQWVp0UFRUM1JTQWRXeGRiS1RXY1NZOHRuS1MxZFVUSXV0MUo5YTFNXy1ETEZKNHBHeGJhN1UzRlNpRXRkQ3FjX254WDhwR3BoQ1h3?oc=5",
+   "summary": "",
+   "sources": [
+    "mistral.ai"
+   ],
+   "articles": [
+    {
+     "source": "mistral.ai",
+     "title": "Mistral Multimodal Embed, alias Contrastral",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJWDRqdzZmZndXVDVFOHFQWVp0UFRUM1JTQWRXeGRiS1RXY1NZOHRuS1MxZFVUSXV0MUo5YTFNXy1ETEZKNHBHeGJhN1UzRlNpRXRkQ3FjX254WDhwR3BoQ1h3?oc=5"
+    }
+   ],
+   "date": "2026-11-30T14:20:28.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
    "id": "mistral-small-4-dans-firefox-3-modeles-au-choix",
    "title": "Mistral Small 4 dans Firefox : 3 modèles au choix",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVmVIZUFTMnJpdjlmWWlkYjFUcGFYS0JyTlZrc1NsX3lmUXBYUkRCSDFaSXJkWFI2MW5wdG1yR0VTYkozdktRZ19ZZzkxYmVVSFF5a29SVUl3WExjVWMxMHB2TFR6dF9FVDNkODlCVDFra2lUeUhsd0tzcnVXNTcyQ3AwZEVUTl85MEE?oc=5",
@@ -1425,24 +1453,23 @@
    "score": 3
   },
   {
-   "id": "artprice-by-artmarket-com-confronte-au-plus-grand-choc-anthropologique-de-l-hist",
-   "title": "Artprice by Artmarket.com : Confronté au plus grand choc anthropologique de l'histoire humaine suscité par l'IA, le « Livre-Monde » (Dialogue entre un penseur et l'IA) esquisse une Troisième Voie humaniste et lance un appel pressant pour les jeunes générati",
-   "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOTjlhSXpkdHdRd0o0SmJwVTgtRHJ1WVhveXNmQVpmbW9lNjJHcWNjblNCdEVmOUtpbWN0WFB5RVFvcG9EbXVOeW91SHlpYlBCc290R0hJNkhyajZ6ZWRUZmVHWklOUWVvUlRnN2x5UzY5OHc3cGZOY3RpaW5UTUE4cEFRcVJZZlpYdm1PdkNhSWJ0R005bVdpRTR3clVDNlhiUTE2emtHVVREWjRERDJCM3Y0UXZwWEUtZ0Ytd0tvR2F0NjFFVXJsaFpqR19nSWVXLThTRUNFMXJtTk9PbWxRdm1wbENqNGxpcGNkYUt1QVhRbkI1VEpDMWhCUXhKZ1RMTnFUZmN1dW9WdXRqRUV5T1c1OVhjdzJDbk03NVU4VnI2allfWVJHRWlJZmxad0t4Q0kwZjBCd1NjYVFZNnI2dnFRWkFROWhxbGhQdlU5M3FIeml5OVh4YmlqY01DTnZyclB0OW1IT3hqZ2RUR0VyLXJhUXdOQzV2M0hDRU95Q1NURVhLS2xoN3lvbVl2b3FkYTVhMWVaZ1lFUk0?oc=5",
-   "summary": "",
+   "id": "le-112-peut-il-savoir-plus-tot-quand-envoyer-des-renforts-le-retour-d-experience",
+   "title": "Le 112 peut-il savoir plus tôt quand envoyer des renforts ? Le retour d’expérience néerlandais",
+   "url": "https://www.frenchweb.fr/breaking-news/le-112-peut-il-savoir-plus-tot-quand-envoyer-des-renforts-le-retour-d-experience-neerlandais/c3647320-ebf9-4495-b348-2b941d2a77b6?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "summary": "Le 112 peut-il savoir plus tôt quand envoyer des renforts ? Le retour d’expérience néerlandais",
+   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
    "sources": [
-    "PR Newswire"
+    "FrenchWeb"
    ],
    "articles": [
     {
-     "source": "PR Newswire",
-     "title": "Artprice by Artmarket.com : Confronté au plus grand choc anthropologique de l'histoire humaine suscité par l'IA, le « Livre-Monde » (Dialogue entre un penseur et l'IA) esquisse une Troisième Voie humaniste et lance un appel pressant pour les jeunes générati",
-     "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOTjlhSXpkdHdRd0o0SmJwVTgtRHJ1WVhveXNmQVpmbW9lNjJHcWNjblNCdEVmOUtpbWN0WFB5RVFvcG9EbXVOeW91SHlpYlBCc290R0hJNkhyajZ6ZWRUZmVHWklOUWVvUlRnN2x5UzY5OHc3cGZOY3RpaW5UTUE4cEFRcVJZZlpYdm1PdkNhSWJ0R005bVdpRTR3clVDNlhiUTE2emtHVVREWjRERDJCM3Y0UXZwWEUtZ0Ytd0tvR2F0NjFFVXJsaFpqR19nSWVXLThTRUNFMXJtTk9PbWxRdm1wbENqNGxpcGNkYUt1QVhRbkI1VEpDMWhCUXhKZ1RMTnFUZmN1dW9WdXRqRUV5T1c1OVhjdzJDbk03NVU4VnI2allfWVJHRWlJZmxad0t4Q0kwZjBCd1NjYVFZNnI2dnFRWkFROWhxbGhQdlU5M3FIeml5OVh4YmlqY01DTnZyclB0OW1IT3hqZ2RUR0VyLXJhUXdOQzV2M0hDRU95Q1NURVhLS2xoN3lvbVl2b3FkYTVhMWVaZ1lFUk0?oc=5"
+     "source": "FrenchWeb",
+     "title": "Le 112 peut-il savoir plus tôt quand envoyer des renforts ? Le retour d’expérience néerlandais",
+     "url": "https://www.frenchweb.fr/breaking-news/le-112-peut-il-savoir-plus-tot-quand-envoyer-des-renforts-le-retour-d-experience-neerlandais/c3647320-ebf9-4495-b348-2b941d2a77b6?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
     }
    ],
-   "date": "2026-11-30T11:07:00.000Z",
-   "categories": [
-    "IA"
-   ],
+   "date": "2026-11-30T14:55:16.000Z",
+   "categories": [],
    "score": 3
   },
   {
@@ -1490,25 +1517,6 @@
    "date": "2026-11-30T10:24:07.000Z",
    "categories": [],
    "score": 2
-  },
-  {
-   "id": "comment-l-abonnement-est-devenu-le-moteur-de-croissance-des-startups-du-bien-etr",
-   "title": "Comment l’abonnement est devenu le moteur de croissance des startups du bien-être ?",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONUtELW9ha3g5ZGZYZmNRcFBWNDBYeWxVVF84YkVCSmRKX1FaZHJ0a2tJT2EyZUFlbXBVOGJoc2ZYT25IbTM1VEdLZTdMLVdwU1NVcE5SWDk4ZlVUVFJtaUJ6U1BvZ0xUaW5xZWdDaDZEQ05DMDAwaGFFUUtmZlNVeTRaa0dINmVmRGVKLWk5dEJMX1F0bkpSTjlBdUdqSkstWjZ2eS1NeWhqOUV1VG9fckdmQkRlNXNCZnNvZDBoem1aSXc?oc=5",
-   "summary": "",
-   "sources": [
-    "Bpifrance"
-   ],
-   "articles": [
-    {
-     "source": "Bpifrance",
-     "title": "Comment l’abonnement est devenu le moteur de croissance des startups du bien-être ?",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONUtELW9ha3g5ZGZYZmNRcFBWNDBYeWxVVF84YkVCSmRKX1FaZHJ0a2tJT2EyZUFlbXBVOGJoc2ZYT25IbTM1VEdLZTdMLVdwU1NVcE5SWDk4ZlVUVFJtaUJ6U1BvZ0xUaW5xZWdDaDZEQ05DMDAwaGFFUUtmZlNVeTRaa0dINmVmRGVKLWk5dEJMX1F0bkpSTjlBdUdqSkstWjZ2eS1NeWhqOUV1VG9fckdmQkRlNXNCZnNvZDBoem1aSXc?oc=5"
-    }
-   ],
-   "date": "2026-11-30T05:24:20.000Z",
-   "categories": [],
-   "score": 1
   }
  ]
 }
