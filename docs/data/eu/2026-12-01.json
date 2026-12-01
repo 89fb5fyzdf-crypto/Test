@@ -1,11 +1,11 @@
 {
  "date": "2026-12-01",
- "generatedAt": "2026-12-01T19:15:11.288Z",
+ "generatedAt": "2026-12-01T22:13:18.172Z",
  "windowHours": 36,
  "counts": {
-  "articles": 34,
-  "raw": 61,
-  "media": 14
+  "articles": 30,
+  "raw": 53,
+  "media": 13
  },
  "scope": "eu",
  "lang": "en",
@@ -23,7 +23,7 @@
   {
    "source": "Financial Times",
    "ok": true,
-   "items": 2
+   "items": 3
   },
   {
    "source": "Google News · Europe scaleup mega round billion",
@@ -33,17 +33,17 @@
   {
    "source": "Google News · European startup raises Series",
    "ok": true,
-   "items": 29
+   "items": 50
   },
   {
    "source": "Google News · European unicorn valuation",
    "ok": true,
-   "items": 7
+   "items": 6
   },
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 57
+   "items": 32
   },
   {
    "source": "Sifted",
@@ -80,8 +80,6 @@
    "image": "https://www.uktech.news/wp-content/uploads/2026/11/Riverlane-team-1.webp",
    "sources": [
     "UKTN",
-    "Sifted",
-    "Tech.eu",
     "EU-Startups",
     "Moomoo",
     "electronics.economictimes.indiatimes.com"
@@ -91,16 +89,6 @@
      "source": "UKTN",
      "title": "Riverlane hits $1.2bn valuation with $140m Series D backed by NVIDIA and AMD",
      "url": "https://www.uktech.news/news/riverlane-hits-1-2bn-valuation-with-140m-series-d-backed-by-nvidia-and-amd-20261130"
-    },
-    {
-     "source": "Sifted",
-     "title": "Nvidia and AMD back quantum startup Riverlane in $140m Series D",
-     "url": "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/"
-    },
-    {
-     "source": "Tech.eu",
-     "title": "Riverlane secures $140M Series D to scale its quantum error correction technology",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTnpudk9sQWdXQkVycFhaanJzZUhvbE1RbHUtVTREYmRIa0otX2VKSENPQ0wyWXNPNTExenppNktWdGJQX1BPTVRYWnBTZHZZLWg4N3FybjNhNUdmakFuYjNXaHZjNXJNVXYtMG12Mmx4RG1uUDNXY01TaDh6akxNejdEczFhVXVPcy1ZSFVTQk96STd0MjlrX2VGTnVxMm12RGdCOURzc0V3Tktn?oc=5"
     },
     {
      "source": "EU-Startups",
@@ -145,13 +133,13 @@
      }
     ]
    },
-   "date": "2026-11-30T09:00:15.000Z",
+   "date": "2026-11-30T11:06:54.000Z",
    "categories": [
     "Funding",
     "Unicorns & scale-ups",
     "Policy & ecosystem"
    ],
-   "score": 34
+   "score": 30
   },
   {
    "id": "aries-global-secures-500m-to-accelerate-ai-transformation-across-b2b-technology-",
@@ -180,35 +168,7 @@
     "M&A & IPOs",
     "AI"
    ],
-   "score": 26.1
-  },
-  {
-   "id": "uk-ministry-of-defence-and-bridgepoint-unlock-500m-in-private-capital-to-close-d",
-   "title": "UK Ministry of Defence and Bridgepoint unlock £500M in private capital to close defence scaleup funding gap",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSkdpYUlRSFhEZmdvTzNRZ3RrX1ZVYWR0SXlwSkVQTlZNQnpNQjA3b2tua2duSnY1Y0ZUYXJWVXJmaTRpV29vNkJHYVFYMUlRVFF2eFo3em9tWE04WXRYSWNLNm1fOHNSMnJpSnN0NGduMl9VeFRnNkpFUXMyVGltVlRSNDNJenpQVDJfVmVHenVCVW1XUHZmOWRxb2VEeDJUeUc5U082aTlDSV9xMkVtWWVWVGNZcXZraXNwRVFpdlNuWmxQa21SNGd3cktZWmhKTmc?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu",
-    "UA.NEWS"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "UK Ministry of Defence and Bridgepoint unlock £500M in private capital to close defence scaleup funding gap",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSkdpYUlRSFhEZmdvTzNRZ3RrX1ZVYWR0SXlwSkVQTlZNQnpNQjA3b2tua2duSnY1Y0ZUYXJWVXJmaTRpV29vNkJHYVFYMUlRVFF2eFo3em9tWE04WXRYSWNLNm1fOHNSMnJpSnN0NGduMl9VeFRnNkpFUXMyVGltVlRSNDNJenpQVDJfVmVHenVCVW1XUHZmOWRxb2VEeDJUeUc5U082aTlDSV9xMkVtWWVWVGNZcXZraXNwRVFpdlNuWmxQa21SNGd3cktZWmhKTmc?oc=5"
-    },
-    {
-     "source": "UA.NEWS",
-     "title": "UK MoD and Bridgepoint to raise £500m for defence firms",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORFF2TnpzeGhYcTF6SENoQmw2MTkyNm1LR2FIemIwSTgwWUxDUWllbDlGSFJ1bVo3aER0TXlaSmhTc1UxeEhCZ3luY05HY0pWU251Njd5TGJwSkR1Vy1GSzZURndEQ3J2U0x6SC0yTk0zNTY1Tm5WSlZyMFdKczlwRl81Y3VyNVEyc1A5Z1JXX3lISC1uU3NBTC1jdkJrMFlxTkF5d2NZWU1OWVZWOGMyczQ3UnRITGF1cGZ2N3gtbUNZcTdC?oc=5"
-    }
-   ],
-   "date": "2026-11-30T09:31:25.000Z",
-   "categories": [
-    "Funding",
-    "Unicorns & scale-ups"
-   ],
-   "score": 22
+   "score": 25.8
   },
   {
    "id": "mwm-secures-150m-to-accelerate-mobile-app-acquisitions-and-expand-its-ai-platfor",
@@ -225,13 +185,75 @@
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRUpFQW45aFlfTUphTXFDTTBfTkZsc1lzX0NDRHl2NEV1c2p3OHJZVm8zX1BmQ25lbU13TXRuZ19FZS1vbmpWZ09YUXVZWVBPTEFqRFA0ZHBQc3BFQTl4TDlVa25oSzh2YmRrWUVpM1lULWpvc2pVa2pLdkJJdU5EUU5oaExFUTJBWW1xWDlpakt4b21UU2VjRWlVUkhOZ09SMC1UZTJ5SG5ieXpqMHc?oc=5"
     }
    ],
-   "date": "2026-12-01T15:00:37.000Z",
+   "date": "2026-12-01T15:00:42.000Z",
    "categories": [
     "Funding",
     "M&A & IPOs",
     "AI"
    ],
-   "score": 21.6
+   "score": 21.4
+  },
+  {
+   "id": "uk-ministry-of-defence-and-bridgepoint-unlock-500m-in-private-capital-to-close-d",
+   "title": "UK Ministry of Defence and Bridgepoint unlock £500M in private capital to close defence scaleup funding gap",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSkdpYUlRSFhEZmdvTzNRZ3RrX1ZVYWR0SXlwSkVQTlZNQnpNQjA3b2tua2duSnY1Y0ZUYXJWVXJmaTRpV29vNkJHYVFYMUlRVFF2eFo3em9tWE04WXRYSWNLNm1fOHNSMnJpSnN0NGduMl9VeFRnNkpFUXMyVGltVlRSNDNJenpQVDJfVmVHenVCVW1XUHZmOWRxb2VEeDJUeUc5U082aTlDSV9xMkVtWWVWVGNZcXZraXNwRVFpdlNuWmxQa21SNGd3cktZWmhKTmc?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "UK Ministry of Defence and Bridgepoint unlock £500M in private capital to close defence scaleup funding gap",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSkdpYUlRSFhEZmdvTzNRZ3RrX1ZVYWR0SXlwSkVQTlZNQnpNQjA3b2tua2duSnY1Y0ZUYXJWVXJmaTRpV29vNkJHYVFYMUlRVFF2eFo3em9tWE04WXRYSWNLNm1fOHNSMnJpSnN0NGduMl9VeFRnNkpFUXMyVGltVlRSNDNJenpQVDJfVmVHenVCVW1XUHZmOWRxb2VEeDJUeUc5U082aTlDSV9xMkVtWWVWVGNZcXZraXNwRVFpdlNuWmxQa21SNGd3cktZWmhKTmc?oc=5"
+    }
+   ],
+   "date": "2026-11-30T10:25:35.000Z",
+   "categories": [
+    "Funding",
+    "Unicorns & scale-ups"
+   ],
+   "score": 20
+  },
+  {
+   "id": "exclusive-atomico-plural-thomas-wolf-back-sunrise-robotics-in-40m-round",
+   "title": "Exclusive: Atomico, Plural, Thomas Wolf back Sunrise Robotics in $40m round",
+   "url": "https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics/",
+   "summary": "",
+   "sources": [
+    "Sifted",
+    "Tech.eu",
+    "EU-Startups",
+    "Wowtale"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "Exclusive: Atomico, Plural, Thomas Wolf back Sunrise Robotics in $40m round",
+     "url": "https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics/"
+    },
+    {
+     "source": "Tech.eu",
+     "title": "Sunrise Robotics raises $40M",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fWTdQNGhXUklvc29VZVlXSmRWbDc4RnZrWkZ3dUwtNjBEQ2xodnRmcHg4eG96cWp4MkFqSW91c0xjZ2pzVUo2R1NjekdVMlRuVEU0TUlOdU5PLW14c050YXlVOGpBUQ?oc=5"
+    },
+    {
+     "source": "EU-Startups",
+     "title": "Sunrise Robotics raises €36.62 million to tackle Europe’s industrial labour shortage with intelligent robots",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOV3o1WG9ZeTFhRUcyYnJrTjE3YmpIdmFtWk5zOVBmdms2MGJfOWhlV2wwb3RtYXpwWHc3ZW0wNVV6YVlrN200S0VKNmhYbFdtQ2RCczhMNlFBcGx5WkRGSUx3anhJb0xzbDNJNFNpaGxtQTBDTmNIbzR4STM4VnliZkcwUnB3V21VR2lETjd0TjJ1THo2c0dpVF94Tl9EVE5UcDA3ajIweHFCeFpHTEZzckJCRFQ0cVRLWG9pNFU0MnVmaGI3TEZ6R1FTNnlqMUFYemFjdUtINGZWaWdIazVVdk9iaWRZSTNVU1E?oc=5"
+    },
+    {
+     "source": "Wowtale",
+     "title": "Sunrise Robotics Raises $40M Series A to Put AI Robot Cells on European Factory Floors",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GdUJVbG9ndVVoekp0eUhERjBBUWJKNG1yQlNLZ01kUkVkOWVoTkZaODUxcXRSR2Zaa3VaSDVkdTEteHJ1T2N5cW9KcjVQc0FpMHJV?oc=5"
+    }
+   ],
+   "date": "2026-12-01T05:00:31.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 19.9
   },
   {
    "id": "british-tech-startups-bag-first-contracts-under-180m-sovereign-ai-scheme",
@@ -254,24 +276,24 @@
     "AI",
     "Policy & ecosystem"
    ],
-   "score": 19.4
+   "score": 19.2
   },
   {
-   "id": "european-tech-weekly-recap-over-559m-invested-across-60-deals",
-   "title": "European tech weekly recap: Over €559M invested across 60+ deals",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZnNpVmJ6WmQxX2pGQ2ZsNFU4QTVqTTZiazJFVDlkT0VSM1Bjdy1QZ04yTGttWFI1SVJSeVVmUE9mdXZyd3NhNkJ5OV83YUdpZGthWnYydFBhWThYVzVQaW11QU5nRFBfV3BwdU5DLU5VSTJZbHY0MHpJS2NPU2dWZjJCbXpuQlhFR3dyc005ZTN3WTBTTFUw?oc=5",
+   "id": "six-snapshots-behind-czechia-s-18-1-billion-startup-value",
+   "title": "Six Snapshots Behind Czechia’s $18.1 Billion Startup Value",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTV9iMDhFbG1oZEtsT3VFRFR3UVpiSW81cUNTMTZ6alNENFFZaUhFekQ0TjhuZ3lHRVVKUHBvU2tnT3NobmZ1M1d1Q1RRcGpDV3hxbFU0WG1IcDVaRlE2WEtwa2xmNlVTOXNkT0ZUS21zVXVjSW91UW9VQ2U5N2dzekkyeW9qVFBwQlVhVnU3dw?oc=5",
    "summary": "",
    "sources": [
-    "Tech.eu"
+    "The Recursive"
    ],
    "articles": [
     {
-     "source": "Tech.eu",
-     "title": "European tech weekly recap: Over €559M invested across 60+ deals",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZnNpVmJ6WmQxX2pGQ2ZsNFU4QTVqTTZiazJFVDlkT0VSM1Bjdy1QZ04yTGttWFI1SVJSeVVmUE9mdXZyd3NhNkJ5OV83YUdpZGthWnYydFBhWThYVzVQaW11QU5nRFBfV3BwdU5DLU5VSTJZbHY0MHpJS2NPU2dWZjJCbXpuQlhFR3dyc005ZTN3WTBTTFUw?oc=5"
+     "source": "The Recursive",
+     "title": "Six Snapshots Behind Czechia’s $18.1 Billion Startup Value",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTV9iMDhFbG1oZEtsT3VFRFR3UVpiSW81cUNTMTZ6alNENFFZaUhFekQ0TjhuZ3lHRVVKUHBvU2tnT3NobmZ1M1d1Q1RRcGpDV3hxbFU0WG1IcDVaRlE2WEtwa2xmNlVTOXNkT0ZUS21zVXVjSW91UW9VQ2U5N2dzekkyeW9qVFBwQlVhVnU3dw?oc=5"
     }
    ],
-   "date": "2026-11-30T08:30:55.000Z",
+   "date": "2026-11-30T11:37:29.000Z",
    "categories": [
     "Funding"
    ],
@@ -298,39 +320,6 @@
     "Policy & ecosystem"
    ],
    "score": 16
-  },
-  {
-   "id": "exclusive-atomico-plural-thomas-wolf-back-sunrise-robotics-in-40m-round",
-   "title": "Exclusive: Atomico, Plural, Thomas Wolf back Sunrise Robotics in $40m round",
-   "url": "https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics/",
-   "summary": "",
-   "sources": [
-    "Sifted",
-    "Tech.eu",
-    "EU-Startups"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "Exclusive: Atomico, Plural, Thomas Wolf back Sunrise Robotics in $40m round",
-     "url": "https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics/"
-    },
-    {
-     "source": "Tech.eu",
-     "title": "Sunrise Robotics raises $40M",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fWTdQNGhXUklvc29VZVlXSmRWbDc4RnZrWkZ3dUwtNjBEQ2xodnRmcHg4eG96cWp4MkFqSW91c0xjZ2pzVUo2R1NjekdVMlRuVEU0TUlOdU5PLW14c050YXlVOGpBUQ?oc=5"
-    },
-    {
-     "source": "EU-Startups",
-     "title": "Sunrise Robotics raises €36.62 million to tackle Europe’s industrial labour shortage with intelligent robots",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOV3o1WG9ZeTFhRUcyYnJrTjE3YmpIdmFtWk5zOVBmdms2MGJfOWhlV2wwb3RtYXpwWHc3ZW0wNVV6YVlrN200S0VKNmhYbFdtQ2RCczhMNlFBcGx5WkRGSUx3anhJb0xzbDNJNFNpaGxtQTBDTmNIbzR4STM4VnliZkcwUnB3V21VR2lETjd0TjJ1THo2c0dpVF94Tl9EVE5UcDA3ajIweHFCeFpHTEZzckJCRFQ0cVRLWG9pNFU0MnVmaGI3TEZ6R1FTNnlqMUFYemFjdUtINGZWaWdIazVVdk9iaWRZSTNVU1E?oc=5"
-    }
-   ],
-   "date": "2026-12-01T05:00:31.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 15.3
   },
   {
    "id": "uk-sets-out-to-close-its-defencetech-funding-gap-with-598-million-to-support-5-0",
@@ -380,7 +369,7 @@
     "Funding",
     "AI"
    ],
-   "score": 14.1
+   "score": 13.8
   },
   {
    "id": "newtwen-secures-7-5m-to-expand-its-twin-fabrica-platform-for-embedded-physical-a",
@@ -408,7 +397,7 @@
     "Funding",
     "AI"
    ],
-   "score": 13
+   "score": 12.7
   },
   {
    "id": "now-vision-secures-2m-in-pre-seed-funding-for-ai-powered-construction-site-monit",
@@ -430,7 +419,7 @@
     "Funding",
     "AI"
    ],
-   "score": 11.1
+   "score": 10.9
   },
   {
    "id": "cenotian-raises-48m-to-make-industrial-robotics-a-new-asset-class-and-power-the-",
@@ -447,33 +436,11 @@
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUFlQbEM3eUFaUnVhemozcmM4R0xKOFFZR21fZUZIdFE1N1V3SnlFQU1tT3dVYmZ0NWJXSWl2Q3N3TS1obVpWNjl0Vm1RVFl5UUlNY3I4a01fbGR0QllNeFI5QS1QYzVQQV9JN1podkMtWW1neFd6Tk9VMDhJQ0VtMG5JaGxFZ2kwZlk4NjFzdENwTl9HS0hRTTBUaWZIS2diT1I0MndnbWN2dHNxc3plb2w0QUVFWmRGRjljVV9CY25ISG5kak1DcmV5SXFYOGlEeVhDVVBJVVdSTEk3Vk1j?oc=5"
     }
    ],
-   "date": "2026-12-01T14:00:20.000Z",
+   "date": "2026-12-01T14:00:58.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 10.6
-  },
-  {
-   "id": "visium-raises-9m-to-scale-agentic-ai-across-life-sciences-and-specialty-chemical",
-   "title": "Visium raises $9M to scale agentic AI across life sciences and specialty chemicals",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ0tEelVZUWZhMnZSWWNaRm55STJZSWhwT3I3Rkd0WndiR3ZqcTU4SmVqRTFBUEZwVnY1M3RPa1pUVmZJaDRPd0t4c1ptMkUyQ3V2U3l0d2xTdFRLdmI2cHcyT1VTbUZLQzdTR0h1YnRpZ2prRE1VRWdpai1NUFlGYjBrUnZ6eEMtZ2c2Tkl4b1dFU3AtY2FmZlV1WlFMcFV2TkZhcTdtSkNBdUlaemc?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Visium raises $9M to scale agentic AI across life sciences and specialty chemicals",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ0tEelVZUWZhMnZSWWNaRm55STJZSWhwT3I3Rkd0WndiR3ZqcTU4SmVqRTFBUEZwVnY1M3RPa1pUVmZJaDRPd0t4c1ptMkUyQ3V2U3l0d2xTdFRLdmI2cHcyT1VTbUZLQzdTR0h1YnRpZ2prRE1VRWdpai1NUFlGYjBrUnZ6eEMtZ2c2Tkl4b1dFU3AtY2FmZlV1WlFMcFV2TkZhcTdtSkNBdUlaemc?oc=5"
-    }
-   ],
-   "date": "2026-12-01T08:00:53.000Z",
-   "categories": [
-    "Funding",
-    "AI"
-   ],
-   "score": 10.1
+   "score": 10.3
   },
   {
    "id": "denmark-s-eifo-commits-34-2m-to-help-deeptech-startups-bridge-the-lab-to-market-",
@@ -497,6 +464,28 @@
    "score": 10
   },
   {
+   "id": "visium-raises-9m-to-scale-agentic-ai-across-life-sciences-and-specialty-chemical",
+   "title": "Visium raises $9M to scale agentic AI across life sciences and specialty chemicals",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ0tEelVZUWZhMnZSWWNaRm55STJZSWhwT3I3Rkd0WndiR3ZqcTU4SmVqRTFBUEZwVnY1M3RPa1pUVmZJaDRPd0t4c1ptMkUyQ3V2U3l0d2xTdFRLdmI2cHcyT1VTbUZLQzdTR0h1YnRpZ2prRE1VRWdpai1NUFlGYjBrUnZ6eEMtZ2c2Tkl4b1dFU3AtY2FmZlV1WlFMcFV2TkZhcTdtSkNBdUlaemc?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Visium raises $9M to scale agentic AI across life sciences and specialty chemicals",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ0tEelVZUWZhMnZSWWNaRm55STJZSWhwT3I3Rkd0WndiR3ZqcTU4SmVqRTFBUEZwVnY1M3RPa1pUVmZJaDRPd0t4c1ptMkUyQ3V2U3l0d2xTdFRLdmI2cHcyT1VTbUZLQzdTR0h1YnRpZ2prRE1VRWdpai1NUFlGYjBrUnZ6eEMtZ2c2Tkl4b1dFU3AtY2FmZlV1WlFMcFV2TkZhcTdtSkNBdUlaemc?oc=5"
+    }
+   ],
+   "date": "2026-12-01T08:00:53.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 9.8
+  },
+  {
    "id": "india-s-exovolt-energy-acquires-majority-stake-in-austrian-solar-heating-special",
    "title": "India's Exovolt Energy acquires majority stake in Austrian solar heating specialist my-PV",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNelh2SVAwUGt2SWw2amhCMlVuektObTF5a2QxWmpBSVFpWFg3YzN0UFpfVnVZbkJpWFozLVFDZFdmajJldm5tcnl1LWtwS2lLVVRmUU1aRXVIZU0zdGQwNEZZWjdTMV9tdGE0Q0pqOTFxUHdjYnZMYzFPcXp3d2hYREhyQjFFa2RFVU4tb1lPZ1VUa0RNeHp5SEVqdWtyOVdkdWpqcThTUDJia09aX1ZmYVhMVEpDUHc?oc=5",
@@ -511,11 +500,11 @@
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNelh2SVAwUGt2SWw2amhCMlVuektObTF5a2QxWmpBSVFpWFg3YzN0UFpfVnVZbkJpWFozLVFDZFdmajJldm5tcnl1LWtwS2lLVVRmUU1aRXVIZU0zdGQwNEZZWjdTMV9tdGE0Q0pqOTFxUHdjYnZMYzFPcXp3d2hYREhyQjFFa2RFVU4tb1lPZ1VUa0RNeHp5SEVqdWtyOVdkdWpqcThTUDJia09aX1ZmYVhMVEpDUHc?oc=5"
     }
    ],
-   "date": "2026-12-01T15:17:46.000Z",
+   "date": "2026-12-01T15:20:49.000Z",
    "categories": [
     "M&A & IPOs"
    ],
-   "score": 9.7
+   "score": 9.4
   },
   {
    "id": "the-weird-vanishing-of-uk-seed-investors",
@@ -536,50 +525,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 8.8
-  },
-  {
-   "id": "dutch-fund-backs-ukrainian-counter-drone-start-up",
-   "title": "Dutch Fund Backs Ukrainian Counter-Drone Start-Up",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSEptYXZSTnRvUHJ3QWR6RHRlNDQyNzZFUmZPTS1mOW42RlZNVTBtOVJIRlNpS3VtNlBrWmV0b0dxYkFxaTFTbXVlbVBlRWR1VzM3YVpmLW8yaFI5SEVfbGJSbGJPcE56V05Nbk1jY1lOc1lWaUtyVXFHcUNxTGY2U1Y0Wi1ya0VFTjU2Nk5XTWs?oc=5",
-   "summary": "",
-   "sources": [
-    "Wisevoter"
-   ],
-   "articles": [
-    {
-     "source": "Wisevoter",
-     "title": "Dutch Fund Backs Ukrainian Counter-Drone Start-Up",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSEptYXZSTnRvUHJ3QWR6RHRlNDQyNzZFUmZPTS1mOW42RlZNVTBtOVJIRlNpS3VtNlBrWmV0b0dxYkFxaTFTbXVlbVBlRWR1VzM3YVpmLW8yaFI5SEVfbGJSbGJPcE56V05Nbk1jY1lOc1lWaUtyVXFHcUNxTGY2U1Y0Wi1ya0VFTjU2Nk5XTWs?oc=5"
-    }
-   ],
-   "date": "2026-11-30T12:44:45.000Z",
-   "categories": [
-    "Funding",
-    "Policy & ecosystem"
-   ],
-   "score": 8
-  },
-  {
-   "id": "bugbiome-raises-2-5m-to-advance-microbial-crop-protection-solutions",
-   "title": "BugBiome raises £2.5M to advance microbial crop protection solutions",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeXE2WTkyRjNwREZTMW9XUnJMNXpUaDN5aW5NTXk4N0hDTmVEbFVGV2tUNjBxSEJIajlQUmJPZXc0c1hEUzc1alJyQUNKX3F3N2pzTWVuVG03dTZWT3hkN1ZLdEFXc0czX3I5NU9HUGlkUXl2S29DbjlaZl9yTkFQVTBpamtjVUdCSjM5cnFZeHB3YWRPek1lUS14TFM?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "BugBiome raises £2.5M to advance microbial crop protection solutions",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeXE2WTkyRjNwREZTMW9XUnJMNXpUaDN5aW5NTXk4N0hDTmVEbFVGV2tUNjBxSEJIajlQUmJPZXc0c1hEUzc1alJyQUNKX3F3N2pzTWVuVG03dTZWT3hkN1ZLdEFXc0czX3I5NU9HUGlkUXl2S29DbjlaZl9yTkFQVTBpamtjVUdCSjM5cnFZeHB3YWRPek1lUS14TFM?oc=5"
-    }
-   ],
-   "date": "2026-11-30T10:00:35.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 7
+   "score": 8.6
   },
   {
    "id": "ex-adyen-staffers-get-1-5-million-for-payment-infrastructure-startup",
@@ -621,7 +567,7 @@
    "categories": [
     "AI"
    ],
-   "score": 6.2
+   "score": 6
   },
   {
    "id": "nesprit-doubles-down-on-central-and-eastern-european-climatetech-with-second-fun",
@@ -645,42 +591,21 @@
    "score": 6
   },
   {
-   "id": "europe-has-twice-as-many-climate-tech-startups-as-the-u-s-why-is-growth-capital-",
-   "title": "Europe Has Twice As Many Climate Tech Startups As The U.S. Why Is Growth Capital Harder To Raise?",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQUdyVkZYQ0xKeV9aU3A4Y1g1R1RnWHAyZEpiNUlGOUhKWDhUNzVWUmozNU1aSkthVklCMC1qRkt2elAyN0R5Ql9Jb1Q4MlIwWEdIcl9kblBIbTIwaWdvVEJlTlRLVmJ5NFppNFFhdTRHOG5BRDNXUzFXak9yYTJzXzVvU01MVGEwbUhLXzRZeXFzMnB6QnZJamtVWjN5WkhrWkY5LXlyREpnMUUtN3pmTlpGSnI4S01lZTFUUldSQS1sZ3puN042VFdXQnZraFVPSUh3QlVYWlFHLUZR?oc=5",
+   "id": "lithuanian-ace-waves-raises-8-6m-to-take-its-customer-service-agents-to-the-uk-a",
+   "title": "Lithuanian Ace Waves Raises €8.6M to Take its Customer Service Agents to the UK and US",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXowbmlnMmo5ZmZ0R2FEc1VhdUR5blNoYTc0Y1VRV3YwZ042UjV6b2hQLWF2cHdnQzhXbXRGZVNuYkROM1Ywa0JETGthNUVCY01rRXZUNlR2b1JuTlk4VFBKd25IV1MzM1lLWk01c092dE1TRmFmUW52UVJkaURWV216dlBDemRsVG5lUmU2Vm5Fa1ZORVZMbkNjcVpvR0M0ZGgyMUNrTXIwR2liR1JUZ0VfVWNQN1N0V2c?oc=5",
    "summary": "",
    "sources": [
-    "Forbes"
+    "The Recursive"
    ],
    "articles": [
     {
-     "source": "Forbes",
-     "title": "Europe Has Twice As Many Climate Tech Startups As The U.S. Why Is Growth Capital Harder To Raise?",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQUdyVkZYQ0xKeV9aU3A4Y1g1R1RnWHAyZEpiNUlGOUhKWDhUNzVWUmozNU1aSkthVklCMC1qRkt2elAyN0R5Ql9Jb1Q4MlIwWEdIcl9kblBIbTIwaWdvVEJlTlRLVmJ5NFppNFFhdTRHOG5BRDNXUzFXak9yYTJzXzVvU01MVGEwbUhLXzRZeXFzMnB6QnZJamtVWjN5WkhrWkY5LXlyREpnMUUtN3pmTlpGSnI4S01lZTFUUldSQS1sZ3puN042VFdXQnZraFVPSUh3QlVYWlFHLUZR?oc=5"
+     "source": "The Recursive",
+     "title": "Lithuanian Ace Waves Raises €8.6M to Take its Customer Service Agents to the UK and US",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXowbmlnMmo5ZmZ0R2FEc1VhdUR5blNoYTc0Y1VRV3YwZ042UjV6b2hQLWF2cHdnQzhXbXRGZVNuYkROM1Ywa0JETGthNUVCY01rRXZUNlR2b1JuTlk4VFBKd25IV1MzM1lLWk01c092dE1TRmFmUW52UVJkaURWV216dlBDemRsVG5lUmU2Vm5Fa1ZORVZMbkNjcVpvR0M0ZGgyMUNrTXIwR2liR1JUZ0VfVWNQN1N0V2c?oc=5"
     }
    ],
-   "date": "2026-11-30T13:46:39.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 6
-  },
-  {
-   "id": "exclusive-amsterdam-s-briqs-raises-1-5-million-to-enable-own-brand-merchant-fina",
-   "title": "EXCLUSIVE: Amsterdam’s Briqs raises €1.5 million to enable own-brand merchant financing for payment companies",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPa19WYWEzUWVKSkdsRkw5a2ZXeHR6dl9Kem1JSV9YTV9hLURTREVXRWpzSzRCLVFHcmxveUkzeGpfd1NHNjVZUUFFd3lPaEZGUWRpN3ZCaXY5YjdQdW5rdHBfVnhYQi1KMFVFVE9RdHA1cXBCQ1dxdEFPQ3ktclY5Y293Z3RjSG16bzNJbThRdWoxaUxnTXo4cWNpckRsX3VIX21sY28wUzVtZ0lqUmdDbnRvUV9VeFlkWkNjYzBQU01Kc0JCZE10NlEtaTByOUJ4VEVVRjdrNzJnaVl0?oc=5",
-   "summary": "",
-   "sources": [
-    "EU-Startups"
-   ],
-   "articles": [
-    {
-     "source": "EU-Startups",
-     "title": "EXCLUSIVE: Amsterdam’s Briqs raises €1.5 million to enable own-brand merchant financing for payment companies",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPa19WYWEzUWVKSkdsRkw5a2ZXeHR6dl9Kem1JSV9YTV9hLURTREVXRWpzSzRCLVFHcmxveUkzeGpfd1NHNjVZUUFFd3lPaEZGUWRpN3ZCaXY5YjdQdW5rdHBfVnhYQi1KMFVFVE9RdHA1cXBCQ1dxdEFPQ3ktclY5Y293Z3RjSG16bzNJbThRdWoxaUxnTXo4cWNpckRsX3VIX21sY28wUzVtZ0lqUmdDbnRvUV9VeFlkWkNjYzBQU01Kc0JCZE10NlEtaTByOUJ4VEVVRjdrNzJnaVl0?oc=5"
-    }
-   ],
-   "date": "2026-11-30T08:15:28.000Z",
+   "date": "2026-11-30T11:47:30.000Z",
    "categories": [
     "Funding"
    ],
@@ -708,44 +633,44 @@
    "score": 6
   },
   {
-   "id": "kuwait-investment-authority-acquires-80-stake-in-europe-s-xscale-data-centre-ven",
-   "title": "Kuwait Investment Authority Acquires 80% Stake in Europe’s xScale Data Centre Venture",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOVBLcDR3U0g5d0FNZVlSaXVyczVqeS1IZkprQzNXNlNqQVBocXdWWXMxM3RuQUI5UmI0cXE3TWJCTDNQaWFEVVF6X1Zpc2FLNXppdnAzczJVMXlTTkJwbVA5aVNNVnNld1NTTm1VZHU0X3RQR0c5MjlJaWxtaU91YV8tbXhvU0pkamUtd0g5c0JRTGRSSHZtYnN5bUpOaEtBUDdjNXB3?oc=5",
+   "id": "europe-has-twice-as-many-climate-tech-startups-as-the-u-s-why-is-growth-capital-",
+   "title": "Europe Has Twice As Many Climate Tech Startups As The U.S. Why Is Growth Capital Harder To Raise?",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQUdyVkZYQ0xKeV9aU3A4Y1g1R1RnWHAyZEpiNUlGOUhKWDhUNzVWUmozNU1aSkthVklCMC1qRkt2elAyN0R5Ql9Jb1Q4MlIwWEdIcl9kblBIbTIwaWdvVEJlTlRLVmJ5NFppNFFhdTRHOG5BRDNXUzFXak9yYTJzXzVvU01MVGEwbUhLXzRZeXFzMnB6QnZJamtVWjN5WkhrWkY5LXlyREpnMUUtN3pmTlpGSnI4S01lZTFUUldSQS1sZ3puN042VFdXQnZraFVPSUh3QlVYWlFHLUZR?oc=5",
    "summary": "",
    "sources": [
-    "waya.media"
+    "Forbes"
    ],
    "articles": [
     {
-     "source": "waya.media",
-     "title": "Kuwait Investment Authority Acquires 80% Stake in Europe’s xScale Data Centre Venture",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOVBLcDR3U0g5d0FNZVlSaXVyczVqeS1IZkprQzNXNlNqQVBocXdWWXMxM3RuQUI5UmI0cXE3TWJCTDNQaWFEVVF6X1Zpc2FLNXppdnAzczJVMXlTTkJwbVA5aVNNVnNld1NTTm1VZHU0X3RQR0c5MjlJaWxtaU91YV8tbXhvU0pkamUtd0g5c0JRTGRSSHZtYnN5bUpOaEtBUDdjNXB3?oc=5"
+     "source": "Forbes",
+     "title": "Europe Has Twice As Many Climate Tech Startups As The U.S. Why Is Growth Capital Harder To Raise?",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQUdyVkZYQ0xKeV9aU3A4Y1g1R1RnWHAyZEpiNUlGOUhKWDhUNzVWUmozNU1aSkthVklCMC1qRkt2elAyN0R5Ql9Jb1Q4MlIwWEdIcl9kblBIbTIwaWdvVEJlTlRLVmJ5NFppNFFhdTRHOG5BRDNXUzFXak9yYTJzXzVvU01MVGEwbUhLXzRZeXFzMnB6QnZJamtVWjN5WkhrWkY5LXlyREpnMUUtN3pmTlpGSnI4S01lZTFUUldSQS1sZ3puN042VFdXQnZraFVPSUh3QlVYWlFHLUZR?oc=5"
     }
    ],
-   "date": "2026-11-30T08:41:07.000Z",
+   "date": "2026-11-30T13:46:39.000Z",
    "categories": [
-    "M&A & IPOs"
+    "Funding"
    ],
    "score": 6
   },
   {
-   "id": "lithuanian-ace-waves-raises-8-6m-to-take-its-customer-service-agents-to-the-uk-a",
-   "title": "Lithuanian Ace Waves Raises €8.6M to Take its Customer Service Agents to the UK and US",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXowbmlnMmo5ZmZ0R2FEc1VhdUR5blNoYTc0Y1VRV3YwZ042UjV6b2hQLWF2cHdnQzhXbXRGZVNuYkROM1Ywa0JETGthNUVCY01rRXZUNlR2b1JuTlk4VFBKd25IV1MzM1lLWk01c092dE1TRmFmUW52UVJkaURWV216dlBDemRsVG5lUmU2Vm5Fa1ZORVZMbkNjcVpvR0M0ZGgyMUNrTXIwR2liR1JUZ0VfVWNQN1N0V2c?oc=5",
+   "id": "kuwait-investment-authority-expands-in-european-data-centers-sector-with-a-new-a",
+   "title": "Kuwait Investment Authority Expands in European Data Centers Sector with a New Acquisition Deal",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUjdfbE5BRWpJVWVGQUZJWGlITWYxa01DZkxlb182WkVSUWdiLXBlVG1fN1k2ZEhkYVRxRmRacTczUTNMSGtYeC1BTWk2Nmp4M1pYZTlCWXdFRzVtM3FLWDF4S1MtQ09iR29DU2NvNlA3R0dveE9wUmhjMmxrdHhUQllyM0I3Nkh1RlJ4LU53cG5LakZNR2dGeFVrcDZGV2F6dUhPNVNsbTM0cEU?oc=5",
    "summary": "",
    "sources": [
-    "The Recursive"
+    "entARABI"
    ],
    "articles": [
     {
-     "source": "The Recursive",
-     "title": "Lithuanian Ace Waves Raises €8.6M to Take its Customer Service Agents to the UK and US",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXowbmlnMmo5ZmZ0R2FEc1VhdUR5blNoYTc0Y1VRV3YwZ042UjV6b2hQLWF2cHdnQzhXbXRGZVNuYkROM1Ywa0JETGthNUVCY01rRXZUNlR2b1JuTlk4VFBKd25IV1MzM1lLWk01c092dE1TRmFmUW52UVJkaURWV216dlBDemRsVG5lUmU2Vm5Fa1ZORVZMbkNjcVpvR0M0ZGgyMUNrTXIwR2liR1JUZ0VfVWNQN1N0V2c?oc=5"
+     "source": "entARABI",
+     "title": "Kuwait Investment Authority Expands in European Data Centers Sector with a New Acquisition Deal",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUjdfbE5BRWpJVWVGQUZJWGlITWYxa01DZkxlb182WkVSUWdiLXBlVG1fN1k2ZEhkYVRxRmRacTczUTNMSGtYeC1BTWk2Nmp4M1pYZTlCWXdFRzVtM3FLWDF4S1MtQ09iR29DU2NvNlA3R0dveE9wUmhjMmxrdHhUQllyM0I3Nkh1RlJ4LU53cG5LakZNR2dGeFVrcDZGV2F6dUhPNVNsbTM0cEU?oc=5"
     }
    ],
-   "date": "2026-11-30T11:47:30.000Z",
+   "date": "2026-11-30T13:14:46.000Z",
    "categories": [
-    "Funding"
+    "M&A & IPOs"
    ],
    "score": 6
   },
@@ -766,7 +691,7 @@
    ],
    "date": "2026-12-01T17:03:39.000Z",
    "categories": [],
-   "score": 5.8
+   "score": 5.6
   },
   {
    "id": "exclusive-hoxton-ventures-cofounders-clash-in-legal-dispute",
@@ -787,28 +712,7 @@
    "categories": [
     "People"
    ],
-   "score": 5.3
-  },
-  {
-   "id": "10-european-startups-that-could-join-the-eu-ukraine-drone-alliance",
-   "title": "10 European startups that could join the EU-Ukraine Drone Alliance",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUm56SEFtMVYzcjlUTXRSYUxoNzJNbEttMGMxMWt6RzNZUkpWRVE0T3VpbDYzWUVxNFdVY0MxQUlYQVdadlhXYWNERkdDSXNtb1FnQlhuQjFTYlZGWFAzcnNuYWNrVDZjc0ktMUpXRHdTREd2TFI4cFZnc1c3bmlHX1NialRJMGJXMDBYbV85SURlUUhPZGUxSmo4N01ncXVIQnFTOXhB?oc=5",
-   "summary": "",
-   "sources": [
-    "EU-Startups"
-   ],
-   "articles": [
-    {
-     "source": "EU-Startups",
-     "title": "10 European startups that could join the EU-Ukraine Drone Alliance",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUm56SEFtMVYzcjlUTXRSYUxoNzJNbEttMGMxMWt6RzNZUkpWRVE0T3VpbDYzWUVxNFdVY0MxQUlYQVdadlhXYWNERkdDSXNtb1FnQlhuQjFTYlZGWFAzcnNuYWNrVDZjc0ktMUpXRHdTREd2TFI4cFZnc1c3bmlHX1NialRJMGJXMDBYbV85SURlUUhPZGUxSmo4N01ncXVIQnFTOXhB?oc=5"
-    }
-   ],
-   "date": "2026-12-01T10:37:15.000Z",
-   "categories": [
-    "Policy & ecosystem"
-   ],
-   "score": 5.3
+   "score": 5.1
   },
   {
    "id": "from-managed-to-self-driving-infrastructure-aiven-s-bet-on-the-agentic-ai-era",
@@ -832,23 +736,44 @@
    "score": 5
   },
   {
-   "id": "top-ai-and-machine-learning-startups-in-the-uk-to-watch-in-2027",
-   "title": "Top AI And Machine Learning Startups In The UK To Watch In 2027",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaFp2WnJIU1VZTjI5UnplMTRkLUtaUEM5SWhzSEpTLTFMNy1mSVYxM1JGSjdsVGZZbXkwX0VuemJSTndUWTdtNFJMM0kxQnJsZHhtWXpCa0FqcnJEdDB0OUgyODBjUlJUR2N3VThONHFzeEpWaDBBWC1FYmkwa1BiZzBQVEU0Q1hidm5tODdKNjJxVV9DSV9SRg?oc=5",
+   "id": "10-european-startups-that-could-join-the-eu-ukraine-drone-alliance",
+   "title": "10 European startups that could join the EU-Ukraine Drone Alliance",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUm56SEFtMVYzcjlUTXRSYUxoNzJNbEttMGMxMWt6RzNZUkpWRVE0T3VpbDYzWUVxNFdVY0MxQUlYQVdadlhXYWNERkdDSXNtb1FnQlhuQjFTYlZGWFAzcnNuYWNrVDZjc0ktMUpXRHdTREd2TFI4cFZnc1c3bmlHX1NialRJMGJXMDBYbV85SURlUUhPZGUxSmo4N01ncXVIQnFTOXhB?oc=5",
    "summary": "",
    "sources": [
-    "TechRound"
+    "EU-Startups"
    ],
    "articles": [
     {
-     "source": "TechRound",
-     "title": "Top AI And Machine Learning Startups In The UK To Watch In 2027",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaFp2WnJIU1VZTjI5UnplMTRkLUtaUEM5SWhzSEpTLTFMNy1mSVYxM1JGSjdsVGZZbXkwX0VuemJSTndUWTdtNFJMM0kxQnJsZHhtWXpCa0FqcnJEdDB0OUgyODBjUlJUR2N3VThONHFzeEpWaDBBWC1FYmkwa1BiZzBQVEU0Q1hidm5tODdKNjJxVV9DSV9SRg?oc=5"
+     "source": "EU-Startups",
+     "title": "10 European startups that could join the EU-Ukraine Drone Alliance",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUm56SEFtMVYzcjlUTXRSYUxoNzJNbEttMGMxMWt6RzNZUkpWRVE0T3VpbDYzWUVxNFdVY0MxQUlYQVdadlhXYWNERkdDSXNtb1FnQlhuQjFTYlZGWFAzcnNuYWNrVDZjc0ktMUpXRHdTREd2TFI4cFZnc1c3bmlHX1NialRJMGJXMDBYbV85SURlUUhPZGUxSmo4N01ncXVIQnFTOXhB?oc=5"
     }
    ],
-   "date": "2026-11-30T15:10:04.000Z",
+   "date": "2026-12-01T10:37:15.000Z",
    "categories": [
-    "AI"
+    "Policy & ecosystem"
+   ],
+   "score": 5
+  },
+  {
+   "id": "europe-s-eu-inc-runs-into-trouble",
+   "title": "Europe’s EU Inc. Runs Into Trouble",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlVjd6QTlKdUFaOWt4YVBQX1VEd2lfR0FOSzd5bXVoZDctd1QtOWpLTWZieEtsb0ZIenBDQXNydk5QajJud3ZScHJYdFFENVNPbTNNZm1xNktfV3pCOGgxSDVEcXctSjYzY3c?oc=5",
+   "summary": "",
+   "sources": [
+    "Center for European Policy Analysis (CEPA)"
+   ],
+   "articles": [
+    {
+     "source": "Center for European Policy Analysis (CEPA)",
+     "title": "Europe’s EU Inc. Runs Into Trouble",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlVjd6QTlKdUFaOWt4YVBQX1VEd2lfR0FOSzd5bXVoZDctd1QtOWpLTWZieEtsb0ZIenBDQXNydk5QajJud3ZScHJYdFFENVNPbTNNZm1xNktfV3pCOGgxSDVEcXctSjYzY3c?oc=5"
+    }
+   ],
+   "date": "2026-11-30T20:28:59.000Z",
+   "categories": [
+    "Policy & ecosystem"
    ],
    "score": 4
   },
@@ -870,25 +795,6 @@
    "date": "2026-11-30T11:53:15.000Z",
    "categories": [],
    "score": 3
-  },
-  {
-   "id": "uk-leads-europe-s-wealthtech-market-with-48-of-q3-2026-deals",
-   "title": "UK Leads Europe’s WealthTech Market with 48% of Q3 2026 Deals",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTHpER3lENVVSc0kzVGVCN0hKWm5nUWJELUVNZlJJSkZBSHZvT0J5Q0NjTklOZ3JKaHVKZ014cGw3NzdLU2pSSFVuNTZhSm54T1RUX1d3TXBUS1Jxd192MXNqUUl1NmowTGVwQXFVRFpQM2VYNlZOcnlaYlhGVU8tRmpZbTN0N2Rk?oc=5",
-   "summary": "",
-   "sources": [
-    "Evotek JSC"
-   ],
-   "articles": [
-    {
-     "source": "Evotek JSC",
-     "title": "UK Leads Europe’s WealthTech Market with 48% of Q3 2026 Deals",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTHpER3lENVVSc0kzVGVCN0hKWm5nUWJELUVNZlJJSkZBSHZvT0J5Q0NjTklOZ3JKaHVKZ014cGw3NzdLU2pSSFVuNTZhSm54T1RUX1d3TXBUS1Jxd192MXNqUUl1NmowTGVwQXFVRFpQM2VYNlZOcnlaYlhGVU8tRmpZbTN0N2Rk?oc=5"
-    }
-   ],
-   "date": "2026-11-30T21:05:58.000Z",
-   "categories": [],
-   "score": 2.2
   }
  ]
 }
