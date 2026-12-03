@@ -1,10 +1,10 @@
 {
  "date": "2026-12-03",
- "generatedAt": "2026-12-03T11:02:35.085Z",
+ "generatedAt": "2026-12-03T14:53:16.783Z",
  "windowHours": 36,
  "counts": {
-  "articles": 36,
-  "raw": 70,
+  "articles": 39,
+  "raw": 88,
   "media": 12
  },
  "scope": "eu",
@@ -13,7 +13,7 @@
   {
    "source": "City AM",
    "ok": true,
-   "items": 10
+   "items": 8
   },
   {
    "source": "EU-Startups",
@@ -23,7 +23,7 @@
   {
    "source": "Financial Times",
    "ok": true,
-   "items": 6
+   "items": 7
   },
   {
    "source": "Google News · Europe scaleup mega round billion",
@@ -33,17 +33,17 @@
   {
    "source": "Google News · European startup raises Series",
    "ok": true,
-   "items": 64
+   "items": 60
   },
   {
    "source": "Google News · European unicorn valuation",
    "ok": true,
-   "items": 8
+   "items": 10
   },
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 66
+   "items": 30
   },
   {
    "source": "Sifted",
@@ -52,8 +52,8 @@
   },
   {
    "source": "Tech.eu",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 20
   },
   {
    "source": "Tech.eu (via Google News)",
@@ -67,38 +67,39 @@
   },
   {
    "source": "UKTN",
-   "ok": true,
-   "items": 10
+   "ok": false,
+   "error": "HTTP 403"
   }
  ],
  "items": [
   {
-   "id": "planet-a-shifts-focus-with-new-200m-fund-here-s-what-it-s-after",
-   "title": "Planet A shifts focus with new €200m fund — here’s what it’s after",
-   "url": "https://sifted.eu/articles/planet-a-second-fund-200m/",
-   "summary": "Planet A, a Berlin-based early-stage DeepTech venture capital firm backing startups in energy, manufacturing, bio-economy and infrastructure, has announced a €200 million second fund. At €200 million, Fund II is larger than the €160 million Fund I, which launched in 2021. The new fund brings the European Investment Fund as a new investor, alongside German […]",
+   "id": "planqc-raises-series-b-led-by-scaleup-europe-fund-to-scale-neutral-atom-quantum-",
+   "title": "planqc raises Series B led by Scaleup Europe Fund to scale neutral-atom quantum computers",
+   "url": "https://tech.eu/2026/12/03/planqc-raises-series-b-led-by-scaleup-europe-fund-to-scale-neutral-atom-quantum-computers/",
+   "summary": "Developer and manufacturer of neutral-atom quantum computers planqc, today announced the first stage of its Series B financing, co-led by the Scaleup Europe Fund. planqc builds digital quantum compute...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/download-947.png",
    "sources": [
-    "Sifted",
     "Tech.eu",
+    "Sifted",
     "EU-Startups",
     "www.trendingtopics.eu",
     "n24.com.tr"
    ],
    "articles": [
     {
+     "source": "Tech.eu",
+     "title": "planqc raises Series B led by Scaleup Europe Fund to scale neutral-atom quantum computers",
+     "url": "https://tech.eu/2026/12/03/planqc-raises-series-b-led-by-scaleup-europe-fund-to-scale-neutral-atom-quantum-computers/"
+    },
+    {
      "source": "Sifted",
      "title": "Planet A shifts focus with new €200m fund — here’s what it’s after",
      "url": "https://sifted.eu/articles/planet-a-second-fund-200m/"
     },
     {
-     "source": "Tech.eu",
-     "title": "Planet A doubles down on European deeptech with €200M Fund II",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY3preDNlS25WWVMxd1dyaFdYY0I2NEg5UVRrc3JrX2lLdEptN1ZfRnFHLTFCdjBhb0lqOVZwZnpNLWxlX05sZDJ2Rl9tOS1zZWhwc0RVcG9MSHhQRUhaQVhwUVNwbGhXaE5SWmhfcW1EVk5ldDNMNVVybk91aXYzMkZLdFRRaUhWVmRNYzNoLTB3ZktPa0E?oc=5"
-    },
-    {
      "source": "EU-Startups",
-     "title": "From energy to space: Planet A launches €200 million second fund to back Europe’s foundational technologies",
-     "url": "https://www.eu-startups.com/2026/12/from-energy-to-space-planet-a-launches-e200-million-second-fund-to-back-europes-foundational-technologies/"
+     "title": "JOIN Impact Fund launches today with €50 million – Europe’s first dedicated social impact fund-of-funds",
+     "url": "https://www.eu-startups.com/2026/12/join-impact-fund-launches-today-with-e50-million-europes-first-dedicated-social-impact-fund-of-funds/"
     },
     {
      "source": "www.trendingtopics.eu",
@@ -112,17 +113,17 @@
     }
    ],
    "brief": {
-    "essentiel": "Planet A , a Berlin-based early-stage DeepTech venture capital firm backing startups in energy, manufacturing, bio-economy and infrastructure, has announced a €200 million second fund.",
+    "essentiel": "The company was founded in 2022 as a spin-off of the Max Planck Institute of Quantum Optics (MPQ) and LMU.",
     "points": [
-     "At €200 million, Fund II is larger than the €160 million Fund I , which launched in 2021.",
-     "Our expanded scope and €200m second fund enable us to continue backing the founders whose audacious visions will define the next century ,” said de la Forge , co-founder and General Partner at Planet A.",
-     "Alongside Fund II, the firm also announced that Roel Janssen is joining as General Partner, having previously overseen two funds totalling more than €920 million ($1 billion) at Global Founders Capital.",
-     "Founded in 2021 by Nick de la Forge, Fridtjof Detzner, Lena Thiede, Tobias Seikel, and Christian Schad, Planet A invests from pre-Seed to Series A, typically leading the round with cheques of up to €10 million."
+     "Dutch impact investor Wire Group has today launched the “ first European fund-of-funds dedicated to social impact “; JOIN Impact Fund, with an initial size of €50 million and a specific focus on the Benelaux – aiming to grow to €100 million over the next year.",
+     "Targeting €5 billion, the Fund brings together public and private capital and invests across deeptech, AI apps and Life Sciences.",
+     "Germany’s Ananda Impact Ventures secured a €73 million first close for its fifth impact fund, the UK’s Eka Ventures closed its €91.5 million second fund, and Sweden’s Norrsken Evolve closed at €62 million while expanding its presence in the Netherlands.",
+     "Dutch investor LUMO Labs also secured a €6 million commitment in March, following fellow Dutch firm Rubio Impact Ventures’ €70 million-plus fund announcement in November 2025."
     ],
     "facts": [
      {
       "key": "amount",
-      "value": "€200m"
+      "value": "€640 million"
      },
      {
       "key": "round",
@@ -140,14 +141,14 @@
     "Unicorns & scale-ups",
     "Policy & ecosystem"
    ],
-   "score": 29.9
+   "score": 29.8
   },
   {
    "id": "aikido-security-s-valuation-quadruples-to-4bn-as-raises-370m",
    "title": "Aikido Security’s valuation quadruples to $4BN as raises $370M",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTkxMTVhKNnNPUWx3bm5kRGdDNzZ1X19pTUFzVUdBV3R6dXFUcHlpQzJtbnFuV1ROQjl2d2VaeDI0VW90R0ZHYlB2aVVoSXVsVTdnWW1lUm5sNG1IdjRQckJSa3lLQnlYZEsyWUkxTGdCdkRKc1A4Y2NrZlZjQlcxeUk2T2R3X1hMUFpzQ0duWms?oc=5",
-   "summary": "Aikido Security, a Belgian cybersecurity startup, has raised €342 million ($370 million) in Series C funding at a €3.6 billion ($4 billion) valuation – allegedly making it Europe’s most valuable private cybersecurity company. The pre-emptive round was led by existing investor PSG Equity, quadrupling Aikido’s valuation since its Series B earlier this year. Participation came […]",
-   "image": "http://www.eu-startups.com/wp-content/uploads/2026/12/chart-bar-24-300x177.png",
+   "url": "https://tech.eu/2026/12/03/aikido-securitys-valuation-quadruples-to-4bn-as-raises-370m/",
+   "summary": "Belgian cybersecurity startup Aikido Security today said it had raised $370m at a $4bn valuation, quadrupling its valuation in less than a year.The Series C funding round in the Ghent-based startup wa...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/smart-1-131.jpg",
    "sources": [
     "Tech.eu",
     "EU-Startups",
@@ -158,7 +159,7 @@
     {
      "source": "Tech.eu",
      "title": "Aikido Security’s valuation quadruples to $4BN as raises $370M",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTkxMTVhKNnNPUWx3bm5kRGdDNzZ1X19pTUFzVUdBV3R6dXFUcHlpQzJtbnFuV1ROQjl2d2VaeDI0VW90R0ZHYlB2aVVoSXVsVTdnWW1lUm5sNG1IdjRQckJSa3lLQnlYZEsyWUkxTGdCdkRKc1A4Y2NrZlZjQlcxeUk2T2R3X1hMUFpzQ0duWms?oc=5"
+     "url": "https://tech.eu/2026/12/03/aikido-securitys-valuation-quadruples-to-4bn-as-raises-370m/"
     },
     {
      "source": "EU-Startups",
@@ -177,12 +178,12 @@
     }
    ],
    "brief": {
-    "essentiel": "Aikido Security , a Belgian cybersecurity startup, has raised €342 million ($370 million) in Series C funding at a €3.6 billion ($4 billion) valuation – allegedly making it Europe’s most valuable private cybersecurity company.",
+    "essentiel": "The pre-emptive round was led by existing investor PSG Equity, quadrupling Aikido’s valuation since its Series B earlier this year.",
     "points": [
-     "The pre-emptive round was led by existing investor PSG Equity, quadrupling Aikido’s valuation since its Series B earlier this year.",
-     "Together with Aikido’s Series C, these selected rounds amount to approximately €731.6 million.",
-     "Source: EU-Startups Closer to home, Antwerp-based XFA raised €1.5 million for workplace cybersecurity in December 2025, while Aikido itself featured among EU-Startups’ 10 Belgian startups to watch in 2026 and beyond in January.",
-     "Today’s round comes 10 months after Aikido’s €55 million ($60 million) Series B."
+     "Belgian cybersecurity startup Aikido Security today said it had raised $370m at a $4bn valuation, quadrupling its valuation in less than a year.",
+     "The Series C funding round follows just 10 months after Aikido Security's $60 million Series B at a $1bn valuation, which was led by DST Global.",
+     "The startup is now Europe's most valuable private cybersecurity company, supplanting Nord Security, which is valued at $3bn.",
+     "The Series C funding round in the Ghent-based startup was led by existing investor PSG Equity, the US tech and software investor."
     ],
     "facts": [
      {
@@ -195,7 +196,7 @@
      },
      {
       "key": "investors",
-      "value": "existing investor PSG Equity, quadrupling Aikido’s"
+      "value": "existing investor PSG Equity"
      }
     ]
    },
@@ -204,14 +205,13 @@
     "Funding",
     "Unicorns & scale-ups"
    ],
-   "score": 29.9
+   "score": 29.6
   },
   {
    "id": "initiativ-raises-4m-to-give-commodity-trading-its-revolut-moment",
    "title": "Initiativ raises €4m to give commodity trading its 'Revolut moment'",
    "url": "https://sifted.eu/articles/initiativ-e4m-seed/",
-   "summary": "Commodities exchange startup Initiativ has raised €4m in a seed funding round co-led by ISAI and Vireo Ventures.",
-   "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/01162249/INITATIV-Founders--scaled.jpg",
+   "summary": "",
    "sources": [
     "Sifted",
     "디지털투데이"
@@ -233,29 +233,91 @@
     "Funding",
     "Unicorns & scale-ups"
    ],
-   "score": 25.5
+   "score": 25.1
   },
   {
-   "id": "exclusive-balderton-and-vsquared-back-suprema-in-25m-seed-round",
-   "title": "Exclusive: Balderton and Vsquared back Suprema in €25m seed round",
-   "url": "https://sifted.eu/articles/suprema-25m-seed-round-balderton/",
-   "summary": "Suprema, a Rome-based startup producing high-temperature superconducting (HTS) tape, has raised €25 million in an oversubscribed Seed round. The round was co-led by DeepTech investor Vsquared Ventures and Balderton Capital. It also saw backing from US firms Logos and 201, alongside Tech4Planet, CDP Venture Capital, 2100, United Ventures, Connect Ventures, Vento and Entropy Industrial. “Fusion, […]",
-   "image": "https://images.sifted.eu/cdn-cgi/image/width=1920,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/02171414/Insieme-orizz-orange.jpg",
+   "id": "vinted-aims-to-double-valuation-to-16bn-reports-say",
+   "title": "Vinted aims to double valuation to €16bn, reports say",
+   "url": "https://sifted.eu/articles/vinted-funding-valuation-raise-app/",
+   "summary": "The secondhand marketplace app is reportedly seeking funding less than a year after its previous raise.",
+   "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2020/12/18171022/2019.11_Vinted_Thomas-Plantenga-CEO-1-2-scaled.jpg",
    "sources": [
-    "Sifted",
-    "Tech.eu",
-    "EU-Startups"
+    "Sifted"
    ],
    "articles": [
     {
      "source": "Sifted",
-     "title": "Exclusive: Balderton and Vsquared back Suprema in €25m seed round",
-     "url": "https://sifted.eu/articles/suprema-25m-seed-round-balderton/"
-    },
+     "title": "Vinted aims to double valuation to €16bn, reports say",
+     "url": "https://sifted.eu/articles/vinted-funding-valuation-raise-app/"
+    }
+   ],
+   "date": "2026-12-03T11:10:34.000Z",
+   "categories": [
+    "Funding",
+    "Unicorns & scale-ups"
+   ],
+   "score": 22.7
+  },
+  {
+   "id": "doubleword-and-arondite-score-multi-million-pound-uk-government-contract-wins",
+   "title": "Doubleword and Arondite score multi-million-pound UK government contract wins",
+   "url": "https://tech.eu/2026/12/02/doubleword-and-arondite-score-multi-million-pound-uk-government-contract-wins/",
+   "summary": "A UK AI infrastructure startup and UK AI defence startup have won multi-million-pound UK government contracts as part of a new £180m initiative to help UK AI startups scale in the UK.The Sovereign AI ...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/arondite-founders-will-blyth-left-rob-underhill-right-1-348-705.jpg",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Doubleword and Arondite score multi-million-pound UK government contract wins",
+     "url": "https://tech.eu/2026/12/02/doubleword-and-arondite-score-multi-million-pound-uk-government-contract-wins/"
+    }
+   ],
+   "brief": {
+    "essentiel": "A UK AI infrastructure startup and UK AI defence startup have won multi-million-pound UK government contracts as part of a new £180m initiative to help UK AI startups scale in the UK.",
+    "points": [
+     "Doubleword , the UK AI infrastructure startup, and AI defence startup Arondite have been awarded the first contracts from the £180m procurement programme.",
+     "Doubleword, founded by UK university researchers from University College London, has won a £2m government contract which will see it give the UK government access to open-open-weight AI models running on UK sovereign infrastructure.",
+     "Arondite has won a £3.1m Ministry of Defence contract to integrate open, secure and modular AI.",
+     "The £180 million R&D Procurement Scheme is part of the wider Sovereign AI programme, a central part of which is the government’s £500m VC fund backing domestic AI startups."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "£180m"
+     }
+    ]
+   },
+   "date": "2026-12-02T08:40:06.000Z",
+   "categories": [
+    "Funding",
+    "AI",
+    "Policy & ecosystem"
+   ],
+   "score": 19
+  },
+  {
+   "id": "balderton-and-vsquared-back-italy-s-suprema-with-25m-for-superconducting-tape",
+   "title": "Balderton and Vsquared back Italy’s Suprema with €25M for superconducting tape",
+   "url": "https://tech.eu/2026/12/03/balderton-and-vsquared-back-italys-suprema-with-eur25m-for-superconducting-tape/",
+   "summary": "Italian deeptech startup Suprema has raised €25M in aseed funding round co-led by Vsquared and Balderton to scale production ofhigh-temperature superconducting (HTS) tape. The company is a spinout of ...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/suprema-featured-275.png",
+   "sources": [
+    "Tech.eu",
+    "Sifted",
+    "EU-Startups"
+   ],
+   "articles": [
     {
      "source": "Tech.eu",
      "title": "Balderton and Vsquared back Italy’s Suprema with €25M for superconducting tape",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNblBnb0xLUy1yMXExcW1LRzAzSXpQUDZKZ1lnOWx1UWdfWWk4SnlQQnc4QlRZZG94U2xBRU1uVHZHNkpBb0Uyb1FyU0tGa1ZkXy0zdGFDM1ZjZXVIaWg1VDdqTGx1WThmMjk2Z1pUWmxmLXJuSFBGdlhwa1VSd1hOcVJxRkxGZ3c0LTJ6WkRFZlkxU3FxTVpMVGtvSTBKejlIUmZRMUtPMXJIdEE?oc=5"
+     "url": "https://tech.eu/2026/12/03/balderton-and-vsquared-back-italys-suprema-with-eur25m-for-superconducting-tape/"
+    },
+    {
+     "source": "Sifted",
+     "title": "Exclusive: Balderton and Vsquared back Suprema in €25m seed round",
+     "url": "https://sifted.eu/articles/suprema-25m-seed-round-balderton/"
     },
     {
      "source": "EU-Startups",
@@ -264,17 +326,17 @@
     }
    ],
    "brief": {
-    "essentiel": "The round was co-led by DeepTech investor Vsquared Ventures and Balderton Capital.",
+    "essentiel": "Italian deeptech startup Suprema has raised €25M in a seed funding round co-led by Vsquared and Balderton to scale production of high-temperature superconducting (HTS) tape.",
     "points": [
+     "The company is a spinout of ENEA, the Italian National Agency for New Technologies, Energy and Sustainable Economic Development.",
+     "Growing electricity demand and the need for more efficient power transmission are driving interest in superconducting materials across nuclear fusion, power grids and AI data centres.",
      "It also saw backing from US firms Logos and 201, alongside Tech4Planet, CDP Venture Capital, 2100, United Ventures, Connect Ventures, Vento and Entropy Industrial.",
-     "“ Fusion, the grid and AI data centres all face the same bottleneck: high-temperature superconducting tape.",
-     "That is a strategic weakness in Europe that we intend to fix.",
-     "The demand for HTS tape has outpaced global supply, initially driven by fusion energy companies designing compact reactors and now increasingly led by AI data centres looking for efficient power delivery."
+     "“ Fusion, the grid and AI data centres all face the same bottleneck: high-temperature superconducting tape."
     ],
     "facts": [
      {
       "key": "amount",
-      "value": "€25m"
+      "value": "€25M"
      },
      {
       "key": "round",
@@ -282,7 +344,7 @@
      },
      {
       "key": "investors",
-      "value": "DeepTech investor Vsquared Ventures and Balderton Capital"
+      "value": "Vsquared and Balderton"
      }
     ]
    },
@@ -291,13 +353,62 @@
     "Funding",
     "AI"
    ],
-   "score": 17.7
+   "score": 17.3
+  },
+  {
+   "id": "microsoft-s-m12-backs-ai-unicorn-model-ml-in-strategic-investment",
+   "title": "Microsoft's M12 backs AI unicorn Model ML in strategic investment",
+   "url": "https://tech.eu/2026/12/02/microsofts-m12-backs-ai-unicorn-model-ml-in-strategic-investment/",
+   "summary": "Model ML, a personal AI platform for financial and professional services, today announced a strategic investment from M12, Microsoft's Venture Fund. Model ML runs primarily on Microsoft Azure, and its...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-58-985.png",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Microsoft's M12 backs AI unicorn Model ML in strategic investment",
+     "url": "https://tech.eu/2026/12/02/microsofts-m12-backs-ai-unicorn-model-ml-in-strategic-investment/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Model ML , a personal AI platform for financial and professional services, today announced a strategic investment from M12, Microsoft's Venture Fund.",
+    "points": [
+     "The investment follows Model ML's $250 million Series B, co-led by General Atlantic and QED Investors and announced in November 2026 at a $1.5 billion valuation, just 18 months after the company launched from stealth.",
+     "Model ML runs primarily on Microsoft Azure, and its agents work across the Microsoft 365 applications its customers use every day.",
+     "In the third quarter of 2026, Model ML's annual recurring revenue grew 12 times year-on-year and daily active users increased 26 times.",
+     "\"How effectively an agent works with the applications people rely on will be central to the next phase of enterprise AI,\" said Cheryl Cheng, Managing Partner at M12."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "$250 million"
+     },
+     {
+      "key": "round",
+      "value": "Series B"
+     },
+     {
+      "key": "investors",
+      "value": "General Atlantic and QED Investors and announced in November 2026"
+     }
+    ]
+   },
+   "date": "2026-12-02T14:00:00.000Z",
+   "categories": [
+    "Funding",
+    "Unicorns & scale-ups",
+    "AI",
+    "Policy & ecosystem"
+   ],
+   "score": 14
   },
   {
    "id": "lionvolt-raises-31m-to-drive-european-battery-innovation-and-manufacturing",
    "title": "LionVolt raises €31M to drive European battery innovation and manufacturing",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUlFjR3RNaTBwQ3VhenU5dXo2NEtyOWJyaS1kWTktVEpNeFZoZnA2T3VPWmhuUW9BNDh1dmc0WUpnWGZVYm5YWmp1eDVYZkVKT3Z4eDBqNHJnT0dwck91NjNWODVyanVCVEJQZHZwU0VnMUNOTXlPalAwZy1lV3dDSnk3UDRmQzdNQWIwM25aME9kUlF5a3RncjFMcG1zNUhhQXRRZUhfcGI?oc=5",
-   "summary": "",
+   "url": "https://tech.eu/2026/12/02/lionvolt-raises-eur31m-to-drive-european-battery-innovation-and-manufacturing/",
+   "summary": "LionVolt, a battery technology company spun out of the Dutchapplied research organisation TNO, has raised €31 million in a Series A fundinground to commercialise its proprietary 3D lithium-metal batte...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/lionvolt-featured-314.png",
    "sources": [
     "Tech.eu",
     "EU-Startups",
@@ -307,7 +418,7 @@
     {
      "source": "Tech.eu",
      "title": "LionVolt raises €31M to drive European battery innovation and manufacturing",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUlFjR3RNaTBwQ3VhenU5dXo2NEtyOWJyaS1kWTktVEpNeFZoZnA2T3VPWmhuUW9BNDh1dmc0WUpnWGZVYm5YWmp1eDVYZkVKT3Z4eDBqNHJnT0dwck91NjNWODVyanVCVEJQZHZwU0VnMUNOTXlPalAwZy1lV3dDSnk3UDRmQzdNQWIwM25aME9kUlF5a3RncjFMcG1zNUhhQXRRZUhfcGI?oc=5"
+     "url": "https://tech.eu/2026/12/02/lionvolt-raises-eur31m-to-drive-european-battery-innovation-and-manufacturing/"
     },
     {
      "source": "EU-Startups",
@@ -320,6 +431,29 @@
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVW03Q1JKMVdzTUh1SHoyX1BaWlUzanJpNE1raDljaHU5bTg2T0x5cHRTQUFfbXUyTHduaG5qRWIySkQxVHM4VWFPRkk5TDhmakZiV0lSLXlQWjY0U2tUOFRtakRGWUx4cjh5eWxhR0hGVjBYNDBEeHJONDVqVWxPR0RiMVJjeEdxM3pIUFQtSE90ZDVzZDlr?oc=5"
     }
    ],
+   "brief": {
+    "essentiel": "LionVolt , a battery technology company spun out of the Dutch applied research organisation TNO, has raised €31 million in a Series A funding round to commercialise its proprietary 3D lithium-metal battery technology and expand its manufacturing capacity.",
+    "points": [
+     "The round was backed by investors including Innovation Industries , TNO and the Brabant Development Agency (BOM) , alongside pension fund investment.",
+     "Founded in 2020, LionVolt develops high-performance battery cells designed to deliver up to 100 per cent higher energy density than conventional lithium-ion cells.",
+     "The company aims to reduce Europe’s dependence on foreign battery suppliers while building domestic manufacturing capabilities to serve global markets.",
+     "LionVolt’s proprietary 3D lithium-metal anode replaces conventional graphite entirely, reducing reliance on one of the battery industry’s most import-dependent materials."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "€31M"
+     },
+     {
+      "key": "round",
+      "value": "Series A"
+     },
+     {
+      "key": "investors",
+      "value": "investors including Innovation Industries , TNO and the Brabant Development Agency"
+     }
+    ]
+   },
    "date": "2026-12-02T05:07:36.000Z",
    "categories": [
     "Funding"
@@ -327,10 +461,45 @@
    "score": 14
   },
   {
+   "id": "circeus-acquires-testersuite-to-bring-ai-to-software-testing-and-governance",
+   "title": "Circeus acquires Testersuite to bring AI to software testing and governance",
+   "url": "https://tech.eu/2026/12/03/circeus-acquires-testersuite-to-bring-ai-to-software-testing-and-governance/",
+   "summary": "Dutch company Circeus has acquired Testersuite, a system of record for test management, quality governance, and release risk control in regulated IT environments. Circeus is an AI-native holding comp...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/download-1-710.png",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Circeus acquires Testersuite to bring AI to software testing and governance",
+     "url": "https://tech.eu/2026/12/03/circeus-acquires-testersuite-to-bring-ai-to-software-testing-and-governance/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Dutch company Circeus has acquired Testersuite , a system of record for test management, quality governance, and release risk control in regulated IT environments.",
+    "points": [
+     "Circeus is an AI-native holding company that acquires and evolves mission-critical software.",
+     "The platform manages the entire software testing lifecycle, from requirements and test design to execution, defect management and reporting, providing a complete audit trail that supports compliance with regulatory frameworks including DORA, NIS2 and the EU AI Act.",
+     "Through a centralised AI platform deployed across its portfolio, Circeus enhances product capabilities, improves efficiency, and expands software from systems of record into systems of action.",
+     "The acquisition brings together Testersuite’s 15 years of audit-ready test management and Circeus’s AI engineering to help healthcare, public sector and enterprise IT teams test more software, release faster and prove every release."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-03T11:21:58.000Z",
+   "categories": [
+    "M&A & IPOs",
+    "AI",
+    "Policy & ecosystem"
+   ],
+   "score": 12.7
+  },
+  {
    "id": "finnish-biodegradable-knee-implant-startup-askel-healthcare-raises-10m",
    "title": "Finnish biodegradable knee implant startup Askel Healthcare raises €10M",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTWNqWjgzSWtmSUhJejFqVWlxOU90T05LZlNJZWhzSi0ydUlCaGFRZGcwLTNOMEZqUUc4TThfTnp2Si1mNU5fdmRhVjNudlRJYXBLMzRlQXRUbHFqM2hXZ0hwSXRTN0xRbkJZZUlEZG9vWk5pend4VFdRcjVucHBMT25RemVKRktOMVZTQnRrS0c?oc=5",
-   "summary": "Askel Healthcare, a Finnish MedTech company developing a biodegradable knee cartilage repair implant, has closed its Series A funding round at €10 million. The round was cornerstone-funded by the European Innovation Council (EIC) Fund and led by a consortium of experienced private MedTech investors. “Currently, knee cartilage damage is often left to progress for years […]",
+   "url": "https://tech.eu/2026/12/03/finnish-knee-implant-startup-askel-healthcare-raises-eur10m/",
+   "summary": "A Finnish startup developing a biodegradable implant to repair damaged knee cartilage has raised €10m in a new funding round.The Series A funding round in Askel Healthcare, which has two female founde...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/smart-2-617.jpg",
    "sources": [
     "Tech.eu",
     "EU-Startups"
@@ -339,7 +508,7 @@
     {
      "source": "Tech.eu",
      "title": "Finnish biodegradable knee implant startup Askel Healthcare raises €10M",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTWNqWjgzSWtmSUhJejFqVWlxOU90T05LZlNJZWhzSi0ydUlCaGFRZGcwLTNOMEZqUUc4TThfTnp2Si1mNU5fdmRhVjNudlRJYXBLMzRlQXRUbHFqM2hXZ0hwSXRTN0xRbkJZZUlEZG9vWk5pend4VFdRcjVucHBMT25RemVKRktOMVZTQnRrS0c?oc=5"
+     "url": "https://tech.eu/2026/12/03/finnish-knee-implant-startup-askel-healthcare-raises-eur10m/"
     },
     {
      "source": "EU-Startups",
@@ -348,12 +517,12 @@
     }
    ],
    "brief": {
-    "essentiel": "Askel Healthcare , a Finnish MedTech company developing a biodegradable knee cartilage repair implant, has closed its Series A funding round at €10 million.",
+    "essentiel": "A Finnish startup developing a biodegradable implant to repair damaged knee cartilage has raised €10m in a new funding round.",
     "points": [
-     "The round was cornerstone-funded by the European Innovation Council (EIC) Fund and led by a consortium of experienced private MedTech investors.",
+     "The Series A funding round in Askel Healthcare , which has two female founders, was led by a consortium of private medtech investors, with a cornerstone investment from the European Innovation Council Fund.",
+     "The startup said it was a first close of the Series A, meaning it is open to further investment.",
      "With Series A funding, the company plans to begin a multi-centre clinical trial in support of regulatory submissions in both the EU and the US, with patient recruitment expected to begin in 2027 and final results from the ongoing trial anticipated by the end of 2029.",
-     "“ Currently, knee cartilage damage is often left to progress for years or even decades until it reaches a stage where osteoarthritis is evident and a joint replacement is warranted.",
-     "For the patient, this means a gradual loss of knee mobility, which can seriously reduce quality of life ,” said Dr."
+     "The startup has developed a knee cartilage implant, which a surgeon places into the damaged area, where it acts as a temporary scaffold for new tissue to grow."
     ],
     "facts": [
      {
@@ -375,37 +544,13 @@
     "Funding",
     "Policy & ecosystem"
    ],
-   "score": 13
-  },
-  {
-   "id": "microsoft-s-m12-backs-ai-unicorn-model-ml-in-strategic-investment",
-   "title": "Microsoft's M12 backs AI unicorn Model ML in strategic investment",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVXA1Nm9KVjJqdDQwSjJjcUdaT2QwdzlNSDBFU1JDYkEtclJ1cU5RWnhGMDNmUl82ODNxNWUxNm5YTFExNzJ3QUpFU0Yxc3pGcGlDUUtXaFQ2Q0ZWX1pPSXN0OFZnNlhOZHE1RjdTblg4dFFTQk9MckFxTmxCZ1dQT1d2dm1TV2dacFUyajY2b0l4U01RUjdR?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Microsoft's M12 backs AI unicorn Model ML in strategic investment",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVXA1Nm9KVjJqdDQwSjJjcUdaT2QwdzlNSDBFU1JDYkEtclJ1cU5RWnhGMDNmUl82ODNxNWUxNm5YTFExNzJ3QUpFU0Yxc3pGcGlDUUtXaFQ2Q0ZWX1pPSXN0OFZnNlhOZHE1RjdTblg4dFFTQk9MckFxTmxCZ1dQT1d2dm1TV2dacFUyajY2b0l4U01RUjdR?oc=5"
-    }
-   ],
-   "date": "2026-12-02T14:01:10.000Z",
-   "categories": [
-    "Funding",
-    "Unicorns & scale-ups",
-    "AI"
-   ],
-   "score": 12.2
+   "score": 12.7
   },
   {
    "id": "opinion-the-answer-to-a-successful-exit-goes-beyond-valuation",
    "title": "OPINION: The answer to a successful exit goes beyond valuation",
    "url": "https://www.eu-startups.com/2026/12/opinion-the-answer-to-a-successful-exit-goes-beyond-valuation/",
    "summary": "It’s a platitude that all European leaders would like to see more of their startups become major international companies. Much of the debate as to why they don’t do that concerns finance, regulation, and the difficulties involved in expanding across borders – and these concerns deserve attention. But we should also consider what happens when […]",
-   "image": "https://www.eu-startups.com/wp-content/uploads/2026/12/OPINION_The-answer-to-a-successful-exit-goes-beyond-valuation.png",
    "sources": [
     "EU-Startups"
    ],
@@ -432,7 +577,52 @@
     "Unicorns & scale-ups",
     "Policy & ecosystem"
    ],
-   "score": 11.3
+   "score": 11
+  },
+  {
+   "id": "zurich-s-planted-secures-20-million-from-eib-to-expand-production-in-germany-and",
+   "title": "Zürich’s Planted secures €20 million from EIB to expand production in Germany and create over 100 jobs",
+   "url": "https://www.eu-startups.com/2026/12/zurichs-planted-secures-e20-million-from-eib-to-expand-production-in-germany-and-create-over-100-jobs/",
+   "summary": "Planted, a Zürich-based FoodTech company making plant-based meat from natural ingredients, has secured €20 million in venture debt from the European Investment Bank (EIB). This financing will support the expansion of fermentation capacity at its plant in Memmingen, Bavaria, and research into new fermented products. In 2022, the company announced it raised over €70 million in […]",
+   "image": "https://www.eu-startups.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-03T163644.604.jpg",
+   "sources": [
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
+     "title": "Zürich’s Planted secures €20 million from EIB to expand production in Germany and create over 100 jobs",
+     "url": "https://www.eu-startups.com/2026/12/zurichs-planted-secures-e20-million-from-eib-to-expand-production-in-germany-and-create-over-100-jobs/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Planted , a Zürich-based FoodTech company making plant-based meat from natural ingredients, has secured €20 million in venture debt from the European Investment Bank (EIB).",
+    "points": [
+     "In 2022, the company announced it raised over €70 million in Series B funding led by L Catterton, and in August 2021, it raised an additional €17.7 million (CHF 19 million) to its nearly €15.3 million (CHF 17 million) Series A closed in March 2021 “Europe has no shortage of innovative ideas.",
+     "Together with its landlord, Planted has already invested more than €25 million to convert and expand the site and expects further investment of a similar order of magnitude for the next expansion steps.",
+     "This financing will support the expansion of fermentation capacity at its plant in Memmingen, Bavaria, and research into new fermented products.",
+     "What matters is turning them into industrial production and economic success."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "€20 million"
+     },
+     {
+      "key": "round",
+      "value": "Series B"
+     },
+     {
+      "key": "investors",
+      "value": "L Catterton, and in August 2021, it raised an additional €17"
+     }
+    ]
+   },
+   "date": "2026-12-03T11:07:54.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 10.7
   },
   {
    "id": "nhs-doctor-and-ex-palantir-engineer-s-assuric-raises-2-29-million-to-accelerate-",
@@ -479,59 +669,92 @@
     "AI",
     "People"
    ],
-   "score": 10.8
+   "score": 10.5
   },
   {
-   "id": "exclusive-sones-raises-920-6k-and-launches-multiplayer-personal-ai-agent-that-ac",
-   "title": "EXCLUSIVE: Sones raises €920.6k and launches multiplayer personal AI agent that acts on users’ behalf",
-   "url": "https://www.eu-startups.com/2026/12/exclusive-londons-sones-raises-e920-6k-and-launches-multiplayer-personal-ai-agent-that-acts-on-users-behalf/",
-   "summary": "Sones, a London-based personal AI company, has raised a €920.6k ($1 million) pre-Seed round and launched a new AI agent designed to act as users’ digital representative. The round was led by Future Present, with participation from Riverside Ventures and executives from PayPal, Google and Databricks. “I believe the next era of AI will be […]",
+   "id": "ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge",
+   "title": "Ex-DeepMind researchers get Nvidia and Plural backing for UK AI startup Hiverge",
+   "url": "https://tech.eu/2026/12/03/ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge/",
+   "summary": "US chip giant Nvidia and operator-led European VC Plural are backing a UK AI startup founded by former Google DeepMind scientists, which is using AI to find better ways for software to perform calcula...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/smart-3-336.jpg",
    "sources": [
-    "EU-Startups"
+    "Tech.eu"
    ],
    "articles": [
     {
-     "source": "EU-Startups",
-     "title": "EXCLUSIVE: Sones raises €920.6k and launches multiplayer personal AI agent that acts on users’ behalf",
-     "url": "https://www.eu-startups.com/2026/12/exclusive-londons-sones-raises-e920-6k-and-launches-multiplayer-personal-ai-agent-that-acts-on-users-behalf/"
+     "source": "Tech.eu",
+     "title": "Ex-DeepMind researchers get Nvidia and Plural backing for UK AI startup Hiverge",
+     "url": "https://tech.eu/2026/12/03/ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge/"
     }
    ],
    "brief": {
-    "essentiel": "Sones , a London-based personal AI company, has raised a €920.6k ($1 million) pre-Seed round and launched a new AI agent designed to act as users’ digital representative.",
+    "essentiel": "US chip giant Nvidia and operator-led European VC Plural are backing a UK AI startup founded by former Google DeepMind scientists, which is using AI to find better ways for software to perform calculations and solve problems.",
     "points": [
-     "“ I believe the next era of AI will be defined by personal agents, with everyone having one of their own.",
-     "The round was led by Future Present, with participation from Riverside Ventures and executives from PayPal, Google and Databricks.",
-     "“ It [Sones] works across AI agents and people, understands your preferences and knows when to act and when to ask.",
-     "But someone will need to manage it all: cut through the noise, make decisions and protect your time and attention."
+     "Hiverge has now raised $40 million in a Series A funding round led by new investor Plural, the operator-led European VC, with participation from another new investor, Nvidia, which is also a Hiverge customer.",
+     "Cambridge-based Hiverge runs a platform called Hive which runs multiple AI agents in parallel.",
+     "He said: “I think this is really helpful for founders to be hearing from people with such experience.” The new funding, some of which has been reported before , follows Hiverge’s $5m seed round in September last year.",
+     "The AI agents propose and test different algorithms, then use the best-performing ones."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-03T14:00:00.000Z",
+   "categories": [
+    "AI",
+    "Policy & ecosystem"
+   ],
+   "score": 9.9
+  },
+  {
+   "id": "cleantech-europe-s-10-most-funded-companies-in-h1-2026",
+   "title": "Cleantech: Europe’s 10 most-funded companies in H1 2026",
+   "url": "https://tech.eu/2026/12/03/cleantech-europes-10-most-funded-companies-in-h1-2026/",
+   "summary": "European cleantech companies raised approximately €2 billionin H1 2026. Sweden emerged as the leading market, attracting nearlythree-quarters of the capital raised, largely due to a single €1.4 billio...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/cleantech-featured-756.png",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Cleantech: Europe’s 10 most-funded companies in H1 2026",
+     "url": "https://tech.eu/2026/12/03/cleantech-europes-10-most-funded-companies-in-h1-2026/"
+    }
+   ],
+   "brief": {
+    "essentiel": "European cleantech companies raised approximately €2 billion in H1 2026 .",
+    "points": [
+     "Sweden emerged as the leading market, attracting nearly three-quarters of the capital raised, largely due to a single €1.4 billion financing package for green steel production, which accounted for around 70 per cent of the sector’s total funding.",
+     "In April 2026, Stegra announced a €1.4 billion rescue funding package agreed in principle with a consortium led by the Wallenberg family.",
+     "Amount raised in H1 2026: $60M Nyobolt develops ultra-fast charging, high-power battery technologies designed to address the limitations of conventional energy storage systems.",
+     "Nyobolt raised $60 million in Series C funding in May 2026 at a $1 billion valuation."
     ],
     "facts": [
      {
       "key": "amount",
-      "value": "$1 million"
+      "value": "€2 billion"
      },
      {
       "key": "round",
-      "value": "Pre-Seed"
+      "value": "Series C"
      },
      {
       "key": "investors",
-      "value": "Future Present"
+      "value": "the Wallenberg family"
      }
     ]
    },
-   "date": "2026-12-02T09:30:36.000Z",
+   "date": "2026-12-03T11:00:00.000Z",
    "categories": [
-    "Funding",
-    "AI",
-    "Policy & ecosystem"
+    "Funding"
    ],
-   "score": 10
+   "score": 9.7
   },
   {
    "id": "munich-s-olivaw-raises-b2venture-led-seed-round-to-unify-robot-fleets",
    "title": "Munich’s Olivaw raises b2venture-led seed round to unify robot fleets",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMjBabDVZMEctREdWSXB3a3JlUXFtUTF4eFk3cHMtOW9LYnJnSWVyRkN6OUNaMGhuS1JVOXA5QS1LQXlTUGEzcVhfNHpqQW1FODlnUlQ5T1VjaDVobEQ2MTZ0OUQwaTc1cFM0a0JxTlFFNDVYSS1nVzhPTWUyTUNRQ3N3TUR0MWl4WS1GbEZfUmNXZVJFT0k0WWhLY18?oc=5",
-   "summary": "",
+   "url": "https://tech.eu/2026/12/03/munichs-olivaw-raises-b2venture-led-seed-round-to-unify-robot-fleets/",
+   "summary": "Munich-based robotics startupOlivaw has raised a seed funding round led by b2venture, with participationfrom xdeck and DnA Ventures. The company is developing a vendor-neutralorchestration platform th...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/olivaw-featured-992.png",
    "sources": [
     "Tech.eu"
    ],
@@ -539,14 +762,71 @@
     {
      "source": "Tech.eu",
      "title": "Munich’s Olivaw raises b2venture-led seed round to unify robot fleets",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMjBabDVZMEctREdWSXB3a3JlUXFtUTF4eFk3cHMtOW9LYnJnSWVyRkN6OUNaMGhuS1JVOXA5QS1LQXlTUGEzcVhfNHpqQW1FODlnUlQ5T1VjaDVobEQ2MTZ0OUQwaTc1cFM0a0JxTlFFNDVYSS1nVzhPTWUyTUNRQ3N3TUR0MWl4WS1GbEZfUmNXZVJFT0k0WWhLY18?oc=5"
+     "url": "https://tech.eu/2026/12/03/munichs-olivaw-raises-b2venture-led-seed-round-to-unify-robot-fleets/"
     }
    ],
-   "date": "2026-12-03T08:00:42.000Z",
+   "brief": {
+    "essentiel": "Munich-based robotics startup Olivaw has raised a seed funding round led by b2venture , with participation from xdeck and DnA Ventures .",
+    "points": [
+     "The company is developing a vendor-neutral orchestration platform that coordinates robots from different manufacturers and connects them with existing infrastructure, systems and people across commercial and public facilities.",
+     "As robots move from pilot projects into live operations, facility operators need to coordinate machines from different manufacturers with existing workflows and building infrastructure.",
+     "The lack of common standards creates a need for vendor-neutral orchestration platforms that manage robotic fleets, support reliable task execution and retain operational knowledge independently of the hardware used.",
+     "Olivaw’s technology already supports robots from more than 20 manufacturers and integrates with building infrastructure, including elevators, doors, access systems, and fire and alarm systems."
+    ],
+    "facts": [
+     {
+      "key": "round",
+      "value": "Seed"
+     }
+    ]
+   },
+   "date": "2026-12-03T08:00:00.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 9.7
+   "score": 9.4
+  },
+  {
+   "id": "re-twin-energy-raises-4-5m-to-scale-its-flight-simulator-for-battery-storage",
+   "title": "Re-Twin Energy raises €4.5M to scale its ‘flight simulator’ for battery storage",
+   "url": "https://tech.eu/2026/12/02/re-twin-energy-raises-eur45m-to-scale-its-flight-simulator-for-battery-storage/",
+   "summary": "Re-Twin Energy, a startup developing AI-powered digital twins for battery energystorage projects, has raised €4.5 million in a funding round led by EnBW New Ventures. Existing investors Green Generati...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/retwin-featured-401.png",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Re-Twin Energy raises €4.5M to scale its ‘flight simulator’ for battery storage",
+     "url": "https://tech.eu/2026/12/02/re-twin-energy-raises-eur45m-to-scale-its-flight-simulator-for-battery-storage/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Re-Twin Energy , a startup developing AI-powered digital twins for battery energy storage projects, has raised €4.5 million in a funding round led by EnBW New Ventures .",
+    "points": [
+     "Existing investors Green Generation Fund and GF BRYCK Ventures also participated in the round, alongside TF H IV, a fund of BMH, and Ventic Ventures.",
+     "Founded in 2025 by Dr Mayur Andulkar and Florian Heise , Re-Twin Energy provides site-specific revenue forecasts to assess the financial viability of battery storage projects, both before construction and throughout operation.",
+     "The founders previously worked together at a green hydrogen developer, where they encountered the challenges of subsidy-dependent projects.",
+     "While traditional consultancy studies can cost €20,000 or more per site and take weeks to complete, Re-Twin’s AI models generate site-specific revenue estimates within minutes."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "€4.5M"
+     },
+     {
+      "key": "investors",
+      "value": "EnBW New Ventures"
+     }
+    ]
+   },
+   "date": "2026-12-02T09:00:00.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 9
   },
   {
    "id": "raison-raises-2m-to-turn-ai-adoption-into-measurable-business-value",
@@ -573,8 +853,9 @@
   {
    "id": "northern-gritstone-becomes-first-uk-spinout-focused-vc-to-appoint-us-based-ventu",
    "title": "Northern Gritstone becomes first UK spinout-focused VC to appoint US-based venture partner",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObXZxQWYxRGVXZWFFTnhsR2NYOHJIY0xQM2VaNHloM0dTY1JEM1c3MmtyLTVPdV9BUTlHcFRYWG9XQW5UYThLZmU4R0hDWWkzUjQtTlViMEZBeFhCVHFCNjFKQ2VXN1BzQVBVd0g5bmt4bzBwcXI3bkpaazRMcjBiVU5jRlVLQnlWN1czR1FUSTgwekwyam9PMGZfYnFpM2V4bzdEMmF0NXFsSFVlX2dMWmNfQkpoNktwZHc?oc=5",
-   "summary": "",
+   "url": "https://tech.eu/2026/12/03/northern-gritstone-becomes-first-uk-spinout-focused-vc-to-appoint-us-based-venture-partner/",
+   "summary": "Northern Gritstone supports ambitious science and technology businesses in the North of England. Today it announced it has appointed Ian Foley as its Silicon Valley venture partner to help startups an...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-45-507.png",
    "sources": [
     "Tech.eu"
    ],
@@ -582,21 +863,32 @@
     {
      "source": "Tech.eu",
      "title": "Northern Gritstone becomes first UK spinout-focused VC to appoint US-based venture partner",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObXZxQWYxRGVXZWFFTnhsR2NYOHJIY0xQM2VaNHloM0dTY1JEM1c3MmtyLTVPdV9BUTlHcFRYWG9XQW5UYThLZmU4R0hDWWkzUjQtTlViMEZBeFhCVHFCNjFKQ2VXN1BzQVBVd0g5bmt4bzBwcXI3bkpaazRMcjBiVU5jRlVLQnlWN1czR1FUSTgwekwyam9PMGZfYnFpM2V4bzdEMmF0NXFsSFVlX2dMWmNfQkpoNktwZHc?oc=5"
+     "url": "https://tech.eu/2026/12/03/northern-gritstone-becomes-first-uk-spinout-focused-vc-to-appoint-us-based-venture-partner/"
     }
    ],
-   "date": "2026-12-03T09:15:20.000Z",
+   "brief": {
+    "essentiel": "Northern Gritstone supports ambitious science and technology businesses in the North of England.",
+    "points": [
+     "Today it announced it has appointed Ian Foley as its Silicon Valley venture partner to help startups and spinouts from the North of England access the US venture ecosystem, including winning customers and establishing commercial partnerships.",
+     "Northern Gritstone is investing in companies emerging from the Northern Arc, an economic region spanning the North West of England, which is home to more than 17,000 researchers, generating $1 billion in research funding annually.",
+     "Based in San Francisco, Foley will build on the US expansion plans Northern Gritstone announced in August.",
+     "UK companies backed by American investors typically raise larger rounds earlier and grow four times faster in revenue over 24 months post-investment than peers with only UK funding."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-03T09:14:23.000Z",
    "categories": [
     "Policy & ecosystem",
     "People"
    ],
-   "score": 8.9
+   "score": 8.5
   },
   {
    "id": "gemell-raises-1-3m-to-cut-textile-sampling-waste-with-digital-twins",
    "title": "Gemell raises €1.3M to cut textile sampling waste with digital twins",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ3hLWmxBNEw5Xy1iVC1BczV2MzVkeGhXclkyNEd0YTdDdFpyVy0zM1RNV3VnUndMSlJKZVN4TmpWV1RCSklsTl9TbGVMQ2hiYlRVQ0ZrVldCQUN6OW90RXRNcEZsQThLRjNFZkpVTWhhMW9OSmU5RDhqX3ZqaE1sWm5EakIzVFFJcjZ0QUJCR0xWZnpSeG44UXdHZUdXQQ?oc=5",
-   "summary": "",
+   "url": "https://tech.eu/2026/12/03/gemell-raises-eur13m-to-cut-textile-sampling-waste-with-digital-twins/",
+   "summary": "Irishdeeptech startup Gemell has raised €1.3 million in total pre-seed funding toscale its textile design and visualisation platform, which brings technologyrooted in computer gaming and visual effect...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/gemell-featured-184.png",
    "sources": [
     "Tech.eu"
    ],
@@ -604,20 +896,44 @@
     {
      "source": "Tech.eu",
      "title": "Gemell raises €1.3M to cut textile sampling waste with digital twins",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ3hLWmxBNEw5Xy1iVC1BczV2MzVkeGhXclkyNEd0YTdDdFpyVy0zM1RNV3VnUndMSlJKZVN4TmpWV1RCSklsTl9TbGVMQ2hiYlRVQ0ZrVldCQUN6OW90RXRNcEZsQThLRjNFZkpVTWhhMW9OSmU5RDhqX3ZqaE1sWm5EakIzVFFJcjZ0QUJCR0xWZnpSeG44UXdHZUdXQQ?oc=5"
+     "url": "https://tech.eu/2026/12/03/gemell-raises-eur13m-to-cut-textile-sampling-waste-with-digital-twins/"
     }
    ],
-   "date": "2026-12-03T06:00:13.000Z",
+   "brief": {
+    "essentiel": "Irish deeptech startup Gemell has raised €1.3 million in total pre-seed funding to scale its textile design and visualisation platform, which brings technology rooted in computer gaming and visual effects to the manufacturing industry.",
+    "points": [
+     "The round was led by Wake Up Capital , with participation from Enterprise Ireland and a syndicate of angel investors, including one of Gemell’s earliest customers.",
+     "The company’s backers also include Dogpatch Labs’ Founders Talent Accelerator programme.",
+     "Founded in 2023 by Adam Hankin and Rathe Hollingum , Gemell creates photorealistic digital twins of yarns and fabrics directly from manufacturing data.",
+     "Its platform enables manufacturers and designers to develop materials, visualise them on finished products and make design adjustments without producing or scanning physical samples."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "€1.3M"
+     },
+     {
+      "key": "round",
+      "value": "Pre-seed"
+     },
+     {
+      "key": "investors",
+      "value": "Wake Up Capital"
+     }
+    ]
+   },
+   "date": "2026-12-03T06:00:00.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 8.6
+   "score": 8.3
   },
   {
    "id": "backwater-emerges-from-stealth-with-2m-to-bring-co-storage-directly-to-industria",
    "title": "Backwater emerges from stealth with $2M to bring CO₂ storage directly to industrial facilities",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQTc3Ty0wOFFrSGxxWHhJa0lieHg4NkJRMENMbGhhVnR3bUJZdm5rTXJTc001WldUZmFwTTV5bDZHUmdMM1JYSTR4ck52dTZ1dkZzcXFfYnRldU5XS0lRQ2JrSVhERDV0YTEtdUxiWlpmZ3JLeTBadFdKM3NTZ2hUNl9GUzM0YzNtVndLZXh0U25rZVpmU0NMMTA4a3B3RXA5Zm1wRFRWT0V3Tzk1TDdKR2Vkb3AtbWh4X0lDeVBn?oc=5",
-   "summary": "",
+   "url": "https://tech.eu/2026/12/02/backwater-emerges-from-stealth-with-2m-to-bring-co2-storage-directly-to-industrial-facilities/",
+   "summary": "Edinburgh-based cleantech startup Backwaterhas emerged from stealth with $2 million in equity funding and grants from theGrantham Foundation, CarbonFix, Deep Science Ventures, Scottish Enterprise andM...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/backwater-featured-388.png",
    "sources": [
     "Tech.eu"
    ],
@@ -625,41 +941,69 @@
     {
      "source": "Tech.eu",
      "title": "Backwater emerges from stealth with $2M to bring CO₂ storage directly to industrial facilities",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQTc3Ty0wOFFrSGxxWHhJa0lieHg4NkJRMENMbGhhVnR3bUJZdm5rTXJTc001WldUZmFwTTV5bDZHUmdMM1JYSTR4ck52dTZ1dkZzcXFfYnRldU5XS0lRQ2JrSVhERDV0YTEtdUxiWlpmZ3JLeTBadFdKM3NTZ2hUNl9GUzM0YzNtVndLZXh0U25rZVpmU0NMMTA4a3B3RXA5Zm1wRFRWT0V3Tzk1TDdKR2Vkb3AtbWh4X0lDeVBn?oc=5"
+     "url": "https://tech.eu/2026/12/02/backwater-emerges-from-stealth-with-2m-to-bring-co2-storage-directly-to-industrial-facilities/"
     }
    ],
-   "date": "2026-12-02T14:46:06.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 7.3
-  },
-  {
-   "id": "re-twin-energy-raises-4-5m-to-scale-its-flight-simulator-for-battery-storage",
-   "title": "Re-Twin Energy raises €4.5M to scale its ‘flight simulator’ for battery storage",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObzBwdVBjWG9PQlFnVnVFRGV5S3VUYm1wWldHSm9ZQWRJdktPbmlZS1pSZEVWVU0xZ0pxcnFtUjRfVzhtUHQ1QjA4QXFPY2cxTi1uTGxGRWpCYkkxVmdvZV9CaXI2d2Z1VTVwajhWQlpkYXlMYkFyc2t1UFEtcHlpTEdqVHlvMEllYUZtTXZ1U1BNXzRSLVBhLXZTYW5TUDI2eFJ4dkQtWG5mUQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Re-Twin Energy raises €4.5M to scale its ‘flight simulator’ for battery storage",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObzBwdVBjWG9PQlFnVnVFRGV5S3VUYm1wWldHSm9ZQWRJdktPbmlZS1pSZEVWVU0xZ0pxcnFtUjRfVzhtUHQ1QjA4QXFPY2cxTi1uTGxGRWpCYkkxVmdvZV9CaXI2d2Z1VTVwajhWQlpkYXlMYkFyc2t1UFEtcHlpTEdqVHlvMEllYUZtTXZ1U1BNXzRSLVBhLXZTYW5TUDI2eFJ4dkQtWG5mUQ?oc=5"
-    }
-   ],
-   "date": "2026-12-02T09:01:12.000Z",
+   "brief": {
+    "essentiel": "Edinburgh-based cleantech startup Backwater has emerged from stealth with $2 million in equity funding and grants from the Grantham Foundation , CarbonFix , Deep Science Ventures , Scottish Enterprise and Milkywire .",
+    "points": [
+     "Backwater estimates that deploying its technology across thousands of industrial facilities in Europe, North America and other markets could enable the durable storage of more than 100 million tonnes of CO ₂ annually by 2050, generating over $10 billion in annual economic value.",
+     "The announcement follows the successful completion of a pilot project in Norway, conducted in partnership with SINTEF and Wärtsilä .",
+     "Backwater develops a durable carbon dioxide (CO ₂ ) storage solution designed to reduce the cost and complexity of industrial decarbonisation by bringing storage infrastructure directly to industrial facilities, rather than requiring captured CO ₂ to be processed and transported to large storage hubs.",
+     "The company targets industrial facilities that have an economic incentive to store their CO ₂ but struggle to make existing storage solutions financially viable due to their size or location."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "$2M"
+     }
+    ]
+   },
+   "date": "2026-12-02T14:41:17.000Z",
    "categories": [
     "Funding"
    ],
    "score": 7
   },
   {
+   "id": "openai-rolls-out-ai-assistant-dots-in-uk",
+   "title": "OpenAI rolls out AI assistant dots in UK",
+   "url": "https://tech.eu/2026/12/02/openai-rolls-out-ai-assistant-dots-in-uk/",
+   "summary": "OpenAI is rolling out its AI assistant, which can carry out tasks such as booking a flight without supervision, in the UK today.Dots was unveiled by OpenAI CEO Sam Altman at its developer day in San F...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/smart-1-586.jpg",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "OpenAI rolls out AI assistant dots in UK",
+     "url": "https://tech.eu/2026/12/02/openai-rolls-out-ai-assistant-dots-in-uk/"
+    }
+   ],
+   "brief": {
+    "essentiel": "OpenAI is rolling out its AI assistant, which can carry out tasks such as booking a flight without supervision, in the UK today.",
+    "points": [
+     "Dots was unveiled by OpenAI CEO Sam Altman at its developer day in San Francisco in September this year, marking one of OpenAI's big product announcements of the year.",
+     "The UK launch of dots, which is also launching across the EU, comes as AI systems move to carrying out so-called agentic work, which are tasks carried out autonomously by AI agents.",
+     "Altman said dots are \"remarkably capable, always-on agents that can handle really anything you can think of\".",
+     "OpenAI says “dots are an extension of you\" adding they can show \"how personal AI assistants can help customers move from describing what they need to finding relevant products and services and taking the next step - then comparing options, building a basket, preparing a booking or moving to checkout\"."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-02T14:30:00.000Z",
+   "categories": [
+    "AI",
+    "People"
+   ],
+   "score": 7
+  },
+  {
    "id": "reboxed-raises-1-1m-to-accelerate-the-circular-consumer-electronics-economy",
    "title": "Reboxed raises £1.1M to accelerate the circular consumer electronics economy",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQVFTRVdSalQyS1lBYVNkU1JxRWdBRHBBNWFrM1JBVTF6YUlvdk9LdzJwb0V5M2piNkVOMEpHM0lqU21XUWh3ZExCNWo3anpMcjNUOVdIZ25FdTVtay1YOTZJSXB2LVduWjI4S2lSVERqTkVzSnI5YWNucFd4dGVuLXRDUmZ2SnJOZzlVNlFNVFdNd3ZOcnJ2d2JSdXF6RV9aWU1WWUhFdw?oc=5",
-   "summary": "",
+   "url": "https://tech.eu/2026/12/02/reboxed-raises-ps11m-to-accelerate-the-circular-consumer-electronics-economy/",
+   "summary": "Reboxed, a UK-based refurbished technology company, has closed an oversubscribed £1.1 million funding round, backed by ACF Investors alongside existing shareholders and angel investors. The investment...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-33-226.png",
    "sources": [
     "Tech.eu"
    ],
@@ -667,10 +1011,29 @@
     {
      "source": "Tech.eu",
      "title": "Reboxed raises £1.1M to accelerate the circular consumer electronics economy",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQVFTRVdSalQyS1lBYVNkU1JxRWdBRHBBNWFrM1JBVTF6YUlvdk9LdzJwb0V5M2piNkVOMEpHM0lqU21XUWh3ZExCNWo3anpMcjNUOVdIZ25FdTVtay1YOTZJSXB2LVduWjI4S2lSVERqTkVzSnI5YWNucFd4dGVuLXRDUmZ2SnJOZzlVNlFNVFdNd3ZOcnJ2d2JSdXF6RV9aWU1WWUhFdw?oc=5"
+     "url": "https://tech.eu/2026/12/02/reboxed-raises-ps11m-to-accelerate-the-circular-consumer-electronics-economy/"
     }
    ],
-   "date": "2026-12-02T09:56:08.000Z",
+   "brief": {
+    "essentiel": "The investment brings the company’s total funding to £3.6 million.",
+    "points": [
+     "Founded in 2019 by Phil Kemish and Matt Thorne, Reboxed is a London-based certified B Corp specialising in the sale and trade-in of refurbished consumer electronics.",
+     "The company works with certified refurbishment partners to supply smartphones, tablets and laptops.",
+     "Its technology also powers trade-in and refurbished technology programmes for partners including Three, SMARTY, Uswitch and Airtime Rewards.",
+     "The funding will support the launch of Reboxed Mobile, a new service that will see the company expand beyond device sales into mobile connectivity, with plans to combine refurbished devices, mobile data and insurance into a single package, initially through eSIM technology."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "£1.1M"
+     },
+     {
+      "key": "investors",
+      "value": "ACF Investors alongside existing shareholders and angel investors"
+     }
+    ]
+   },
+   "date": "2026-12-02T09:52:23.000Z",
    "categories": [
     "Funding"
    ],
@@ -696,7 +1059,7 @@
     "AI",
     "Policy & ecosystem"
    ],
-   "score": 6.8
+   "score": 6.4
   },
   {
    "id": "exclusive-over-70-vc-firms-vulnerable-to-email-spoofing",
@@ -717,13 +1080,14 @@
    "categories": [
     "Policy & ecosystem"
    ],
-   "score": 6.5
+   "score": 6.2
   },
   {
    "id": "making-water-out-of-thin-air-how-diluvian-is-tackling-military-logistics-and-wat",
    "title": "Making water out of thin air: How Diluvian is tackling military logistics and water sovereignty",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTnkzRzQyQkhuTWpiVkFOMXlhdzNob3NpWXBMc0lwbGlQcE8yTkpLcUczZlZldUlFSjVMaEI1NGJvVFhuT29OTWgzOXVEQ0gyTFRnMnJsblF1dThkdkYzVEdVYVllWVZEYUk3Mnktemx0OU1DTS00RUVkT1JNS1AzbnYwcnJoeXRBUzVWT0tWaXkxTm00YTBMVV9EYXJxVjJrMUk2eURjVUF1ZW4xTzhNenJadTdDZkFaZjdpSTZmVQ?oc=5",
-   "summary": "",
+   "url": "https://tech.eu/2026/12/03/making-water-out-of-thin-air-how-diluvian-is-tackling-military-logistics-and-water-sovereignty/",
+   "summary": "Access to water is increasingly a question not only of scarcity but also of sovereignty. As climate change, geopolitical instability, and growing industrial demand strain existing water supplies, prod...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-59-243.png",
    "sources": [
     "Tech.eu"
    ],
@@ -731,56 +1095,24 @@
     {
      "source": "Tech.eu",
      "title": "Making water out of thin air: How Diluvian is tackling military logistics and water sovereignty",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTnkzRzQyQkhuTWpiVkFOMXlhdzNob3NpWXBMc0lwbGlQcE8yTkpLcUczZlZldUlFSjVMaEI1NGJvVFhuT29OTWgzOXVEQ0gyTFRnMnJsblF1dThkdkYzVEdVYVllWVZEYUk3Mnktemx0OU1DTS00RUVkT1JNS1AzbnYwcnJoeXRBUzVWT0tWaXkxTm00YTBMVV9EYXJxVjJrMUk2eURjVUF1ZW4xTzhNenJadTdDZkFaZjdpSTZmVQ?oc=5"
+     "url": "https://tech.eu/2026/12/03/making-water-out-of-thin-air-how-diluvian-is-tackling-military-logistics-and-water-sovereignty/"
     }
    ],
-   "date": "2026-12-03T05:00:40.000Z",
+   "brief": {
+    "essentiel": "Access to water is increasingly a question not only of scarcity but also of sovereignty.",
+    "points": [
+     "As climate change, geopolitical instability, and growing industrial demand strain existing water supplies, producing drinking water independently of centralised infrastructure and complex supply chains is becoming a strategic priority.",
+     "According to the WHO and UNICEF, 2.1 billion people still lack access to safely managed drinking water, f while drylands cover approximately 41 per cent of the planet's land surface.",
+     "What if drinking water could instead be produced wherever it is needed?",
+     "Belgian watertech startup Diluvian is working to make this a reality."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-03T05:00:00.000Z",
    "categories": [
     "Policy & ecosystem"
    ],
-   "score": 6.5
-  },
-  {
-   "id": "openai-rolls-out-ai-assistant-dots-in-uk",
-   "title": "OpenAI rolls out AI assistant dots in UK",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yNldUeldaNkdNMW9QR29YX29DQUNraGFHNG5uYVhyUGJ4ZzNRUFg3UDVlNG5oNlZtTzdJYnNQVjR2alJPOFE1bWpoNUluSjZrYVFQc1lfZ0lsUmRkQWR2R2hiUjRoT3B2Y0NMOEcyc2dGTXFxc3NJ?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "OpenAI rolls out AI assistant dots in UK",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yNldUeldaNkdNMW9QR29YX29DQUNraGFHNG5uYVhyUGJ4ZzNRUFg3UDVlNG5oNlZtTzdJYnNQVjR2alJPOFE1bWpoNUluSjZrYVFQc1lfZ0lsUmRkQWR2R2hiUjRoT3B2Y0NMOEcyc2dGTXFxc3NJ?oc=5"
-    }
-   ],
-   "date": "2026-12-02T14:31:10.000Z",
-   "categories": [
-    "AI"
-   ],
-   "score": 6.3
-  },
-  {
-   "id": "european-quantum-startups-out-raise-north-american-peers",
-   "title": "European quantum startups out-raise North American peers",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUd6anZiLXVCM2RWREsySDNMUzNaSGd1MmRsSmVYeHNJejkzam81WDZLR01XZWRjN1NyTGU4NDJvbGZYQXplOTZPZ05GTEpjSVp0MHpDR2FDQ0QyejZTM1RWNDlxaXduWmt1eUZaYjBUUnVMemwxVjNJYWk4c1FoNEtVanB4ZGdpdDBNc0h1eUVoeHNJS2FR?oc=5",
-   "summary": "",
-   "sources": [
-    "PitchBook"
-   ],
-   "articles": [
-    {
-     "source": "PitchBook",
-     "title": "European quantum startups out-raise North American peers",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUd6anZiLXVCM2RWREsySDNMUzNaSGd1MmRsSmVYeHNJejkzam81WDZLR01XZWRjN1NyTGU4NDJvbGZYQXplOTZPZ05GTEpjSVp0MHpDR2FDQ0QyejZTM1RWNDlxaXduWmt1eUZaYjBUUnVMemwxVjNJYWk4c1FoNEtVanB4ZGdpdDBNc0h1eUVoeHNJS2FR?oc=5"
-    }
-   ],
-   "date": "2026-12-02T12:40:01.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 6.1
+   "score": 6.2
   },
   {
    "id": "uk-s-ai-ambitions-collide-with-mounting-safety-fears",
@@ -804,42 +1136,23 @@
    "score": 6
   },
   {
-   "id": "cleantech-europe-s-10-most-funded-companies-in-h1-2026",
-   "title": "Cleantech: Europe’s 10 most-funded companies in H1 2026",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGl4NEt1ckxRdjJwZy0zUXRBYy1uS0dBR3pvbl80RkpKSlVoUHZPdGhiNXRJTHRZbzg1YnhrallETHhLM3dRVzZIUy10b0VYSFhMb2pRcll2WnktWF9URTBhd0JyVGZ0anFNQXJZZW51MzBDa1B3Ul9ONWlxN1lKd0U1dVRoeGFT?oc=5",
+   "id": "european-quantum-startups-out-raise-north-american-peers",
+   "title": "European quantum startups out-raise North American peers",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUd6anZiLXVCM2RWREsySDNMUzNaSGd1MmRsSmVYeHNJejkzam81WDZLR01XZWRjN1NyTGU4NDJvbGZYQXplOTZPZ05GTEpjSVp0MHpDR2FDQ0QyejZTM1RWNDlxaXduWmt1eUZaYjBUUnVMemwxVjNJYWk4c1FoNEtVanB4ZGdpdDBNc0h1eUVoeHNJS2FR?oc=5",
    "summary": "",
    "sources": [
-    "Tech.eu"
+    "PitchBook"
    ],
    "articles": [
     {
-     "source": "Tech.eu",
-     "title": "Cleantech: Europe’s 10 most-funded companies in H1 2026",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGl4NEt1ckxRdjJwZy0zUXRBYy1uS0dBR3pvbl80RkpKSlVoUHZPdGhiNXRJTHRZbzg1YnhrallETHhLM3dRVzZIUy10b0VYSFhMb2pRcll2WnktWF9URTBhd0JyVGZ0anFNQXJZZW51MzBDa1B3Ul9ONWlxN1lKd0U1dVRoeGFT?oc=5"
+     "source": "PitchBook",
+     "title": "European quantum startups out-raise North American peers",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUd6anZiLXVCM2RWREsySDNMUzNaSGd1MmRsSmVYeHNJejkzam81WDZLR01XZWRjN1NyTGU4NDJvbGZYQXplOTZPZ05GTEpjSVp0MHpDR2FDQ0QyejZTM1RWNDlxaXduWmt1eUZaYjBUUnVMemwxVjNJYWk4c1FoNEtVanB4ZGdpdDBNc0h1eUVoeHNJS2FR?oc=5"
     }
    ],
-   "date": "2026-12-03T11:00:07.000Z",
-   "categories": [],
-   "score": 6
-  },
-  {
-   "id": "doubleword-and-arondite-score-multi-million-pound-uk-government-contract-wins",
-   "title": "Doubleword and Arondite score multi-million-pound UK government contract wins",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHJvODlvQ3dSSWRacFZFVHR6ellONjhqNFZWM1FEYUNqX0k4LTU3SjAtV3Fzdk9HUVg3VVRLV1h3NVBkeFdjd1ZrdUl0TF9Xb3hrN3RYbGVMN0pVSGtRVk5QVzVISzF1SjdOb1A1V0NweHY4bkJMMFVCOXgxaWVyOExTcEtPVHpoVldBRm9KT3dyRnVSRWwteUJVVl83R1ZQVDFfclhGWVE?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Doubleword and Arondite score multi-million-pound UK government contract wins",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHJvODlvQ3dSSWRacFZFVHR6ellONjhqNFZWM1FEYUNqX0k4LTU3SjAtV3Fzdk9HUVg3VVRLV1h3NVBkeFdjd1ZrdUl0TF9Xb3hrN3RYbGVMN0pVSGtRVk5QVzVISzF1SjdOb1A1V0NweHY4bkJMMFVCOXgxaWVyOExTcEtPVHpoVldBRm9KT3dyRnVSRWwteUJVVl83R1ZQVDFfclhGWVE?oc=5"
-    }
-   ],
-   "date": "2026-12-02T08:41:11.000Z",
+   "date": "2026-12-02T12:40:01.000Z",
    "categories": [
-    "Policy & ecosystem"
+    "Funding"
    ],
    "score": 6
   },
@@ -894,7 +1207,7 @@
    "categories": [
     "Policy & ecosystem"
    ],
-   "score": 5.9
+   "score": 5.5
   },
   {
    "id": "most-european-startups-will-be-locked-out-of-the-robotics-revolution",
@@ -913,28 +1226,7 @@
    ],
    "date": "2026-12-03T05:00:51.000Z",
    "categories": [],
-   "score": 5.5
-  },
-  {
-   "id": "devotion-ai-labs-emerges-from-stealth-to-rethink-enterprise-ai",
-   "title": "Devotion AI Labs emerges from stealth to rethink enterprise AI",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYzl4dDJ2SXVrMlByTXd4S2NhVlNoYmlWVzJQSVJKcTYxVzlyOFFQUExFWnRVZWJ0cTlZamRhNmh5Tl9tdnk5UzFpNUhkN0VnemxsSTgwd3NiYWdkWUo5MUhlb0NqdjJvanFpQ3NTblVuMWx2REFJVjRpWlpiUHNrcUdOYko0bEw5S3cyMi1sM2xHN2NZ?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Devotion AI Labs emerges from stealth to rethink enterprise AI",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYzl4dDJ2SXVrMlByTXd4S2NhVlNoYmlWVzJQSVJKcTYxVzlyOFFQUExFWnRVZWJ0cTlZamRhNmh5Tl9tdnk5UzFpNUhkN0VnemxsSTgwd3NiYWdkWUo5MUhlb0NqdjJvanFpQ3NTblVuMWx2REFJVjRpWlpiUHNrcUdOYko0bEw5S3cyMi1sM2xHN2NZ?oc=5"
-    }
-   ],
-   "date": "2026-12-02T11:56:13.000Z",
-   "categories": [
-    "AI"
-   ],
-   "score": 5.1
+   "score": 5.2
   },
   {
    "id": "ex-deepmind-and-meta-scientists-join-turing-institute-veteran-s-new-ai-lab",
@@ -958,6 +1250,38 @@
    "score": 5
   },
   {
+   "id": "devotion-ai-labs-emerges-from-stealth-to-rethink-enterprise-ai",
+   "title": "Devotion AI Labs emerges from stealth to rethink enterprise AI",
+   "url": "https://tech.eu/2026/12/02/devotion-ai-labs-emerges-from-stealth-to-rethink-enterprise-ai/",
+   "summary": "Devotion AI Labs, a product-focused research lab developing AI that learns how large organisations operate, today confirmed its full founding team. Devotion is developing what it calls Artificial Spec...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-45-682.png",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Devotion AI Labs emerges from stealth to rethink enterprise AI",
+     "url": "https://tech.eu/2026/12/02/devotion-ai-labs-emerges-from-stealth-to-rethink-enterprise-ai/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Devotion AI Labs , a product-focused research lab developing AI that learns how large organisations operate, today confirmed its full founding team.",
+    "points": [
+     "Devotion is developing what it calls Artificial Specific Intelligence through a new class of AI models known as Conditioning Models.",
+     "Rather than replacing frontier AI models, its technology works alongside them, continuously learning an organisation's workflows, processes, decision-making practices and the undocumented expertise of its employees.",
+     "This knowledge dynamically refines prompts before they reach the frontier model, aiming to deliver more accurate and relevant outputs while reducing token consumption and operating costs.",
+     "The lab was co-founded by Professor Mark Girolami, Sir Kirby Laing Professor at the University of Cambridge and former Chief Scientist of the Alan Turing Institute, and Frank Faricy, the exited founder of XGEN AI, who set up the lab earlier this year after more than a decade building AI products in the US."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-02T11:51:57.000Z",
+   "categories": [
+    "AI"
+   ],
+   "score": 5
+  },
+  {
    "id": "blueprint-for-growth-a-cfo-s-lessons-on-scaling",
    "title": "Blueprint for growth: A CFO’s lessons on scaling",
    "url": "https://sifted.eu/articles/blueprint-for-growth-a-cfos-lessons-on-scaling-brnd/",
@@ -974,7 +1298,7 @@
    ],
    "date": "2026-12-03T09:36:27.000Z",
    "categories": [],
-   "score": 4.9
+   "score": 4.6
   },
   {
    "id": "the-lord-of-the-rings-inspired-startup-aiming-to-use-robots-to-rebuild-stone-cit",
@@ -993,7 +1317,7 @@
    ],
    "date": "2026-12-03T05:00:37.000Z",
    "categories": [],
-   "score": 4.5
+   "score": 4.2
   },
   {
    "id": "what-s-next-in-biotech-and-why-investors-are-coming-back",
@@ -1012,7 +1336,7 @@
    ],
    "date": "2026-12-03T05:00:36.000Z",
    "categories": [],
-   "score": 4.5
+   "score": 4.2
   },
   {
    "id": "the-most-in-demand-startups-in-europe-city-by-city",
