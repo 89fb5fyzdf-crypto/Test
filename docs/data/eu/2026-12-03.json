@@ -1,10 +1,10 @@
 {
  "date": "2026-12-03",
- "generatedAt": "2026-12-03T19:19:55.683Z",
+ "generatedAt": "2026-12-03T22:13:10.949Z",
  "windowHours": 36,
  "counts": {
-  "articles": 37,
-  "raw": 65,
+  "articles": 32,
+  "raw": 54,
   "media": 14
  },
  "scope": "eu",
@@ -38,12 +38,12 @@
   {
    "source": "Google News · European unicorn valuation",
    "ok": true,
-   "items": 15
+   "items": 16
   },
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 63
+   "items": 30
   },
   {
    "source": "Sifted",
@@ -58,7 +58,7 @@
   {
    "source": "Tech.eu (via Google News)",
    "ok": true,
-   "items": 24
+   "items": 25
   },
   {
    "source": "TechCrunch Europe",
@@ -146,72 +146,7 @@
     "Funding",
     "Unicorns & scale-ups"
    ],
-   "score": 33.8
-  },
-  {
-   "id": "planet-a-shifts-focus-with-new-200m-fund-here-s-what-it-s-after",
-   "title": "Planet A shifts focus with new €200m fund — here’s what it’s after",
-   "url": "https://sifted.eu/articles/planet-a-second-fund-200m/",
-   "summary": "Dutch impact investor Wire Group has today launched the “first European fund-of-funds dedicated to social impact“; JOIN Impact Fund, with an initial size of €50 million and a specific focus on the Benelaux – aiming to grow to €100 million over the next year. The initial investment was provided by cornerstone investor VSB Vermogensfonds and […]",
-   "image": "http://www.eu-startups.com/wp-content/uploads/2026/12/chart-bar-25-300x177.png",
-   "sources": [
-    "Sifted",
-    "Tech.eu",
-    "EU-Startups",
-    "www.trendingtopics.eu"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "Planet A shifts focus with new €200m fund — here’s what it’s after",
-     "url": "https://sifted.eu/articles/planet-a-second-fund-200m/"
-    },
-    {
-     "source": "Tech.eu",
-     "title": "planqc raises Series B led by Scaleup Europe Fund to scale neutral-atom quantum computers",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWF3V2dFOXNHNmh0bi1GSl8wZkI4YTJJbmNEVjdsaXUzQXlnUkpSSnVucExHWEpiMlJUZHF2NXh2SGpuVnZUY1RVaDVFaEt2WGl6RGpGZ0U0VE5KcWV6SWViTEZ4Z3BSYUlQd2JnakN1ZmJsRkFYb3FFR25vRWVZczB6NDczMUdoamxzQlFyaEtDdVlTa1dsckYxOE5iMEgtOHhua0pQSVVuQ3NrQjlMOFZjWnRtRVh5?oc=5"
-    },
-    {
-     "source": "EU-Startups",
-     "title": "JOIN Impact Fund launches today with €50 million – Europe’s first dedicated social impact fund-of-funds",
-     "url": "https://www.eu-startups.com/2026/12/join-impact-fund-launches-today-with-e50-million-europes-first-dedicated-social-impact-fund-of-funds/"
-    },
-    {
-     "source": "www.trendingtopics.eu",
-     "title": "Planqc Brings In Europe’s Scaleup Fund to Mass-Produce Quantum Computers",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43Z0R1MGM0ei1KNk1yZUN1aGFQTDllSWxOX3RuQjRUMkVmUGQydGhHazNFNmFlWjlyMF96QnlNdXZnVEMxMTJBRmM0NjBMalJPSS1rQ0xubDVUcFhfOU1NQlVaREdadER3YWF0bnVYaDZqUQ?oc=5"
-    }
-   ],
-   "brief": {
-    "essentiel": "Dutch impact investor Wire Group has today launched the “ first European fund-of-funds dedicated to social impact “; JOIN Impact Fund, with an initial size of €50 million and a specific focus on the Benelaux – aiming to grow to €100 million over the next year.",
-    "points": [
-     "Germany’s Ananda Impact Ventures secured a €73 million first close for its fifth impact fund, the UK’s Eka Ventures closed its €91.5 million second fund, and Sweden’s Norrsken Evolve closed at €62 million while expanding its presence in the Netherlands.",
-     "Dutch investor LUMO Labs also secured a €6 million commitment in March, following fellow Dutch firm Rubio Impact Ventures’ €70 million-plus fund announcement in November 2025.",
-     "Source: EU-Startups EU-Startups previously covered Wire Group in 2022 as one of the investors backing Lightrock’s €860 million Climate Impact Fund .",
-     "The initial investment was provided by cornerstone investor VSB Vermogensfonds and will be used to invest in solutions to major social challenges such as housing shortages, long-term unemployment, and even mental health problems among young people."
-    ],
-    "facts": [
-     {
-      "key": "amount",
-      "value": "€200m"
-     },
-     {
-      "key": "round",
-      "value": "Series B"
-     },
-     {
-      "key": "investors",
-      "value": "Scaleup Europe Fund"
-     }
-    ]
-   },
-   "date": "2026-12-02T08:00:18.000Z",
-   "categories": [
-    "Funding",
-    "Unicorns & scale-ups",
-    "Policy & ecosystem"
-   ],
-   "score": 27.4
+   "score": 33.6
   },
   {
    "id": "vinted-aims-to-double-valuation-to-16bn-reports-say",
@@ -233,7 +168,7 @@
     "Funding",
     "Unicorns & scale-ups"
    ],
-   "score": 22.3
+   "score": 22.1
   },
   {
    "id": "europe-fintech-unicorns-top-10-valuations-top-180-billion-revolut-leads",
@@ -255,7 +190,60 @@
     "Funding",
     "Unicorns & scale-ups"
    ],
-   "score": 20.8
+   "score": 20.5
+  },
+  {
+   "id": "planqc-raises-series-b-led-by-scaleup-europe-fund-to-scale-neutral-atom-quantum-",
+   "title": "planqc raises Series B led by Scaleup Europe Fund to scale neutral-atom quantum computers",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWF3V2dFOXNHNmh0bi1GSl8wZkI4YTJJbmNEVjdsaXUzQXlnUkpSSnVucExHWEpiMlJUZHF2NXh2SGpuVnZUY1RVaDVFaEt2WGl6RGpGZ0U0VE5KcWV6SWViTEZ4Z3BSYUlQd2JnakN1ZmJsRkFYb3FFR25vRWVZczB6NDczMUdoamxzQlFyaEtDdVlTa1dsckYxOE5iMEgtOHhua0pQSVVuQ3NrQjlMOFZjWnRtRVh5?oc=5",
+   "summary": "Dutch impact investor Wire Group has today launched the “first European fund-of-funds dedicated to social impact“; JOIN Impact Fund, with an initial size of €50 million and a specific focus on the Benelaux – aiming to grow to €100 million over the next year. The initial investment was provided by cornerstone investor VSB Vermogensfonds and […]",
+   "image": "http://www.eu-startups.com/wp-content/uploads/2026/12/chart-bar-25-300x177.png",
+   "sources": [
+    "Tech.eu",
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "planqc raises Series B led by Scaleup Europe Fund to scale neutral-atom quantum computers",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWF3V2dFOXNHNmh0bi1GSl8wZkI4YTJJbmNEVjdsaXUzQXlnUkpSSnVucExHWEpiMlJUZHF2NXh2SGpuVnZUY1RVaDVFaEt2WGl6RGpGZ0U0VE5KcWV6SWViTEZ4Z3BSYUlQd2JnakN1ZmJsRkFYb3FFR25vRWVZczB6NDczMUdoamxzQlFyaEtDdVlTa1dsckYxOE5iMEgtOHhua0pQSVVuQ3NrQjlMOFZjWnRtRVh5?oc=5"
+    },
+    {
+     "source": "EU-Startups",
+     "title": "JOIN Impact Fund launches today with €50 million – Europe’s first dedicated social impact fund-of-funds",
+     "url": "https://www.eu-startups.com/2026/12/join-impact-fund-launches-today-with-e50-million-europes-first-dedicated-social-impact-fund-of-funds/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Dutch impact investor Wire Group has today launched the “ first European fund-of-funds dedicated to social impact “; JOIN Impact Fund, with an initial size of €50 million and a specific focus on the Benelaux – aiming to grow to €100 million over the next year.",
+    "points": [
+     "Germany’s Ananda Impact Ventures secured a €73 million first close for its fifth impact fund, the UK’s Eka Ventures closed its €91.5 million second fund, and Sweden’s Norrsken Evolve closed at €62 million while expanding its presence in the Netherlands.",
+     "Dutch investor LUMO Labs also secured a €6 million commitment in March, following fellow Dutch firm Rubio Impact Ventures’ €70 million-plus fund announcement in November 2025.",
+     "Source: EU-Startups EU-Startups previously covered Wire Group in 2022 as one of the investors backing Lightrock’s €860 million Climate Impact Fund .",
+     "The initial investment was provided by cornerstone investor VSB Vermogensfonds and will be used to invest in solutions to major social challenges such as housing shortages, long-term unemployment, and even mental health problems among young people."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "€50 million"
+     },
+     {
+      "key": "round",
+      "value": "Series B"
+     },
+     {
+      "key": "investors",
+      "value": "Scaleup Europe Fund"
+     }
+    ]
+   },
+   "date": "2026-12-03T09:56:05.000Z",
+   "categories": [
+    "Funding",
+    "Unicorns & scale-ups",
+    "Policy & ecosystem"
+   ],
+   "score": 20.2
   },
   {
    "id": "choose-europe-700m-for-research-but-silence-on-startup-reform",
@@ -272,11 +260,11 @@
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd2lEcm5PUmxDdkhkb1E3VndyTUxYUkpWd0tuYlhSbHpZMk85SHhYcWVaaWYyandUREl3d1I1T1F3T1FfRnd6VUlLdEdnUF9Dc1d4VmV2OWR6aS1SWHlFOEc0b1V3QkFRdnZ4YUNfNW81aWM0elB4dTdDVlRza3JvWmY2dWJHQ19QR205MjdJSS1odG5odG5B?oc=5"
     }
    ],
-   "date": "2026-12-03T15:32:42.000Z",
+   "date": "2026-12-03T15:36:11.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 18.7
+   "score": 18.4
   },
   {
    "id": "exclusive-balderton-and-vsquared-back-suprema-in-25m-seed-round",
@@ -334,7 +322,7 @@
     "Funding",
     "AI"
    ],
-   "score": 17
+   "score": 16.7
   },
   {
    "id": "ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge",
@@ -377,12 +365,12 @@
      }
     ]
    },
-   "date": "2026-12-03T14:00:42.000Z",
+   "date": "2026-12-03T14:01:24.000Z",
    "categories": [
     "Funding",
     "AI"
    ],
-   "score": 15.6
+   "score": 15.4
   },
   {
    "id": "finnish-biodegradable-knee-implant-startup-askel-healthcare-raises-10m",
@@ -433,7 +421,7 @@
     "Funding",
     "Policy & ecosystem"
    ],
-   "score": 12.3
+   "score": 12.1
   },
   {
    "id": "microsoft-s-m12-backs-ai-unicorn-model-ml-in-strategic-investment",
@@ -478,7 +466,7 @@
     "M&A & IPOs",
     "AI"
    ],
-   "score": 10.3
+   "score": 10.1
   },
   {
    "id": "zurich-s-planted-secures-20-million-from-eib-to-expand-production-in-germany-and",
@@ -523,7 +511,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 10.3
+   "score": 10.1
   },
   {
    "id": "nhs-doctor-and-ex-palantir-engineer-s-assuric-raises-2-29-million-to-accelerate-",
@@ -570,28 +558,7 @@
     "AI",
     "People"
    ],
-   "score": 10.1
-  },
-  {
-   "id": "lionvolt-raises-31m-to-drive-european-battery-innovation-and-manufacturing",
-   "title": "LionVolt raises €31M to drive European battery innovation and manufacturing",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUlFjR3RNaTBwQ3VhenU5dXo2NEtyOWJyaS1kWTktVEpNeFZoZnA2T3VPWmhuUW9BNDh1dmc0WUpnWGZVYm5YWmp1eDVYZkVKT3Z4eDBqNHJnT0dwck91NjNWODVyanVCVEJQZHZwU0VnMUNOTXlPalAwZy1lV3dDSnk3UDRmQzdNQWIwM25aME9kUlF5a3RncjFMcG1zNUhhQXRRZUhfcGI?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "LionVolt raises €31M to drive European battery innovation and manufacturing",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUlFjR3RNaTBwQ3VhenU5dXo2NEtyOWJyaS1kWTktVEpNeFZoZnA2T3VPWmhuUW9BNDh1dmc0WUpnWGZVYm5YWmp1eDVYZkVKT3Z4eDBqNHJnT0dwck91NjNWODVyanVCVEJQZHZwU0VnMUNOTXlPalAwZy1lV3dDSnk3UDRmQzdNQWIwM25aME9kUlF5a3RncjFMcG1zNUhhQXRRZUhfcGI?oc=5"
-    }
-   ],
-   "date": "2026-12-02T09:36:08.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 10
+   "score": 9.9
   },
   {
    "id": "munich-s-olivaw-raises-b2venture-led-seed-round-to-unify-robot-fleets",
@@ -612,29 +579,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 9.1
-  },
-  {
-   "id": "raison-raises-2m-to-turn-ai-adoption-into-measurable-business-value",
-   "title": "Raison raises €2M to turn AI adoption into measurable business value",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONVVPaXFVS1dyQmJ2NktPb0I0QVNTekpiWlU5bVZ1Z0JXVjVPWFdRTjY1cjFJRjRVLXotbF9RUHdiMFhaYlBfZmZDWU5FQy1iVGRzaEJ0cURYRWVVWThiSlU3Q0ZTSE1sVFJ3VTBPbW54MUYtM1lrSktMQ1NqMk5PVmo1QUVPX2VKRGhBZjFFNjQ4U0pHaU5PODFsMXZLQUk?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Raison raises €2M to turn AI adoption into measurable business value",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONVVPaXFVS1dyQmJ2NktPb0I0QVNTekpiWlU5bVZ1Z0JXVjVPWFdRTjY1cjFJRjRVLXotbF9RUHdiMFhaYlBfZmZDWU5FQy1iVGRzaEJ0cURYRWVVWThiSlU3Q0ZTSE1sVFJ3VTBPbW54MUYtM1lrSktMQ1NqMk5PVmo1QUVPX2VKRGhBZjFFNjQ4U0pHaU5PODFsMXZLQUk?oc=5"
-    }
-   ],
-   "date": "2026-12-02T08:00:47.000Z",
-   "categories": [
-    "Funding",
-    "AI"
-   ],
-   "score": 9
+   "score": 8.8
   },
   {
    "id": "northern-gritstone-becomes-first-uk-spinout-focused-vc-to-appoint-us-based-ventu",
@@ -656,7 +601,50 @@
     "Policy & ecosystem",
     "People"
    ],
-   "score": 8.2
+   "score": 7.9
+  },
+  {
+   "id": "tracking-the-maturation-of-the-uk-tech-ecosystem-ai-fintech-and-digital-platform",
+   "title": "Tracking the Maturation of the UK Tech Ecosystem: AI, Fintech, and Digital Platforms",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcmNJZVA3aUNPY0lPd2VtcnBEVTRrVGttOUFIWmd2X0JRZ2x0ZVUzSUVPYjlPRzVGeVphSFBsNEkzSC1WR0pKMjdJVmtPN2h5U2hPdXlQU3ZTMDdyOW9PeEYyXzBoLXVSWS1qcTZFSmd0QVFhbHBsZDJEY29EVnRfYk45aFdwN3ppYmRhSDVkTThlZUNNeXV3TDdsQzVfVlJrQmhjVHVnMnV5NVEzOTIyRWhZQ01mM28?oc=5",
+   "summary": "",
+   "sources": [
+    "UKTN"
+   ],
+   "articles": [
+    {
+     "source": "UKTN",
+     "title": "Tracking the Maturation of the UK Tech Ecosystem: AI, Fintech, and Digital Platforms",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcmNJZVA3aUNPY0lPd2VtcnBEVTRrVGttOUFIWmd2X0JRZ2x0ZVUzSUVPYjlPRzVGeVphSFBsNEkzSC1WR0pKMjdJVmtPN2h5U2hPdXlQU3ZTMDdyOW9PeEYyXzBoLXVSWS1qcTZFSmd0QVFhbHBsZDJEY29EVnRfYk45aFdwN3ppYmRhSDVkTThlZUNNeXV3TDdsQzVfVlJrQmhjVHVnMnV5NVEzOTIyRWhZQ01mM28?oc=5"
+    }
+   ],
+   "date": "2026-12-03T20:58:34.000Z",
+   "categories": [
+    "AI",
+    "Policy & ecosystem"
+   ],
+   "score": 7.9
+  },
+  {
+   "id": "gemell-raises-1-3m-to-cut-textile-sampling-waste-with-digital-twins",
+   "title": "Gemell raises €1.3M to cut textile sampling waste with digital twins",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ3hLWmxBNEw5Xy1iVC1BczV2MzVkeGhXclkyNEd0YTdDdFpyVy0zM1RNV3VnUndMSlJKZVN4TmpWV1RCSklsTl9TbGVMQ2hiYlRVQ0ZrVldCQUN6OW90RXRNcEZsQThLRjNFZkpVTWhhMW9OSmU5RDhqX3ZqaE1sWm5EakIzVFFJcjZ0QUJCR0xWZnpSeG44UXdHZUdXQQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Gemell raises €1.3M to cut textile sampling waste with digital twins",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ3hLWmxBNEw5Xy1iVC1BczV2MzVkeGhXclkyNEd0YTdDdFpyVy0zM1RNV3VnUndMSlJKZVN4TmpWV1RCSklsTl9TbGVMQ2hiYlRVQ0ZrVldCQUN6OW90RXRNcEZsQThLRjNFZkpVTWhhMW9OSmU5RDhqX3ZqaE1sWm5EakIzVFFJcjZ0QUJCR0xWZnpSeG44UXdHZUdXQQ?oc=5"
+    }
+   ],
+   "date": "2026-12-03T06:01:13.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 7.7
   },
   {
    "id": "poland-leads-europe-in-share-of-advanced-ai-experts-as-tech-ecosystem-reaches-eu",
@@ -678,28 +666,7 @@
     "AI",
     "Policy & ecosystem"
    ],
-   "score": 8
-  },
-  {
-   "id": "gemell-raises-1-3m-to-cut-textile-sampling-waste-with-digital-twins",
-   "title": "Gemell raises €1.3M to cut textile sampling waste with digital twins",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ3hLWmxBNEw5Xy1iVC1BczV2MzVkeGhXclkyNEd0YTdDdFpyVy0zM1RNV3VnUndMSlJKZVN4TmpWV1RCSklsTl9TbGVMQ2hiYlRVQ0ZrVldCQUN6OW90RXRNcEZsQThLRjNFZkpVTWhhMW9OSmU5RDhqX3ZqaE1sWm5EakIzVFFJcjZ0QUJCR0xWZnpSeG44UXdHZUdXQQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Gemell raises €1.3M to cut textile sampling waste with digital twins",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ3hLWmxBNEw5Xy1iVC1BczV2MzVkeGhXclkyNEd0YTdDdFpyVy0zM1RNV3VnUndMSlJKZVN4TmpWV1RCSklsTl9TbGVMQ2hiYlRVQ0ZrVldCQUN6OW90RXRNcEZsQThLRjNFZkpVTWhhMW9OSmU5RDhqX3ZqaE1sWm5EakIzVFFJcjZ0QUJCR0xWZnpSeG44UXdHZUdXQQ?oc=5"
-    }
-   ],
-   "date": "2026-12-03T06:01:13.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 7.9
+   "score": 7.7
   },
   {
    "id": "british-bank-acquires-birmingham-startup-lender-for-its-u-s-headquarters",
@@ -720,49 +687,7 @@
    "categories": [
     "M&A & IPOs"
    ],
-   "score": 7.9
-  },
-  {
-   "id": "reboxed-raises-1-1m-to-accelerate-the-circular-consumer-electronics-economy",
-   "title": "Reboxed raises £1.1M to accelerate the circular consumer electronics economy",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQVFTRVdSalQyS1lBYVNkU1JxRWdBRHBBNWFrM1JBVTF6YUlvdk9LdzJwb0V5M2piNkVOMEpHM0lqU21XUWh3ZExCNWo3anpMcjNUOVdIZ25FdTVtay1YOTZJSXB2LVduWjI4S2lSVERqTkVzSnI5YWNucFd4dGVuLXRDUmZ2SnJOZzlVNlFNVFdNd3ZOcnJ2d2JSdXF6RV9aWU1WWUhFdw?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Reboxed raises £1.1M to accelerate the circular consumer electronics economy",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQVFTRVdSalQyS1lBYVNkU1JxRWdBRHBBNWFrM1JBVTF6YUlvdk9LdzJwb0V5M2piNkVOMEpHM0lqU21XUWh3ZExCNWo3anpMcjNUOVdIZ25FdTVtay1YOTZJSXB2LVduWjI4S2lSVERqTkVzSnI5YWNucFd4dGVuLXRDUmZ2SnJOZzlVNlFNVFdNd3ZOcnJ2d2JSdXF6RV9aWU1WWUhFdw?oc=5"
-    }
-   ],
-   "date": "2026-12-02T09:56:08.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 7
-  },
-  {
-   "id": "energy-category",
-   "title": "Energy Category",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA4Qlp2VVQ4WEVtRVAzcVJkNTlzZ3NRYnRmMVd2cEdZejRvZ2VRUUN3ZmU4dEpLVS1SMFdIN2pLQWk4dTI4OUNR?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Energy Category",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA4Qlp2VVQ4WEVtRVAzcVJkNTlzZ3NRYnRmMVd2cEdZejRvZ2VRUUN3ZmU4dEpLVS1SMFdIN2pLQWk4dTI4OUNR?oc=5"
-    }
-   ],
-   "date": "2026-12-02T09:01:12.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 7
+   "score": 7.7
   },
   {
    "id": "backwater-emerges-from-stealth-with-2m-to-bring-co-storage-directly-to-industria",
@@ -786,28 +711,6 @@
    "score": 7
   },
   {
-   "id": "scoop-khosla-ventures-to-back-uk-sovereign-ai-startup-valarian-in-tranched-round",
-   "title": "SCOOP: Khosla Ventures to Back UK Sovereign AI Startup Valarian in Tranched Round",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1YmY5cWVMZktSdFlxYU51SlMzTGt2WU4wZk9UVExyd2JQQ2Q5cElyOUJBU1FuRktDTUQ0bzJoOEJ1R0l2ZUdDaFludHRkY3A3Xy1BdkZVUU8xTm05TzhQTkhZUEtpVUVVdFE?oc=5",
-   "summary": "",
-   "sources": [
-    "Newcomer | Substack"
-   ],
-   "articles": [
-    {
-     "source": "Newcomer | Substack",
-     "title": "SCOOP: Khosla Ventures to Back UK Sovereign AI Startup Valarian in Tranched Round",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1YmY5cWVMZktSdFlxYU51SlMzTGt2WU4wZk9UVExyd2JQQ2Q5cElyOUJBU1FuRktDTUQ0bzJoOEJ1R0l2ZUdDaFludHRkY3A3Xy1BdkZVUU8xTm05TzhQTkhZUEtpVUVVdFE?oc=5"
-    }
-   ],
-   "date": "2026-12-02T20:10:02.000Z",
-   "categories": [
-    "AI",
-    "Policy & ecosystem"
-   ],
-   "score": 6.1
-  },
-  {
    "id": "openai-rolls-out-ai-assistant-dots-in-uk",
    "title": "OpenAI rolls out AI assistant dots in UK",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yNldUeldaNkdNMW9QR29YX29DQUNraGFHNG5uYVhyUGJ4ZzNRUFg3UDVlNG5oNlZtTzdJYnNQVjR2alJPOFE1bWpoNUluSjZrYVFQc1lfZ0lsUmRkQWR2R2hiUjRoT3B2Y0NMOEcyc2dGTXFxc3NJ?oc=5",
@@ -825,27 +728,6 @@
    "date": "2026-12-02T14:31:10.000Z",
    "categories": [
     "AI"
-   ],
-   "score": 6
-  },
-  {
-   "id": "doubleword-and-arondite-score-multi-million-pound-uk-government-contract-wins",
-   "title": "Doubleword and Arondite score multi-million-pound UK government contract wins",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHJvODlvQ3dSSWRacFZFVHR6ellONjhqNFZWM1FEYUNqX0k4LTU3SjAtV3Fzdk9HUVg3VVRLV1h3NVBkeFdjd1ZrdUl0TF9Xb3hrN3RYbGVMN0pVSGtRVk5QVzVISzF1SjdOb1A1V0NweHY4bkJMMFVCOXgxaWVyOExTcEtPVHpoVldBRm9KT3dyRnVSRWwteUJVVl83R1ZQVDFfclhGWVE?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Doubleword and Arondite score multi-million-pound UK government contract wins",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHJvODlvQ3dSSWRacFZFVHR6ellONjhqNFZWM1FEYUNqX0k4LTU3SjAtV3Fzdk9HUVg3VVRLV1h3NVBkeFdjd1ZrdUl0TF9Xb3hrN3RYbGVMN0pVSGtRVk5QVzVISzF1SjdOb1A1V0NweHY4bkJMMFVCOXgxaWVyOExTcEtPVHpoVldBRm9KT3dyRnVSRWwteUJVVl83R1ZQVDFfclhGWVE?oc=5"
-    }
-   ],
-   "date": "2026-12-02T08:41:11.000Z",
-   "categories": [
-    "Policy & ecosystem"
    ],
    "score": 6
   },
@@ -871,6 +753,28 @@
    "score": 6
   },
   {
+   "id": "scoop-khosla-ventures-to-back-uk-sovereign-ai-startup-valarian-in-tranched-round",
+   "title": "SCOOP: Khosla Ventures to Back UK Sovereign AI Startup Valarian in Tranched Round",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1YmY5cWVMZktSdFlxYU51SlMzTGt2WU4wZk9UVExyd2JQQ2Q5cElyOUJBU1FuRktDTUQ0bzJoOEJ1R0l2ZUdDaFludHRkY3A3Xy1BdkZVUU8xTm05TzhQTkhZUEtpVUVVdFE?oc=5",
+   "summary": "",
+   "sources": [
+    "Newcomer | Substack"
+   ],
+   "articles": [
+    {
+     "source": "Newcomer | Substack",
+     "title": "SCOOP: Khosla Ventures to Back UK Sovereign AI Startup Valarian in Tranched Round",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1YmY5cWVMZktSdFlxYU51SlMzTGt2WU4wZk9UVExyd2JQQ2Q5cElyOUJBU1FuRktDTUQ0bzJoOEJ1R0l2ZUdDaFludHRkY3A3Xy1BdkZVUU8xTm05TzhQTkhZUEtpVUVVdFE?oc=5"
+    }
+   ],
+   "date": "2026-12-02T20:10:02.000Z",
+   "categories": [
+    "AI",
+    "Policy & ecosystem"
+   ],
+   "score": 6
+  },
+  {
    "id": "exclusive-over-70-vc-firms-vulnerable-to-email-spoofing",
    "title": "Exclusive: Over 70 VC firms vulnerable to email spoofing",
    "url": "https://sifted.eu/articles/vc-firms-email-spoofing/",
@@ -889,7 +793,7 @@
    "categories": [
     "Policy & ecosystem"
    ],
-   "score": 5.8
+   "score": 5.6
   },
   {
    "id": "making-water-out-of-thin-air-how-diluvian-is-tackling-military-logistics-and-wat",
@@ -910,12 +814,12 @@
    "categories": [
     "Policy & ecosystem"
    ],
-   "score": 5.8
+   "score": 5.6
   },
   {
-   "id": "cleantech-europe-s-10-most-funded-companies-in-h1-2026",
-   "title": "Cleantech: Europe’s 10 most-funded companies in H1 2026",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGl4NEt1ckxRdjJwZy0zUXRBYy1uS0dBR3pvbl80RkpKSlVoUHZPdGhiNXRJTHRZbzg1YnhrallETHhLM3dRVzZIUy10b0VYSFhMb2pRcll2WnktWF9URTBhd0JyVGZ0anFNQXJZZW51MzBDa1B3Ul9ONWlxN1lKd0U1dVRoeGFT?oc=5",
+   "id": "devotion-ai-labs-emerges-from-stealth-to-rethink-enterprise-ai",
+   "title": "Devotion AI Labs emerges from stealth to rethink enterprise AI",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYzl4dDJ2SXVrMlByTXd4S2NhVlNoYmlWVzJQSVJKcTYxVzlyOFFQUExFWnRVZWJ0cTlZamRhNmh5Tl9tdnk5UzFpNUhkN0VnemxsSTgwd3NiYWdkWUo5MUhlb0NqdjJvanFpQ3NTblVuMWx2REFJVjRpWlpiUHNrcUdOYko0bEw5S3cyMi1sM2xHN2NZ?oc=5",
    "summary": "",
    "sources": [
     "Tech.eu"
@@ -923,13 +827,15 @@
    "articles": [
     {
      "source": "Tech.eu",
-     "title": "Cleantech: Europe’s 10 most-funded companies in H1 2026",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGl4NEt1ckxRdjJwZy0zUXRBYy1uS0dBR3pvbl80RkpKSlVoUHZPdGhiNXRJTHRZbzg1YnhrallETHhLM3dRVzZIUy10b0VYSFhMb2pRcll2WnktWF9URTBhd0JyVGZ0anFNQXJZZW51MzBDa1B3Ul9ONWlxN1lKd0U1dVRoeGFT?oc=5"
+     "title": "Devotion AI Labs emerges from stealth to rethink enterprise AI",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYzl4dDJ2SXVrMlByTXd4S2NhVlNoYmlWVzJQSVJKcTYxVzlyOFFQUExFWnRVZWJ0cTlZamRhNmh5Tl9tdnk5UzFpNUhkN0VnemxsSTgwd3NiYWdkWUo5MUhlb0NqdjJvanFpQ3NTblVuMWx2REFJVjRpWlpiUHNrcUdOYko0bEw5S3cyMi1sM2xHN2NZ?oc=5"
     }
    ],
-   "date": "2026-12-03T11:01:07.000Z",
-   "categories": [],
-   "score": 5.3
+   "date": "2026-12-02T11:56:13.000Z",
+   "categories": [
+    "AI"
+   ],
+   "score": 5
   },
   {
    "id": "meout-summit-2026-bringing-innovation-back-at-the-heart-of-cee",
@@ -961,28 +867,7 @@
    "categories": [
     "Policy & ecosystem"
    ],
-   "score": 5.2
-  },
-  {
-   "id": "devotion-ai-labs-emerges-from-stealth-to-rethink-enterprise-ai",
-   "title": "Devotion AI Labs emerges from stealth to rethink enterprise AI",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYzl4dDJ2SXVrMlByTXd4S2NhVlNoYmlWVzJQSVJKcTYxVzlyOFFQUExFWnRVZWJ0cTlZamRhNmh5Tl9tdnk5UzFpNUhkN0VnemxsSTgwd3NiYWdkWUo5MUhlb0NqdjJvanFpQ3NTblVuMWx2REFJVjRpWlpiUHNrcUdOYko0bEw5S3cyMi1sM2xHN2NZ?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Devotion AI Labs emerges from stealth to rethink enterprise AI",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYzl4dDJ2SXVrMlByTXd4S2NhVlNoYmlWVzJQSVJKcTYxVzlyOFFQUExFWnRVZWJ0cTlZamRhNmh5Tl9tdnk5UzFpNUhkN0VnemxsSTgwd3NiYWdkWUo5MUhlb0NqdjJvanFpQ3NTblVuMWx2REFJVjRpWlpiUHNrcUdOYko0bEw5S3cyMi1sM2xHN2NZ?oc=5"
-    }
-   ],
-   "date": "2026-12-02T11:56:13.000Z",
-   "categories": [
-    "AI"
-   ],
-   "score": 5
+   "score": 4.9
   },
   {
    "id": "most-european-startups-will-be-locked-out-of-the-robotics-revolution",
@@ -1001,26 +886,7 @@
    ],
    "date": "2026-12-03T05:00:51.000Z",
    "categories": [],
-   "score": 4.8
-  },
-  {
-   "id": "blueprint-for-growth-a-cfo-s-lessons-on-scaling",
-   "title": "Blueprint for growth: A CFO’s lessons on scaling",
-   "url": "https://sifted.eu/articles/blueprint-for-growth-a-cfos-lessons-on-scaling-brnd/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "Blueprint for growth: A CFO’s lessons on scaling",
-     "url": "https://sifted.eu/articles/blueprint-for-growth-a-cfos-lessons-on-scaling-brnd/"
-    }
-   ],
-   "date": "2026-12-03T09:36:27.000Z",
-   "categories": [],
-   "score": 4.2
+   "score": 4.6
   },
   {
    "id": "the-most-in-demand-startups-in-europe-city-by-city",
@@ -1063,6 +929,25 @@
    "score": 4
   },
   {
+   "id": "blueprint-for-growth-a-cfo-s-lessons-on-scaling",
+   "title": "Blueprint for growth: A CFO’s lessons on scaling",
+   "url": "https://sifted.eu/articles/blueprint-for-growth-a-cfos-lessons-on-scaling-brnd/",
+   "summary": "",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "Blueprint for growth: A CFO’s lessons on scaling",
+     "url": "https://sifted.eu/articles/blueprint-for-growth-a-cfos-lessons-on-scaling-brnd/"
+    }
+   ],
+   "date": "2026-12-03T09:36:27.000Z",
+   "categories": [],
+   "score": 3.9
+  },
+  {
    "id": "the-lord-of-the-rings-inspired-startup-aiming-to-use-robots-to-rebuild-stone-cit",
    "title": "The Lord of the Rings-inspired startup aiming to use robots to rebuild stone cities",
    "url": "https://sifted.eu/articles/gondor-stone-masonry-robot-rebuild-exclusive/",
@@ -1079,7 +964,7 @@
    ],
    "date": "2026-12-03T05:00:37.000Z",
    "categories": [],
-   "score": 3.8
+   "score": 3.6
   },
   {
    "id": "what-s-next-in-biotech-and-why-investors-are-coming-back",
@@ -1098,7 +983,7 @@
    ],
    "date": "2026-12-03T05:00:36.000Z",
    "categories": [],
-   "score": 3.8
+   "score": 3.6
   }
  ]
 }

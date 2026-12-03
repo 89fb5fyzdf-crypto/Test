@@ -1,11 +1,11 @@
 {
  "date": "2026-12-03",
- "generatedAt": "2026-12-03T19:19:49.631Z",
+ "generatedAt": "2026-12-03T22:13:06.586Z",
  "windowHours": 36,
  "counts": {
-  "articles": 69,
-  "raw": 123,
-  "media": 56
+  "articles": 61,
+  "raw": 116,
+  "media": 53
  },
  "scope": "fr",
  "lang": "fr",
@@ -28,7 +28,7 @@
   {
    "source": "Google News · \"French Tech\"",
    "ok": true,
-   "items": 10
+   "items": 11
   },
   {
    "source": "Google News · Bpifrance startup",
@@ -38,12 +38,12 @@
   {
    "source": "Google News · licorne française",
    "ok": true,
-   "items": 9
+   "items": 8
   },
   {
    "source": "Google News · Mistral AI",
    "ok": true,
-   "items": 53
+   "items": 52
   },
   {
    "source": "Google News · startup française levée de fonds",
@@ -53,7 +53,7 @@
   {
    "source": "Google News · Station F",
    "ok": true,
-   "items": 3
+   "items": 5
   },
   {
    "source": "Journal du Net",
@@ -103,12 +103,14 @@
     "Le Figaro",
     "Touteleurope.eu",
     "franceinfo",
-    "Challenges",
+    "lefilia.fr",
     "Brief IA",
     "Les Echos",
-    "20 Minutes",
-    "La Libre.be",
-    "Econostrum.info"
+    "Challenges",
+    "Alliancy",
+    "France 24",
+    "Yahoo Actualités",
+    "La Libre.be"
    ],
    "articles": [
     {
@@ -132,9 +134,9 @@
      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOZ3FoT2ZvclJHZF9qT3luRUlQREtUWWxOSm56M253V011dVJ5UDh1RnNCT2FhQmg0c3lsMldHei05TEtfZF9MSTgxa1pOODNCTGhXNi1kTjFlREZyVXRWUlBaQWJ1N2dubHd6eGhkMlZFdXZ4Vnd2czZXQVN2d2t1M1lrbWJVVEtIU2dHUEFYUnR6bER4WGRuUE9mWkVNbXBJaklLd2ktdFVoRTFVMWFYSERIYkREOFNBSlUtNjc4VWZHdUlTUHpua3psWG1GY0tRNnV2Y3hKNUM5UUZfaHlSNW9uMkRrSVRXQlRPMHY3T1Z0UHUtMkxiSGF4QU8yQ0NxSU5RdDl2WHFlZFJpSFBHV1RQeXVXZw?oc=5"
     },
     {
-     "source": "Challenges",
-     "title": "Macron « convaincu » que l’UE peut gagner la course à l’IA : huit géants européens vont collaborer sur des projets tech, Mistral à l’honneur",
-     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPZ1RkLUhhSDh3bHF4S0ZuTXlCeEFjZUYxMTQzaHhUc2xyRXFjempnRjNVdHVVaWZlUmpTckt2MUgyWWNiZmZUTE96X19JRVFaWktiVHpWUDYtXy1jeFBfclRnX3lyRlpGOUpKYnZ3aU9yeW9TQlQwTTVmM29BdUVlUGpFSlhtQmdOcDkwS1ZYMmZjRjlwdGJMSEpJa1NfNlV1ZWZvM1dpVGxmRV9kclhyQjZ3UXNXcWhpRzhXZDJXQmFfcEhRR29STm9kVExHU2ZBUnJMQ1k1eW1GbXFjQVpGYk13WEtXLWd1em40YVpONDhvaGlyNG1ERDNlTmw4dGxSaEdteElvYjZLS2g4OUM5LVd5eEhZaG9z?oc=5"
+     "source": "lefilia.fr",
+     "title": "Selon Emmanuel Macron, huit industriels européens vont s'unir pour peser face aux États-Unis et à la Chine",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa2pHNlhEQzVaeFd6Si1vSzFPRUE5MVJZWUw5TjVaM3B5aHpqc1RBdWRTTmVMVENueHFJT1RxUElVN3MwNEN2Q1VweGV4Rkkyb2k1UmFYM0JRbXVjSWZpaUxmT0RjTDE5MV9mMFQ0eUJSeHdoNW1uYjhzcU5XNnpNbmxKWmVaMDdxbk9PM0JRMlMxYm9YMFM4N0ZEVFp1WGM0cHEza2JzVkFlTUlUbEpRbURrU1ZzT3pGTHhPSXZ6NTRvQWtueS1vVi1OakVocjdQWnB0dlJPdmJvNUNW?oc=5"
     },
     {
      "source": "Brief IA",
@@ -147,19 +149,29 @@
      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNMFgwQkpMUS0zaTh2UjJobHl3OXVyU2tOUHFBN3k4OGpYLXVGOTFfRFBwRnkzb1MtejVnbUN6VDFjOUF3Y3RGdThmdlJZVVRPNGVSZGR0Q25OX3JjUmFsRUp1WkZ3UFhIVkpPRGtNN2Q1eDQ1Qzg4ZGZOWmFtd1NvY29YQVNzNF9zM1BoWjYyTmMwdWI4aGlVZjc5SWFwb0ExVUxSakRJejAxeDN3VkYwWExSOFRlWWxZenM5QVVmbUlETTBvZHByMFl1aUZkc3l5QmYzUk0wOF9KVWUxQVItZ1RhQk9MdWpQeG9HTUQtSHVMZkFQWnZBV3ZKdE1VQ202Q2xSd19EeU5peTc5bTMwNUZWcmhyaU1sdExVM1lxZ1o?oc=5"
     },
     {
-     "source": "20 Minutes",
-     "title": "Airbus, BMW, Nokia… Huit gros industriels européens s’engagent pour « gagner la course à l’IA »",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONVk3bEdvSUhrbWlab0E1dXNyMkMtRHBHRjNnV3VzWjd4ZmhYQ1o5b3M1RGpmMW9wQ01CbEJzdlFMLVpVNzFWVG5nNWhmUDdQUWJXcnhGQXA5c2syTDJya3kwUXM3ZXdIMEFpRlZuTzQxU1ExTU9vTFJ0Q1hwVEJDZFg5X2M4M2s0S0dVSXRaZG9JNUZxNW1hMlhjY2VsMVpzTndDUk1FeWJTMFFRRVNRbXFQWGdJV2VSNG5Wbktnd3NMWkpk?oc=5"
+     "source": "Challenges",
+     "title": "Macron « convaincu » que l’UE peut gagner la course à l’IA : huit géants européens vont collaborer sur des projets tech, Mistral à l’honneur",
+     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPZ1RkLUhhSDh3bHF4S0ZuTXlCeEFjZUYxMTQzaHhUc2xyRXFjempnRjNVdHVVaWZlUmpTckt2MUgyWWNiZmZUTE96X19JRVFaWktiVHpWUDYtXy1jeFBfclRnX3lyRlpGOUpKYnZ3aU9yeW9TQlQwTTVmM29BdUVlUGpFSlhtQmdOcDkwS1ZYMmZjRjlwdGJMSEpJa1NfNlV1ZWZvM1dpVGxmRV9kclhyQjZ3UXNXcWhpRzhXZDJXQmFfcEhRR29STm9kVExHU2ZBUnJMQ1k1eW1GbXFjQVpGYk13WEtXLWd1em40YVpONDhvaGlyNG1ERDNlTmw4dGxSaEdteElvYjZLS2g4OUM5LVd5eEhZaG9z?oc=5"
+    },
+    {
+     "source": "Alliancy",
+     "title": "Au salon Adopt AI, l'Europe prêche la souveraineté, Aramco et Microsoft ouvrent le bal",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM0NKOWs4bW5ZYkdEOTFieGVrMDI1YnhxdGlMbVNiTS1XOWNGTEt3MUxqemZfZDBTZWZ3UW5qc0dFUl9ZU19wUEhPb09DNmwyX2ZDcDBOaWwxaVBob1M5eVJvdzJHajVuWUVGZ0NlSW45ZkZJV2hSU3hMTmFEU2owS0dPTDIzQ3BTME9VZ2Nma1k5SXl3aTNhV28yRFBfUGxKQjJYS3l4T0I0ZDdZUnlWT0k2dllXSHh0cnVQNm5kNHdVVFQyMVlvdlgyQzZLQnVIbF9KbExMaw?oc=5"
+    },
+    {
+     "source": "France 24",
+     "title": "Huit géants industriels européens s'engagent sur des projets \"pour gagner la course à l'IA\"",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeG1CcDFjelV4M0RCSHp4ZU9vX1dmRWVaemNOTG1NN3RYY3c4Y2RHN0prdHNDVXpaMEFJUFNDX1ZBbC10bEhiZ1gtOHFxdWpMRDZCUjdGMHVaVXJ3NEUyREVXZjJ4TEtObHN4aEpHTERjQjdHbWFzdVVwc0dSSTVoOV9LWmRTT0ppU05lM0dMaWd1eTZ5bVpRWEhaVEljWkFndUJ3SHRuMDBiUklGWjJ4RDVKclBVNlhxa0JPOGpnTm5fV1NZQ2VYNEs3OGh3MktCanZZaW90Y2ZLYXp5a1dUNGRHVk5KOEthckM3SVRR?oc=5"
+    },
+    {
+     "source": "Yahoo Actualités",
+     "title": "Airbus, BMW, Nokia… Huit gros industriels européens s’engagent pour « gagner la course à l’IA",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aUWM4QU1sUFdFQXJrVXlqUmhBQ1VDWnNFQzVES2M2Ry1ENThmLUxWLUFBeGtzTjd5VVJ4WmNLcS00emlMbUQ1TGtTdmVKNXpnWFoyX21TYkFnNkpnWlpMSU02N1BxU3dSX2NGQ2tqNXFuZHhidGc?oc=5"
     },
     {
      "source": "La Libre.be",
      "title": "Huit géants industriels européens s'engagent dans des projets pour \"gagner la course\" à l'IA",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM1NBUHk2WUVUZHoxZmhSSGRZWlEyVXhTanhSRUJXbng2Xy05WUZsY1d1cDFQNXJYcnJ4bDF4TGx3Z1Zfb3pGOG5oaUh3dlNUNGxXcnEyczd1eGRNcnprUzlHdE1QcUNLa3RQajZzak1lM2J5M2JWaE9XMmlKNExzM1Mwdkx2V0hvUGxfSDBuMWdWMElDNEhoZWNHc1ZxbG9ZejZ5R28tWnNXa214akVub0hhcEtjd0pyOW9KRDhnR1ZHTldxSHlkQngtY25jS19jakp1ZDB3WQ?oc=5"
-    },
-    {
-     "source": "Econostrum.info",
-     "title": "Intelligence artificielle : Macron réunit huit géants européens pour défier les États-Unis et la Chine",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWeHFuR1lhQmxTM09SQWNqWTVaNEVLelBBZXRualFqYkZUMF9YM2ZBNzlsNHl6aVhiT041ZGRlaGd4WHQ3OHVhdU9NQjBGMHRYMEwxT3BMWWVvZFFoWDNRc01MMGhhWGRJd3RtSTdxUThMZEVxcXc?oc=5"
     }
    ],
    "date": "2026-12-02T18:55:12.000Z",
@@ -167,7 +179,7 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 26
+   "score": 25.8
   },
   {
    "id": "stellantis-est-son-premier-partenaire-avec-crashtral-mistral-lance-une-offre-pou",
@@ -218,12 +230,12 @@
     },
     {
      "source": "Brief IA",
-     "title": "Mistral dévoile Crashtral pour simuler les chocs automobiles",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTFIZk9sMnVNZnpQcTFYSUVCekJQd1Nabk5EVVAxS3RGYzROYUF4b1M1TXJyM1VzSlV6aVhIY1FET1lscUJxNGswaFFNeDNJazg0X3ZyRGZtS1hXenFWalY5RGE3emNiNk52ZjhOVVAyLW1Md00yR1JTQjFjc0lTeG1aRWx5Y0otbmRHV2xfQlJ2UEE0QlE?oc=5"
+     "title": "Mistral dévoile Crashtral, une IA pour simuler les collisions",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY1luS1FqRWpVd2pDZlhLNmY1bWNidFZ6a0ZEY2hIbmlaY2cyVkExdGE0eG9sT05SSEpTb0NSbGpJTjBPLUw4eFJOcWhSVmVGcWIybWpqUTBOYWlnanBxbTJyeUZiNGk0OG1rQlM4OF90clJNak9VUlppODJfOEREUDY2NDZLNDdsc1FVdUU5djllRkRkbEE?oc=5"
     },
     {
      "source": "Zonebourse Suisse",
-     "title": "Mistral dévoile un nouveau modèle d’IA pour simuler les collisions automobiles",
+     "title": "Mistral dévoile un nouveau modèle d’IA pour simuler les accidents automobiles",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWnk1eEgxZHpHM29jdkcwTWpaYy1yc2Zxc1kzcjVsdVZ2ZzdPTzhOa2JKeDNDdW5PdWtYV0pPbl9ZZHlNNHlZUVdMbktfV09RWUtxaWVNeWhoR2Z0eTUtSjJqUVYyS3NHZzN4Q1k4bF95aVdXSUZLYUUtWTh6LWUyZ0xYOHMxU1FDcVpfeGM0U0I2YUVWTFlabFBER1hIMC1YRXdHWlVjN3BZekpQVmJtb1pkNUJnb2JFQ09IZXh3bFVRT2JMWkF3OEVKSk4yc1FXUTZPMkxR?oc=5"
     },
     {
@@ -236,7 +248,7 @@
    "categories": [
     "IA"
    ],
-   "score": 19.9
+   "score": 19.7
   },
   {
    "id": "enchanted-tools-annonce-sa-liquidation-judiciaire-et-cherche-un-repreneur-pour-s",
@@ -275,46 +287,7 @@
    "categories": [
     "Difficultés"
    ],
-   "score": 13.8
-  },
-  {
-   "id": "la-societe-francaise-d-ia-mistral-lance-clipstral-un-modele-a-poids-ouvert-pour-",
-   "title": "La société française d'IA Mistral lance Clipstral, un modèle à poids ouvert pour la recherche d'images et de vidéos, 1,24 milliard de paramètres, sur un seul GPU, et gratuit sous licence Apache 2.0",
-   "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOWERRZW5XeFlYNk5YZlBuQmozRkktTjJPWFQtaVpXcVY1NU1Nc180NHZmUGp5YVFKTUh3cFVmZVU2dDJWQ25IY2dVelAweWhyWXdMcERIVDJSTEdSX05hXzN5SkNkRGNTcEVMQ0RMODhOdVhxV2F1TlprRlJwZlJITTRlM1dKQnZGME9qN1FhTzRFSDA3OVFZNzhucl9sNWpXcjFTMm5OS0RhU1JTWm11QkxOS2x4d0lBTU1jNVdOOUVxZ3FTS0h1UmV4V1M2VXA1VHp5b1pCc09zZU9nUWtjQ01mUHVXNXc4QTU0eUJibS1tTmFuZHRwaHp4ckpiVVQtU2ZqeWpfOGlleXhtMUhRV0lRTVhGcTRNQ19saGJfd2Zkd19OT2ZQallKdTE1VDZaTUw3LVF1QWx2TEJEQU9wU3pnVWlvZHFkbjdfVXhnV3ZXTUpWNlNZRTNfMlFQcDJ1U21qd2hXRk1qTV9hXzJUMVRUN3J4UdIB9gJBVV95cUxOWERRZW5XeFlYNk5YZlBuQmozRkktTjJPWFQtaVpXcVY1NU1Nc180NHZmUGp5YVFKTUh3cFVmZVU2dDJWQ25IY2dVelAweWhyWXdMcERIVDJSTEdSX05hXzN5SkNkRGNTcEVMQ0RMODhOdVhxV2F1TlprRlJwZlJITTRlM1dKQnZGME9qN1FhTzRFSDA3OVFZNzhucl9sNWpXcjFTMm5OS0RhU1JTWm11QkxOS2x4d0lBTU1jNVdOOUVxZ3FTS0h1UmV4V1M2VXA1VHp5b1pCc09zZU9nUWtjQ01mUHVXNXc4QTU0eUJibS1tTmFuZHRwaHp4ckpiVVQtU2ZqeWpfOGlleXhtMUhRV0lRTVhGcTRNQ19saGJfd2Zkd19OT2ZQallKdTE1VDZaTUw3LVF1QWx2TEJEQU9wU3pnVWlvZHFkbjdfVXhnV3ZXTUpWNlNZRTNfMlFQcDJ1U21qd2hXRk1qTV9hXzJUMVRUN3J4UQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Developpez.com",
-    "Clubic.com",
-    "NeoTeo",
-    "EmarketerZ"
-   ],
-   "articles": [
-    {
-     "source": "Developpez.com",
-     "title": "La société française d'IA Mistral lance Clipstral, un modèle à poids ouvert pour la recherche d'images et de vidéos, 1,24 milliard de paramètres, sur un seul GPU, et gratuit sous licence Apache 2.0",
-     "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOWERRZW5XeFlYNk5YZlBuQmozRkktTjJPWFQtaVpXcVY1NU1Nc180NHZmUGp5YVFKTUh3cFVmZVU2dDJWQ25IY2dVelAweWhyWXdMcERIVDJSTEdSX05hXzN5SkNkRGNTcEVMQ0RMODhOdVhxV2F1TlprRlJwZlJITTRlM1dKQnZGME9qN1FhTzRFSDA3OVFZNzhucl9sNWpXcjFTMm5OS0RhU1JTWm11QkxOS2x4d0lBTU1jNVdOOUVxZ3FTS0h1UmV4V1M2VXA1VHp5b1pCc09zZU9nUWtjQ01mUHVXNXc4QTU0eUJibS1tTmFuZHRwaHp4ckpiVVQtU2ZqeWpfOGlleXhtMUhRV0lRTVhGcTRNQ19saGJfd2Zkd19OT2ZQallKdTE1VDZaTUw3LVF1QWx2TEJEQU9wU3pnVWlvZHFkbjdfVXhnV3ZXTUpWNlNZRTNfMlFQcDJ1U21qd2hXRk1qTV9hXzJUMVRUN3J4UdIB9gJBVV95cUxOWERRZW5XeFlYNk5YZlBuQmozRkktTjJPWFQtaVpXcVY1NU1Nc180NHZmUGp5YVFKTUh3cFVmZVU2dDJWQ25IY2dVelAweWhyWXdMcERIVDJSTEdSX05hXzN5SkNkRGNTcEVMQ0RMODhOdVhxV2F1TlprRlJwZlJITTRlM1dKQnZGME9qN1FhTzRFSDA3OVFZNzhucl9sNWpXcjFTMm5OS0RhU1JTWm11QkxOS2x4d0lBTU1jNVdOOUVxZ3FTS0h1UmV4V1M2VXA1VHp5b1pCc09zZU9nUWtjQ01mUHVXNXc4QTU0eUJibS1tTmFuZHRwaHp4ckpiVVQtU2ZqeWpfOGlleXhtMUhRV0lRTVhGcTRNQ19saGJfd2Zkd19OT2ZQallKdTE1VDZaTUw3LVF1QWx2TEJEQU9wU3pnVWlvZHFkbjdfVXhnV3ZXTUpWNlNZRTNfMlFQcDJ1U21qd2hXRk1qTV9hXzJUMVRUN3J4UQ?oc=5"
-    },
-    {
-     "source": "Clubic.com",
-     "title": "Mistral ouvre Clipstral, une IA capable de retrouver photos et vidéos sans connaître leurs noms",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMHZzMV9leHhib2RyLVozVVNSWVlXcWRXMkdIelFZTzd2RmQ2eWpXY3ZMdkZsWU1XZENEbm9pRGdnRXdaLUJSN0pxYm1ldnpFTHZsd3lpUDJuVUhHc09Ib043TWE2RzdTN1FJYnhrV3o4TUREZFU3aFVKOGNfLUhhNU92akVsYWs5aXhvWlFCTGYyRURaWGplT3V3WmtFaTF1Xy1SaVpZSU9mX2dFNDJCNEx5QmFhTkQtbnhNbzk4Z08xVXZkQkhWU2tSR2FiVlotQnFUdHBR?oc=5"
-    },
-    {
-     "source": "NeoTeo",
-     "title": "Mistral Clipstral : comprendre la recherche visuelle",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMmFNUDk0LWZneHdrZ2ptN2c3SF9ZRXFaWmtzMmMyNmJCVDRFQnZhQmlOTGpXRVd1aHVmaEhhWGgwenUxNEl2N3lrTmc5cUtLaHA0dXVaYlU3azI3S052M2FxS0kyWjNnYlAwTGZZanU2YXJqTmNPclVtRC1ScFJEUi1R?oc=5"
-    },
-    {
-     "source": "EmarketerZ",
-     "title": "Recherche de photos par description avec Clipstral : retrouver des images et des vidéos sans leur nom",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMk1TSXNEd1p5VVBWWHFBb0lOZHFMTm40RmF2Nmgyd09sOC02UE42bHJFU0hfNFJ5bjFVWjBTbi14UG02RDJyVlBHemR0Z3h5bFJ4NnVVNEJyWFZybURaUkdKX284VHQweFhzSjFZUTZmZFF4eG43alE4UnNRNDdrVzBTUHllcXc4SU9uZ1lFTzhHaFNtOENLNWsxUjBOY3drWHJTM1k4NTZSWGE3OFl2c2dCNVRHdk41TUdBbWhTazJ0Z3pT?oc=5"
-    }
-   ],
-   "date": "2026-12-02T09:23:04.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 13.2
+   "score": 13.6
   },
   {
    "id": "puces-calcul-modeles-l-europe-peut-elle-faire-de-ses-industriels-les-premiers-cl",
@@ -350,7 +323,7 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 12.6
+   "score": 12.4
   },
   {
    "id": "openai-annonce-l-arrivee-de-dots-en-france-avec-carrefour-fnac-et-quatre-autres-",
@@ -386,35 +359,34 @@
    "categories": [
     "IA"
    ],
-   "score": 10.5
+   "score": 10.3
   },
   {
-   "id": "thermosphr-annonce-une-serie-a-de-9-millions-d-euros",
-   "title": "Thermosphr annonce une série A de 9 millions d’euros",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdlJOVWd3V1YzQ1VoMnFlbWlKVEhpN3MwWDZQQVQ1UnRSWG95TVhlaGhEVVdKLTFITTAtYzdmSUh1RDFvQVFrSzZvcVpGeFZhT3FOdzN2NFRXaFIwWHhzMzY1S1dnX2R6QXdfcGNKTTloVklDVnI4a0hZX3dqR0RWRHBQbWtIMUw0WENn?oc=5",
+   "id": "assurance-vie-luxembourgeoise-les-avertissements-de-roland-lescure-pour-continue",
+   "title": "Assurance-vie luxembourgeoise : les avertissements de Roland Lescure pour continuer à bénéficier du régime fiscal français",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZng4NzRrM0ItNHRNTzR5Sm9lQzREbENjQTdSbTdZSEFuZkZHa2xNNHk2blpLMGt0Mm1Bcm5CYzluNGtsa2xFem1BNm0yRVBQM19ZcElMb0FNZkpHXzVsOHBRcnVNZXhIT1BINUpLc1IzdnZTT0htVWRpRmtDSUtmVWFEakF4QUR0YzlrUUFKOElsNUh6VGZlcjZKaHVYNWl0Q2lNQzd2Vzg5LXJUT3dzdno0NHZzbWh2RllCMUZJWUcxRVBBaGYzbGUxcGRjR2NlakROWmRYdUViMThzVjZmdlZ2bEVPanJsWmVGTnRQWVk5NzVocDJ3aw?oc=5",
    "summary": "",
    "sources": [
-    "Brief IA",
-    "Maddyness"
+    "Les Echos",
+    "Brief IA"
    ],
    "articles": [
     {
-     "source": "Brief IA",
-     "title": "Thermosphr annonce une série A de 9 millions d’euros",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdlJOVWd3V1YzQ1VoMnFlbWlKVEhpN3MwWDZQQVQ1UnRSWG95TVhlaGhEVVdKLTFITTAtYzdmSUh1RDFvQVFrSzZvcVpGeFZhT3FOdzN2NFRXaFIwWHhzMzY1S1dnX2R6QXdfcGNKTTloVklDVnI4a0hZX3dqR0RWRHBQbWtIMUw0WENn?oc=5"
+     "source": "Les Echos",
+     "title": "Assurance-vie luxembourgeoise : les avertissements de Roland Lescure pour continuer à bénéficier du régime fiscal français",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZng4NzRrM0ItNHRNTzR5Sm9lQzREbENjQTdSbTdZSEFuZkZHa2xNNHk2blpLMGt0Mm1Bcm5CYzluNGtsa2xFem1BNm0yRVBQM19ZcElMb0FNZkpHXzVsOHBRcnVNZXhIT1BINUpLc1IzdnZTT0htVWRpRmtDSUtmVWFEakF4QUR0YzlrUUFKOElsNUh6VGZlcjZKaHVYNWl0Q2lNQzd2Vzg5LXJUT3dzdno0NHZzbWh2RllCMUZJWUcxRVBBaGYzbGUxcGRjR2NlakROWmRYdUViMThzVjZmdlZ2bEVPanJsWmVGTnRQWVk5NzVocDJ3aw?oc=5"
     },
     {
-     "source": "Maddyness",
-     "title": "Thermosphr lève 9 millions d’euros pour accélérer le pilotage énergétique des bâtiments grâce à l’IA",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdEp4NWFIQ2JTOW9VMzQ0ZlZCVEo0bUFWMTNnZmloQjJ4MDVoUDdIVG83a1dUZG5PUjlNZ2ZaVWp5RE1ZMloxRU4zWWZkZ1RaZHpYaWVTSlhlOTRRUHU4TGJZeldhczNjT0NZVHJ5Z1VlQzRoS0dVOVM1RFQ5c25HcE1RSXRmX0Z2b01XS0xEVGZqQVRhNld5cnpzY3laZnQ0Skg3d3k3VW9VajJlajh2VUZiQlJ5blJFT3Z6bnNvQnFqUW5vMVNOV1BLa0ZNTzU5WFE?oc=5"
+     "source": "Brief IA",
+     "title": "IA : Lescure conteste le constat de Bessent sur l'Europe",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZXZTR2J4THR5a2M4bHdXSGlOa08xb3VCNFBRV0VsSzlQVE5jRTgtd21FN29IU0xVX29XeGR2NUwweUNsX25XWWFQLTd0aGZaaWJOQ2V0eFV0LUdBdUZJN1B4bi1jYkZ6R005RnBEc25vSzhFMmJ5d1lnSV9EN1BCbnZ6ZmJTWXZNMDBYNER3?oc=5"
     }
    ],
-   "date": "2026-12-02T08:07:07.000Z",
+   "date": "2026-12-02T11:00:00.000Z",
    "categories": [
-    "Levées de fonds",
     "IA"
    ],
-   "score": 10
+   "score": 10.2
   },
   {
    "id": "de-la-quatrieme-licence-mobile-au-rachat-de-sfr-trente-ans-de-decisions-de-l-arc",
@@ -453,6 +425,75 @@
    "score": 10
   },
   {
+   "id": "la-societe-francaise-d-ia-mistral-lance-clipstral-un-modele-a-poids-ouvert-pour-",
+   "title": "La société française d'IA Mistral lance Clipstral, un modèle à poids ouvert pour la recherche d'images et de vidéos, 1,24 milliard de paramètres, sur un seul GPU, et gratuit sous licence Apache 2.0",
+   "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOWERRZW5XeFlYNk5YZlBuQmozRkktTjJPWFQtaVpXcVY1NU1Nc180NHZmUGp5YVFKTUh3cFVmZVU2dDJWQ25IY2dVelAweWhyWXdMcERIVDJSTEdSX05hXzN5SkNkRGNTcEVMQ0RMODhOdVhxV2F1TlprRlJwZlJITTRlM1dKQnZGME9qN1FhTzRFSDA3OVFZNzhucl9sNWpXcjFTMm5OS0RhU1JTWm11QkxOS2x4d0lBTU1jNVdOOUVxZ3FTS0h1UmV4V1M2VXA1VHp5b1pCc09zZU9nUWtjQ01mUHVXNXc4QTU0eUJibS1tTmFuZHRwaHp4ckpiVVQtU2ZqeWpfOGlleXhtMUhRV0lRTVhGcTRNQ19saGJfd2Zkd19OT2ZQallKdTE1VDZaTUw3LVF1QWx2TEJEQU9wU3pnVWlvZHFkbjdfVXhnV3ZXTUpWNlNZRTNfMlFQcDJ1U21qd2hXRk1qTV9hXzJUMVRUN3J4UdIB9gJBVV95cUxOWERRZW5XeFlYNk5YZlBuQmozRkktTjJPWFQtaVpXcVY1NU1Nc180NHZmUGp5YVFKTUh3cFVmZVU2dDJWQ25IY2dVelAweWhyWXdMcERIVDJSTEdSX05hXzN5SkNkRGNTcEVMQ0RMODhOdVhxV2F1TlprRlJwZlJITTRlM1dKQnZGME9qN1FhTzRFSDA3OVFZNzhucl9sNWpXcjFTMm5OS0RhU1JTWm11QkxOS2x4d0lBTU1jNVdOOUVxZ3FTS0h1UmV4V1M2VXA1VHp5b1pCc09zZU9nUWtjQ01mUHVXNXc4QTU0eUJibS1tTmFuZHRwaHp4ckpiVVQtU2ZqeWpfOGlleXhtMUhRV0lRTVhGcTRNQ19saGJfd2Zkd19OT2ZQallKdTE1VDZaTUw3LVF1QWx2TEJEQU9wU3pnVWlvZHFkbjdfVXhnV3ZXTUpWNlNZRTNfMlFQcDJ1U21qd2hXRk1qTV9hXzJUMVRUN3J4UQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Developpez.com",
+    "Clubic.com",
+    "EmarketerZ"
+   ],
+   "articles": [
+    {
+     "source": "Developpez.com",
+     "title": "La société française d'IA Mistral lance Clipstral, un modèle à poids ouvert pour la recherche d'images et de vidéos, 1,24 milliard de paramètres, sur un seul GPU, et gratuit sous licence Apache 2.0",
+     "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOWERRZW5XeFlYNk5YZlBuQmozRkktTjJPWFQtaVpXcVY1NU1Nc180NHZmUGp5YVFKTUh3cFVmZVU2dDJWQ25IY2dVelAweWhyWXdMcERIVDJSTEdSX05hXzN5SkNkRGNTcEVMQ0RMODhOdVhxV2F1TlprRlJwZlJITTRlM1dKQnZGME9qN1FhTzRFSDA3OVFZNzhucl9sNWpXcjFTMm5OS0RhU1JTWm11QkxOS2x4d0lBTU1jNVdOOUVxZ3FTS0h1UmV4V1M2VXA1VHp5b1pCc09zZU9nUWtjQ01mUHVXNXc4QTU0eUJibS1tTmFuZHRwaHp4ckpiVVQtU2ZqeWpfOGlleXhtMUhRV0lRTVhGcTRNQ19saGJfd2Zkd19OT2ZQallKdTE1VDZaTUw3LVF1QWx2TEJEQU9wU3pnVWlvZHFkbjdfVXhnV3ZXTUpWNlNZRTNfMlFQcDJ1U21qd2hXRk1qTV9hXzJUMVRUN3J4UdIB9gJBVV95cUxOWERRZW5XeFlYNk5YZlBuQmozRkktTjJPWFQtaVpXcVY1NU1Nc180NHZmUGp5YVFKTUh3cFVmZVU2dDJWQ25IY2dVelAweWhyWXdMcERIVDJSTEdSX05hXzN5SkNkRGNTcEVMQ0RMODhOdVhxV2F1TlprRlJwZlJITTRlM1dKQnZGME9qN1FhTzRFSDA3OVFZNzhucl9sNWpXcjFTMm5OS0RhU1JTWm11QkxOS2x4d0lBTU1jNVdOOUVxZ3FTS0h1UmV4V1M2VXA1VHp5b1pCc09zZU9nUWtjQ01mUHVXNXc4QTU0eUJibS1tTmFuZHRwaHp4ckpiVVQtU2ZqeWpfOGlleXhtMUhRV0lRTVhGcTRNQ19saGJfd2Zkd19OT2ZQallKdTE1VDZaTUw3LVF1QWx2TEJEQU9wU3pnVWlvZHFkbjdfVXhnV3ZXTUpWNlNZRTNfMlFQcDJ1U21qd2hXRk1qTV9hXzJUMVRUN3J4UQ?oc=5"
+    },
+    {
+     "source": "Clubic.com",
+     "title": "Mistral ouvre Clipstral, une IA capable de retrouver photos et vidéos sans connaître leurs noms",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMHZzMV9leHhib2RyLVozVVNSWVlXcWRXMkdIelFZTzd2RmQ2eWpXY3ZMdkZsWU1XZENEbm9pRGdnRXdaLUJSN0pxYm1ldnpFTHZsd3lpUDJuVUhHc09Ib043TWE2RzdTN1FJYnhrV3o4TUREZFU3aFVKOGNfLUhhNU92akVsYWs5aXhvWlFCTGYyRURaWGplT3V3WmtFaTF1Xy1SaVpZSU9mX2dFNDJCNEx5QmFhTkQtbnhNbzk4Z08xVXZkQkhWU2tSR2FiVlotQnFUdHBR?oc=5"
+    },
+    {
+     "source": "EmarketerZ",
+     "title": "Recherche de photos par description avec Clipstral : retrouver des images et des vidéos sans leur nom",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMk1TSXNEd1p5VVBWWHFBb0lOZHFMTm40RmF2Nmgyd09sOC02UE42bHJFU0hfNFJ5bjFVWjBTbi14UG02RDJyVlBHemR0Z3h5bFJ4NnVVNEJyWFZybURaUkdKX284VHQweFhzSjFZUTZmZFF4eG43alE4UnNRNDdrVzBTUHllcXc4SU9uZ1lFTzhHaFNtOENLNWsxUjBOY3drWHJTM1k4NTZSWGE3OFl2c2dCNVRHdk41TUdBbWhTazJ0Z3pT?oc=5"
+    }
+   ],
+   "date": "2026-12-02T11:15:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 10
+  },
+  {
+   "id": "cryptographie-post-quantique-la-nsa-alerte-sur-les-donnees-que-l-on-peut-voler-a",
+   "title": "Cryptographie post-quantique : la NSA alerte sur les données que l’on peut voler aujourd’hui et déchiffrer demain",
+   "url": "https://www.frenchweb.fr/cryptographie-post-quantique-la-nsa-alerte-sur-les-donnees-que-l-on-peut-voler-aujourd-hui-et-dechiffrer-demain/900000088?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "summary": "Accès réservé — consultez les conditions sur FrenchWeb La NSA demande aux opérateurs des systèmes de sécurité nationale américains d’accélérer leur migration. Les résultats publiés cette semaine par ANTHROPIC, et les décisions d’OPENAI sur l’entraînement de ses modèles, éclairent plusieurs aspects du dossier. L’IA accélère la recherche de faiblesses cryptographiques, tandis que les industriels doi",
+   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/7b401a0e94067445a488b3b9606ec35d1df9f488ef660625b09df223d33a9075.webp",
+   "sources": [
+    "FrenchWeb",
+    "ABC Bourse"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "Cryptographie post-quantique : la NSA alerte sur les données que l’on peut voler aujourd’hui et déchiffrer demain",
+     "url": "https://www.frenchweb.fr/cryptographie-post-quantique-la-nsa-alerte-sur-les-donnees-que-l-on-peut-voler-aujourd-hui-et-dechiffrer-demain/900000088?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+    },
+    {
+     "source": "ABC Bourse",
+     "title": "Le bitcoin chute sous les 52.000 dollars après une alerte de la NSA",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQejBMLTg0YVdnRlh3bmhQc0NNbnpCamdIbDNpNVNLNE01bDFSR19SS24yV0xiREhhYW5WYi1vZTNzY0ZpY1VJbGFMTHFJU2E2SGZNLW9abVY3LWx2RFJPWWYtMDBSTkNoWlJNZTdFMmdERHNvTmpka3k0TzFvYnVxZ3JoTXpDZDgzNS1KbHljbHYxVm9JQ0NOcVJ2SWRCMXFfcExmUzVTZmxxdEU?oc=5"
+    }
+   ],
+   "brief": {
+    "essentiel": "Accès réservé — consultez les conditions sur FrenchWeb La NSA demande aux opérateurs des systèmes de sécurité nationale américains d’accélérer leur migration.",
+    "points": [
+     "L’IA accélère la recherche de faiblesses cryptographiques, tandis que les industriels doi",
+     "Les résultats publiés cette semaine par ANTHROPIC, et les décisions d’OPENAI sur l’entraînement de ses modèles, éclairent plusieurs aspects du dossier."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-03T05:34:47.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 9.7
+  },
+  {
    "id": "pangram-reunit-50-millions-de-dollars-en-serie-a",
    "title": "Pangram réunit 50 millions de dollars en série A",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSzRwWTJWemVCakVzRlYzMUFaUUN0a2owdFZFNEZyUXU3LTNTd29GMnpSNHh2M1dkZlRMNVBCc3hoNkNZOGNpYlNkNHB0ZC15bzZoZElNV2tIMGdwNXRJbmk2X21uMXZ1Rk5idjRYQ2lpdDZWUWo3SlZvZWxTUW1SbDhxYmhfdw?oc=5",
@@ -477,83 +518,11 @@
    "categories": [
     "Levées de fonds"
    ],
-   "score": 9.9
+   "score": 9.7
   },
   {
-   "id": "cryptographie-post-quantique-la-nsa-alerte-sur-les-donnees-que-l-on-peut-voler-a",
-   "title": "Cryptographie post-quantique : la NSA alerte sur les données que l’on peut voler aujourd’hui et déchiffrer demain",
-   "url": "https://www.frenchweb.fr/cryptographie-post-quantique-la-nsa-alerte-sur-les-donnees-que-l-on-peut-voler-aujourd-hui-et-dechiffrer-demain/900000088?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Accès réservé — consultez les conditions sur FrenchWeb La NSA demande aux opérateurs des systèmes de sécurité nationale américains d’accélérer leur migration. Les résultats publiés cette semaine par ANTHROPIC, et les décisions d’OPENAI sur l’entraînement de ses modèles, éclairent plusieurs aspects du dossier. L’IA accélère la recherche de faiblesses cryptographiques, tandis que les industriels doi",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/7b401a0e94067445a488b3b9606ec35d1df9f488ef660625b09df223d33a9075.webp",
-   "sources": [
-    "FrenchWeb",
-    "ABC Bourse"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "Cryptographie post-quantique : la NSA alerte sur les données que l’on peut voler aujourd’hui et déchiffrer demain",
-     "url": "https://www.frenchweb.fr/cryptographie-post-quantique-la-nsa-alerte-sur-les-donnees-que-l-on-peut-voler-aujourd-hui-et-dechiffrer-demain/900000088?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-    },
-    {
-     "source": "ABC Bourse",
-     "title": "Le bitcoin chute après une alerte de la NSA",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZmZKV29xdzlHNFBQeVhCbUhPaWVFOXVtVHJYbjlKaGJaaEE4ZXl3Rk53S0Jtdmx3b2tjSWVvd1JpYUlsb0xoQ2lRMHNRXzNJY0ZBSm5obnBWaFM4Yzk1dmdJVUE1STNSWjZRRG02clFhLWR2MzhvQzRhR2QtS3Y5VnNFM0VSdTkybHRsQQ?oc=5"
-    }
-   ],
-   "brief": {
-    "essentiel": "Accès réservé — consultez les conditions sur FrenchWeb La NSA demande aux opérateurs des systèmes de sécurité nationale américains d’accélérer leur migration.",
-    "points": [
-     "L’IA accélère la recherche de faiblesses cryptographiques, tandis que les industriels doi",
-     "Les résultats publiés cette semaine par ANTHROPIC, et les décisions d’OPENAI sur l’entraînement de ses modèles, éclairent plusieurs aspects du dossier."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-03T05:34:47.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 9.6
-  },
-  {
-   "id": "comment-google-choisit-les-liens-de-ses-reponses-ia",
-   "title": "Comment GOOGLE choisit les liens de ses réponses IA ?",
-   "url": "https://www.frenchweb.fr/comment-google-choisit-les-liens-de-ses-reponses-ia/900000086?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Accès réservé — consultez les conditions sur FrenchWeb Une page d’intégration, une grille tarifaire ou la fiche d’une variante peuvent apparaître dans les réponses IA de GOOGLE. Search Console permet désormais de voir lesquelles génèrent des clics. Pour les éditeurs de logiciels et les marchands, la mesure se poursuit sur leur propre site, jusqu’à la demande de démo ou à la commande.",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/5399d17f33d2603c99606321a68b6ba5dc4ffbad778b8d7b73cdb50c2a6a408d.png",
-   "sources": [
-    "FrenchWeb",
-    "PhonAndroid"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "Comment GOOGLE choisit les liens de ses réponses IA ?",
-     "url": "https://www.frenchweb.fr/comment-google-choisit-les-liens-de-ses-reponses-ia/900000086?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-    },
-    {
-     "source": "PhonAndroid",
-     "title": "Avec cette IA gratuite, Mistral s’attaque à la fonction la plus pratique de Google Photos",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb2RxUE9lTS1CenVDLURjaHlCSXRxTkNWMWs4LXBZYmU0RjZaaGVOODRoMGtwTjQ0RzI5U3dFYVZXdndPTzFRb21pNkdkR29YSWEtNUN6QkxncVhIUl9mNTdDV3luLWdNeFk1M1NXS1h1QUNLaGFfOHBhQWFjX0lyVm9CMTBmRkFocFNucWNuTjRvbzZXQkpNNkhhaDU1UGZRdzZLbkwzcUJDX3RRV1hVVjhqT0dSNDdkSUVTZw?oc=5"
-    }
-   ],
-   "brief": {
-    "essentiel": "Accès réservé — consultez les conditions sur FrenchWeb Une page d’intégration, une grille tarifaire ou la fiche d’une variante peuvent apparaître dans les réponses IA de GOOGLE.",
-    "points": [
-     "Search Console permet désormais de voir lesquelles génèrent des clics.",
-     "Pour les éditeurs de logiciels et les marchands, la mesure se poursuit sur leur propre site, jusqu’à la demande de démo ou à la commande."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-02T08:33:09.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 9.2
-  },
-  {
-   "id": "fundora-leve-10-m-et-veut-partir-a-la-conquete-des-investisseurs-americains",
-   "title": "Fundora lève 10 M€ et veut partir à la conquête des investisseurs américains",
+   "id": "fundora-leve-10-millions-d-euros-pour-partir-a-la-conquete-des-investisseurs-ame",
+   "title": "Fundora lève 10 millions d'euros pour partir à la conquête des investisseurs américains",
    "url": "https://www.maddyness.com/2026/12/03/fundora-leve-10-me-et-veut-partir-a-la-conquete-des-investisseurs-americains/",
    "summary": "La plateforme Fundora, qui ouvre le private equity lève 10 millions d'euros et veut désormais se lancer sur le marché américain.",
    "image": "https://www.maddyness.com/app/uploads/2026/12/4e033265-06bf-41bf-aaaa-c6211a5811ee-1024x1024.png",
@@ -563,7 +532,7 @@
    "articles": [
     {
      "source": "Maddyness",
-     "title": "Fundora lève 10 M€ et veut partir à la conquête des investisseurs américains",
+     "title": "Fundora lève 10 millions d'euros pour partir à la conquête des investisseurs américains",
      "url": "https://www.maddyness.com/2026/12/03/fundora-leve-10-me-et-veut-partir-a-la-conquete-des-investisseurs-americains/"
     }
    ],
@@ -571,29 +540,7 @@
    "categories": [
     "Levées de fonds"
    ],
-   "score": 9
-  },
-  {
-   "id": "freelance-com-rachete-finstart-et-se-renforce-dans-les-metiers-de-la-finance",
-   "title": "FREELANCE.COM rachète FINSTART et se renforce dans les métiers de la finance",
-   "url": "https://www.frenchweb.fr/breaking-news/freelance-com-rachete-finstart-et-se-renforce-dans-les-metiers-de-la-finance/b58a103a-224a-4324-818b-6972d1c379c3?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "summary": "FREELANCE.COM rachète FINSTART et se renforce dans les métiers de la finance",
-   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
-   "sources": [
-    "FrenchWeb"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "FREELANCE.COM rachète FINSTART et se renforce dans les métiers de la finance",
-     "url": "https://www.frenchweb.fr/breaking-news/freelance-com-rachete-finstart-et-se-renforce-dans-les-metiers-de-la-finance/b58a103a-224a-4324-818b-6972d1c379c3?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
-    }
-   ],
-   "date": "2026-12-03T16:40:11.000Z",
-   "categories": [
-    "Rachats & IPO"
-   ],
-   "score": 8.8
+   "score": 8.7
   },
   {
    "id": "presidentielle-2027-david-lisnard-et-jean-luc-melenchon-absents-du-grand-debat-s",
@@ -621,7 +568,29 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 8.8
+   "score": 8.6
+  },
+  {
+   "id": "freelance-com-rachete-finstart-et-se-renforce-dans-les-metiers-de-la-finance",
+   "title": "FREELANCE.COM rachète FINSTART et se renforce dans les métiers de la finance",
+   "url": "https://www.frenchweb.fr/breaking-news/freelance-com-rachete-finstart-et-se-renforce-dans-les-metiers-de-la-finance/b58a103a-224a-4324-818b-6972d1c379c3?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "summary": "FREELANCE.COM rachète FINSTART et se renforce dans les métiers de la finance",
+   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
+   "sources": [
+    "FrenchWeb"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "FREELANCE.COM rachète FINSTART et se renforce dans les métiers de la finance",
+     "url": "https://www.frenchweb.fr/breaking-news/freelance-com-rachete-finstart-et-se-renforce-dans-les-metiers-de-la-finance/b58a103a-224a-4324-818b-6972d1c379c3?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
+    }
+   ],
+   "date": "2026-12-03T16:40:11.000Z",
+   "categories": [
+    "Rachats & IPO"
+   ],
+   "score": 8.5
   },
   {
    "id": "notre-systeme-de-sante-ne-se-sauvera-pas-sans-l-innovation",
@@ -649,7 +618,7 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 8.3
+   "score": 8.1
   },
   {
    "id": "french-tech-silent-waves-nouveau-maillon-dans-la-chaine-de-valeur-de-la-filiere-",
@@ -670,7 +639,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 8.1
+   "score": 7.9
   },
   {
    "id": "sommet-des-tech-creators-a-paris-huit-groupes-europeens-unissent-leurs-forces-po",
@@ -697,29 +666,7 @@
    "categories": [
     "IA"
    ],
-   "score": 7.9
-  },
-  {
-   "id": "au-salon-adopt-ai-l-europe-preche-la-souverainete-aramco-et-microsoft-ouvrent-le",
-   "title": "Au salon Adopt AI, l'Europe prêche la souveraineté, Aramco et Microsoft ouvrent le bal",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM0NKOWs4bW5ZYkdEOTFieGVrMDI1YnhxdGlMbVNiTS1XOWNGTEt3MUxqemZfZDBTZWZ3UW5qc0dFUl9ZU19wUEhPb09DNmwyX2ZDcDBOaWwxaVBob1M5eVJvdzJHajVuWUVGZ0NlSW45ZkZJV2hSU3hMTmFEU2owS0dPTDIzQ3BTME9VZ2Nma1k5SXl3aTNhV28yRFBfUGxKQjJYS3l4T0I0ZDdZUnlWT0k2dllXSHh0cnVQNm5kNHdVVFQyMVlvdlgyQzZLQnVIbF9KbExMaw?oc=5",
-   "summary": "",
-   "sources": [
-    "Alliancy"
-   ],
-   "articles": [
-    {
-     "source": "Alliancy",
-     "title": "Au salon Adopt AI, l'Europe prêche la souveraineté, Aramco et Microsoft ouvrent le bal",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM0NKOWs4bW5ZYkdEOTFieGVrMDI1YnhxdGlMbVNiTS1XOWNGTEt3MUxqemZfZDBTZWZ3UW5qc0dFUl9ZU19wUEhPb09DNmwyX2ZDcDBOaWwxaVBob1M5eVJvdzJHajVuWUVGZ0NlSW45ZkZJV2hSU3hMTmFEU2owS0dPTDIzQ3BTME9VZ2Nma1k5SXl3aTNhV28yRFBfUGxKQjJYS3l4T0I0ZDdZUnlWT0k2dllXSHh0cnVQNm5kNHdVVFQyMVlvdlgyQzZLQnVIbF9KbExMaw?oc=5"
-    }
-   ],
-   "date": "2026-12-03T17:52:38.000Z",
-   "categories": [
-    "IA",
-    "Politique & écosystème"
-   ],
-   "score": 7.9
+   "score": 7.7
   },
   {
    "id": "l-etat-lance-son-club-des-utilisateurs-mistral-ai-dans-l-administration",
@@ -741,34 +688,7 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 7.7
-  },
-  {
-   "id": "ia-lescure-conteste-le-constat-de-bessent-sur-l-europe",
-   "title": "IA : Lescure conteste le constat de Bessent sur l'Europe",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZXZTR2J4THR5a2M4bHdXSGlOa08xb3VCNFBRV0VsSzlQVE5jRTgtd21FN29IU0xVX29XeGR2NUwweUNsX25XWWFQLTd0aGZaaWJOQ2V0eFV0LUdBdUZJN1B4bi1jYkZ6R005RnBEc25vSzhFMmJ5d1lnSV9EN1BCbnZ6ZmJTWXZNMDBYNER3?oc=5",
-   "summary": "",
-   "sources": [
-    "Brief IA",
-    "Dosya Haber"
-   ],
-   "articles": [
-    {
-     "source": "Brief IA",
-     "title": "IA : Lescure conteste le constat de Bessent sur l'Europe",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZXZTR2J4THR5a2M4bHdXSGlOa08xb3VCNFBRV0VsSzlQVE5jRTgtd21FN29IU0xVX29XeGR2NUwweUNsX25XWWFQLTd0aGZaaWJOQ2V0eFV0LUdBdUZJN1B4bi1jYkZ6R005RnBEc25vSzhFMmJ5d1lnSV9EN1BCbnZ6ZmJTWXZNMDBYNER3?oc=5"
-    },
-    {
-     "source": "Dosya Haber",
-     "title": "IA : Roland Lescure répond aux railleries américaines sur l'Europe",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbC1QaDdScUw5amlqcmp4TE9CRmJmRVdXMTdlQ3FCemFqd2lVM2VwbE10b0ZSa0psOHdnbENLanJrMlZUZWNSYk9KNFM1bjMwVHZJTmF2TVE3TkdDUG5rZi1BYy1nUjVEcTVydEt0enB5NHgyWGNRVkVvTFd2ZGxVa2hvVnJCUHlmQURlc0hGWHRHZlZKbUVRNGhHbEFLQWhISnM1ZXhUb2FvUm8?oc=5"
-    }
-   ],
-   "date": "2026-12-03T13:11:22.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 7.7
+   "score": 7.4
   },
   {
    "id": "tolergyx-leve-8-millions-d-euros-pour-developper-un-traitement-contre-l-allergie",
@@ -792,6 +712,28 @@
    "score": 7
   },
   {
+   "id": "thermosphr-leve-9-millions-d-euros-pour-accelerer-le-pilotage-energetique-des-ba",
+   "title": "Thermosphr lève 9 millions d’euros pour accélérer le pilotage énergétique des bâtiments grâce à l’IA",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdEp4NWFIQ2JTOW9VMzQ0ZlZCVEo0bUFWMTNnZmloQjJ4MDVoUDdIVG83a1dUZG5PUjlNZ2ZaVWp5RE1ZMloxRU4zWWZkZ1RaZHpYaWVTSlhlOTRRUHU4TGJZeldhczNjT0NZVHJ5Z1VlQzRoS0dVOVM1RFQ5c25HcE1RSXRmX0Z2b01XS0xEVGZqQVRhNld5cnpzY3laZnQ0Skg3d3k3VW9VajJlajh2VUZiQlJ5blJFT3Z6bnNvQnFqUW5vMVNOV1BLa0ZNTzU5WFE?oc=5",
+   "summary": "",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "Thermosphr lève 9 millions d’euros pour accélérer le pilotage énergétique des bâtiments grâce à l’IA",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdEp4NWFIQ2JTOW9VMzQ0ZlZCVEo0bUFWMTNnZmloQjJ4MDVoUDdIVG83a1dUZG5PUjlNZ2ZaVWp5RE1ZMloxRU4zWWZkZ1RaZHpYaWVTSlhlOTRRUHU4TGJZeldhczNjT0NZVHJ5Z1VlQzRoS0dVOVM1RFQ5c25HcE1RSXRmX0Z2b01XS0xEVGZqQVRhNld5cnpzY3laZnQ0Skg3d3k3VW9VajJlajh2VUZiQlJ5blJFT3Z6bnNvQnFqUW5vMVNOV1BLa0ZNTzU5WFE?oc=5"
+    }
+   ],
+   "date": "2026-12-02T16:04:47.000Z",
+   "categories": [
+    "Levées de fonds",
+    "IA"
+   ],
+   "score": 7
+  },
+  {
    "id": "pour-remporter-des-marches-il-faut-etre-au-juste-prix-le-french-tech-day-se-penc",
    "title": "« Pour remporter des marchés il faut être au juste prix » : le French Tech day se penche sur la commande publique et privée dans la Défense à Draguignan",
    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQbG44YjlpZWRiMVIwVDczWTJHSE1VdkxJVnJ5c3FVSVZHVGJab3VUMWZ0SE1RVTkyX2szMl9Fc1FDenR3a2hURVZMMmdBWk80OTlyQjcwNjQySHFhNUl3YTdSZC13cU1jVFNpSG9UeFZma0FKb3pfYU9BSHFmQ1NxQkNndmN4c2otY2RKV2hsdG5pV2F0aGVMUGVaTUhxVDZYWm5GQVlWUmFtTzZQb2gyUGNSbXZCNmlIY2xNZjM5azM0ZkNFUkxvV2c3UFRaZlJ5VlplWWdfV01JM3kxenliMWhELUYtSmRaMWlXajVvV090ZnZ0d3BwbUVPN0RhOFMtVzRRMkJiUWRzWjhwc0VVSWVldXhjNFRDZ0E?oc=5",
@@ -810,7 +752,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6.8
+   "score": 6.6
   },
   {
    "id": "laureate-french-tech-tremplin-incubation-beveegie-accelere-son-developpement",
@@ -831,7 +773,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6.7
+   "score": 6.4
   },
   {
    "id": "retard-francais-sur-l-ia-et-si-le-vrai-frein-n-etait-ni-culturel-ni-reglementair",
@@ -858,7 +800,28 @@
    "categories": [
     "IA"
    ],
-   "score": 6.3
+   "score": 6.1
+  },
+  {
+   "id": "cette-societe-francaise-de-minage-bitcoin-mise-desormais-sur-mistral-ai",
+   "title": "Cette société française de minage Bitcoin mise désormais sur Mistral AI",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUXZLcW1FYzhtSXFPemJ0eHZwS3FPU2t3Mkx1cG1HYVJ3RzVnRVFvc1Z0aUlWamVObXBoQzdoaF9CZjJ6OHRIUmZWWHBXT3Y5UUdEZHlFRG96OUplZHp2cmFBRlhQZGw3TC0xNk1oQ0hiWW9YTlgtNjNpZlVnRS1fZjhUMEhFcF9nY3ZDbw?oc=5",
+   "summary": "",
+   "sources": [
+    "Actu Crypto .info"
+   ],
+   "articles": [
+    {
+     "source": "Actu Crypto .info",
+     "title": "Cette société française de minage Bitcoin mise désormais sur Mistral AI",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUXZLcW1FYzhtSXFPemJ0eHZwS3FPU2t3Mkx1cG1HYVJ3RzVnRVFvc1Z0aUlWamVObXBoQzdoaF9CZjJ6OHRIUmZWWHBXT3Y5UUdEZHlFRG96OUplZHp2cmFBRlhQZGw3TC0xNk1oQ0hiWW9YTlgtNjNpZlVnRS1fZjhUMEhFcF9nY3ZDbw?oc=5"
+    }
+   ],
+   "date": "2026-12-03T21:06:28.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 5.9
   },
   {
    "id": "french-tech-ascendance-developpe-un-avion-helicoptere-hybride-03-12",
@@ -879,29 +842,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6
-  },
-  {
-   "id": "adopt-ai-cinq-candidats-a-la-presidentielle-debattront-de-l-ia",
-   "title": "Adopt AI : cinq candidats à la présidentielle débattront de l’IA",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdDRwUGJkakRONHhUT2lQaGxSN18wX1AyeFJFaUNWYTk1ODlVNTNYd1JGZFRzZHY5cEJuNlIyV3UxSVRMbmpNZ3NvNkxQbEpSOFQyY183dUh0S2xacTBfM3huWXplaC0wWHB2Q2d1LVZkRGJoVVd5RHVuclFVb0p1aUdWS0k5R1ljbnVjVmJMRXItZEFsMVBkZA?oc=5",
-   "summary": "",
-   "sources": [
-    "Brief IA"
-   ],
-   "articles": [
-    {
-     "source": "Brief IA",
-     "title": "Adopt AI : cinq candidats à la présidentielle débattront de l’IA",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdDRwUGJkakRONHhUT2lQaGxSN18wX1AyeFJFaUNWYTk1ODlVNTNYd1JGZFRzZHY5cEJuNlIyV3UxSVRMbmpNZ3NvNkxQbEpSOFQyY183dUh0S2xacTBfM3huWXplaC0wWHB2Q2d1LVZkRGJoVVd5RHVuclFVb0p1aUdWS0k5R1ljbnVjVmJMRXItZEFsMVBkZA?oc=5"
-    }
-   ],
-   "date": "2026-12-02T10:09:18.000Z",
-   "categories": [
-    "IA",
-    "Politique & écosystème"
-   ],
-   "score": 6
+   "score": 5.8
   },
   {
    "id": "efai-l-europe-veut-mutualiser-le-calcul-pour-inventer-les-prochaines-architectur",
@@ -928,29 +869,26 @@
    "categories": [
     "IA"
    ],
-   "score": 6
+   "score": 5.8
   },
   {
-   "id": "ia-a-paris-du-1er-au-4-decembre-les-cinq-temps-forts-a-suivre",
-   "title": "IA à Paris du 1er au 4 décembre, les cinq temps forts à suivre",
-   "url": "https://www.frenchweb.fr/breaking-news/ia-a-paris-du-1er-au-4-decembre-les-cinq-temps-forts-a-suivre/f36fe316-7cee-43f9-94e3-4c30210ab610?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "summary": "IA à Paris du 1er au 4 décembre, les cinq temps forts à suivre",
-   "image": "https://www.frenchweb.fr/breaking-news/images/r23/ai.jpg",
+   "id": "le-groupe-air-france-klm-devient-aravel-pour-accueillir-la-compagnie-scandinave-",
+   "title": "Le groupe Air France-KLM devient Aravel pour accueillir la compagnie scandinave SAS",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQ0RQVTFxSk9ScW8yMURlX0VYcF9VMXZ1bXkxRFF6T3RCUThPaTV6d0dmYmd1YUwxQzNFQWN4SE9IenJaTW9WNHVocTc3cmc5NzdoZjA3anJlR3BnMmhVa0ZEQlN1UFE5bFVzaUZJMk1zTWhnNHVQaTc0SE9QLXBMNEljNGtESkxrS2hmLXlaTnpJV2Zkem1XM21MSkFLd2RwbmVvUVZJeTJOaW9KTXNHSWpIYWNDOVZTb1JUcFF3UVdreXhpT1hSOXhQcl8wUnpJYUd0d2NZN1BpaXZUdmhVMGtRRWVMaE5V?oc=5",
+   "summary": "",
    "sources": [
-    "FrenchWeb"
+    "Les Echos"
    ],
    "articles": [
     {
-     "source": "FrenchWeb",
-     "title": "IA à Paris du 1er au 4 décembre, les cinq temps forts à suivre",
-     "url": "https://www.frenchweb.fr/breaking-news/ia-a-paris-du-1er-au-4-decembre-les-cinq-temps-forts-a-suivre/f36fe316-7cee-43f9-94e3-4c30210ab610?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
+     "source": "Les Echos",
+     "title": "Le groupe Air France-KLM devient Aravel pour accueillir la compagnie scandinave SAS",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQ0RQVTFxSk9ScW8yMURlX0VYcF9VMXZ1bXkxRFF6T3RCUThPaTV6d0dmYmd1YUwxQzNFQWN4SE9IenJaTW9WNHVocTc3cmc5NzdoZjA3anJlR3BnMmhVa0ZEQlN1UFE5bFVzaUZJMk1zTWhnNHVQaTc0SE9QLXBMNEljNGtESkxrS2hmLXlaTnpJV2Zkem1XM21MSkFLd2RwbmVvUVZJeTJOaW9KTXNHSWpIYWNDOVZTb1JUcFF3UVdreXhpT1hSOXhQcl8wUnpJYUd0d2NZN1BpaXZUdmhVMGtRRWVMaE5V?oc=5"
     }
    ],
-   "date": "2026-12-02T09:27:37.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 6
+   "date": "2026-12-03T06:20:08.000Z",
+   "categories": [],
+   "score": 5.6
   },
   {
    "id": "apidays-generation-ai-2026-l-ia-en-entreprise-du-culte-de-la-performance-a-la-ma",
@@ -977,7 +915,7 @@
    "categories": [
     "IA"
    ],
-   "score": 5.8
+   "score": 5.5
   },
   {
    "id": "revolution-agentique-l-enthousiasme-a-l-epreuve-de-la-responsabilite",
@@ -1004,7 +942,7 @@
    "categories": [
     "IA"
    ],
-   "score": 5.7
+   "score": 5.4
   },
   {
    "id": "40-000-medecins-francais-utilisent-deja-cette-ia-on-sait-desormais-pourquoi",
@@ -1025,7 +963,7 @@
    "categories": [
     "IA"
    ],
-   "score": 5.3
+   "score": 5.1
   },
   {
    "id": "dijon-follower-products-integre-la-premiere-promotion-de-french-tech-nova",
@@ -1049,21 +987,21 @@
    "score": 5
   },
   {
-   "id": "la-french-tech-phnom-penh-transforme-les-connexions-internationales-en-investiss",
-   "title": "La French Tech Phnom Penh transforme les connexions internationales en investissements et partenariats technologiques",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQ1ZCc191b3pHWktnTjJ2Yml6LWhXeVI3aGZ5N0JKN0hLa3BtaWFQZ3E2ZWtvc3BsSy1UcUtlQjlKNkVieEZMRmFSNVMtOHBRUDE2NVRjSkp0bFdmTDloUEltR0RDUm5malE3bUIyd05oOEhiUWdVVG5QZEFCbzFSUUxmMTBiX1hIUEZ3UVNiNUpRaUpsNzB4U04zZmxFVGZwQXhtT1dfQVJUOVdacUVEYkhZeWVia2h4a2lHQXo4c3BQbmhYOGRqSGFhbkZlUQ?oc=5",
+   "id": "une-conseillere-de-mathieu-lefevre-devient-dircom-de-station-f",
+   "title": "Une conseillère de Mathieu Lefèvre devient dircom’ de Station F",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYktyT2J0cURWSnR4WnRkWXk0TjZDUTBmRWZ0MjJIdUhPQzNaRnNFSTFwY3o3MEpQT1BEUmE1eWdKUUItV1dBRlZ4eUIxenduSXo1MDdSd3g4dXlPVF8tT1pKc3BwaVRuXzFyT3NBSDVfZDVibk94M0FMcWlUcmtiUkdEcEJYcVFxMnljTVVjdWZTWUZtajZKZVFOSHp4NXFIb2c?oc=5",
    "summary": "",
    "sources": [
-    "Cambodgemag"
+    "Acteurs Publics"
    ],
    "articles": [
     {
-     "source": "Cambodgemag",
-     "title": "La French Tech Phnom Penh transforme les connexions internationales en investissements et partenariats technologiques",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQ1ZCc191b3pHWktnTjJ2Yml6LWhXeVI3aGZ5N0JKN0hLa3BtaWFQZ3E2ZWtvc3BsSy1UcUtlQjlKNkVieEZMRmFSNVMtOHBRUDE2NVRjSkp0bFdmTDloUEltR0RDUm5malE3bUIyd05oOEhiUWdVVG5QZEFCbzFSUUxmMTBiX1hIUEZ3UVNiNUpRaUpsNzB4U04zZmxFVGZwQXhtT1dfQVJUOVdacUVEYkhZeWVia2h4a2lHQXo4c3BQbmhYOGRqSGFhbkZlUQ?oc=5"
+     "source": "Acteurs Publics",
+     "title": "Une conseillère de Mathieu Lefèvre devient dircom’ de Station F",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYktyT2J0cURWSnR4WnRkWXk0TjZDUTBmRWZ0MjJIdUhPQzNaRnNFSTFwY3o3MEpQT1BEUmE1eWdKUUItV1dBRlZ4eUIxenduSXo1MDdSd3g4dXlPVF8tT1pKc3BwaVRuXzFyT3NBSDVfZDVibk94M0FMcWlUcmtiUkdEcEJYcVFxMnljTVVjdWZTWUZtajZKZVFOSHp4NXFIb2c?oc=5"
     }
    ],
-   "date": "2026-12-02T07:59:30.000Z",
+   "date": "2026-12-02T12:48:16.000Z",
    "categories": [
     "Politique & écosystème"
    ],
@@ -1091,27 +1029,6 @@
    "score": 5
   },
   {
-   "id": "une-veritable-claque-comment-cette-ia-est-devenue-l-outil-reflexe-de-40-000-mede",
-   "title": "« Une véritable claque » : comment cette IA est devenue l’outil réflexe de 40 000 médecins en France",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORGZtTTdaM3dUQXBNOFhNWFNUcmpLZ0d5V2ZNdHR5SGllU3ZiREdNWFJjYzVkd3RzR2ZRbFlvUVRNNFlSa1JaVkN0UUdoWHgzcXVLc1JKcTIwZlZrUF8wZHZMZHBpVHR6cU40Ulg2NXBzallHWjhjZVJvdVRhU1ZFVkNQX1Y1RjlhWm1uVjV0QXNtMEt5czB3TzdFODFYSFNGdXl1eWNnc2llQkJJRm5zN25NZ3RyYS1ZMGNjQU5pSFM?oc=5",
-   "summary": "",
-   "sources": [
-    "Presse-citron"
-   ],
-   "articles": [
-    {
-     "source": "Presse-citron",
-     "title": "« Une véritable claque » : comment cette IA est devenue l’outil réflexe de 40 000 médecins en France",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORGZtTTdaM3dUQXBNOFhNWFNUcmpLZ0d5V2ZNdHR5SGllU3ZiREdNWFJjYzVkd3RzR2ZRbFlvUVRNNFlSa1JaVkN0UUdoWHgzcXVLc1JKcTIwZlZrUF8wZHZMZHBpVHR6cU40Ulg2NXBzallHWjhjZVJvdVRhU1ZFVkNQX1Y1RjlhWm1uVjV0QXNtMEt5czB3TzdFODFYSFNGdXl1eWNnc2llQkJJRm5zN25NZ3RyYS1ZMGNjQU5pSFM?oc=5"
-    }
-   ],
-   "date": "2026-12-03T07:02:47.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 5
-  },
-  {
    "id": "moins-d-entreprises-obtiennent-des-financements-mais-les-tours-de-table-seed-son",
    "title": "Moins d'entreprises obtiennent des financements, mais les tours de table seed sont plus importants",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVjBmeENZcU9fejJ3aF9FWW1sQXFRSmdMSEpMcXI5LWEyZmtLWXUxdE5iNElRTGNpUUZZbUlnTGRQZTVCV1NueGtxZ0RvdnlWcnd0RkQtOHJrUkJwVmw4OGRyYlNmc1RqME0wUUctZEY0VFNkWnNJSjNQM3ZMS0ZhNlVRdXI0Q3pqY0pOTUxOQmRBSEVjNWZIVmxadXNOTy15d29OanRWY2R4cklPYVFxT05fbk5fV21lbDFzODJCYms?oc=5",
@@ -1129,27 +1046,6 @@
    "date": "2026-12-02T17:40:57.000Z",
    "categories": [
     "Levées de fonds"
-   ],
-   "score": 5
-  },
-  {
-   "id": "une-conseillere-de-mathieu-lefevre-devient-dircom-de-station-f",
-   "title": "Une conseillère de Mathieu Lefèvre devient dircom’ de Station F",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYktyT2J0cURWSnR4WnRkWXk0TjZDUTBmRWZ0MjJIdUhPQzNaRnNFSTFwY3o3MEpQT1BEUmE1eWdKUUItV1dBRlZ4eUIxenduSXo1MDdSd3g4dXlPVF8tT1pKc3BwaVRuXzFyT3NBSDVfZDVibk94M0FMcWlUcmtiUkdEcEJYcVFxMnljTVVjdWZTWUZtajZKZVFOSHp4NXFIb2c?oc=5",
-   "summary": "",
-   "sources": [
-    "Acteurs Publics"
-   ],
-   "articles": [
-    {
-     "source": "Acteurs Publics",
-     "title": "Une conseillère de Mathieu Lefèvre devient dircom’ de Station F",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYktyT2J0cURWSnR4WnRkWXk0TjZDUTBmRWZ0MjJIdUhPQzNaRnNFSTFwY3o3MEpQT1BEUmE1eWdKUUItV1dBRlZ4eUIxenduSXo1MDdSd3g4dXlPVF8tT1pKc3BwaVRuXzFyT3NBSDVfZDVibk94M0FMcWlUcmtiUkdEcEJYcVFxMnljTVVjdWZTWUZtajZKZVFOSHp4NXFIb2c?oc=5"
-    }
-   ],
-   "date": "2026-12-02T12:48:16.000Z",
-   "categories": [
-    "Politique & écosystème"
    ],
    "score": 5
   },
@@ -1184,50 +1080,25 @@
    "score": 5
   },
   {
-   "id": "qubit-pharmaceuticals-mis-en-liquidation-judiciaire-faute-d-avoir-boucle-une-nou",
-   "title": "QUBIT PHARMACEUTICALS mis en liquidation judiciaire, faute d’avoir bouclé une nouvelle levée",
-   "url": "https://www.frenchweb.fr/breaking-news/qubit-pharmaceuticals-mis-en-liquidation-judiciaire-faute-d-avoir-boucle-une-nouvelle-levee/3bb0d38e-4672-4532-8e63-9df864277da9?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "summary": "QUBIT PHARMACEUTICALS mis en liquidation judiciaire, faute d’avoir bouclé une nouvelle levée",
-   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
-   "sources": [
-    "FrenchWeb"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "QUBIT PHARMACEUTICALS mis en liquidation judiciaire, faute d’avoir bouclé une nouvelle levée",
-     "url": "https://www.frenchweb.fr/breaking-news/qubit-pharmaceuticals-mis-en-liquidation-judiciaire-faute-d-avoir-boucle-une-nouvelle-levee/3bb0d38e-4672-4532-8e63-9df864277da9?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
-    }
-   ],
-   "brief": {
-    "essentiel": "QUBIT PHARMACEUTICALS mis en liquidation judiciaire, faute d’avoir bouclé une nouvelle levée",
-    "points": [],
-    "facts": []
-   },
-   "date": "2026-12-02T09:33:11.000Z",
-   "categories": [
-    "Difficultés"
-   ],
-   "score": 5
-  },
-  {
-   "id": "cybersecurite-l-europe-n-a-plus-le-temps-d-attendre",
-   "title": "Cybersécurité : l'Europe n'a plus le temps d'attendre",
-   "url": "https://www.maddyness.com/2026/12/03/cybersecurite-leurope-na-plus-le-temps-dattendre/",
+   "id": "une-veritable-claque-comment-cette-ia-est-devenue-l-outil-reflexe-de-40-000-mede",
+   "title": "« Une véritable claque » : comment cette IA est devenue l’outil réflexe de 40 000 médecins en France",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORGZtTTdaM3dUQXBNOFhNWFNUcmpLZ0d5V2ZNdHR5SGllU3ZiREdNWFJjYzVkd3RzR2ZRbFlvUVRNNFlSa1JaVkN0UUdoWHgzcXVLc1JKcTIwZlZrUF8wZHZMZHBpVHR6cU40Ulg2NXBzallHWjhjZVJvdVRhU1ZFVkNQX1Y1RjlhWm1uVjV0QXNtMEt5czB3TzdFODFYSFNGdXl1eWNnc2llQkJJRm5zN25NZ3RyYS1ZMGNjQU5pSFM?oc=5",
    "summary": "",
    "sources": [
-    "Maddyness"
+    "Presse-citron"
    ],
    "articles": [
     {
-     "source": "Maddyness",
-     "title": "Cybersécurité : l'Europe n'a plus le temps d'attendre",
-     "url": "https://www.maddyness.com/2026/12/03/cybersecurite-leurope-na-plus-le-temps-dattendre/"
+     "source": "Presse-citron",
+     "title": "« Une véritable claque » : comment cette IA est devenue l’outil réflexe de 40 000 médecins en France",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORGZtTTdaM3dUQXBNOFhNWFNUcmpLZ0d5V2ZNdHR5SGllU3ZiREdNWFJjYzVkd3RzR2ZRbFlvUVRNNFlSa1JaVkN0UUdoWHgzcXVLc1JKcTIwZlZrUF8wZHZMZHBpVHR6cU40Ulg2NXBzallHWjhjZVJvdVRhU1ZFVkNQX1Y1RjlhWm1uVjV0QXNtMEt5czB3TzdFODFYSFNGdXl1eWNnc2llQkJJRm5zN25NZ3RyYS1ZMGNjQU5pSFM?oc=5"
     }
    ],
-   "date": "2026-12-03T17:48:44.000Z",
-   "categories": [],
-   "score": 4.9
+   "date": "2026-12-03T07:02:47.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.7
   },
   {
    "id": "assistant-ia-mistral-mutualisation-au-sommet-adopt-ai-david-amiel-tire-le-bilan-",
@@ -1248,7 +1119,26 @@
    "categories": [
     "IA"
    ],
-   "score": 4.9
+   "score": 4.7
+  },
+  {
+   "id": "cybersecurite-l-europe-n-a-plus-le-temps-d-attendre",
+   "title": "Cybersécurité : l'Europe n'a plus le temps d'attendre",
+   "url": "https://www.maddyness.com/2026/12/03/cybersecurite-leurope-na-plus-le-temps-dattendre/",
+   "summary": "",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "Cybersécurité : l'Europe n'a plus le temps d'attendre",
+     "url": "https://www.maddyness.com/2026/12/03/cybersecurite-leurope-na-plus-le-temps-dattendre/"
+    }
+   ],
+   "date": "2026-12-03T17:48:44.000Z",
+   "categories": [],
+   "score": 4.6
   },
   {
    "id": "gta-6-entre-a-la-bibliotheque-nationale-de-france-c-est-une-fierte-infinie-de-sa",
@@ -1278,7 +1168,7 @@
    "categories": [
     "Talents & nominations"
    ],
-   "score": 4.7
+   "score": 4.5
   },
   {
    "id": "ia-huit-geants-europeens-s-allient-pour-rattraper-leur-retard",
@@ -1299,7 +1189,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.7
+   "score": 4.5
   },
   {
    "id": "puces-avions-voitures-les-projets-de-huit-groupes-europeens-pour-l-ia",
@@ -1320,7 +1210,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.5
+   "score": 4.3
   },
   {
    "id": "face-a-la-domination-americaine-et-chinoise-dans-l-ia-l-europe-mise-sur-une-alli",
@@ -1341,7 +1231,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.5
+   "score": 4.3
   },
   {
    "id": "s-envoyer-des-mails-du-travail-sur-sa-messagerie-personnelle-peut-vous-couter-vo",
@@ -1371,28 +1261,7 @@
    "categories": [
     "Difficultés"
    ],
-   "score": 4.5
-  },
-  {
-   "id": "ia-macron-appelle-l-europe-a-accelerer-face-aux-geants-americains-et-chinois",
-   "title": "IA : Macron appelle l'Europe à accélérer face aux géants américains et chinois",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWjNXd3ZVZFlpakpKeGxvdE9pYktmOHBadno3SWdIM0lBVkZacjE4eERIUEcyQTAtOGlKclE0RW13aFlTOEpPOU9rS1J3dVZJV1lwemRrbmZ4V1V3Y3lockpHQWtibjB2YnFIY2w2UGJtNTh5dG5ZOGpxVDh3Z2tLeC1ST2h2dlBiTWdka2hIa2gyWXppckMxUTRlQWZKZDdWQnMzZm1HbnRuazQxdXpHQ2l2LXJ3bk4taDFUcElLQmlHWjdxcGJrd1Nkb0c?oc=5",
-   "summary": "",
-   "sources": [
-    "Boursier.com"
-   ],
-   "articles": [
-    {
-     "source": "Boursier.com",
-     "title": "IA : Macron appelle l'Europe à accélérer face aux géants américains et chinois",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWjNXd3ZVZFlpakpKeGxvdE9pYktmOHBadno3SWdIM0lBVkZacjE4eERIUEcyQTAtOGlKclE0RW13aFlTOEpPOU9rS1J3dVZJV1lwemRrbmZ4V1V3Y3lockpHQWtibjB2YnFIY2w2UGJtNTh5dG5ZOGpxVDh3Z2tLeC1ST2h2dlBiTWdka2hIa2gyWXppckMxUTRlQWZKZDdWQnMzZm1HbnRuazQxdXpHQ2l2LXJ3bk4taDFUcElLQmlHWjdxcGJrd1Nkb0c?oc=5"
-    }
-   ],
-   "date": "2026-12-03T12:07:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.4
+   "score": 4.3
   },
   {
    "id": "a-travers-les-yeux-d-une-ia-atelier-decouverte-de-la-data-science",
@@ -1413,7 +1282,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.3
+   "score": 4.1
   },
   {
    "id": "nous-sommes-clairement-a-la-traine-derriere-la-chine-emmanuel-macron-appelle-les",
@@ -1440,28 +1309,28 @@
    "categories": [
     "IA"
    ],
-   "score": 4.2
+   "score": 4
   },
   {
-   "id": "l-europe-mise-sur-l-ia-industrielle-les-pme-et-les-salaries-profiteront-ils-auss",
-   "title": "L’Europe mise sur l’IA industrielle : les PME et les salariés profiteront-ils aussi de cette course technologique ?",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRnhvODJtRGI4WURPTXNESFVrWmtFNWNLSHd5TjAxUkZISElueFJzMkx6V2ljcFI4SU9EYkI1RWJwdnd1WkRjSUxORC1RZXFVTWFKRHlwOU1mYXhkc21VN2htSDVLOHF0b2tINkpsSkU0TFJtQVB5R2lXeGw2bzRwc2ZGWlFwNUFVaGJNbFlwUnNWb0l4MUc0MzBEWmRMQ0Q5Y09PdUZ1eFkwdW5vdm9QVFpKWkQzdVlNbXlJclg3LW9lR3NuUTRmbmxoa2J0Yzl6VFJLRlg4Sjl6ejdENWdjT0pWcGpmeFJBVHNmSnA2cGJmcUQ5THZhWHJR?oc=5",
+   "id": "avec-cette-ia-gratuite-mistral-s-attaque-a-la-fonction-la-plus-pratique-de-googl",
+   "title": "Avec cette IA gratuite, Mistral s’attaque à la fonction la plus pratique de Google Photos",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb2RxUE9lTS1CenVDLURjaHlCSXRxTkNWMWs4LXBZYmU0RjZaaGVOODRoMGtwTjQ0RzI5U3dFYVZXdndPTzFRb21pNkdkR29YSWEtNUN6QkxncVhIUl9mNTdDV3luLWdNeFk1M1NXS1h1QUNLaGFfOHBhQWFjX0lyVm9CMTBmRkFocFNucWNuTjRvbzZXQkpNNkhhaDU1UGZRdzZLbkwzcUJDX3RRV1hVVjhqT0dSNDdkSUVTZw?oc=5",
    "summary": "",
    "sources": [
-    "https://www.parlons-politique.fr/"
+    "PhonAndroid"
    ],
    "articles": [
     {
-     "source": "https://www.parlons-politique.fr/",
-     "title": "L’Europe mise sur l’IA industrielle : les PME et les salariés profiteront-ils aussi de cette course technologique ?",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRnhvODJtRGI4WURPTXNESFVrWmtFNWNLSHd5TjAxUkZISElueFJzMkx6V2ljcFI4SU9EYkI1RWJwdnd1WkRjSUxORC1RZXFVTWFKRHlwOU1mYXhkc21VN2htSDVLOHF0b2tINkpsSkU0TFJtQVB5R2lXeGw2bzRwc2ZGWlFwNUFVaGJNbFlwUnNWb0l4MUc0MzBEWmRMQ0Q5Y09PdUZ1eFkwdW5vdm9QVFpKWkQzdVlNbXlJclg3LW9lR3NuUTRmbmxoa2J0Yzl6VFJLRlg4Sjl6ejdENWdjT0pWcGpmeFJBVHNmSnA2cGJmcUQ5THZhWHJR?oc=5"
+     "source": "PhonAndroid",
+     "title": "Avec cette IA gratuite, Mistral s’attaque à la fonction la plus pratique de Google Photos",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb2RxUE9lTS1CenVDLURjaHlCSXRxTkNWMWs4LXBZYmU0RjZaaGVOODRoMGtwTjQ0RzI5U3dFYVZXdndPTzFRb21pNkdkR29YSWEtNUN6QkxncVhIUl9mNTdDV3luLWdNeFk1M1NXS1h1QUNLaGFfOHBhQWFjX0lyVm9CMTBmRkFocFNucWNuTjRvbzZXQkpNNkhhaDU1UGZRdzZLbkwzcUJDX3RRV1hVVjhqT0dSNDdkSUVTZw?oc=5"
     }
    ],
-   "date": "2026-12-03T09:56:08.000Z",
+   "date": "2026-12-03T10:04:00.000Z",
    "categories": [
     "IA"
    ],
-   "score": 4.2
+   "score": 4
   },
   {
    "id": "huit-grandes-entreprises-unissent-leurs-forces-pour-accelerer-la-course-europeen",
@@ -1479,46 +1348,6 @@
     }
    ],
    "date": "2026-12-03T09:58:05.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.2
-  },
-  {
-   "id": "pme-anticiper-la-reglementation-pour-garder-les-moyens-d-entreprendre",
-   "title": "PME : anticiper la réglementation pour garder les moyens d’entreprendre",
-   "url": "https://www.maddyness.com/2026/12/03/reglementation-pme-anticiper-obligations/",
-   "summary": "",
-   "sources": [
-    "Maddyness"
-   ],
-   "articles": [
-    {
-     "source": "Maddyness",
-     "title": "PME : anticiper la réglementation pour garder les moyens d’entreprendre",
-     "url": "https://www.maddyness.com/2026/12/03/reglementation-pme-anticiper-obligations/"
-    }
-   ],
-   "date": "2026-12-03T08:00:14.000Z",
-   "categories": [],
-   "score": 4.1
-  },
-  {
-   "id": "huit-champions-europeens-s-allient-pour-batir-une-ia-locale",
-   "title": "Huit champions européens s’allient pour bâtir une IA locale",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTG90RDBrNVV3cDhLNGRmV1gtZGgwemVnV1VYWDBwMi0wNEpySzhsTDRCTU1mb0dkTjQ0ZklSOWVaeVQ1QmVqcXlPd0N1S0RsODc3VzQwWGpEQXVZRTd4dWo4dS1Rdk9SNXh6VzNONHpMdGdJQzFKc3FPRWRORG5WQmJkaS01Vlk?oc=5",
-   "summary": "",
-   "sources": [
-    "Linformatique.org"
-   ],
-   "articles": [
-    {
-     "source": "Linformatique.org",
-     "title": "Huit champions européens s’allient pour bâtir une IA locale",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTG90RDBrNVV3cDhLNGRmV1gtZGgwemVnV1VYWDBwMi0wNEpySzhsTDRCTU1mb0dkTjQ0ZklSOWVaeVQ1QmVqcXlPd0N1S0RsODc3VzQwWGpEQXVZRTd4dWo4dS1Rdk9SNXh6VzNONHpMdGdJQzFKc3FPRWRORG5WQmJkaS01Vlk?oc=5"
-    }
-   ],
-   "date": "2026-12-03T06:58:08.000Z",
    "categories": [
     "IA"
    ],
@@ -1555,9 +1384,9 @@
    "score": 4
   },
   {
-   "id": "apres-paco-kombo-deploie-a-son-tour-des-autocars-sur-les-cendres-de-blablacar-bu",
-   "title": "Après Paco, Kombo déploie à son tour des autocars sur les cendres de BlaBlaCar Bus",
-   "url": "https://www.maddyness.com/2026/12/03/apres-paco-kombo-deploie-a-son-tour-des-autocars-sur-les-cendres-de-blablacar-bus/",
+   "id": "pme-anticiper-la-reglementation-pour-garder-les-moyens-d-entreprendre",
+   "title": "PME : anticiper la réglementation pour garder les moyens d’entreprendre",
+   "url": "https://www.maddyness.com/2026/12/03/reglementation-pme-anticiper-obligations/",
    "summary": "",
    "sources": [
     "Maddyness"
@@ -1565,34 +1394,34 @@
    "articles": [
     {
      "source": "Maddyness",
-     "title": "Après Paco, Kombo déploie à son tour des autocars sur les cendres de BlaBlaCar Bus",
-     "url": "https://www.maddyness.com/2026/12/03/apres-paco-kombo-deploie-a-son-tour-des-autocars-sur-les-cendres-de-blablacar-bus/"
+     "title": "PME : anticiper la réglementation pour garder les moyens d’entreprendre",
+     "url": "https://www.maddyness.com/2026/12/03/reglementation-pme-anticiper-obligations/"
     }
    ],
-   "date": "2026-12-03T06:00:32.000Z",
+   "date": "2026-12-03T08:00:14.000Z",
    "categories": [],
-   "score": 3.9
+   "score": 3.8
   },
   {
-   "id": "detecteur-de-watermark-ia-limites-du-resultat",
-   "title": "Détecteur de watermark IA : limites du résultat",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSWEtTmpERHNMRGNQNmdjTFhzWnlMS3ZEcjVpVFM5QVRKWm96ZHhpeDlvZlIyUktyX0JITURfX195VTZ3ejY0bml4UXZUbWotNUdsZlJkZ1VUcTVLOWdpejl4bjA3dGdsNjVON2hnckd6bWd4RHVzRnNrOUFjM0FqaExUMFNoTS1lWENla3haNDFLcnlIU19fck41cnpJYmR4MVVKYw?oc=5",
+   "id": "huit-champions-europeens-s-allient-pour-batir-une-ia-locale",
+   "title": "Huit champions européens s’allient pour bâtir une IA locale",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTG90RDBrNVV3cDhLNGRmV1gtZGgwemVnV1VYWDBwMi0wNEpySzhsTDRCTU1mb0dkTjQ0ZklSOWVaeVQ1QmVqcXlPd0N1S0RsODc3VzQwWGpEQXVZRTd4dWo4dS1Rdk9SNXh6VzNONHpMdGdJQzFKc3FPRWRORG5WQmJkaS01Vlk?oc=5",
    "summary": "",
    "sources": [
-    "NeoTeo"
+    "Linformatique.org"
    ],
    "articles": [
     {
-     "source": "NeoTeo",
-     "title": "Détecteur de watermark IA : limites du résultat",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSWEtTmpERHNMRGNQNmdjTFhzWnlMS3ZEcjVpVFM5QVRKWm96ZHhpeDlvZlIyUktyX0JITURfX195VTZ3ejY0bml4UXZUbWotNUdsZlJkZ1VUcTVLOWdpejl4bjA3dGdsNjVON2hnckd6bWd4RHVzRnNrOUFjM0FqaExUMFNoTS1lWENla3haNDFLcnlIU19fck41cnpJYmR4MVVKYw?oc=5"
+     "source": "Linformatique.org",
+     "title": "Huit champions européens s’allient pour bâtir une IA locale",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTG90RDBrNVV3cDhLNGRmV1gtZGgwemVnV1VYWDBwMi0wNEpySzhsTDRCTU1mb0dkTjQ0ZklSOWVaeVQ1QmVqcXlPd0N1S0RsODc3VzQwWGpEQXVZRTd4dWo4dS1Rdk9SNXh6VzNONHpMdGdJQzFKc3FPRWRORG5WQmJkaS01Vlk?oc=5"
     }
    ],
-   "date": "2026-12-03T05:41:06.000Z",
+   "date": "2026-12-03T06:58:08.000Z",
    "categories": [
     "IA"
    ],
-   "score": 3.9
+   "score": 3.7
   },
   {
    "id": "comment-les-entreprises-exploitent-leurs-donnees-sur-les-paiements-pour-trouver-",
@@ -1619,7 +1448,47 @@
    },
    "date": "2026-12-03T06:04:49.000Z",
    "categories": [],
-   "score": 3.9
+   "score": 3.7
+  },
+  {
+   "id": "apres-paco-kombo-deploie-a-son-tour-des-autocars-sur-les-cendres-de-blablacar-bu",
+   "title": "Après Paco, Kombo déploie à son tour des autocars sur les cendres de BlaBlaCar Bus",
+   "url": "https://www.maddyness.com/2026/12/03/apres-paco-kombo-deploie-a-son-tour-des-autocars-sur-les-cendres-de-blablacar-bus/",
+   "summary": "",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "Après Paco, Kombo déploie à son tour des autocars sur les cendres de BlaBlaCar Bus",
+     "url": "https://www.maddyness.com/2026/12/03/apres-paco-kombo-deploie-a-son-tour-des-autocars-sur-les-cendres-de-blablacar-bus/"
+    }
+   ],
+   "date": "2026-12-03T06:00:32.000Z",
+   "categories": [],
+   "score": 3.6
+  },
+  {
+   "id": "detecteur-de-watermark-ia-limites-du-resultat",
+   "title": "Détecteur de watermark IA : limites du résultat",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSWEtTmpERHNMRGNQNmdjTFhzWnlMS3ZEcjVpVFM5QVRKWm96ZHhpeDlvZlIyUktyX0JITURfX195VTZ3ejY0bml4UXZUbWotNUdsZlJkZ1VUcTVLOWdpejl4bjA3dGdsNjVON2hnckd6bWd4RHVzRnNrOUFjM0FqaExUMFNoTS1lWENla3haNDFLcnlIU19fck41cnpJYmR4MVVKYw?oc=5",
+   "summary": "",
+   "sources": [
+    "NeoTeo"
+   ],
+   "articles": [
+    {
+     "source": "NeoTeo",
+     "title": "Détecteur de watermark IA : limites du résultat",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSWEtTmpERHNMRGNQNmdjTFhzWnlMS3ZEcjVpVFM5QVRKWm96ZHhpeDlvZlIyUktyX0JITURfX195VTZ3ejY0bml4UXZUbWotNUdsZlJkZ1VUcTVLOWdpejl4bjA3dGdsNjVON2hnckd6bWd4RHVzRnNrOUFjM0FqaExUMFNoTS1lWENla3haNDFLcnlIU19fck41cnpJYmR4MVVKYw?oc=5"
+    }
+   ],
+   "date": "2026-12-03T05:41:06.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.6
   },
   {
    "id": "ia-industrielle-huit-groupes-europeens-veulent-concevoir-leurs-propres-puces",
@@ -1640,70 +1509,7 @@
    "categories": [
     "IA"
    ],
-   "score": 3.7
-  },
-  {
-   "id": "les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres",
-   "title": "Les industriels européens sont invités à financer la conception de leurs propres puces d'IA",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTjJuMmRBdE9nRXdOc2dvRUNRM0IyUVJUbEtPVGxiQVdnMnZNMHdhM19wX2ZiTGx2T2t4c0xXN3BiSGRoNVV3VlpzV050dS10WHVIRzhEN0ktV1lBVzZsTGxucVU4SFhNdWZrNVJXeTFNcndEdXR2NUF6ZW5mdjFVV0lpdTBFelVXNnNqclFnTC1LU2tkWnE2SGxiZ1lDeXRNaTRXeWJBRmhibG83LXJrdFd1YkFEMHJSYmtvN2dpaW5kZw?oc=5",
-   "summary": "",
-   "sources": [
-    "ActuIA"
-   ],
-   "articles": [
-    {
-     "source": "ActuIA",
-     "title": "Les industriels européens sont invités à financer la conception de leurs propres puces d'IA",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTjJuMmRBdE9nRXdOc2dvRUNRM0IyUVJUbEtPVGxiQVdnMnZNMHdhM19wX2ZiTGx2T2t4c0xXN3BiSGRoNVV3VlpzV050dS10WHVIRzhEN0ktV1lBVzZsTGxucVU4SFhNdWZrNVJXeTFNcndEdXR2NUF6ZW5mdjFVV0lpdTBFelVXNnNqclFnTC1LU2tkWnE2SGxiZ1lDeXRNaTRXeWJBRmhibG83LXJrdFd1YkFEMHJSYmtvN2dpaW5kZw?oc=5"
-    }
-   ],
-   "date": "2026-12-03T03:54:39.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.7
-  },
-  {
-   "id": "europe-ia-huit-grands-industriels-s-allient-pour-ne-pas-perdre-la-course-face-au",
-   "title": "Europe. IA : huit grands industriels s'allient pour ne pas perdre la course face aux États-Unis et à la Chine",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOT0E1V1F3Z24wQU5LX01oM2NzSVAyalhCbEx2bUlMZnZYYUlhbml0Zm8wOXpqYjhIYnJsSnpZRFA4c3RWSFZjd1lBWlNUcHllcWg0MGJ0cVZJS3VMTTg0ZTByZl9TRWNOeXBfUFl1SDlQQlJyemNzRlJ2VGtVODdzNTRWOHlyNkNnS0xZa3pzRUpDdmVWUlBTN2J6X2NjTmxjNHAzY0hpQng3N29jSTBSRVRnWTBBMDQzWm40Mk5wSS1QeHNpU3NHeVpxQkNYTDgwcHh3UmxnX1gwZUo1dUxMU1JMaWxDTWxwNXhz?oc=5",
-   "summary": "",
-   "sources": [
-    "Le Dauphiné Libéré"
-   ],
-   "articles": [
-    {
-     "source": "Le Dauphiné Libéré",
-     "title": "Europe. IA : huit grands industriels s'allient pour ne pas perdre la course face aux États-Unis et à la Chine",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOT0E1V1F3Z24wQU5LX01oM2NzSVAyalhCbEx2bUlMZnZYYUlhbml0Zm8wOXpqYjhIYnJsSnpZRFA4c3RWSFZjd1lBWlNUcHllcWg0MGJ0cVZJS3VMTTg0ZTByZl9TRWNOeXBfUFl1SDlQQlJyemNzRlJ2VGtVODdzNTRWOHlyNkNnS0xZa3pzRUpDdmVWUlBTN2J6X2NjTmxjNHAzY0hpQng3N29jSTBSRVRnWTBBMDQzWm40Mk5wSS1QeHNpU3NHeVpxQkNYTDgwcHh3UmxnX1gwZUo1dUxMU1JMaWxDTWxwNXhz?oc=5"
-    }
-   ],
-   "date": "2026-12-02T20:38:01.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.1
-  },
-  {
-   "id": "novarc-prevoit-d-integrer-son-ia-aux-robots-navals-de-valstad",
-   "title": "Novarc prévoit d'intégrer son IA aux robots navals de Valstad",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMnc1ZHFhZkNsVzNFX2JsNW9HeGI1ZUpsUklCdFlDMjhkRVhRWVRwQ1lwaklIeGpGRjhYcXIxSFRlVjM5YlR1TVQzYzc2eFUyR19sQTA4bE5ick1pRl8zUm9acFZuTWlVLVIwR05pa1Byd1ZlU2RkNmkxd3hKT1MxRlNUclJRNE04ckJYSG82YXZGZWxURnNV?oc=5",
-   "summary": "",
-   "sources": [
-    "Brief IA"
-   ],
-   "articles": [
-    {
-     "source": "Brief IA",
-     "title": "Novarc prévoit d'intégrer son IA aux robots navals de Valstad",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMnc1ZHFhZkNsVzNFX2JsNW9HeGI1ZUpsUklCdFlDMjhkRVhRWVRwQ1lwaklIeGpGRjhYcXIxSFRlVjM5YlR1TVQzYzc2eFUyR19sQTA4bE5ick1pRl8zUm9acFZuTWlVLVIwR05pa1Byd1ZlU2RkNmkxd3hKT1MxRlNUclJRNE04ckJYSG82YXZGZWxURnNV?oc=5"
-    }
-   ],
-   "date": "2026-12-02T20:13:06.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.1
+   "score": 3.4
   },
   {
    "id": "apres-la-chute-d-ynsect-au-tour-de-la-startup-invers-d-etre-au-bord-du-gouffre",
@@ -1740,27 +1546,6 @@
     }
    ],
    "date": "2026-12-02T12:22:58.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3
-  },
-  {
-   "id": "macron-prevoit-huit-reacteurs-supplementaires-pour-l-ia",
-   "title": "Macron prévoit huit réacteurs supplémentaires pour l’IA",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT1NqNlpPSTh5SFkwUV9QNzI4aXhLTHoyOUVCVnRsMVl4SWxtaHFnZ3N6MC1iU21pd0ZhMkxkaHEzZFFMdFJpWkhON2luQlV4MGFVbkJoSkFuMWlWdEl2RVpQeTYtM2lSSkZvQW44bHJmQ09fS1Z2UVR3dDBRYWlHSk1EV3YyNzZQNFJpS1FPTQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Brief IA"
-   ],
-   "articles": [
-    {
-     "source": "Brief IA",
-     "title": "Macron prévoit huit réacteurs supplémentaires pour l’IA",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT1NqNlpPSTh5SFkwUV9QNzI4aXhLTHoyOUVCVnRsMVl4SWxtaHFnZ3N6MC1iU21pd0ZhMkxkaHEzZFFMdFJpWkhON2luQlV4MGFVbkJoSkFuMWlWdEl2RVpQeTYtM2lSSkZvQW44bHJmQ09fS1Z2UVR3dDBRYWlHSk1EV3YyNzZQNFJpS1FPTQ?oc=5"
-    }
-   ],
-   "date": "2026-12-02T09:07:06.000Z",
    "categories": [
     "IA"
    ],
@@ -1830,21 +1615,21 @@
    "score": 3
   },
   {
-   "id": "mistral-lance-un-filigrane-pour-ses-textes-ia-et-un-verificateur-public",
-   "title": "Mistral lance un filigrane pour ses textes IA et un vérificateur public",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV2ZfSkQzTHFTS1MzTVcyazdLRE96YmQ2NDRKMXhBY29rRE00bnhSUENUNDFJVlBybm9iZEpRM3NmVVZTSkpQWDdCanJXdHdhWmdwbVl2cklnZkxFQU5sSWVWVmI3NHNzbWpVejZ3d0tYQVF1UXMwRlpxNjZaWVVQalZNS1k0bDB6Y2txOA?oc=5",
+   "id": "europe-ia-huit-grands-industriels-s-allient-pour-ne-pas-perdre-la-course-face-au",
+   "title": "Europe. IA : huit grands industriels s'allient pour ne pas perdre la course face aux États-Unis et à la Chine",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOT0E1V1F3Z24wQU5LX01oM2NzSVAyalhCbEx2bUlMZnZYYUlhbml0Zm8wOXpqYjhIYnJsSnpZRFA4c3RWSFZjd1lBWlNUcHllcWg0MGJ0cVZJS3VMTTg0ZTByZl9TRWNOeXBfUFl1SDlQQlJyemNzRlJ2VGtVODdzNTRWOHlyNkNnS0xZa3pzRUpDdmVWUlBTN2J6X2NjTmxjNHAzY0hpQng3N29jSTBSRVRnWTBBMDQzWm40Mk5wSS1QeHNpU3NHeVpxQkNYTDgwcHh3UmxnX1gwZUo1dUxMU1JMaWxDTWxwNXhz?oc=5",
    "summary": "",
    "sources": [
-    "Pasquale Pillitteri"
+    "Le Dauphiné Libéré"
    ],
    "articles": [
     {
-     "source": "Pasquale Pillitteri",
-     "title": "Mistral lance un filigrane pour ses textes IA et un vérificateur public",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV2ZfSkQzTHFTS1MzTVcyazdLRE96YmQ2NDRKMXhBY29rRE00bnhSUENUNDFJVlBybm9iZEpRM3NmVVZTSkpQWDdCanJXdHdhWmdwbVl2cklnZkxFQU5sSWVWVmI3NHNzbWpVejZ3d0tYQVF1UXMwRlpxNjZaWVVQalZNS1k0bDB6Y2txOA?oc=5"
+     "source": "Le Dauphiné Libéré",
+     "title": "Europe. IA : huit grands industriels s'allient pour ne pas perdre la course face aux États-Unis et à la Chine",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOT0E1V1F3Z24wQU5LX01oM2NzSVAyalhCbEx2bUlMZnZYYUlhbml0Zm8wOXpqYjhIYnJsSnpZRFA4c3RWSFZjd1lBWlNUcHllcWg0MGJ0cVZJS3VMTTg0ZTByZl9TRWNOeXBfUFl1SDlQQlJyemNzRlJ2VGtVODdzNTRWOHlyNkNnS0xZa3pzRUpDdmVWUlBTN2J6X2NjTmxjNHAzY0hpQng3N29jSTBSRVRnWTBBMDQzWm40Mk5wSS1QeHNpU3NHeVpxQkNYTDgwcHh3UmxnX1gwZUo1dUxMU1JMaWxDTWxwNXhz?oc=5"
     }
    ],
-   "date": "2026-12-02T08:00:00.000Z",
+   "date": "2026-12-02T20:38:01.000Z",
    "categories": [
     "IA"
    ],
@@ -1866,6 +1651,27 @@
     }
    ],
    "date": "2026-12-02T18:04:56.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
+   "id": "novarc-prevoit-d-integrer-son-ia-aux-robots-navals-de-valstad",
+   "title": "Novarc prévoit d'intégrer son IA aux robots navals de Valstad",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMnc1ZHFhZkNsVzNFX2JsNW9HeGI1ZUpsUklCdFlDMjhkRVhRWVRwQ1lwaklIeGpGRjhYcXIxSFRlVjM5YlR1TVQzYzc2eFUyR19sQTA4bE5ick1pRl8zUm9acFZuTWlVLVIwR05pa1Byd1ZlU2RkNmkxd3hKT1MxRlNUclJRNE04ckJYSG82YXZGZWxURnNV?oc=5",
+   "summary": "",
+   "sources": [
+    "Brief IA"
+   ],
+   "articles": [
+    {
+     "source": "Brief IA",
+     "title": "Novarc prévoit d'intégrer son IA aux robots navals de Valstad",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMnc1ZHFhZkNsVzNFX2JsNW9HeGI1ZUpsUklCdFlDMjhkRVhRWVRwQ1lwaklIeGpGRjhYcXIxSFRlVjM5YlR1TVQzYzc2eFUyR19sQTA4bE5ick1pRl8zUm9acFZuTWlVLVIwR05pa1Byd1ZlU2RkNmkxd3hKT1MxRlNUclJRNE04ckJYSG82YXZGZWxURnNV?oc=5"
+    }
+   ],
+   "date": "2026-12-02T20:13:06.000Z",
    "categories": [
     "IA"
    ],
