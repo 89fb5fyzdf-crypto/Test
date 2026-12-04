@@ -1,11 +1,11 @@
 {
  "date": "2026-12-04",
- "generatedAt": "2026-12-04T13:48:42.783Z",
+ "generatedAt": "2026-12-04T18:23:49.495Z",
  "windowHours": 36,
  "counts": {
-  "articles": 52,
-  "raw": 108,
-  "media": 49
+  "articles": 58,
+  "raw": 126,
+  "media": 52
  },
  "scope": "fr",
  "lang": "fr",
@@ -33,7 +33,7 @@
   {
    "source": "Google News · Bpifrance startup",
    "ok": true,
-   "items": 0
+   "items": 2
   },
   {
    "source": "Google News · licorne française",
@@ -43,17 +43,17 @@
   {
    "source": "Google News · Mistral AI",
    "ok": true,
-   "items": 43
+   "items": 49
   },
   {
    "source": "Google News · startup française levée de fonds",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "source": "Google News · Station F",
    "ok": true,
-   "items": 3
+   "items": 7
   },
   {
    "source": "Journal du Net",
@@ -63,7 +63,7 @@
   {
    "source": "L'Usine Digitale",
    "ok": true,
-   "items": 4
+   "items": 3
   },
   {
    "source": "Les Echos (start-up)",
@@ -102,6 +102,7 @@
     "FrenchWeb",
     "Maddyness",
     "J'aime les startups",
+    "FrenchWeb.fr",
     "Services-Propreté"
    ],
    "articles": [
@@ -119,6 +120,11 @@
      "source": "J'aime les startups",
      "title": "Fundora annonce une levée de 10 M€",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObEdHa25vUEJDMkVDU29SY2JFR1JvU0RqalRXN3RvZmdmQ1dlMlEweXRLSTRZR0dDZDM4dzdjbTR0T2NXSjBma3R6c000YXNkdFVZRWtvdi0tc1A4WFo5b0NZUnRsSGNrUjdKd3VkZDYxeG5jMzkyTXVHcHYtYzB5TTEyeVc?oc=5"
+    },
+    {
+     "source": "FrenchWeb.fr",
+     "title": "AIKIDO SECURITY lève 342 millions d'euros : comment Gand a vu grandir un champion européen de la cybersécurité",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQU0RWUnJtMUpuMTdfVEY0UFpPSUVBSzRPSzFxc1BmMWp6a3pqRWs4TVVRWXNCUm9RWS0tQzdUQTlmSFQzUHZiQmVhaW9TYnpuZnlJbkw3elVOQmgzTU1SMFdaZ2tOUHJNb1poT3lLMXdDRGxucVVPalJQcGJrTXBVblN2ZXJRSE93SFlrSFpKQTYyYUp3b1kxNUpKS3d5LUlldTZ2dGE1bUhWckZoblRfVWdmSkxFODVLUzJtYzkxUF9ZSVNxQUpReUVSWERsVzlmNmxoTXg1WHFHZXc?oc=5"
     },
     {
      "source": "Services-Propreté",
@@ -145,7 +151,7 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 23.8
+   "score": 26.4
   },
   {
    "id": "emmanuel-macron-a-adopt-ai-l-europe-n-a-pas-d-autre-choix-que-d-etre-dans-la-cou",
@@ -155,9 +161,10 @@
    "image": "https://www.maddyness.com/app/uploads/2026/12/Emmanuel-Macron-Adopt-AI-2026-1024x597.png",
    "sources": [
     "Maddyness",
-    "Solutions-Numeriques",
     "Touteleurope.eu",
     "Challenges",
+    "Alliancy",
+    "lefilia.fr",
     "Brief IA"
    ],
    "articles": [
@@ -165,11 +172,6 @@
      "source": "Maddyness",
      "title": "Emmanuel Macron à Adopt AI : «L’Europe n’a pas d’autre choix que d’être dans la course à l’IA»",
      "url": "https://www.maddyness.com/2026/12/03/emmanuel-macron-a-adopt-ai-leurope-na-pas-dautre-choix-que-detre-dans-la-course-a-lia/"
-    },
-    {
-     "source": "Solutions-Numeriques",
-     "title": "IA industrielle : à l’Élysée, huit champions européens se mettent en ordre de marche",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRGR5THFMeG5wWFI5UEpSM29fNEd1Zjk3MHMyRFl4cVJ0cHc3SzVFSzB1dnllSkg3OUJNZ1BXUHhiWkp6SHZCYWtidG5sUmx1eDRqNGhCcUw1eXJ6MHNoRC0zSUJObEZtbEFCc2toQ1JLejhqUWY5UW44MDQtR1J0ZExsUl9oM2ZvWkxLX1hBMlc5eTlQZzRPdXB6QmdsTW5IeVp1RW4wS1RCaFdMd1g0WW5MeTMxdERURUE?oc=5"
     },
     {
      "source": "Touteleurope.eu",
@@ -182,6 +184,16 @@
      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPZ1RkLUhhSDh3bHF4S0ZuTXlCeEFjZUYxMTQzaHhUc2xyRXFjempnRjNVdHVVaWZlUmpTckt2MUgyWWNiZmZUTE96X19JRVFaWktiVHpWUDYtXy1jeFBfclRnX3lyRlpGOUpKYnZ3aU9yeW9TQlQwTTVmM29BdUVlUGpFSlhtQmdOcDkwS1ZYMmZjRjlwdGJMSEpJa1NfNlV1ZWZvM1dpVGxmRV9kclhyQjZ3UXNXcWhpRzhXZDJXQmFfcEhRR29STm9kVExHU2ZBUnJMQ1k1eW1GbXFjQVpGYk13WEtXLWd1em40YVpONDhvaGlyNG1ERDNlTmw4dGxSaEdteElvYjZLS2g4OUM5LVd5eEhZaG9z?oc=5"
     },
     {
+     "source": "Alliancy",
+     "title": "Au salon Adopt AI, l'Europe prêche la souveraineté, Aramco et Microsoft ouvrent le bal",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM0NKOWs4bW5ZYkdEOTFieGVrMDI1YnhxdGlMbVNiTS1XOWNGTEt3MUxqemZfZDBTZWZ3UW5qc0dFUl9ZU19wUEhPb09DNmwyX2ZDcDBOaWwxaVBob1M5eVJvdzJHajVuWUVGZ0NlSW45ZkZJV2hSU3hMTmFEU2owS0dPTDIzQ3BTME9VZ2Nma1k5SXl3aTNhV28yRFBfUGxKQjJYS3l4T0I0ZDdZUnlWT0k2dllXSHh0cnVQNm5kNHdVVFQyMVlvdlgyQzZLQnVIbF9KbExMaw?oc=5"
+    },
+    {
+     "source": "lefilia.fr",
+     "title": "Selon Emmanuel Macron, huit industriels européens vont s'unir pour peser face aux États-Unis et à la Chine",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa2pHNlhEQzVaeFd6Si1vSzFPRUE5MVJZWUw5TjVaM3B5aHpqc1RBdWRTTmVMVENueHFJT1RxUElVN3MwNEN2Q1VweGV4Rkkyb2k1UmFYM0JRbXVjSWZpaUxmT0RjTDE5MV9mMFQ0eUJSeHdoNW1uYjhzcU5XNnpNbmxKWmVaMDdxbk9PM0JRMlMxYm9YMFM4N0ZEVFp1WGM0cHEza2JzVkFlTUlUbEpRbURrU1ZzT3pGTHhPSXZ6NTRvQWtueS1vVi1OakVocjdQWnB0dlJPdmJvNUNW?oc=5"
+    },
+    {
      "source": "Brief IA",
      "title": "IA européenne : Macron réunit huit industriels à l’Élysée",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbjlIdXl3LWFzM3N5cDlZREIxYVNnLWdnUF80NTkzUDVVcS1TOGZsYmstRjZMd0NTV3VmWVpLSXRHWkRETzZHZkdyRmhfR2Ywb2Q4VS1oNFMwcHJHZVE2dV9pY1k2elBDblc4MWh2RF9uaGxUTmJBQzRYbXhpVExSU0Q0TkFsSC1jZlc5YlFaZw?oc=5"
@@ -192,31 +204,32 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 22.7
+   "score": 24.1
   },
   {
-   "id": "crashtral-mistral-ai-veut-predire-un-crash-automobile-en-quelques-secondes",
-   "title": "Crashtral : Mistral AI veut prédire un crash automobile en quelques secondes",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aUUNyWlJpUWZYN1JlQjhlODhLamxtNmZZbnhSN3FyWXNtR1pXNUhnM1Z5Si1sQXp6eXgwc210RnZJNWJTRTI1ZjFhcVNGMk9YX2kyVkpHWFFPcWp0QW9ZWldndjV4cXdvV0ZMN1RENmdxdw?oc=5",
+   "id": "dassault-systemes-le-nouveau-modele-de-simulation-de-crash-automobile-de-mistral",
+   "title": "Dassault systemes : Le nouveau modèle de simulation de crash automobile de Mistral IA peut-il vraiment devenir une menace sérieuse pour Dassault Systèmes et son offre SIMULIA?",
+   "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPZkIxRkYtNS1jNUtTNm1HQmF5NTNiZkdqdURiZkF2Uy1SOXR1em4wbzNHWWhFZkZ5bk9zM2RQR2lGZ0lhSHgzTU5iZW9GZXdTSHM0b19uMzFKMUFRVFNrYzQ4UENTTkNIakxDazhuZnBPV0tGaWVxNW45QXVBMEpES2JNNlB5bURKVWxOYWJ0aTVmRlRjRGw3Q0ljWmd5YjlVOHQzTGNiV1Z4ODBmeVE3TUwwYWxqNW91OVdnak41MktTV0RhZEVkcWs3Z3Mzb2dPSmRlVFVGRGhtN09LNndkeUJ2bVZOYXY2bVhyVElxVGtUUzZJZ2c2TFNJYXlEWDZFMzNKdlBJNHpRSWpNQ2FFYlNnZ21tOUJSVS1GaUozN3lGdnVOX0JhSlhfX0pOREhOb1I3V1BTSjdZRmVWX1hjR3FSN2kwblY1TEY2WkI5emFNX01EYUVaRXY5YXV5Tm9EeUZRTF9kYk5jbEctMDNV?oc=5",
    "summary": "",
    "sources": [
-    "business-times.fr",
     "BFM Bourse",
+    "business-times.fr",
     "Boursorama",
     "Zonebourse",
     "lefilia.fr",
+    "TradingView",
     "Linformatique.org"
    ],
    "articles": [
     {
+     "source": "BFM Bourse",
+     "title": "Dassault systemes : Le nouveau modèle de simulation de crash automobile de Mistral IA peut-il vraiment devenir une menace sérieuse pour Dassault Systèmes et son offre SIMULIA?",
+     "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPZkIxRkYtNS1jNUtTNm1HQmF5NTNiZkdqdURiZkF2Uy1SOXR1em4wbzNHWWhFZkZ5bk9zM2RQR2lGZ0lhSHgzTU5iZW9GZXdTSHM0b19uMzFKMUFRVFNrYzQ4UENTTkNIakxDazhuZnBPV0tGaWVxNW45QXVBMEpES2JNNlB5bURKVWxOYWJ0aTVmRlRjRGw3Q0ljWmd5YjlVOHQzTGNiV1Z4ODBmeVE3TUwwYWxqNW91OVdnak41MktTV0RhZEVkcWs3Z3Mzb2dPSmRlVFVGRGhtN09LNndkeUJ2bVZOYXY2bVhyVElxVGtUUzZJZ2c2TFNJYXlEWDZFMzNKdlBJNHpRSWpNQ2FFYlNnZ21tOUJSVS1GaUozN3lGdnVOX0JhSlhfX0pOREhOb1I3V1BTSjdZRmVWX1hjR3FSN2kwblY1TEY2WkI5emFNX01EYUVaRXY5YXV5Tm9EeUZRTF9kYk5jbEctMDNV?oc=5"
+    },
+    {
      "source": "business-times.fr",
      "title": "Crashtral : Mistral AI veut prédire un crash automobile en quelques secondes",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aUUNyWlJpUWZYN1JlQjhlODhLamxtNmZZbnhSN3FyWXNtR1pXNUhnM1Z5Si1sQXp6eXgwc210RnZJNWJTRTI1ZjFhcVNGMk9YX2kyVkpHWFFPcWp0QW9ZWldndjV4cXdvV0ZMN1RENmdxdw?oc=5"
-    },
-    {
-     "source": "BFM Bourse",
-     "title": "Dassault systemes : Le nouveau modèle de simulation de crash automobile de Mistral IA peut-il vraiment devenir une menace sérieuse pour Dassault Systèmes et son offre SIMULIA",
-     "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPZkIxRkYtNS1jNUtTNm1HQmF5NTNiZkdqdURiZkF2Uy1SOXR1em4wbzNHWWhFZkZ5bk9zM2RQR2lGZ0lhSHgzTU5iZW9GZXdTSHM0b19uMzFKMUFRVFNrYzQ4UENTTkNIakxDazhuZnBPV0tGaWVxNW45QXVBMEpES2JNNlB5bURKVWxOYWJ0aTVmRlRjRGw3Q0ljWmd5YjlVOHQzTGNiV1Z4ODBmeVE3TUwwYWxqNW91OVdnak41MktTV0RhZEVkcWs3Z3Mzb2dPSmRlVFVGRGhtN09LNndkeUJ2bVZOYXY2bVhyVElxVGtUUzZJZ2c2TFNJYXlEWDZFMzNKdlBJNHpRSWpNQ2FFYlNnZ21tOUJSVS1GaUozN3lGdnVOX0JhSlhfX0pOREhOb1I3V1BTSjdZRmVWX1hjR3FSN2kwblY1TEY2WkI5emFNX01EYUVaRXY5YXV5Tm9EeUZRTF9kYk5jbEctMDNV?oc=5"
     },
     {
      "source": "Boursorama",
@@ -234,16 +247,21 @@
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdml3ekwwV1U0WkZ0YWNNdHJ0cUpKQnphbVdJQlBtdlNGbndmQXN1T0hfY3RHM3pSUEpVWlRSbEpqaUxobXdQeFBIUUM4TGRodGFyeXlaSVR6d2JfSnE4QnZvV256VUREQm0xZXdya3pFVW1xTkFaMm1ZWmxPQXk3UGJIM2JmWWpDaTNxOWRZaE5ZcUlFRUliSnpKdWN2RHFTM0VrMnZkNV9WRXVaUllVUHB3b2Voc0hFUGE0RFJNX0pCdWpPdnUtNW53MjRRbkRXbUtlRHNkbG43MnNkdXg4?oc=5"
     },
     {
+     "source": "TradingView",
+     "title": "Mistral unveils new AI model for car crash simulation",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZTBHUVdjcFFpMGV6c09jOXJxMUNKc2gtcHFlaVA4c3ZycGZqdUpFZW9mUEFaT1Vuby00X2VIcy1meHZhTjNZcktISHFUSkdaaV9PaXR5em1RWFEzajJzZmp6OFhwZXkwdjdYWXlnaXZWX3JxejRGYmFDT0hVb1BtQ19kS3NrUkhWcVFidGo5Rk96X0xjY2NKYUlobVliTVEtR0szZjhKLVZZQmozR3RMZU5MM2ZOU1AwWWFVSUtWQQ?oc=5"
+    },
+    {
      "source": "Linformatique.org",
      "title": "Mistral défie Dassault Systèmes avec Crashtral pour les crash-tests",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hMGJWRlZfTExxaVV0UGdHcDVYNlllcnN4ZUJGSGFGX0dKa1FUTGpVRVVacEluTnJ3N252MUt1UkcybXdYZVNlcFRXeUxsdnE0SEI3Wlk2NGloc05UMnNoV3VQclhTa1VRZFJyT1RUYTBTSGMza0ZBM2hEakdqdw?oc=5"
     }
    ],
-   "date": "2026-12-03T14:27:00.000Z",
+   "date": "2026-12-03T14:00:00.000Z",
    "categories": [
     "IA"
    ],
-   "score": 19.8
+   "score": 19.4
   },
   {
    "id": "stellantis-est-son-premier-partenaire-avec-crashtral-mistral-lance-une-offre-pou",
@@ -254,10 +272,10 @@
     "L'Usine Nouvelle",
     "Clubic.com",
     "Unite.AI",
-    "Quartz en Français",
-    "Brief IA",
     "Zonebourse Suisse",
-    "NeoTeo"
+    "Quartz en Français",
+    "NeoTeo",
+    "Brief IA"
    ],
    "articles": [
     {
@@ -276,31 +294,101 @@
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVng1cUNxTlRUdHotbld1ajNOb1dMeDdDV3ZzbzRFQWQ4TUZFeFc4NFJFRE1kdGEyLUFHemtNX1U1MUhkNTJXcVc2cFRjOGhzMzJOWTVjZzhYMEJzbWdmZDcwZ2JJQXE5cUVqNk5SRE14OXJtclVJWGVNdldxbE1DTEZIZnZ3eHVoRUc2SHBnclBFUkNW?oc=5"
     },
     {
-     "source": "Quartz en Français",
-     "title": "Mistral dévoile un modèle d'IA physique qui simule des accidents de voiture en quelques secondes.",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKekx3OG0yOVJNNnoxMDZvMGQ1ZWc3SHhxTFhTNXBQY1lVRkRMUk1qckpRRjZycm11RUNabFB5aVNLa2gtVXhXTTlpT2p1aDlLRGtrajEwVF8wMXNHUmVncDQ2Y0xFVmtzZjhfZDVPTkpSanRCU3NMRFpJRUluRFU?oc=5"
-    },
-    {
-     "source": "Brief IA",
-     "title": "Mistral dévoile Crashtral, une IA pour simuler les collisions",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY1luS1FqRWpVd2pDZlhLNmY1bWNidFZ6a0ZEY2hIbmlaY2cyVkExdGE0eG9sT05SSEpTb0NSbGpJTjBPLUw4eFJOcWhSVmVGcWIybWpqUTBOYWlnanBxbTJyeUZiNGk0OG1rQlM4OF90clJNak9VUlppODJfOEREUDY2NDZLNDdsc1FVdUU5djllRkRkbEE?oc=5"
-    },
-    {
      "source": "Zonebourse Suisse",
      "title": "Mistral dévoile un nouveau modèle d’IA pour simuler les accidents automobiles",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWnk1eEgxZHpHM29jdkcwTWpaYy1yc2Zxc1kzcjVsdVZ2ZzdPTzhOa2JKeDNDdW5PdWtYV0pPbl9ZZHlNNHlZUVdMbktfV09RWUtxaWVNeWhoR2Z0eTUtSjJqUVYyS3NHZzN4Q1k4bF95aVdXSUZLYUUtWTh6LWUyZ0xYOHMxU1FDcVpfeGM0U0I2YUVWTFlabFBER1hIMC1YRXdHWlVjN3BZekpQVmJtb1pkNUJnb2JFQ09IZXh3bFVRT2JMWkF3OEVKSk4yc1FXUTZPMkxR?oc=5"
     },
     {
+     "source": "Quartz en Français",
+     "title": "Mistral dévoile un modèle d'IA physique qui simule des accidents de voiture en quelques secondes.",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKekx3OG0yOVJNNnoxMDZvMGQ1ZWc3SHhxTFhTNXBQY1lVRkRMUk1qckpRRjZycm11RUNabFB5aVNLa2gtVXhXTTlpT2p1aDlLRGtrajEwVF8wMXNHUmVncDQ2Y0xFVmtzZjhfZDVPTkpSanRCU3NMRFpJRUluRFU?oc=5"
+    },
+    {
      "source": "NeoTeo",
      "title": "Crashtral de Mistral : simuler les chocs frontaux",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWlhyUzhDdmNaWGR6UkRkaHBaS3hDazNTWkIxSmZxazdfVm9oRnhuRkZ1OTFOeHRjM3F2RzlBeE42REFuVk5oM1VFd3lkV3g2aGRjUmtIWmFQdUw2LXZsYWE4ZlNMaXdIY1hEbm9tS09XN01ieXlXYlVGODRwWVZpbklEa0tieEFZWXgxaw?oc=5"
+    },
+    {
+     "source": "Brief IA",
+     "title": "Mistral dévoile Crashtral, une IA pour simuler les collisions",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY1luS1FqRWpVd2pDZlhLNmY1bWNidFZ6a0ZEY2hIbmlaY2cyVkExdGE0eG9sT05SSEpTb0NSbGpJTjBPLUw4eFJOcWhSVmVGcWIybWpqUTBOYWlnanBxbTJyeUZiNGk0OG1rQlM4OF90clJNak9VUlppODJfOEREUDY2NDZLNDdsc1FVdUU5djllRkRkbEE?oc=5"
     }
    ],
    "date": "2026-12-03T14:00:00.000Z",
    "categories": [
     "IA"
    ],
-   "score": 19.7
+   "score": 19.3
+  },
+  {
+   "id": "le-gouvernement-francais-prevoit-200-millions-d-euros-pour-renforcer-la-cybersec",
+   "title": "Le gouvernement français prévoit 200 millions d'euros pour renforcer la cybersécurité",
+   "url": "https://www.journaldunet.com/cybersecurite/1559847-le-gouvernement-francais-prevoit-200-millions-d-euros-pour-renforcer-la-cybersecurite/",
+   "summary": "Le ministère de l'Economie détaille l'allocation du plan cybersécurité, avec un accent sur l'intelligence artificielle et la souveraineté technologique.",
+   "image": "https://img-0.journaldunet.com/yr84L8MoGZPtzJqNu0x5vRde7N0=/1280x/smart/80a4192500074e089cc2621d535f9711/ccmcms-jdn/39547468.jpg",
+   "sources": [
+    "Journal du Net"
+   ],
+   "articles": [
+    {
+     "source": "Journal du Net",
+     "title": "Le gouvernement français prévoit 200 millions d'euros pour renforcer la cybersécurité",
+     "url": "https://www.journaldunet.com/cybersecurite/1559847-le-gouvernement-francais-prevoit-200-millions-d-euros-pour-renforcer-la-cybersecurite/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Le ministère de l'Economie détaille l'allocation du plan cybersécurité, avec un accent sur l'intelligence artificielle et la souveraineté technologique.",
+    "points": [],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "200 millions d'euros"
+     }
+    ]
+   },
+   "date": "2026-12-04T15:23:31.000Z",
+   "categories": [
+    "Levées de fonds",
+    "IA",
+    "Politique & écosystème"
+   ],
+   "score": 13.7
+  },
+  {
+   "id": "des-puces-ia-francaises-vif-echange-entre-marine-le-pen-et-gabriel-attal",
+   "title": "Des puces IA françaises ? Vif échange entre Marine Le Pen et Gabriel Attal",
+   "url": "https://www.bfmtv.com/tech/actualites/video-des-puces-ia-francaises-vif-echange-entre-marine-le-pen-et-gabriel-attal_VN-202612040725.html",
+   "summary": "Marine Le Pen, Bruno Retailleau, Gabriel Attal, Édouard Philippe et Raphaël Glucksmann étaient réunis vendredi sur BFMTV pour un débat présidentiel autour de l'IA. Sur la question de la souveraineté des puces, la candidate du Rassemblement national et celui de Renaissance ont eu un vif échange à propos de la place des start-up françaises.",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Gkbebc3olk-WAIiAMDwUt5y88Ak=/0x0:1280x720/800x0/images/Des-puces-IA-francaises-Vif-echange-entre-Marine-Le-Pen-et-Gabriel-Attal-2396004.jpg",
+   "sources": [
+    "BFM Tech",
+    "BFM"
+   ],
+   "articles": [
+    {
+     "source": "BFM Tech",
+     "title": "Des puces IA françaises ? Vif échange entre Marine Le Pen et Gabriel Attal",
+     "url": "https://www.bfmtv.com/tech/actualites/video-des-puces-ia-francaises-vif-echange-entre-marine-le-pen-et-gabriel-attal_VN-202612040725.html"
+    },
+    {
+     "source": "BFM",
+     "title": "VRAI/FAUX. Le géant français de l’IA Mistral n’a-t-il qu’\"un retard de six à huit mois sur les Américains\" comme l’affirme Marine Le Pen?",
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPcERhWTYzd1dXeW5GMjhqdC1RZkllMXVjc2R4ckFyNGN2bEhtWFFvUXI3VXZMdGo3cjNCcFFXYVQ1eUxROGgyT3BtdEVYMkRLNVJURnVDc2dzc29DZ2doRGMwMkZqNjdDQ3BCYnVUdFpKRHNMSXRHNk54cTBiaTMzd2cyMllQUTRPSno5LXBNRVpVbEdnTGs0SjZfWHpMMFdhMEZDTzV1dzZoaUk4Y0UwQlB4bC1XWktoX3dQTFREQm91b0s0a0dsTkFuUzZGaU9UZDNVUU9wRUdWNThOcVlMOGtKQ1JDQ2lEOXp0UWVJM3FjN0JlQTA3Y1FsbGpZZXY2bEk0SVNjWC00YkVST3FqR0Z4WUpsTTZYdE5ZTGdTVEtsRVk?oc=5"
+    }
+   ],
+   "brief": {
+    "essentiel": "Marine Le Pen, Bruno Retailleau, Gabriel Attal, Édouard Philippe et Raphaël Glucksmann étaient réunis vendredi sur BFMTV pour un débat présidentiel autour de l'IA.",
+    "points": [
+     "Sur la question de la souveraineté des puces, la candidate du Rassemblement national et celui de Renaissance ont eu un vif échange à propos de la place des start-up françaises."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-04T17:29:44.000Z",
+   "categories": [
+    "IA",
+    "Politique & écosystème"
+   ],
+   "score": 11.9
   },
   {
    "id": "avec-theon-safran-veut-prendre-la-main-sur-la-consolidation-de-l-optronique-euro",
@@ -341,7 +429,7 @@
    "categories": [
     "Rachats & IPO"
    ],
-   "score": 11.7
+   "score": 11.3
   },
   {
    "id": "puces-calcul-modeles-l-europe-peut-elle-faire-de-ses-industriels-les-premiers-cl",
@@ -377,7 +465,35 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 11.1
+   "score": 11
+  },
+  {
+   "id": "stmicroelectronics-veut-racheter-picadvanced-pour-renforcer-son-offre-de-connexi",
+   "title": "STMICROELECTRONICS veut racheter PICADVANCED pour renforcer son offre de connexions optiques pour l’IA",
+   "url": "https://www.frenchweb.fr/breaking-news/stmicroelectronics-veut-racheter-picadvanced-pour-renforcer-son-offre-de-connexions-optiques-pour-l-ia/6da39423-066e-49ca-ba80-fe1e1883c317?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "summary": "STMICROELECTRONICS veut racheter PICADVANCED pour renforcer son offre de connexions optiques pour l’IA",
+   "image": "https://www.frenchweb.fr/breaking-news/images/r23/ai.jpg",
+   "sources": [
+    "FrenchWeb"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "STMICROELECTRONICS veut racheter PICADVANCED pour renforcer son offre de connexions optiques pour l’IA",
+     "url": "https://www.frenchweb.fr/breaking-news/stmicroelectronics-veut-racheter-picadvanced-pour-renforcer-son-offre-de-connexions-optiques-pour-l-ia/6da39423-066e-49ca-ba80-fe1e1883c317?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
+    }
+   ],
+   "brief": {
+    "essentiel": "STMICROELECTRONICS veut racheter PICADVANCED pour renforcer son offre de connexions optiques pour l’IA",
+    "points": [],
+    "facts": []
+   },
+   "date": "2026-12-04T15:38:20.000Z",
+   "categories": [
+    "Rachats & IPO",
+    "IA"
+   ],
+   "score": 10.8
   },
   {
    "id": "french-tech-nova-36-laureats-moitie-hors-ile-de-france",
@@ -404,7 +520,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 9.8
+   "score": 9.4
   },
   {
    "id": "le-groupe-air-france-klm-devient-aravel-pour-accueillir-la-compagnie-scandinave-",
@@ -433,9 +549,9 @@
     "points": [],
     "facts": []
    },
-   "date": "2026-12-03T06:20:08.000Z",
+   "date": "2026-12-03T16:57:24.000Z",
    "categories": [],
-   "score": 8.6
+   "score": 8.2
   },
   {
    "id": "french-tech-artefact-organise-le-sommet-adopt-ai-au-grand-palais-04-12",
@@ -457,7 +573,7 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 8.5
+   "score": 8.1
   },
   {
    "id": "pangram-reunit-50-millions-de-dollars-en-serie-a",
@@ -484,104 +600,34 @@
    "categories": [
     "Levées de fonds"
    ],
-   "score": 8.4
-  },
-  {
-   "id": "cryptographie-post-quantique-la-nsa-alerte-sur-les-donnees-que-l-on-peut-voler-a",
-   "title": "Cryptographie post-quantique : la NSA alerte sur les données que l’on peut voler aujourd’hui et déchiffrer demain",
-   "url": "https://www.frenchweb.fr/cryptographie-post-quantique-la-nsa-alerte-sur-les-donnees-que-l-on-peut-voler-aujourd-hui-et-dechiffrer-demain/900000088?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Accès réservé — consultez les conditions sur FrenchWeb La NSA demande aux opérateurs des systèmes de sécurité nationale américains d’accélérer leur migration. Les résultats publiés cette semaine par ANTHROPIC, et les décisions d’OPENAI sur l’entraînement de ses modèles, éclairent plusieurs aspects du dossier. L’IA accélère la recherche de faiblesses cryptographiques, tandis que les industriels doi",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/7b401a0e94067445a488b3b9606ec35d1df9f488ef660625b09df223d33a9075.webp",
-   "sources": [
-    "FrenchWeb",
-    "ABC Bourse"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "Cryptographie post-quantique : la NSA alerte sur les données que l’on peut voler aujourd’hui et déchiffrer demain",
-     "url": "https://www.frenchweb.fr/cryptographie-post-quantique-la-nsa-alerte-sur-les-donnees-que-l-on-peut-voler-aujourd-hui-et-dechiffrer-demain/900000088?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-    },
-    {
-     "source": "ABC Bourse",
-     "title": "Le bitcoin chute sous les 52.000 dollars après une alerte de la NSA",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQejBMLTg0YVdnRlh3bmhQc0NNbnpCamdIbDNpNVNLNE01bDFSR19SS24yV0xiREhhYW5WYi1vZTNzY0ZpY1VJbGFMTHFJU2E2SGZNLW9abVY3LWx2RFJPWWYtMDBSTkNoWlJNZTdFMmdERHNvTmpka3k0TzFvYnVxZ3JoTXpDZDgzNS1KbHljbHYxVm9JQ0NOcVJ2SWRCMXFfcExmUzVTZmxxdEU?oc=5"
-    }
-   ],
-   "brief": {
-    "essentiel": "Accès réservé — consultez les conditions sur FrenchWeb La NSA demande aux opérateurs des systèmes de sécurité nationale américains d’accélérer leur migration.",
-    "points": [
-     "L’IA accélère la recherche de faiblesses cryptographiques, tandis que les industriels doi",
-     "Les résultats publiés cette semaine par ANTHROPIC, et les décisions d’OPENAI sur l’entraînement de ses modèles, éclairent plusieurs aspects du dossier."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-03T05:34:47.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 8.4
-  },
-  {
-   "id": "efai-l-europe-veut-mutualiser-le-calcul-pour-inventer-les-prochaines-architectur",
-   "title": "EFAI : l’Europe veut mutualiser le calcul pour inventer les prochaines architectures d’IA",
-   "url": "https://www.frenchweb.fr/breaking-news/efai-l-europe-veut-mutualiser-le-calcul-pour-inventer-les-prochaines-architectures-d-ia/a152d08f-f5c1-46c5-b664-c2c664d3de36?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "summary": "EFAI : l’Europe veut mutualiser le calcul pour inventer les prochaines architectures d’IA",
-   "image": "https://www.frenchweb.fr/breaking-news/images/r23/ai.jpg",
-   "sources": [
-    "FrenchWeb",
-    "Kingofgeek"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "EFAI : l’Europe veut mutualiser le calcul pour inventer les prochaines architectures d’IA",
-     "url": "https://www.frenchweb.fr/breaking-news/efai-l-europe-veut-mutualiser-le-calcul-pour-inventer-les-prochaines-architectures-d-ia/a152d08f-f5c1-46c5-b664-c2c664d3de36?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
-    },
-    {
-     "source": "Kingofgeek",
-     "title": "EFAI : l’Europe met ses GPU en commun pour chercher l’après-ChatGPT",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VWFVrQ3dQTUlwOVY4bTJhNWlwZGU3VGdSNU1mdGdsWGlYXzVQVXNaZjJWWmx3YmJBYVJKeVpJMkNPLW5feFkwWDlSalRPYi1jTmtKNHk4bjJabE8xdXdRTnpZOEduNEd1U2pMLXNYTkltcmhmR3QtUWdLQWoteWM?oc=5"
-    }
-   ],
-   "brief": {
-    "essentiel": "EFAI : l’Europe veut mutualiser le calcul pour inventer les prochaines architectures d’IA",
-    "points": [],
-    "facts": []
-   },
-   "date": "2026-12-03T07:48:00.000Z",
-   "categories": [
-    "IA"
-   ],
    "score": 8
   },
   {
-   "id": "presidentielle-2027-david-lisnard-et-jean-luc-melenchon-absents-du-grand-debat-s",
-   "title": "Présidentielle 2027 : David Lisnard et Jean-Luc Mélenchon absents du grand débat sur l’IA",
-   "url": "https://www.frenchweb.fr/breaking-news/presidentielle-2027-david-lisnard-et-jean-luc-melenchon-absents-du-grand-debat-sur-l-ia/40be4f77-0787-4e72-92be-5a2436d3f37f?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "summary": "Présidentielle 2027 : David Lisnard et Jean-Luc Mélenchon absents du grand débat sur l’IA",
-   "image": "https://www.frenchweb.fr/breaking-news/images/r23/ai.jpg",
+   "id": "l-ia-vocale-de-mistral-prend-en-charge-53-langues-et-rivalise-avec-google-et-mic",
+   "title": "L’IA vocale de Mistral prend en charge 53 langues et rivalise avec Google et Microsoft",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWUctaktoQmEtNDdYWTlRUnVPLW5fVjVDVi1RSGQxZ1pTVHYtcVdLMTQtMUg0VExydUM3RVZMdmU5eTlsRElmRzVSNFBPbEgtS1pQNGRYdjZrWDlVRGR2aGxjVjhta0tOWjEyLTFhVGlWNjRzOUxfTG9DZWRUZ0Q3VEF1UkZncU8zOVNtRFVmR3F0bnkzX1ZxUFJKQ1F5ZEVsUmg5eUtIaHNkZjROMDl3TUd6elN2X0U?oc=5",
+   "summary": "",
    "sources": [
-    "FrenchWeb"
+    "eWeek",
+    "PhonAndroid"
    ],
    "articles": [
     {
-     "source": "FrenchWeb",
-     "title": "Présidentielle 2027 : David Lisnard et Jean-Luc Mélenchon absents du grand débat sur l’IA",
-     "url": "https://www.frenchweb.fr/breaking-news/presidentielle-2027-david-lisnard-et-jean-luc-melenchon-absents-du-grand-debat-sur-l-ia/40be4f77-0787-4e72-92be-5a2436d3f37f?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
+     "source": "eWeek",
+     "title": "L’IA vocale de Mistral prend en charge 53 langues et rivalise avec Google et Microsoft",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWUctaktoQmEtNDdYWTlRUnVPLW5fVjVDVi1RSGQxZ1pTVHYtcVdLMTQtMUg0VExydUM3RVZMdmU5eTlsRElmRzVSNFBPbEgtS1pQNGRYdjZrWDlVRGR2aGxjVjhta0tOWjEyLTFhVGlWNjRzOUxfTG9DZWRUZ0Q3VEF1UkZncU8zOVNtRFVmR3F0bnkzX1ZxUFJKQ1F5ZEVsUmg5eUtIaHNkZjROMDl3TUd6elN2X0U?oc=5"
+    },
+    {
+     "source": "PhonAndroid",
+     "title": "Avec cette IA gratuite, Mistral s’attaque à la fonction la plus pratique de Google Photos",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb2RxUE9lTS1CenVDLURjaHlCSXRxTkNWMWs4LXBZYmU0RjZaaGVOODRoMGtwTjQ0RzI5U3dFYVZXdndPTzFRb21pNkdkR29YSWEtNUN6QkxncVhIUl9mNTdDV3luLWdNeFk1M1NXS1h1QUNLaGFfOHBhQWFjX0lyVm9CMTBmRkFocFNucWNuTjRvbzZXQkpNNkhhaDU1UGZRdzZLbkwzcUJDX3RRV1hVVjhqT0dSNDdkSUVTZw?oc=5"
     }
    ],
-   "brief": {
-    "essentiel": "Présidentielle 2027 : David Lisnard et Jean-Luc Mélenchon absents du grand débat sur l’IA",
-    "points": [],
-    "facts": []
-   },
-   "date": "2026-12-03T04:52:26.000Z",
+   "date": "2026-12-03T10:04:00.000Z",
    "categories": [
-    "IA",
-    "Politique & écosystème"
+    "IA"
    ],
-   "score": 8
+   "score": 7.5
   },
   {
    "id": "fonctionnaires-en-moins-semaine-de-travail-allegee-regles-europeennes-assouplies",
@@ -612,80 +658,7 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 7.7
-  },
-  {
-   "id": "puces-vers-la-chine-les-six-moments-cles-de-l-audition-de-jensen-huang-au-senat-",
-   "title": "Puces vers la Chine : les six moments clés de l’audition de Jensen Huang au Sénat américain",
-   "url": "https://www.frenchweb.fr/puces-vers-la-chine-les-six-moments-cles-de-l-audition-de-jensen-huang-au-senat-americain/900000091?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Crédit : FRENCHWEB.FR Accès réservé — consultez les conditions sur FrenchWeb Le patron de NVIDIA a reconnu devant le Sénat américain qu’il pensait que des ordinateurs équipés de ses puces faisaient l’objet de contrebande. La commission bancaire lui a demandé ce que le groupe savait des détournements présumés vers la Chine et dans quelles conditions son conseil d’administration lui avait rendu la d",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/11fe3c240df6d8b0d896f3fdfa0560f736baa7ebf297d6e4ae7cb41dddf1318d.png",
-   "sources": [
-    "FrenchWeb"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "Puces vers la Chine : les six moments clés de l’audition de Jensen Huang au Sénat américain",
-     "url": "https://www.frenchweb.fr/puces-vers-la-chine-les-six-moments-cles-de-l-audition-de-jensen-huang-au-senat-americain/900000091?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-    }
-   ],
-   "brief": {
-    "essentiel": "Crédit : FRENCHWEB.FR Accès réservé — consultez les conditions sur FrenchWeb Le patron de NVIDIA a reconnu devant le Sénat américain qu’il pensait que des ordinateurs équipés de ses puces faisaient l’objet de contrebande.",
-    "points": [
-     "La commission bancaire lui a demandé ce que le groupe savait des détournements présumés vers la Chine et dans quelles conditions son conseil d’administration lui avait rendu la d"
-    ],
-    "facts": []
-   },
-   "date": "2026-12-04T06:29:00.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
-   "score": 7.4
-  },
-  {
-   "id": "quelles-sont-les-entreprises-lorraines-nommees-aux-trophees-de-la-french-tech-es",
-   "title": "Quelles sont les entreprises lorraines nommées aux trophées de la French Tech Est ?",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaWh1N2wxX1ZPMEpBQi1PdmkxX2NfcGdXM3VRcGNmcnUyZVYwdFNrZzZOejROSlhSbWkxQ1ZWNkxEck5XcVExV1MwWmNSQ0FQUTN1REtqdTdQdlZOQlg1Y3lsTTBRblRVcl92Tm9Ua2lZeFJWVmh4NUw1aFVHQVJpSFo5SEtMNlpaRTdvWkktVXpqTHk4ZlJwaGEyc0luT2VTS1otSTg0cC1McHJIb3EwOVN0WllWbGlTT2VMT1Y5QkJvbzgwcHc?oc=5",
-   "summary": "",
-   "sources": [
-    "La Semaine"
-   ],
-   "articles": [
-    {
-     "source": "La Semaine",
-     "title": "Quelles sont les entreprises lorraines nommées aux trophées de la French Tech Est ?",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaWh1N2wxX1ZPMEpBQi1PdmkxX2NfcGdXM3VRcGNmcnUyZVYwdFNrZzZOejROSlhSbWkxQ1ZWNkxEck5XcVExV1MwWmNSQ0FQUTN1REtqdTdQdlZOQlg1Y3lsTTBRblRVcl92Tm9Ua2lZeFJWVmh4NUw1aFVHQVJpSFo5SEtMNlpaRTdvWkktVXpqTHk4ZlJwaGEyc0luT2VTS1otSTg0cC1McHJIb3EwOVN0WllWbGlTT2VMT1Y5QkJvbzgwcHc?oc=5"
-    }
-   ],
-   "date": "2026-12-04T05:03:00.000Z",
-   "categories": [
-    "Politique & écosystème",
-    "Talents & nominations"
-   ],
    "score": 7.3
-  },
-  {
-   "id": "freelance-com-rachete-finstart-et-se-renforce-dans-les-metiers-de-la-finance",
-   "title": "FREELANCE.COM rachète FINSTART et se renforce dans les métiers de la finance",
-   "url": "https://www.frenchweb.fr/breaking-news/freelance-com-rachete-finstart-et-se-renforce-dans-les-metiers-de-la-finance/b58a103a-224a-4324-818b-6972d1c379c3?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "summary": "FREELANCE.COM rachète FINSTART et se renforce dans les métiers de la finance",
-   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
-   "sources": [
-    "FrenchWeb"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "FREELANCE.COM rachète FINSTART et se renforce dans les métiers de la finance",
-     "url": "https://www.frenchweb.fr/breaking-news/freelance-com-rachete-finstart-et-se-renforce-dans-les-metiers-de-la-finance/b58a103a-224a-4324-818b-6972d1c379c3?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
-    }
-   ],
-   "date": "2026-12-03T16:40:11.000Z",
-   "categories": [
-    "Rachats & IPO"
-   ],
-   "score": 7.2
   },
   {
    "id": "french-tech-silent-waves-nouveau-maillon-dans-la-chaine-de-valeur-de-la-filiere-",
@@ -737,6 +710,100 @@
    "score": 7
   },
   {
+   "id": "puces-vers-la-chine-les-six-moments-cles-de-l-audition-de-jensen-huang-au-senat-",
+   "title": "Puces vers la Chine : les six moments clés de l’audition de Jensen Huang au Sénat américain",
+   "url": "https://www.frenchweb.fr/puces-vers-la-chine-les-six-moments-cles-de-l-audition-de-jensen-huang-au-senat-americain/900000091?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "summary": "Crédit : FRENCHWEB.FR Accès réservé — consultez les conditions sur FrenchWeb Le patron de NVIDIA a reconnu devant le Sénat américain qu’il pensait que des ordinateurs équipés de ses puces faisaient l’objet de contrebande. La commission bancaire lui a demandé ce que le groupe savait des détournements présumés vers la Chine et dans quelles conditions son conseil d’administration lui avait rendu la d",
+   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/11fe3c240df6d8b0d896f3fdfa0560f736baa7ebf297d6e4ae7cb41dddf1318d.png",
+   "sources": [
+    "FrenchWeb"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "Puces vers la Chine : les six moments clés de l’audition de Jensen Huang au Sénat américain",
+     "url": "https://www.frenchweb.fr/puces-vers-la-chine-les-six-moments-cles-de-l-audition-de-jensen-huang-au-senat-americain/900000091?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+    }
+   ],
+   "brief": {
+    "essentiel": "Crédit : FRENCHWEB.FR Accès réservé — consultez les conditions sur FrenchWeb Le patron de NVIDIA a reconnu devant le Sénat américain qu’il pensait que des ordinateurs équipés de ses puces faisaient l’objet de contrebande.",
+    "points": [
+     "La commission bancaire lui a demandé ce que le groupe savait des détournements présumés vers la Chine et dans quelles conditions son conseil d’administration lui avait rendu la d"
+    ],
+    "facts": []
+   },
+   "date": "2026-12-04T06:29:00.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 7
+  },
+  {
+   "id": "freelance-com-rachete-finstart-et-se-renforce-dans-les-metiers-de-la-finance",
+   "title": "FREELANCE.COM rachète FINSTART et se renforce dans les métiers de la finance",
+   "url": "https://www.frenchweb.fr/breaking-news/freelance-com-rachete-finstart-et-se-renforce-dans-les-metiers-de-la-finance/b58a103a-224a-4324-818b-6972d1c379c3?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "summary": "FREELANCE.COM rachète FINSTART et se renforce dans les métiers de la finance",
+   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
+   "sources": [
+    "FrenchWeb"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "FREELANCE.COM rachète FINSTART et se renforce dans les métiers de la finance",
+     "url": "https://www.frenchweb.fr/breaking-news/freelance-com-rachete-finstart-et-se-renforce-dans-les-metiers-de-la-finance/b58a103a-224a-4324-818b-6972d1c379c3?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
+    }
+   ],
+   "date": "2026-12-03T16:40:11.000Z",
+   "categories": [
+    "Rachats & IPO"
+   ],
+   "score": 7
+  },
+  {
+   "id": "quelles-sont-les-entreprises-lorraines-nommees-aux-trophees-de-la-french-tech-es",
+   "title": "Quelles sont les entreprises lorraines nommées aux trophées de la French Tech Est ?",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaWh1N2wxX1ZPMEpBQi1PdmkxX2NfcGdXM3VRcGNmcnUyZVYwdFNrZzZOejROSlhSbWkxQ1ZWNkxEck5XcVExV1MwWmNSQ0FQUTN1REtqdTdQdlZOQlg1Y3lsTTBRblRVcl92Tm9Ua2lZeFJWVmh4NUw1aFVHQVJpSFo5SEtMNlpaRTdvWkktVXpqTHk4ZlJwaGEyc0luT2VTS1otSTg0cC1McHJIb3EwOVN0WllWbGlTT2VMT1Y5QkJvbzgwcHc?oc=5",
+   "summary": "",
+   "sources": [
+    "La Semaine"
+   ],
+   "articles": [
+    {
+     "source": "La Semaine",
+     "title": "Quelles sont les entreprises lorraines nommées aux trophées de la French Tech Est ?",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaWh1N2wxX1ZPMEpBQi1PdmkxX2NfcGdXM3VRcGNmcnUyZVYwdFNrZzZOejROSlhSbWkxQ1ZWNkxEck5XcVExV1MwWmNSQ0FQUTN1REtqdTdQdlZOQlg1Y3lsTTBRblRVcl92Tm9Ua2lZeFJWVmh4NUw1aFVHQVJpSFo5SEtMNlpaRTdvWkktVXpqTHk4ZlJwaGEyc0luT2VTS1otSTg0cC1McHJIb3EwOVN0WllWbGlTT2VMT1Y5QkJvbzgwcHc?oc=5"
+    }
+   ],
+   "date": "2026-12-04T05:03:00.000Z",
+   "categories": [
+    "Politique & écosystème",
+    "Talents & nominations"
+   ],
+   "score": 6.9
+  },
+  {
+   "id": "la-troisieme-edition-du-tour-de-france-de-nos-industries-organisee-par-bpifrance",
+   "title": "LA TROISIÈME ÉDITION DU « TOUR DE FRANCE DE NOS INDUSTRIES », ORGANISÉE PAR BPIFRANCE ET AVEC OPCO 2i A FAIT ÉTAPE CHEZ ARKEMA, EN ILE-DE-FRANCE, POUR DONNER VISIBILITÉ ET FIERTÉ AUX ACTEURS QUI FONT L'INDU",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNWWZjeXJyVFNHZGFRcTgxeW1XcXBkcUk4NUFwTTV2Y1kxTjk1WE5uczFVMUdfTks4b0dHUDZEbmtpV1ZMa1Z6aUhtRzdqZ3JuVjJEV1owWGhBQ2R2TUNRckt5OE54RTJpLTV6NlVkQnlFaTcwTHdHU3Fob2pCTWFHYjNtMXhPOGlDY09YN0l6VGE4RWNxMlA0eDBBaVk0Mm9nV2RiZkx3aWZQdFlDa2V4dEY5dUp1VUZwQVlMSHl5ZzVpWmhzRTJQYzVaeFNWcHZIVzFXSVlKb0lzNC1pbTF4VVE5Nm1ZQXVMQzYxajBKeE0wT29rd2c0Z0I4Y1lBWTA5enVUbkVwYk44UlRuLVFUODVqendPa0UxQXlqSW5hRTRkUGxXckZXN1A1ZHJid3lzaklmd2ZRZXJ3YU5HbmZjOS1GSTV1U0U5WU5hOQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Bpifrance | Presse"
+   ],
+   "articles": [
+    {
+     "source": "Bpifrance | Presse",
+     "title": "LA TROISIÈME ÉDITION DU « TOUR DE FRANCE DE NOS INDUSTRIES », ORGANISÉE PAR BPIFRANCE ET AVEC OPCO 2i A FAIT ÉTAPE CHEZ ARKEMA, EN ILE-DE-FRANCE, POUR DONNER VISIBILITÉ ET FIERTÉ AUX ACTEURS QUI FONT L'INDU",
+     "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNWWZjeXJyVFNHZGFRcTgxeW1XcXBkcUk4NUFwTTV2Y1kxTjk1WE5uczFVMUdfTks4b0dHUDZEbmtpV1ZMa1Z6aUhtRzdqZ3JuVjJEV1owWGhBQ2R2TUNRckt5OE54RTJpLTV6NlVkQnlFaTcwTHdHU3Fob2pCTWFHYjNtMXhPOGlDY09YN0l6VGE4RWNxMlA0eDBBaVk0Mm9nV2RiZkx3aWZQdFlDa2V4dEY5dUp1VUZwQVlMSHl5ZzVpWmhzRTJQYzVaeFNWcHZIVzFXSVlKb0lzNC1pbTF4VVE5Nm1ZQXVMQzYxajBKeE0wT29rd2c0Z0I4Y1lBWTA5enVUbkVwYk44UlRuLVFUODVqendPa0UxQXlqSW5hRTRkUGxXckZXN1A1ZHJid3lzaklmd2ZRZXJ3YU5HbmZjOS1GSTV1U0U5WU5hOQ?oc=5"
+    }
+   ],
+   "date": "2026-12-04T14:08:12.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 6.6
+  },
+  {
    "id": "cybersecurite-l-etat-fleche-130-millions-d-euros-vers-l-ia-et-annonce-deux-appel",
    "title": "Cybersécurité : l’État flèche 130 millions d’euros vers l’IA et annonce deux appels à projets",
    "url": "https://www.frenchweb.fr/breaking-news/cybersecurite-l-etat-fleche-130-millions-d-euros-vers-l-ia-et-annonce-deux-appels-a-projets/f36faa49-273f-4db6-841d-962489ef7026?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
@@ -761,7 +828,7 @@
    "categories": [
     "IA"
    ],
-   "score": 6.8
+   "score": 6.5
   },
   {
    "id": "le-potentiel-de-l-ia-se-mesure-a-la-valeur-creee-pas-aux-seuls-gains-de-producti",
@@ -782,7 +849,7 @@
    "categories": [
     "IA"
    ],
-   "score": 6.7
+   "score": 6.3
   },
   {
    "id": "la-vallee-de-la-mort-pourquoi-l-absence-d-introductions-en-bourse-menace-la-fren",
@@ -803,7 +870,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6.4
+   "score": 6
   },
   {
    "id": "l-etat-lance-son-club-des-utilisateurs-mistral-ai-dans-l-administration",
@@ -825,28 +892,28 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 6.1
+   "score": 6
   },
   {
-   "id": "hape-acquiert-la-marque-francaise-de-jouets-retro-baghera",
-   "title": "HAPE ACQUIERT LA MARQUE FRANÇAISE DE JOUETS RÉTRO BAGHERA",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbVdYVWptampYdWxFMUdjQ1QxQ2d3R1B2NXdueF9aUmVEZzNZZHQ5RmdGYm16WGYxU3BJTUlYWE9Ja2UzdWdyTHR2R243QlVtZ3poU3JYWDU3RS1ZcHF6NHRWcTdQd1ZOazZNTGowOWJZa1BvUEJRTkpxSDRsdG5lTldaYUFmdXF3ak9fVlV2RjQ0cVhRdXFENHIwMjF0djRVOEtOaXl0eWZfMTA?oc=5",
+   "id": "lana-nova-the-unicorn-au-theatre-bo-saint-martin-2027-billets",
+   "title": "Lana Nova - The Unicorn au Théâtre BO Saint-Martin 2027 | billets",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVd3SUVrVDI0TzI3OFQtSzRYbVJpLW1uUHZMUVpfWTgwRnJhOURGZWt1M2syMXFTYnV0VVhoV25EQnVxRzBXcmFqNERmbUJnN0N6U0NzR21BdlhxV0ZMS1JWa3RvSjFfaUZBOGpIRjBSemgyZ0F4T1ZnRDFsYkVBQ3RfUVA0X2l4WC1r?oc=5",
    "summary": "",
    "sources": [
-    "Les Affaires"
+    "jds.fr"
    ],
    "articles": [
     {
-     "source": "Les Affaires",
-     "title": "HAPE ACQUIERT LA MARQUE FRANÇAISE DE JOUETS RÉTRO BAGHERA",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbVdYVWptampYdWxFMUdjQ1QxQ2d3R1B2NXdueF9aUmVEZzNZZHQ5RmdGYm16WGYxU3BJTUlYWE9Ja2UzdWdyTHR2R243QlVtZ3poU3JYWDU3RS1ZcHF6NHRWcTdQd1ZOazZNTGowOWJZa1BvUEJRTkpxSDRsdG5lTldaYUFmdXF3ak9fVlV2RjQ0cVhRdXFENHIwMjF0djRVOEtOaXl0eWZfMTA?oc=5"
+     "source": "jds.fr",
+     "title": "Lana Nova - The Unicorn au Théâtre BO Saint-Martin 2027 | billets",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVd3SUVrVDI0TzI3OFQtSzRYbVJpLW1uUHZMUVpfWTgwRnJhOURGZWt1M2syMXFTYnV0VVhoV25EQnVxRzBXcmFqNERmbUJnN0N6U0NzR21BdlhxV0ZMS1JWa3RvSjFfaUZBOGpIRjBSemgyZ0F4T1ZnRDFsYkVBQ3RfUVA0X2l4WC1r?oc=5"
     }
    ],
-   "date": "2026-12-03T03:01:17.000Z",
+   "date": "2026-12-04T14:51:00.000Z",
    "categories": [
-    "Rachats & IPO"
+    "Licornes & scale-ups"
    ],
-   "score": 6
+   "score": 5.7
   },
   {
    "id": "comment-developper-une-culture-de-l-investissement-dans-les-startups-en-france",
@@ -865,7 +932,7 @@
    ],
    "date": "2026-12-04T09:00:11.000Z",
    "categories": [],
-   "score": 5.6
+   "score": 5.2
   },
   {
    "id": "robotique-coup-dur-pour-la-start-up-francaise-enchanted-tools-placee-en-liquidat",
@@ -886,28 +953,28 @@
    "categories": [
     "Difficultés"
    ],
-   "score": 5.3
+   "score": 5
   },
   {
-   "id": "pour-remporter-des-marches-il-faut-etre-au-juste-prix-le-french-tech-day-se-penc",
-   "title": "« Pour remporter des marchés il faut être au juste prix » : le French Tech day se penche sur la commande publique et privée dans la Défense à Draguignan",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQbG44YjlpZWRiMVIwVDczWTJHSE1VdkxJVnJ5c3FVSVZHVGJab3VUMWZ0SE1RVTkyX2szMl9Fc1FDenR3a2hURVZMMmdBWk80OTlyQjcwNjQySHFhNUl3YTdSZC13cU1jVFNpSG9UeFZma0FKb3pfYU9BSHFmQ1NxQkNndmN4c2otY2RKV2hsdG5pV2F0aGVMUGVaTUhxVDZYWm5GQVlWUmFtTzZQb2gyUGNSbXZCNmlIY2xNZjM5azM0ZkNFUkxvV2c3UFRaZlJ5VlplWWdfV01JM3kxenliMWhELUYtSmRaMWlXajVvV090ZnZ0d3BwbUVPN0RhOFMtVzRRMkJiUWRzWjhwc0VVSWVldXhjNFRDZ0E?oc=5",
+   "id": "france-2030-principal-operateur-du-plan-bpifrance-a-engage-pres-de-17-milliards-",
+   "title": "France 2030 : principal opérateur du Plan, Bpifrance a engagé près de 17 milliards d'euros en 5 ans - Les évaluations indépendantes confirment des effets rapides sur l'économie",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPdXFDOUhKZ2ZkcHpLU1VzOS1STkVZdGJ2TnBpYS0yU2V0VU4yejEzU1NhTlVFSlJFQlAyR1ozYy1URDJhQVhrUFZ1cDUtbkhwMUlyaTJDWjdEREVGM253LVVFTkFFLTFyV2E5X0lwQ0VMOEpieDZsR2o0b3dRSzNQZkJ6NURabmp1WGJMT0t3aTY0VW1qaTVFSEU1TVRwaUhWU2UteFRmaXo5aEpZbHlKaWlwZnppTW1DZVUya1VVSm81TDBteFdWa2tNOXdZMl9jVEVQZ1Nrd0F1aDk3N0VscFE0WmpDcDl1c29jMWFhUnZPS1Z2allkOWxCYW93dUE0YmJBY2ZVaXNzTjdxclFRanh1Nnh2OWk1WGpIY29YSlFjQTdx?oc=5",
    "summary": "",
    "sources": [
-    "Nice-Matin"
+    "Bpifrance | Presse"
    ],
    "articles": [
     {
-     "source": "Nice-Matin",
-     "title": "« Pour remporter des marchés il faut être au juste prix » : le French Tech day se penche sur la commande publique et privée dans la Défense à Draguignan",
-     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQbG44YjlpZWRiMVIwVDczWTJHSE1VdkxJVnJ5c3FVSVZHVGJab3VUMWZ0SE1RVTkyX2szMl9Fc1FDenR3a2hURVZMMmdBWk80OTlyQjcwNjQySHFhNUl3YTdSZC13cU1jVFNpSG9UeFZma0FKb3pfYU9BSHFmQ1NxQkNndmN4c2otY2RKV2hsdG5pV2F0aGVMUGVaTUhxVDZYWm5GQVlWUmFtTzZQb2gyUGNSbXZCNmlIY2xNZjM5azM0ZkNFUkxvV2c3UFRaZlJ5VlplWWdfV01JM3kxenliMWhELUYtSmRaMWlXajVvV090ZnZ0d3BwbUVPN0RhOFMtVzRRMkJiUWRzWjhwc0VVSWVldXhjNFRDZ0E?oc=5"
+     "source": "Bpifrance | Presse",
+     "title": "France 2030 : principal opérateur du Plan, Bpifrance a engagé près de 17 milliards d'euros en 5 ans - Les évaluations indépendantes confirment des effets rapides sur l'économie",
+     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPdXFDOUhKZ2ZkcHpLU1VzOS1STkVZdGJ2TnBpYS0yU2V0VU4yejEzU1NhTlVFSlJFQlAyR1ozYy1URDJhQVhrUFZ1cDUtbkhwMUlyaTJDWjdEREVGM253LVVFTkFFLTFyV2E5X0lwQ0VMOEpieDZsR2o0b3dRSzNQZkJ6NURabmp1WGJMT0t3aTY0VW1qaTVFSEU1TVRwaUhWU2UteFRmaXo5aEpZbHlKaWlwZnppTW1DZVUya1VVSm81TDBteFdWa2tNOXdZMl9jVEVQZ1Nrd0F1aDk3N0VscFE0WmpDcDl1c29jMWFhUnZPS1Z2allkOWxCYW93dUE0YmJBY2ZVaXNzTjdxclFRanh1Nnh2OWk1WGpIY29YSlFjQTdx?oc=5"
     }
    ],
-   "date": "2026-12-03T16:56:20.000Z",
+   "date": "2026-12-03T13:09:14.000Z",
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 5.3
+   "score": 5
   },
   {
    "id": "laureate-french-tech-tremplin-incubation-beveegie-accelere-son-developpement",
@@ -928,34 +995,120 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 5.1
+   "score": 5
   },
   {
-   "id": "retard-francais-sur-l-ia-et-si-le-vrai-frein-n-etait-ni-culturel-ni-reglementair",
-   "title": "Retard français sur l'IA : et si le vrai frein n'était ni culturel, ni réglementaire, mais technologique ?",
-   "url": "https://www.journaldunet.com/intelligence-artificielle/1559415-retard-francais-sur-l-ia-et-si-le-vrai-frein-n-etait-ni-culturel-ni-reglementaire-mais-technologique/",
-   "summary": "Le retard français sur l'IA tient moins à la culture qu'au manque de confiance opérationnelle, et l'observabilité semble être la clé pour auditer, maîtriser et déployer l'IA à grande échelle.",
-   "image": "https://img-0.journaldunet.com/sc4qf5IyRQuIIW1DcLF8WTKjcD0=/1280x/smart/625f916e74444a2292f70e99a5d675eb/user-jdn/39547223-sophie-troistorff.jpg",
+   "id": "pour-remporter-des-marches-il-faut-etre-au-juste-prix-le-french-tech-day-se-penc",
+   "title": "« Pour remporter des marchés il faut être au juste prix » : le French Tech day se penche sur la commande publique et privée dans la Défense à Draguignan",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQbG44YjlpZWRiMVIwVDczWTJHSE1VdkxJVnJ5c3FVSVZHVGJab3VUMWZ0SE1RVTkyX2szMl9Fc1FDenR3a2hURVZMMmdBWk80OTlyQjcwNjQySHFhNUl3YTdSZC13cU1jVFNpSG9UeFZma0FKb3pfYU9BSHFmQ1NxQkNndmN4c2otY2RKV2hsdG5pV2F0aGVMUGVaTUhxVDZYWm5GQVlWUmFtTzZQb2gyUGNSbXZCNmlIY2xNZjM5azM0ZkNFUkxvV2c3UFRaZlJ5VlplWWdfV01JM3kxenliMWhELUYtSmRaMWlXajVvV090ZnZ0d3BwbUVPN0RhOFMtVzRRMkJiUWRzWjhwc0VVSWVldXhjNFRDZ0E?oc=5",
+   "summary": "",
    "sources": [
-    "Journal du Net"
+    "Nice-Matin"
    ],
    "articles": [
     {
-     "source": "Journal du Net",
-     "title": "Retard français sur l'IA : et si le vrai frein n'était ni culturel, ni réglementaire, mais technologique ?",
-     "url": "https://www.journaldunet.com/intelligence-artificielle/1559415-retard-francais-sur-l-ia-et-si-le-vrai-frein-n-etait-ni-culturel-ni-reglementaire-mais-technologique/"
+     "source": "Nice-Matin",
+     "title": "« Pour remporter des marchés il faut être au juste prix » : le French Tech day se penche sur la commande publique et privée dans la Défense à Draguignan",
+     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQbG44YjlpZWRiMVIwVDczWTJHSE1VdkxJVnJ5c3FVSVZHVGJab3VUMWZ0SE1RVTkyX2szMl9Fc1FDenR3a2hURVZMMmdBWk80OTlyQjcwNjQySHFhNUl3YTdSZC13cU1jVFNpSG9UeFZma0FKb3pfYU9BSHFmQ1NxQkNndmN4c2otY2RKV2hsdG5pV2F0aGVMUGVaTUhxVDZYWm5GQVlWUmFtTzZQb2gyUGNSbXZCNmlIY2xNZjM5azM0ZkNFUkxvV2c3UFRaZlJ5VlplWWdfV01JM3kxenliMWhELUYtSmRaMWlXajVvV090ZnZ0d3BwbUVPN0RhOFMtVzRRMkJiUWRzWjhwc0VVSWVldXhjNFRDZ0E?oc=5"
+    }
+   ],
+   "date": "2026-12-03T16:56:20.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 5
+  },
+  {
+   "id": "efai-l-europe-veut-mutualiser-le-calcul-pour-inventer-les-prochaines-architectur",
+   "title": "EFAI : l’Europe veut mutualiser le calcul pour inventer les prochaines architectures d’IA",
+   "url": "https://www.frenchweb.fr/breaking-news/efai-l-europe-veut-mutualiser-le-calcul-pour-inventer-les-prochaines-architectures-d-ia/a152d08f-f5c1-46c5-b664-c2c664d3de36?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "summary": "EFAI : l’Europe veut mutualiser le calcul pour inventer les prochaines architectures d’IA",
+   "image": "https://www.frenchweb.fr/breaking-news/images/r23/ai.jpg",
+   "sources": [
+    "FrenchWeb"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "EFAI : l’Europe veut mutualiser le calcul pour inventer les prochaines architectures d’IA",
+     "url": "https://www.frenchweb.fr/breaking-news/efai-l-europe-veut-mutualiser-le-calcul-pour-inventer-les-prochaines-architectures-d-ia/a152d08f-f5c1-46c5-b664-c2c664d3de36?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
     }
    ],
    "brief": {
-    "essentiel": "Le retard français sur l'IA tient moins à la culture qu'au manque de confiance opérationnelle, et l'observabilité semble être la clé pour auditer, maîtriser et déployer l'IA à grande échelle.",
+    "essentiel": "EFAI : l’Europe veut mutualiser le calcul pour inventer les prochaines architectures d’IA",
     "points": [],
     "facts": []
    },
-   "date": "2026-12-03T10:54:36.000Z",
+   "date": "2026-12-03T07:48:00.000Z",
    "categories": [
     "IA"
    ],
    "score": 5
+  },
+  {
+   "id": "anticiper-sa-tresorerie-plutot-que-la-subir-le-nouveau-reflexe-des-startups-qui-",
+   "title": "Anticiper sa trésorerie plutôt que la subir, le nouveau réflexe des startups qui scalent",
+   "url": "https://www.maddyness.com/2026/12/04/gestion-tresorerie-startup-anticiper-tensions/",
+   "summary": "",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "Anticiper sa trésorerie plutôt que la subir, le nouveau réflexe des startups qui scalent",
+     "url": "https://www.maddyness.com/2026/12/04/gestion-tresorerie-startup-anticiper-tensions/"
+    }
+   ],
+   "date": "2026-12-04T15:00:15.000Z",
+   "categories": [],
+   "score": 4.7
+  },
+  {
+   "id": "l-europe-annonce-700-millions-d-euros-supplementaires-pour-attirer-et-retenir-le",
+   "title": "L’Europe annonce 700 millions d’euros supplémentaires pour attirer et retenir les chercheurs",
+   "url": "https://www.frenchweb.fr/breaking-news/l-europe-annonce-700-millions-d-euros-supplementaires-pour-attirer-et-retenir-les-chercheurs/25b81aa1-6e28-4d4c-aa0b-0b0100d122f0?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "summary": "L’Europe annonce 700 millions d’euros supplémentaires pour attirer et retenir les chercheurs",
+   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
+   "sources": [
+    "FrenchWeb"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "L’Europe annonce 700 millions d’euros supplémentaires pour attirer et retenir les chercheurs",
+     "url": "https://www.frenchweb.fr/breaking-news/l-europe-annonce-700-millions-d-euros-supplementaires-pour-attirer-et-retenir-les-chercheurs/25b81aa1-6e28-4d4c-aa0b-0b0100d122f0?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
+    }
+   ],
+   "brief": {
+    "essentiel": "L’Europe annonce 700 millions d’euros supplémentaires pour attirer et retenir les chercheurs",
+    "points": [],
+    "facts": []
+   },
+   "date": "2026-12-04T15:05:21.000Z",
+   "categories": [],
+   "score": 4.7
+  },
+  {
+   "id": "intelligence-artificielle-pres-d-un-responsable-de-la-tech-sur-deux-considere-de",
+   "title": "Intelligence artificielle : près d'un responsable de la tech sur deux considère déjà l'IA comme un collègue",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeXF1ODZka2QyN0xGUl9Uc3B4VzNCZHBfbTgwV01pWExSUEk2TGNUNy1nYXhrRzJ1SUJpUEpMbDhLWFY5OHlsVlNCMzhZeldNNEUwSW41SjUtclZsZ2Rud3VQNWotQWRqNGI3SVdncXBwV214ZFR1U2VsXzZFejFhS1JhcXNtZjN4eks3SkpfNDdmTjhJNElQazlDWG8zbHlpRVZRWWRRYm42S3hpbGxKelVmbk5oVFNUOE5uc0N2WXhIdlF3aXBGQklGNjRtcE5mZnVoYmxHVVprcXczbWpwRFNsZjA5NkZONFI4bk9LZ3dUbFJBRk1sSXh3?oc=5",
+   "summary": "",
+   "sources": [
+    "Capcampus"
+   ],
+   "articles": [
+    {
+     "source": "Capcampus",
+     "title": "Intelligence artificielle : près d'un responsable de la tech sur deux considère déjà l'IA comme un collègue",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeXF1ODZka2QyN0xGUl9Uc3B4VzNCZHBfbTgwV01pWExSUEk2TGNUNy1nYXhrRzJ1SUJpUEpMbDhLWFY5OHlsVlNCMzhZeldNNEUwSW41SjUtclZsZ2Rud3VQNWotQWRqNGI3SVdncXBwV214ZFR1U2VsXzZFejFhS1JhcXNtZjN4eks3SkpfNDdmTjhJNElQazlDWG8zbHlpRVZRWWRRYm42S3hpbGxKelVmbk5oVFNUOE5uc0N2WXhIdlF3aXBGQklGNjRtcE5mZnVoYmxHVVprcXczbWpwRFNsZjA5NkZONFI4bk9LZ3dUbFJBRk1sSXh3?oc=5"
+    }
+   ],
+   "date": "2026-12-04T13:49:58.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.6
   },
   {
    "id": "cette-societe-francaise-de-minage-bitcoin-mise-desormais-sur-mistral-ai",
@@ -976,7 +1129,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.6
+   "score": 4.2
   },
   {
    "id": "la-suede-bloque-chatgpt-et-claude-ses-fonctionnaires-ont-deja-sorti-leur-telepho",
@@ -995,7 +1148,28 @@
    ],
    "date": "2026-12-04T08:00:52.000Z",
    "categories": [],
-   "score": 4.5
+   "score": 4.1
+  },
+  {
+   "id": "face-aux-etats-unis-et-a-la-chine-8-entreprises-europeennes-collaborent-sur-des-",
+   "title": "Face aux États-Unis et à la Chine, 8 entreprises européennes collaborent sur des projets d'IA",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOczFLenJSZUJ4bDdMVjFuOTJUcklDdnlMWWZmWTFXZFBYZHFTSWpTM0ZJdzBEU3JtYzlYMTFMR3hnZURYVjlDZkFXODdGQmpBRFVwd0RsLW5VTW01ejlLaTRIQlRmQzBweXhrUU13ZTV4c29NLWQ1QV9TMnRCME5xQkZhTjZWNzBQQzR6Vi1DRzhnUzVuRlJ3bTA3VWQ3anB6anFnaDBFMk1XMlFHT19BbnNiblRLdVBBNzZwb0R3enhxVzJNSmtWckFWc3FITGNEbTV3QWtPZGFISkJMVzZ0X3lUbUU?oc=5",
+   "summary": "",
+   "sources": [
+    "IDNFinancials"
+   ],
+   "articles": [
+    {
+     "source": "IDNFinancials",
+     "title": "Face aux États-Unis et à la Chine, 8 entreprises européennes collaborent sur des projets d'IA",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOczFLenJSZUJ4bDdMVjFuOTJUcklDdnlMWWZmWTFXZFBYZHFTSWpTM0ZJdzBEU3JtYzlYMTFMR3hnZURYVjlDZkFXODdGQmpBRFVwd0RsLW5VTW01ejlLaTRIQlRmQzBweXhrUU13ZTV4c29NLWQ1QV9TMnRCME5xQkZhTjZWNzBQQzR6Vi1DRzhnUzVuRlJ3bTA3VWQ3anB6anFnaDBFMk1XMlFHT19BbnNiblRLdVBBNzZwb0R3enhxVzJNSmtWckFWc3FITGNEbTV3QWtPZGFISkJMVzZ0X3lUbUU?oc=5"
+    }
+   ],
+   "date": "2026-12-04T07:00:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.1
   },
   {
    "id": "publicites-frauduleuses-sur-facebook-et-instagram-bruxelles-met-en-cause-les-con",
@@ -1020,49 +1194,28 @@
    },
    "date": "2026-12-04T08:11:06.000Z",
    "categories": [],
-   "score": 4.5
+   "score": 4.1
   },
   {
-   "id": "glm-5-4-sur-mistral-cloud-hebergement-dans-l-ue-des-le-premier-jour",
-   "title": "GLM-5.4 sur Mistral Cloud : hébergement dans l’UE dès le premier jour",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96QU1HN2pHbnA0QWVSanBkcEJCWS02d3N3dEFpZU9qb2RabWVNOGpIbG50cW5VWi1pbGJFbm5ST2RNaUlzM3BaYjBRVmRLZGlrNzNRaFQ0R2xSMS1NVVd3eXhyUEdqSHNoYV9oNWpsV3U?oc=5",
+   "id": "40-000-medecins-francais-utilisent-deja-cette-ia-on-sait-desormais-pourquoi",
+   "title": "40 000 médecins français utilisent déjà cette IA : on sait désormais pourquoi",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQllvdU5uSjJIX0JwVlNpMGpNMHNZVUEzUWMtN1RRZ0d2WExJTUtlQ0pmX0R5OFJXY1NnSWxhQWc4Qm9qdURncDliTUd6OGd4bmdNS1VUMWJsVlNlcEFoeVAxZEFndFF4c1QzSEJFOU9NdFJXMWRIOVktQTMxWTNuY0NETG1pZzNNRzJMWlQwbG54MDJXM0pQckd3RlhIYkVaVXF4NlplaW4xZ0FnamM1Mk1Tdw?oc=5",
    "summary": "",
    "sources": [
-    "OrcaRouter"
+    "01net.com"
    ],
    "articles": [
     {
-     "source": "OrcaRouter",
-     "title": "GLM-5.4 sur Mistral Cloud : hébergement dans l’UE dès le premier jour",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96QU1HN2pHbnA0QWVSanBkcEJCWS02d3N3dEFpZU9qb2RabWVNOGpIbG50cW5VWi1pbGJFbm5ST2RNaUlzM3BaYjBRVmRLZGlrNzNRaFQ0R2xSMS1NVVd3eXhyUEdqSHNoYV9oNWpsV3U?oc=5"
+     "source": "01net.com",
+     "title": "40 000 médecins français utilisent déjà cette IA : on sait désormais pourquoi",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQllvdU5uSjJIX0JwVlNpMGpNMHNZVUEzUWMtN1RRZ0d2WExJTUtlQ0pmX0R5OFJXY1NnSWxhQWc4Qm9qdURncDliTUd6OGd4bmdNS1VUMWJsVlNlcEFoeVAxZEFndFF4c1QzSEJFOU9NdFJXMWRIOVktQTMxWTNuY0NETG1pZzNNRzJMWlQwbG54MDJXM0pQckd3RlhIYkVaVXF4NlplaW4xZ0FnamM1Mk1Tdw?oc=5"
     }
    ],
-   "date": "2026-12-04T06:41:24.000Z",
+   "date": "2026-12-03T11:02:28.000Z",
    "categories": [
     "IA"
    ],
-   "score": 4.4
-  },
-  {
-   "id": "face-aux-etats-unis-et-a-la-chine-8-entreprises-europeennes-collaborent-sur-des-",
-   "title": "Face aux États-Unis et à la Chine, 8 entreprises européennes collaborent sur des projets d'IA",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOczFLenJSZUJ4bDdMVjFuOTJUcklDdnlMWWZmWTFXZFBYZHFTSWpTM0ZJdzBEU3JtYzlYMTFMR3hnZURYVjlDZkFXODdGQmpBRFVwd0RsLW5VTW01ejlLaTRIQlRmQzBweXhrUU13ZTV4c29NLWQ1QV9TMnRCME5xQkZhTjZWNzBQQzR6Vi1DRzhnUzVuRlJ3bTA3VWQ3anB6anFnaDBFMk1XMlFHT19BbnNiblRLdVBBNzZwb0R3enhxVzJNSmtWckFWc3FITGNEbTV3QWtPZGFISkJMVzZ0X3lUbUU?oc=5",
-   "summary": "",
-   "sources": [
-    "IDNFinancials"
-   ],
-   "articles": [
-    {
-     "source": "IDNFinancials",
-     "title": "Face aux États-Unis et à la Chine, 8 entreprises européennes collaborent sur des projets d'IA",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOczFLenJSZUJ4bDdMVjFuOTJUcklDdnlMWWZmWTFXZFBYZHFTSWpTM0ZJdzBEU3JtYzlYMTFMR3hnZURYVjlDZkFXODdGQmpBRFVwd0RsLW5VTW01ejlLaTRIQlRmQzBweXhrUU13ZTV4c29NLWQ1QV9TMnRCME5xQkZhTjZWNzBQQzR6Vi1DRzhnUzVuRlJ3bTA3VWQ3anB6anFnaDBFMk1XMlFHT19BbnNiblRLdVBBNzZwb0R3enhxVzJNSmtWckFWc3FITGNEbTV3QWtPZGFISkJMVzZ0X3lUbUU?oc=5"
-    }
-   ],
-   "date": "2026-12-04T07:00:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.4
+   "score": 4
   },
   {
    "id": "apidays-generation-ai-2026-l-ia-en-entreprise-du-culte-de-la-performance-a-la-ma",
@@ -1089,7 +1242,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.2
+   "score": 4
   },
   {
    "id": "revolution-agentique-l-enthousiasme-a-l-epreuve-de-la-responsabilite",
@@ -1116,24 +1269,24 @@
    "categories": [
     "IA"
    ],
-   "score": 4.1
+   "score": 4
   },
   {
-   "id": "40-000-medecins-francais-utilisent-deja-cette-ia-on-sait-desormais-pourquoi",
-   "title": "40 000 médecins français utilisent déjà cette IA : on sait désormais pourquoi",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQllvdU5uSjJIX0JwVlNpMGpNMHNZVUEzUWMtN1RRZ0d2WExJTUtlQ0pmX0R5OFJXY1NnSWxhQWc4Qm9qdURncDliTUd6OGd4bmdNS1VUMWJsVlNlcEFoeVAxZEFndFF4c1QzSEJFOU9NdFJXMWRIOVktQTMxWTNuY0NETG1pZzNNRzJMWlQwbG54MDJXM0pQckd3RlhIYkVaVXF4NlplaW4xZ0FnamM1Mk1Tdw?oc=5",
+   "id": "glm-5-4-sur-mistral-cloud-hebergement-dans-l-ue-des-le-premier-jour",
+   "title": "GLM-5.4 sur Mistral Cloud : hébergement dans l’UE dès le premier jour",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96QU1HN2pHbnA0QWVSanBkcEJCWS02d3N3dEFpZU9qb2RabWVNOGpIbG50cW5VWi1pbGJFbm5ST2RNaUlzM3BaYjBRVmRLZGlrNzNRaFQ0R2xSMS1NVVd3eXhyUEdqSHNoYV9oNWpsV3U?oc=5",
    "summary": "",
    "sources": [
-    "01net.com"
+    "OrcaRouter"
    ],
    "articles": [
     {
-     "source": "01net.com",
-     "title": "40 000 médecins français utilisent déjà cette IA : on sait désormais pourquoi",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQllvdU5uSjJIX0JwVlNpMGpNMHNZVUEzUWMtN1RRZ0d2WExJTUtlQ0pmX0R5OFJXY1NnSWxhQWc4Qm9qdURncDliTUd6OGd4bmdNS1VUMWJsVlNlcEFoeVAxZEFndFF4c1QzSEJFOU9NdFJXMWRIOVktQTMxWTNuY0NETG1pZzNNRzJMWlQwbG54MDJXM0pQckd3RlhIYkVaVXF4NlplaW4xZ0FnamM1Mk1Tdw?oc=5"
+     "source": "OrcaRouter",
+     "title": "GLM-5.4 sur Mistral Cloud : hébergement dans l’UE dès le premier jour",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96QU1HN2pHbnA0QWVSanBkcEJCWS02d3N3dEFpZU9qb2RabWVNOGpIbG50cW5VWi1pbGJFbm5ST2RNaUlzM3BaYjBRVmRLZGlrNzNRaFQ0R2xSMS1NVVd3eXhyUEdqSHNoYV9oNWpsV3U?oc=5"
     }
    ],
-   "date": "2026-12-03T11:02:28.000Z",
+   "date": "2026-12-04T06:41:24.000Z",
    "categories": [
     "IA"
    ],
@@ -1190,25 +1343,54 @@
    "score": 4
   },
   {
-   "id": "asml-mistral-airbus-bmw-que-vaut-la-grande-alliance-d-industriels-pour-developpe",
-   "title": "ASML, Mistral, Airbus, BMW… Que vaut la grande alliance d’industriels pour développer l’IA en Europe ?",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMUFNYk5CWGZoTG1sYUZnZ1A3dUtQMUNuOXk4VGtPQ1BpMUVaRTVQRXQ0bXl6c0hLaS1tRTJXamxPRHFSelZmTUFkNjNWNGZUVnlyTFR3c2o5WEJ6QzQ0cExJTUZWYm1IbUdEeFJ0RENwM05QVTZ2Y2hQS0QwMGpaT3hZTllOVVE5c1FieGhYRldxdnhoa0tVTzh6eFAxdUQ2ekVPS2xGVndGMGNvVUhEZ1JUTnQyZFFjQmxJZnIzaW9rcFR2N3QwemFvVEoxbHRGeUZMWkxjQ0NGczZhLU9ESw?oc=5",
-   "summary": "",
+   "id": "gta-vi-une-commune-bretonne-figure-t-elle-dans-le-jeu-video",
+   "title": "GTA VI: une commune bretonne figure-t-elle dans le jeu vidéo ?",
+   "url": "https://www.bfmtv.com/tech/video-gta-vi-une-commune-bretonne-figure-t-elle-dans-le-jeu-video_VN-202612040667.html",
+   "summary": "Des internautes ont remarqué une île nommée \"Penmarch Isle\" sur la carte du jeu. Et Penmarc’h…C’est dans le Finistère ! Rockstar Games, l’éditeur américain du jeu, a déclaré à nos confrères de Ouest France qu’ils “ne pouvaient pas communiquer d’informations à ce sujet”.",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/yZhU2tnSR7oWmEwOJ3FTXiuoRqA=/0x0:1280x720/800x0/images/GTA-VI-une-commune-bretonne-figure-t-elle-dans-le-jeu-video-2395957.jpg",
    "sources": [
-    "Le Figaro"
+    "BFM Tech"
    ],
    "articles": [
     {
-     "source": "Le Figaro",
-     "title": "ASML, Mistral, Airbus, BMW… Que vaut la grande alliance d’industriels pour développer l’IA en Europe ?",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMUFNYk5CWGZoTG1sYUZnZ1A3dUtQMUNuOXk4VGtPQ1BpMUVaRTVQRXQ0bXl6c0hLaS1tRTJXamxPRHFSelZmTUFkNjNWNGZUVnlyTFR3c2o5WEJ6QzQ0cExJTUZWYm1IbUdEeFJ0RENwM05QVTZ2Y2hQS0QwMGpaT3hZTllOVVE5c1FieGhYRldxdnhoa0tVTzh6eFAxdUQ2ekVPS2xGVndGMGNvVUhEZ1JUTnQyZFFjQmxJZnIzaW9rcFR2N3QwemFvVEoxbHRGeUZMWkxjQ0NGczZhLU9ESw?oc=5"
+     "source": "BFM Tech",
+     "title": "GTA VI: une commune bretonne figure-t-elle dans le jeu vidéo ?",
+     "url": "https://www.bfmtv.com/tech/video-gta-vi-une-commune-bretonne-figure-t-elle-dans-le-jeu-video_VN-202612040667.html"
     }
    ],
-   "date": "2026-12-03T18:45:00.000Z",
+   "brief": {
+    "essentiel": "Des internautes ont remarqué une île nommée \"Penmarch Isle\" sur la carte du jeu.",
+    "points": [
+     "Rockstar Games, l’éditeur américain du jeu, a déclaré à nos confrères de Ouest France qu’ils “ne pouvaient pas communiquer d’informations à ce sujet”."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-04T16:41:00.000Z",
+   "categories": [
+    "Talents & nominations"
+   ],
+   "score": 3.9
+  },
+  {
+   "id": "projets-d-ia-industrielle-en-europe-cinq-axes",
+   "title": "Projets d’IA industrielle en Europe : cinq axes",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTDB4RnZwb3hZSUw4TU1RNkNFeWpVbHd0c1N4dElwa2tWY2NDS0x3eTFSendNZmcwYjJ0V2ZXRHJHYktJa28yM1drRktnU1ctQThpcWVlbjRNa3hoOU9MNkgwdWRRV0p0QnVUdEFLaEZOeTZMd0FrQkIwMXRJdU5pMHV4VnNYNEczdm9HYXZ2cExxTFV3NzhZ?oc=5",
+   "summary": "",
+   "sources": [
+    "NeoTeo"
+   ],
+   "articles": [
+    {
+     "source": "NeoTeo",
+     "title": "Projets d’IA industrielle en Europe : cinq axes",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTDB4RnZwb3hZSUw4TU1RNkNFeWpVbHd0c1N4dElwa2tWY2NDS0x3eTFSendNZmcwYjJ0V2ZXRHJHYktJa28yM1drRktnU1ctQThpcWVlbjRNa3hoOU9MNkgwdWRRV0p0QnVUdEFLaEZOeTZMd0FrQkIwMXRJdU5pMHV4VnNYNEczdm9HYXZ2cExxTFV3NzhZ?oc=5"
+    }
+   ],
+   "date": "2026-12-04T01:55:13.000Z",
    "categories": [
     "IA"
    ],
-   "score": 3.4
+   "score": 3.6
   },
   {
    "id": "cybersecurite-l-europe-n-a-plus-le-temps-d-attendre",
@@ -1226,46 +1408,6 @@
     }
    ],
    "date": "2026-12-03T17:48:44.000Z",
-   "categories": [],
-   "score": 3.3
-  },
-  {
-   "id": "mistral-crash-dynamics-crashtral-modele-de-base-physique",
-   "title": "Mistral Crash Dynamics (Crashtral) : modèle de base physique",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTEE2Qmdsa0VBd29kMWFQdUF3eE9FUmhBOVpSaWdsQXFrMi1mN2cycGJwc3pSeHdNNS1qMGxOek9FNW5TcU9VYnRrdlkwd0Jnd2NlQ2ZSUzB2cXBSVWJv?oc=5",
-   "summary": "",
-   "sources": [
-    "mistral.ai"
-   ],
-   "articles": [
-    {
-     "source": "mistral.ai",
-     "title": "Mistral Crash Dynamics (Crashtral) : modèle de base physique",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTEE2Qmdsa0VBd29kMWFQdUF3eE9FUmhBOVpSaWdsQXFrMi1mN2cycGJwc3pSeHdNNS1qMGxOek9FNW5TcU9VYnRrdlkwd0Jnd2NlQ2ZSUzB2cXBSVWJv?oc=5"
-    }
-   ],
-   "date": "2026-12-03T14:38:19.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.1
-  },
-  {
-   "id": "pme-anticiper-la-reglementation-pour-garder-les-moyens-d-entreprendre",
-   "title": "PME : anticiper la réglementation pour garder les moyens d’entreprendre",
-   "url": "https://www.maddyness.com/2026/12/03/reglementation-pme-anticiper-obligations/",
-   "summary": "",
-   "sources": [
-    "Maddyness"
-   ],
-   "articles": [
-    {
-     "source": "Maddyness",
-     "title": "PME : anticiper la réglementation pour garder les moyens d’entreprendre",
-     "url": "https://www.maddyness.com/2026/12/03/reglementation-pme-anticiper-obligations/"
-    }
-   ],
-   "date": "2026-12-03T08:00:14.000Z",
    "categories": [],
    "score": 3
   },
@@ -1291,21 +1433,63 @@
    "score": 3
   },
   {
-   "id": "avec-cette-ia-gratuite-mistral-s-attaque-a-la-fonction-la-plus-pratique-de-googl",
-   "title": "Avec cette IA gratuite, Mistral s’attaque à la fonction la plus pratique de Google Photos",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb2RxUE9lTS1CenVDLURjaHlCSXRxTkNWMWs4LXBZYmU0RjZaaGVOODRoMGtwTjQ0RzI5U3dFYVZXdndPTzFRb21pNkdkR29YSWEtNUN6QkxncVhIUl9mNTdDV3luLWdNeFk1M1NXS1h1QUNLaGFfOHBhQWFjX0lyVm9CMTBmRkFocFNucWNuTjRvbzZXQkpNNkhhaDU1UGZRdzZLbkwzcUJDX3RRV1hVVjhqT0dSNDdkSUVTZw?oc=5",
+   "id": "mistral-crash-dynamics-crashtral-modele-de-base-physique",
+   "title": "Mistral Crash Dynamics (Crashtral) : modèle de base physique",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTEE2Qmdsa0VBd29kMWFQdUF3eE9FUmhBOVpSaWdsQXFrMi1mN2cycGJwc3pSeHdNNS1qMGxOek9FNW5TcU9VYnRrdlkwd0Jnd2NlQ2ZSUzB2cXBSVWJv?oc=5",
    "summary": "",
    "sources": [
-    "PhonAndroid"
+    "mistral.ai"
    ],
    "articles": [
     {
-     "source": "PhonAndroid",
-     "title": "Avec cette IA gratuite, Mistral s’attaque à la fonction la plus pratique de Google Photos",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb2RxUE9lTS1CenVDLURjaHlCSXRxTkNWMWs4LXBZYmU0RjZaaGVOODRoMGtwTjQ0RzI5U3dFYVZXdndPTzFRb21pNkdkR29YSWEtNUN6QkxncVhIUl9mNTdDV3luLWdNeFk1M1NXS1h1QUNLaGFfOHBhQWFjX0lyVm9CMTBmRkFocFNucWNuTjRvbzZXQkpNNkhhaDU1UGZRdzZLbkwzcUJDX3RRV1hVVjhqT0dSNDdkSUVTZw?oc=5"
+     "source": "mistral.ai",
+     "title": "Mistral Crash Dynamics (Crashtral) : modèle de base physique",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTEE2Qmdsa0VBd29kMWFQdUF3eE9FUmhBOVpSaWdsQXFrMi1mN2cycGJwc3pSeHdNNS1qMGxOek9FNW5TcU9VYnRrdlkwd0Jnd2NlQ2ZSUzB2cXBSVWJv?oc=5"
     }
    ],
-   "date": "2026-12-03T10:04:00.000Z",
+   "date": "2026-12-03T14:38:19.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
+   "id": "asml-mistral-airbus-bmw-que-vaut-la-grande-alliance-d-industriels-pour-developpe",
+   "title": "ASML, Mistral, Airbus, BMW… Que vaut la grande alliance d’industriels pour développer l’IA en Europe ?",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMUFNYk5CWGZoTG1sYUZnZ1A3dUtQMUNuOXk4VGtPQ1BpMUVaRTVQRXQ0bXl6c0hLaS1tRTJXamxPRHFSelZmTUFkNjNWNGZUVnlyTFR3c2o5WEJ6QzQ0cExJTUZWYm1IbUdEeFJ0RENwM05QVTZ2Y2hQS0QwMGpaT3hZTllOVVE5c1FieGhYRldxdnhoa0tVTzh6eFAxdUQ2ekVPS2xGVndGMGNvVUhEZ1JUTnQyZFFjQmxJZnIzaW9rcFR2N3QwemFvVEoxbHRGeUZMWkxjQ0NGczZhLU9ESw?oc=5",
+   "summary": "",
+   "sources": [
+    "Le Figaro"
+   ],
+   "articles": [
+    {
+     "source": "Le Figaro",
+     "title": "ASML, Mistral, Airbus, BMW… Que vaut la grande alliance d’industriels pour développer l’IA en Europe ?",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMUFNYk5CWGZoTG1sYUZnZ1A3dUtQMUNuOXk4VGtPQ1BpMUVaRTVQRXQ0bXl6c0hLaS1tRTJXamxPRHFSelZmTUFkNjNWNGZUVnlyTFR3c2o5WEJ6QzQ0cExJTUZWYm1IbUdEeFJ0RENwM05QVTZ2Y2hQS0QwMGpaT3hZTllOVVE5c1FieGhYRldxdnhoa0tVTzh6eFAxdUQ2ekVPS2xGVndGMGNvVUhEZ1JUTnQyZFFjQmxJZnIzaW9rcFR2N3QwemFvVEoxbHRGeUZMWkxjQ0NGczZhLU9ESw?oc=5"
+    }
+   ],
+   "date": "2026-12-03T18:45:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
+   "id": "assistant-ia-mistral-mutualisation-au-sommet-adopt-ai-david-amiel-tire-le-bilan-",
+   "title": "Assistant IA, Mistral, mutualisation : au sommet \"Adopt AI\", David Amiel tire le bilan du déploiement de l'IA dans l'État",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbDdCQXdCMXJxUmt5SjJOOFAwUmJFMTJPRm4taldjc055LVdXYUxkNFc3VTFGS3Jqb2hsZkNoekxubzYyODd5WkVVVUdBcERaNDZsYzViZGtjYmhRbEU0VUVVdENFZ0tJeDBBYjItei1mOXJJbmVFQkQzM0FYTVpnZlkxVmN5a0ZxczY4VjhpOEd5V1l5M2dpaVFlak1kN0g2NkZlMlNxbHh0cVNwQ2gzR2V2cDJFcDlqZmM1ekZ2cGR3emRBTlpTNW1sN1pXZ3pPVXRiN3RuYXlPYXlhMVlRQUJtY0U?oc=5",
+   "summary": "",
+   "sources": [
+    "AEF info"
+   ],
+   "articles": [
+    {
+     "source": "AEF info",
+     "title": "Assistant IA, Mistral, mutualisation : au sommet \"Adopt AI\", David Amiel tire le bilan du déploiement de l'IA dans l'État",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbDdCQXdCMXJxUmt5SjJOOFAwUmJFMTJPRm4taldjc055LVdXYUxkNFc3VTFGS3Jqb2hsZkNoekxubzYyODd5WkVVVUdBcERaNDZsYzViZGtjYmhRbEU0VUVVdENFZ0tJeDBBYjItei1mOXJJbmVFQkQzM0FYTVpnZlkxVmN5a0ZxczY4VjhpOEd5V1l5M2dpaVFlak1kN0g2NkZlMlNxbHh0cVNwQ2gzR2V2cDJFcDlqZmM1ekZ2cGR3emRBTlpTNW1sN1pXZ3pPVXRiN3RuYXlPYXlhMVlRQUJtY0U?oc=5"
+    }
+   ],
+   "date": "2026-12-03T18:21:00.000Z",
    "categories": [
     "IA"
    ],
@@ -1333,42 +1517,42 @@
    "score": 3
   },
   {
-   "id": "ia-industrielle-huit-groupes-europeens-veulent-concevoir-leurs-propres-puces",
-   "title": "IA industrielle : huit groupes européens veulent concevoir leurs propres puces",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVlRDR2gzZnEtTGdjanFFclMzeG1wZC1VcU4tc0NJbTEwdGVUdkdibEpIa3VWMTBkWUlFVERCVHFEams3ckJfTk1wWjJKMEdhdTlTM3RhOXY5OEgycUxpSHNMNW1wc2JCOUZ3eDRjUmJIbzk3d1pSaXM5ZS1jNG9wdGljX2xiVkpxV2o3bkpPbF9rRzgtTjRQb2VWdVBzUk5o?oc=5",
+   "id": "face-a-la-domination-americaine-et-chinoise-dans-l-ia-l-europe-mise-sur-une-alli",
+   "title": "Face à la domination américaine et chinoise dans l'IA, l'Europe mise sur une alliance de huit géants industriels",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNnZ3OTRLaFl3MHN2STRzdW9BaVoyOG9kMWFGNkJxWUlpb002TUZvdHR2UGtVN0oxU3JhMG1jLXQ2b0Y5NGM0TkVDQkhRWFVWNm1yS3J2T1VMUW9nZHEwNVk5RUxiZE05THF3SzdvUnRYTE81M0hrX0loelg0RG5TSEpoT3dLa3JHMm8wZnh5ZGRmWkpOQjEyekhBa2JabDRjVGNwd1ZNd3RqREF1TDhwZldlOWdVR0EyMzB3MGlkOThZQy1sQWYwdlR3YWpKUm9yMzFBdGpKdGp5UVJzd3ZN?oc=5",
    "summary": "",
    "sources": [
-    "Libnanews"
+    "Siècle Digital"
    ],
    "articles": [
     {
-     "source": "Libnanews",
-     "title": "IA industrielle : huit groupes européens veulent concevoir leurs propres puces",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVlRDR2gzZnEtTGdjanFFclMzeG1wZC1VcU4tc0NJbTEwdGVUdkdibEpIa3VWMTBkWUlFVERCVHFEams3ckJfTk1wWjJKMEdhdTlTM3RhOXY5OEgycUxpSHNMNW1wc2JCOUZ3eDRjUmJIbzk3d1pSaXM5ZS1jNG9wdGljX2xiVkpxV2o3bkpPbF9rRzgtTjRQb2VWdVBzUk5o?oc=5"
+     "source": "Siècle Digital",
+     "title": "Face à la domination américaine et chinoise dans l'IA, l'Europe mise sur une alliance de huit géants industriels",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNnZ3OTRLaFl3MHN2STRzdW9BaVoyOG9kMWFGNkJxWUlpb002TUZvdHR2UGtVN0oxU3JhMG1jLXQ2b0Y5NGM0TkVDQkhRWFVWNm1yS3J2T1VMUW9nZHEwNVk5RUxiZE05THF3SzdvUnRYTE81M0hrX0loelg0RG5TSEpoT3dLa3JHMm8wZnh5ZGRmWkpOQjEyekhBa2JabDRjVGNwd1ZNd3RqREF1TDhwZldlOWdVR0EyMzB3MGlkOThZQy1sQWYwdlR3YWpKUm9yMzFBdGpKdGp5UVJzd3ZN?oc=5"
     }
    ],
-   "date": "2026-12-03T03:32:32.000Z",
+   "date": "2026-12-03T13:50:09.000Z",
    "categories": [
     "IA"
    ],
    "score": 3
   },
   {
-   "id": "ia-lescure-conteste-le-constat-de-bessent-sur-l-europe",
-   "title": "IA : Lescure conteste le constat de Bessent sur l'Europe",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZXZTR2J4THR5a2M4bHdXSGlOa08xb3VCNFBRV0VsSzlQVE5jRTgtd21FN29IU0xVX29XeGR2NUwweUNsX25XWWFQLTd0aGZaaWJOQ2V0eFV0LUdBdUZJN1B4bi1jYkZ6R005RnBEc25vSzhFMmJ5d1lnSV9EN1BCbnZ6ZmJTWXZNMDBYNER3?oc=5",
+   "id": "huit-grandes-entreprises-unissent-leurs-forces-pour-accelerer-la-course-europeen",
+   "title": "Huit grandes entreprises unissent leurs forces pour accélérer la course européenne à l'IA.",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN3RqdjFHWWZqcHdUM3VtWHpQZ1BYZzQ2bXR3MU9JV0pNcEk2Y0FuWC1hLXBsTzN5ZjJiZWdBb3pFaTRXOC1OdjlMMEMzYmxtaU9wbUxMbHNuVG9nb2wzSlJIbVZtUzdTMkt5dkxJS3g3ZkE5a0dHSGFqUkNsdGVVN29pYUxLbUxI?oc=5",
    "summary": "",
    "sources": [
-    "Brief IA"
+    "Vietnam.vn"
    ],
    "articles": [
     {
-     "source": "Brief IA",
-     "title": "IA : Lescure conteste le constat de Bessent sur l'Europe",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZXZTR2J4THR5a2M4bHdXSGlOa08xb3VCNFBRV0VsSzlQVE5jRTgtd21FN29IU0xVX29XeGR2NUwweUNsX25XWWFQLTd0aGZaaWJOQ2V0eFV0LUdBdUZJN1B4bi1jYkZ6R005RnBEc25vSzhFMmJ5d1lnSV9EN1BCbnZ6ZmJTWXZNMDBYNER3?oc=5"
+     "source": "Vietnam.vn",
+     "title": "Huit grandes entreprises unissent leurs forces pour accélérer la course européenne à l'IA.",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN3RqdjFHWWZqcHdUM3VtWHpQZ1BYZzQ2bXR3MU9JV0pNcEk2Y0FuWC1hLXBsTzN5ZjJiZWdBb3pFaTRXOC1OdjlMMEMzYmxtaU9wbUxMbHNuVG9nb2wzSlJIbVZtUzdTMkt5dkxJS3g3ZkE5a0dHSGFqUkNsdGVVN29pYUxLbUxI?oc=5"
     }
    ],
-   "date": "2026-12-03T13:11:22.000Z",
+   "date": "2026-12-03T09:58:05.000Z",
    "categories": [
     "IA"
    ],
@@ -1396,21 +1580,21 @@
    "score": 3
   },
   {
-   "id": "huit-grandes-entreprises-unissent-leurs-forces-pour-accelerer-la-course-europeen",
-   "title": "Huit grandes entreprises unissent leurs forces pour accélérer la course européenne à l'IA.",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN3RqdjFHWWZqcHdUM3VtWHpQZ1BYZzQ2bXR3MU9JV0pNcEk2Y0FuWC1hLXBsTzN5ZjJiZWdBb3pFaTRXOC1OdjlMMEMzYmxtaU9wbUxMbHNuVG9nb2wzSlJIbVZtUzdTMkt5dkxJS3g3ZkE5a0dHSGFqUkNsdGVVN29pYUxLbUxI?oc=5",
+   "id": "ia-lescure-conteste-le-constat-de-bessent-sur-l-europe",
+   "title": "IA : Lescure conteste le constat de Bessent sur l'Europe",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZXZTR2J4THR5a2M4bHdXSGlOa08xb3VCNFBRV0VsSzlQVE5jRTgtd21FN29IU0xVX29XeGR2NUwweUNsX25XWWFQLTd0aGZaaWJOQ2V0eFV0LUdBdUZJN1B4bi1jYkZ6R005RnBEc25vSzhFMmJ5d1lnSV9EN1BCbnZ6ZmJTWXZNMDBYNER3?oc=5",
    "summary": "",
    "sources": [
-    "Vietnam.vn"
+    "Brief IA"
    ],
    "articles": [
     {
-     "source": "Vietnam.vn",
-     "title": "Huit grandes entreprises unissent leurs forces pour accélérer la course européenne à l'IA.",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN3RqdjFHWWZqcHdUM3VtWHpQZ1BYZzQ2bXR3MU9JV0pNcEk2Y0FuWC1hLXBsTzN5ZjJiZWdBb3pFaTRXOC1OdjlMMEMzYmxtaU9wbUxMbHNuVG9nb2wzSlJIbVZtUzdTMkt5dkxJS3g3ZkE5a0dHSGFqUkNsdGVVN29pYUxLbUxI?oc=5"
+     "source": "Brief IA",
+     "title": "IA : Lescure conteste le constat de Bessent sur l'Europe",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZXZTR2J4THR5a2M4bHdXSGlOa08xb3VCNFBRV0VsSzlQVE5jRTgtd21FN29IU0xVX29XeGR2NUwweUNsX25XWWFQLTd0aGZaaWJOQ2V0eFV0LUdBdUZJN1B4bi1jYkZ6R005RnBEc25vSzhFMmJ5d1lnSV9EN1BCbnZ6ZmJTWXZNMDBYNER3?oc=5"
     }
    ],
-   "date": "2026-12-03T09:58:05.000Z",
+   "date": "2026-12-03T13:11:22.000Z",
    "categories": [
     "IA"
    ],
@@ -1444,33 +1628,6 @@
    "categories": [
     "Difficultés"
    ],
-   "score": 3
-  },
-  {
-   "id": "comment-les-entreprises-exploitent-leurs-donnees-sur-les-paiements-pour-trouver-",
-   "title": "Comment les entreprises exploitent leurs données sur les paiements pour trouver de nouveaux marchés",
-   "url": "https://www.frenchweb.fr/comment-les-entreprises-exploitent-leurs-donnees-sur-les-paiements-pour-trouver-de-nouveaux-marches/900000089?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Les couloirs commerciaux évoluent plus vite que ne peuvent le suivre les cycles stratégiques. Voici comment utiliser les données de paiement pour identifier de nouveaux marchés, tester la demande et protéger vos marges.",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/a976136d841c1daaf056381d72016a8a9a749e881eb53de8f689641dc329921f.png",
-   "sources": [
-    "FrenchWeb"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "Comment les entreprises exploitent leurs données sur les paiements pour trouver de nouveaux marchés",
-     "url": "https://www.frenchweb.fr/comment-les-entreprises-exploitent-leurs-donnees-sur-les-paiements-pour-trouver-de-nouveaux-marches/900000089?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-    }
-   ],
-   "brief": {
-    "essentiel": "Les couloirs commerciaux évoluent plus vite que ne peuvent le suivre les cycles stratégiques.",
-    "points": [
-     "Voici comment utiliser les données de paiement pour identifier de nouveaux marchés, tester la demande et protéger vos marges."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-03T06:04:49.000Z",
-   "categories": [],
    "score": 3
   }
  ]

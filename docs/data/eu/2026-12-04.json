@@ -1,11 +1,11 @@
 {
  "date": "2026-12-04",
- "generatedAt": "2026-12-04T13:48:47.399Z",
+ "generatedAt": "2026-12-04T18:23:54.320Z",
  "windowHours": 36,
  "counts": {
-  "articles": 31,
-  "raw": 49,
-  "media": 10
+  "articles": 24,
+  "raw": 40,
+  "media": 9
  },
  "scope": "eu",
  "lang": "en",
@@ -13,7 +13,7 @@
   {
    "source": "City AM",
    "ok": true,
-   "items": 5
+   "items": 6
   },
   {
    "source": "EU-Startups",
@@ -38,12 +38,12 @@
   {
    "source": "Google News · European unicorn valuation",
    "ok": true,
-   "items": 16
+   "items": 17
   },
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 64
+   "items": 30
   },
   {
    "source": "Sifted",
@@ -58,7 +58,7 @@
   {
    "source": "Tech.eu (via Google News)",
    "ok": true,
-   "items": 22
+   "items": 21
   },
   {
    "source": "TechCrunch Europe",
@@ -93,7 +93,7 @@
     "M&A & IPOs",
     "AI"
    ],
-   "score": 23.3
+   "score": 22.9
   },
   {
    "id": "vinted-aims-to-double-valuation-to-16bn-reports-say",
@@ -138,29 +138,36 @@
     "Funding",
     "Unicorns & scale-ups"
    ],
-   "score": 20.3
+   "score": 20
   },
   {
-   "id": "europe-fintech-unicorns-top-10-valuations-top-180-billion-revolut-leads",
-   "title": "Europe fintech unicorns' top 10 valuations top $180 billion, Revolut leads",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0p6NGg4emtKeUozZ09ISE04ekdzMDlIOXp6TnROWXdSOG5qeS1ZcC1XVVJYZUtPdlh4TG43SV94OU93U0owdjU3V0plNmpmNWlkYnMyNGlENXZSSkptVHg5U2pZOHE2SzNRSmJxYjh3R0VncVRwaF9SNXl3cExYMHRlQzFCak5qNUZhSGczc1o4WWRUOTQ5R0FNWmE5T2xJYUZQM1lJeS1HaThZNkdxc2tQbkd4M2s2WW8tRw?oc=5",
+   "id": "planqc-raises-series-b-led-by-scaleup-europe-fund-to-scale-neutral-atom-quantum-",
+   "title": "planqc raises Series B led by Scaleup Europe Fund to scale neutral-atom quantum computers",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWF3V2dFOXNHNmh0bi1GSl8wZkI4YTJJbmNEVjdsaXUzQXlnUkpSSnVucExHWEpiMlJUZHF2NXh2SGpuVnZUY1RVaDVFaEt2WGl6RGpGZ0U0VE5KcWV6SWViTEZ4Z3BSYUlQd2JnakN1ZmJsRkFYb3FFR25vRWVZczB6NDczMUdoamxzQlFyaEtDdVlTa1dsckYxOE5iMEgtOHhua0pQSVVuQ3NrQjlMOFZjWnRtRVh5?oc=5",
    "summary": "",
    "sources": [
-    "디지털투데이"
+    "Tech.eu",
+    "EU-Startups"
    ],
    "articles": [
     {
-     "source": "디지털투데이",
-     "title": "Europe fintech unicorns' top 10 valuations top $180 billion, Revolut leads",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0p6NGg4emtKeUozZ09ISE04ekdzMDlIOXp6TnROWXdSOG5qeS1ZcC1XVVJYZUtPdlh4TG43SV94OU93U0owdjU3V0plNmpmNWlkYnMyNGlENXZSSkptVHg5U2pZOHE2SzNRSmJxYjh3R0VncVRwaF9SNXl3cExYMHRlQzFCak5qNUZhSGczc1o4WWRUOTQ5R0FNWmE5T2xJYUZQM1lJeS1HaThZNkdxc2tQbkd4M2s2WW8tRw?oc=5"
+     "source": "Tech.eu",
+     "title": "planqc raises Series B led by Scaleup Europe Fund to scale neutral-atom quantum computers",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWF3V2dFOXNHNmh0bi1GSl8wZkI4YTJJbmNEVjdsaXUzQXlnUkpSSnVucExHWEpiMlJUZHF2NXh2SGpuVnZUY1RVaDVFaEt2WGl6RGpGZ0U0VE5KcWV6SWViTEZ4Z3BSYUlQd2JnakN1ZmJsRkFYb3FFR25vRWVZczB6NDczMUdoamxzQlFyaEtDdVlTa1dsckYxOE5iMEgtOHhua0pQSVVuQ3NrQjlMOFZjWnRtRVh5?oc=5"
+    },
+    {
+     "source": "EU-Startups",
+     "title": "JOIN Impact Fund launches today with €50 million - Europe’s first dedicated social impact fund-of-funds",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZkdXc2hybHVJbl9qVTNnNERfUVpDYW92RWMtLXFvVGZmc1FnZlBtZnJ4VWxOLUpZOVk1cHBsR3puQlk1NDI3eTlZX3hxQmhLOTZ4TENveng3ODktR2pjTkttRDFHY1lzOGhyVFB0Sm90dmZjMGc2RXVMdUJiWGNyNW9BREF3R1ZadlAzWVlrS0p3dC03cUd6T0xHelVhX1RuMHJYdE8xaG1mZ3FNVERmM2xrUlNUZm5iZUs1a2ZjTEVlUWdxUEMxQlk0aExNNUQxZ0VZ?oc=5"
     }
    ],
-   "date": "2026-12-03T04:39:57.000Z",
+   "date": "2026-12-03T09:56:05.000Z",
    "categories": [
     "Funding",
-    "Unicorns & scale-ups"
+    "Unicorns & scale-ups",
+    "Policy & ecosystem"
    ],
-   "score": 20
+   "score": 19
   },
   {
    "id": "choose-europe-700m-for-research-but-silence-on-startup-reform",
@@ -181,7 +188,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 17.2
+   "score": 17
   },
   {
    "id": "ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge",
@@ -209,7 +216,7 @@
     "Funding",
     "AI"
    ],
-   "score": 14.1
+   "score": 14
   },
   {
    "id": "einride-founders-launch-stockholm-founders-house-raise-over-25m-for-new-fund",
@@ -226,63 +233,12 @@
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQelVTVkhlSUtzajhoU3I5dkFwUnVRMmc0V3hMRDdYSlRfbXNZY2lmLWpMM2RmVDZVdlY0Q1lqc2tqR1JCSzJjR196YXh0UWptTTMzeHRwWlZ3alNGM19WU2tyUS1MelBvV0lXaGlTY2RlemVuSXFHblV1ZkVMSmhRMnJWeDVNc0FhVDBsNnZGS0lzZURLM3lrNEhIXy1BQ2ZZZDZicHg3bTYwZVE?oc=5"
     }
    ],
-   "date": "2026-12-04T11:19:49.000Z",
+   "date": "2026-12-04T11:21:52.000Z",
    "categories": [
     "Funding",
     "Policy & ecosystem"
    ],
-   "score": 13.8
-  },
-  {
-   "id": "planqc-raises-series-b-led-by-scaleup-europe-fund-to-scale-neutral-atom-quantum-",
-   "title": "planqc raises Series B led by Scaleup Europe Fund to scale neutral-atom quantum computers",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWF3V2dFOXNHNmh0bi1GSl8wZkI4YTJJbmNEVjdsaXUzQXlnUkpSSnVucExHWEpiMlJUZHF2NXh2SGpuVnZUY1RVaDVFaEt2WGl6RGpGZ0U0VE5KcWV6SWViTEZ4Z3BSYUlQd2JnakN1ZmJsRkFYb3FFR25vRWVZczB6NDczMUdoamxzQlFyaEtDdVlTa1dsckYxOE5iMEgtOHhua0pQSVVuQ3NrQjlMOFZjWnRtRVh5?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "planqc raises Series B led by Scaleup Europe Fund to scale neutral-atom quantum computers",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWF3V2dFOXNHNmh0bi1GSl8wZkI4YTJJbmNEVjdsaXUzQXlnUkpSSnVucExHWEpiMlJUZHF2NXh2SGpuVnZUY1RVaDVFaEt2WGl6RGpGZ0U0VE5KcWV6SWViTEZ4Z3BSYUlQd2JnakN1ZmJsRkFYb3FFR25vRWVZczB6NDczMUdoamxzQlFyaEtDdVlTa1dsckYxOE5iMEgtOHhua0pQSVVuQ3NrQjlMOFZjWnRtRVh5?oc=5"
-    }
-   ],
-   "date": "2026-12-03T09:56:05.000Z",
-   "categories": [
-    "Funding",
-    "Unicorns & scale-ups",
-    "Policy & ecosystem"
-   ],
-   "score": 13
-  },
-  {
-   "id": "exclusive-balderton-and-vsquared-back-suprema-in-25m-seed-round",
-   "title": "Exclusive: Balderton and Vsquared back Suprema in €25m seed round",
-   "url": "https://sifted.eu/articles/suprema-25m-seed-round-balderton/",
-   "summary": "Italian startup Suprema has raised a €25m seed round, co-led by Balderton and Vsquared, to manufacture what it says is the answer.",
-   "image": "https://images.sifted.eu/cdn-cgi/image/width=1920,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/02171414/Insieme-orizz-orange.jpg",
-   "sources": [
-    "Sifted",
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "Exclusive: Balderton and Vsquared back Suprema in €25m seed round",
-     "url": "https://sifted.eu/articles/suprema-25m-seed-round-balderton/"
-    },
-    {
-     "source": "Tech.eu",
-     "title": "Balderton and Vsquared back Italy’s Suprema with €25M for superconducting tape",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNblBnb0xLUy1yMXExcW1LRzAzSXpQUDZKZ1lnOWx1UWdfWWk4SnlQQnc4QlRZZG94U2xBRU1uVHZHNkpBb0Uyb1FyU0tGa1ZkXy0zdGFDM1ZjZXVIaWg1VDdqTGx1WThmMjk2Z1pUWmxmLXJuSFBGdlhwa1VSd1hOcVJxRkxGZ3c0LTJ6WkRFZlkxU3FxTVpMVGtvSTBKejlIUmZRMUtPMXJIdEE?oc=5"
-    }
-   ],
-   "date": "2026-12-03T05:00:27.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 12
+   "score": 13.4
   },
   {
    "id": "can-the-market-sustain-the-neolabs-benevolent-capital-s-chris-corbishley-on-euro",
@@ -305,7 +261,28 @@
     "Funding",
     "AI"
    ],
-   "score": 11.6
+   "score": 11.2
+  },
+  {
+   "id": "balderton-and-vsquared-back-italy-s-suprema-with-25m-for-superconducting-tape",
+   "title": "Balderton and Vsquared back Italy’s Suprema with €25M for superconducting tape",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNblBnb0xLUy1yMXExcW1LRzAzSXpQUDZKZ1lnOWx1UWdfWWk4SnlQQnc4QlRZZG94U2xBRU1uVHZHNkpBb0Uyb1FyU0tGa1ZkXy0zdGFDM1ZjZXVIaWg1VDdqTGx1WThmMjk2Z1pUWmxmLXJuSFBGdlhwa1VSd1hOcVJxRkxGZ3c0LTJ6WkRFZlkxU3FxTVpMVGtvSTBKejlIUmZRMUtPMXJIdEE?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Balderton and Vsquared back Italy’s Suprema with €25M for superconducting tape",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNblBnb0xLUy1yMXExcW1LRzAzSXpQUDZKZ1lnOWx1UWdfWWk4SnlQQnc4QlRZZG94U2xBRU1uVHZHNkpBb0Uyb1FyU0tGa1ZkXy0zdGFDM1ZjZXVIaWg1VDdqTGx1WThmMjk2Z1pUWmxmLXJuSFBGdlhwa1VSd1hOcVJxRkxGZ3c0LTJ6WkRFZlkxU3FxTVpMVGtvSTBKejlIUmZRMUtPMXJIdEE?oc=5"
+    }
+   ],
+   "date": "2026-12-03T07:00:53.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 10
   },
   {
    "id": "13-cybersecurity-startups-to-watch-according-to-vcs",
@@ -333,29 +310,7 @@
    "categories": [
     "Policy & ecosystem"
    ],
-   "score": 9.8
-  },
-  {
-   "id": "dutch-startup-inspace-raises-7-5-million-to-automate-seo-and-geo-in-the-age-of-a",
-   "title": "Dutch startup InSpace raises €7.5 million to automate SEO and GEO in the age of AI search",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOFQ2alhSQkczdnd1RWNMclZRQ1k4MmNmRmVLNE5zc1lORzFvZzBGbzFmb05vcF9RV3pMYWF5dWpTd3h6Ulc0V1V6T3l1dmgzaFBrNGpTQXh0YmdHWXZ2Q1daSWpSeXVwcVYwZXoxZ1cyRS1QQkJVSVh2Y2FMOW1IdnZrNjk4UkU5QTM5S1VlS2NjaHUwdDJlbVhWSy1BZVFEbXFzQW1WNE1ZdGVqSWEtMHNwcDRRWHozSHotNmZ2azI5RGFT?oc=5",
-   "summary": "",
-   "sources": [
-    "EU-Startups"
-   ],
-   "articles": [
-    {
-     "source": "EU-Startups",
-     "title": "Dutch startup InSpace raises €7.5 million to automate SEO and GEO in the age of AI search",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOFQ2alhSQkczdnd1RWNMclZRQ1k4MmNmRmVLNE5zc1lORzFvZzBGbzFmb05vcF9RV3pMYWF5dWpTd3h6Ulc0V1V6T3l1dmgzaFBrNGpTQXh0YmdHWXZ2Q1daSWpSeXVwcVYwZXoxZ1cyRS1QQkJVSVh2Y2FMOW1IdnZrNjk4UkU5QTM5S1VlS2NjaHUwdDJlbVhWSy1BZVFEbXFzQW1WNE1ZdGVqSWEtMHNwcDRRWHozSHotNmZ2azI5RGFT?oc=5"
-    }
-   ],
-   "date": "2026-12-04T09:37:49.000Z",
-   "categories": [
-    "Funding",
-    "AI"
-   ],
-   "score": 9.7
+   "score": 9.4
   },
   {
    "id": "circeus-acquires-testersuite-to-bring-ai-to-software-testing-and-governance",
@@ -394,11 +349,11 @@
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaWZ4bkRFd3N0OEZZT0xHcWFnWWJkQXhCdjB3NmRJOThEVnFHUjFURnFLeHVHQUxUOTNsQzJhZll3OVpNV0ZXa1F4cWxnTktMLW4zVmM5a1h2ZWtydDNndTVsWUROZlJVN1Fka2ZFMHdwUXk5eTFYVDFqZUxoNXg1MWN3d05xbU95U0RzTFhlVGxOSDJBVV84?oc=5"
     }
    ],
-   "date": "2026-12-04T12:07:08.000Z",
+   "date": "2026-12-04T12:11:31.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 8.9
+   "score": 8.5
   },
   {
    "id": "munich-s-olivaw-raises-b2venture-led-seed-round-to-unify-robot-fleets",
@@ -422,6 +377,27 @@
    "score": 8
   },
   {
+   "id": "weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-th",
+   "title": "Weekly funding round-up! All of the European startup funding rounds we tracked this week (Nov. 30 – Dec. 04)",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVmZ6YXFtUTBVcUo0VEk5NzlWbThiVTJaQm1hSk1CaVYxczNOTkRINGZrQXVWd2FyNExodVNMaURCVXU3WDBVOHpHdFIzM2RQbTVvbHd1S2xKbUMtWmE0b1dHWExfMGswOUtFT0ZUazJOcllOcV9UX2N2a3lpWGxqVGQzRUd2VmRHdTdHMDlzUXNfTjdXXzdiYXRUaV9maEp5UnBCUGlURkY4bl9GQjh6ZkI4bVB6YjQ2RkJ3d0d6RlgyWXZpS2w5YnFiNUI1TlZUazNhbg?oc=5",
+   "summary": "",
+   "sources": [
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
+     "title": "Weekly funding round-up! All of the European startup funding rounds we tracked this week (Nov. 30 – Dec. 04)",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVmZ6YXFtUTBVcUo0VEk5NzlWbThiVTJaQm1hSk1CaVYxczNOTkRINGZrQXVWd2FyNExodVNMaURCVXU3WDBVOHpHdFIzM2RQbTVvbHd1S2xKbUMtWmE0b1dHWExfMGswOUtFT0ZUazJOcllOcV9UX2N2a3lpWGxqVGQzRUd2VmRHdTdHMDlzUXNfTjdXXzdiYXRUaV9maEp5UnBCUGlURkY4bl9GQjh6ZkI4bVB6YjQ2RkJ3d0d6RlgyWXZpS2w5YnFiNUI1TlZUazNhbg?oc=5"
+    }
+   ],
+   "date": "2026-12-04T16:08:38.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 7.8
+  },
+  {
    "id": "lithuania-tech-eu",
    "title": "Lithuania - Tech.eu",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KbjJUWkZRWlYtYjZzSG1Hc3J0Z3BJRE41Vi1DQkprYmVuTDRRSUFKeVZLbkxxRXRFaF9JV1kyVnF2aXZQYlRiSVZVWQ?oc=5",
@@ -440,34 +416,7 @@
    "categories": [
     "Policy & ecosystem"
    ],
-   "score": 7.8
-  },
-  {
-   "id": "aikido-quadruples-its-valuation-to-4b-becoming-europe-s-most-valuable-cybersecur",
-   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObDdsQWZxTHRRTDdwVEFHbXNKOVpTNVFMZUp0YjJuQWE1UkUtejBUNFdETGJNYlpwOTJJcUNsdHFXTWVheFJzY2k3WWdKazJxVlpYbW9xWVpSc3A0VkpNZzhEQy1XQUVtY0FxUUdvc19lanRYQTFmWFpyRkRBUV9VSjVoN1hRZ2pHV2pPa1B6LXlnb0h1Y1hmbUYzN1ZZUTV2Z19Ua013?oc=5",
-   "summary": "",
-   "sources": [
-    "Yahoo Finance",
-    "TechCrunch"
-   ],
-   "articles": [
-    {
-     "source": "Yahoo Finance",
-     "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObDdsQWZxTHRRTDdwVEFHbXNKOVpTNVFMZUp0YjJuQWE1UkUtejBUNFdETGJNYlpwOTJJcUNsdHFXTWVheFJzY2k3WWdKazJxVlpYbW9xWVpSc3A0VkpNZzhEQy1XQUVtY0FxUUdvc19lanRYQTFmWFpyRkRBUV9VSjVoN1hRZ2pHV2pPa1B6LXlnb0h1Y1hmbUYzN1ZZUTV2Z19Ua013?oc=5"
-    },
-    {
-     "source": "TechCrunch",
-     "title": "Aikido quadruples its valuation to $4B, becoming Europe's most valuable cybersecurity startup",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcjdBcjRESlVfdURzRGtSbUx2UnAwSGZFVTdLeE5lWENtZlFpVUZJMlpzME5kb21tV3dhMVA2WVptcF9KYUs4UnJtdzcxMEVyMnVMWUdoQ0E2RXZJeHA4OG9kaFV1NFFqeTdXUGFwUUZySFNpeFRZZWk2dXdpMEJEWVUxWkcxM1hWeTZvV3lMdVhzaHpCY1pianY4ODZQVUYwck4tYmgyTFZ2NlhrajhPaXVsLXFyX01NYldNOWZFOHgxTXc?oc=5"
-    }
-   ],
-   "date": "2026-12-03T16:27:49.000Z",
-   "categories": [
-    "Unicorns & scale-ups"
-   ],
-   "score": 7.2
+   "score": 7.4
   },
   {
    "id": "northern-gritstone-becomes-first-uk-spinout-focused-vc-to-appoint-us-based-ventu",
@@ -513,25 +462,73 @@
    "score": 7
   },
   {
-   "id": "gemell-raises-1-3m-to-cut-textile-sampling-waste-with-digital-twins",
-   "title": "Gemell raises €1.3M to cut textile sampling waste with digital twins",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ3hLWmxBNEw5Xy1iVC1BczV2MzVkeGhXclkyNEd0YTdDdFpyVy0zM1RNV3VnUndMSlJKZVN4TmpWV1RCSklsTl9TbGVMQ2hiYlRVQ0ZrVldCQUN6OW90RXRNcEZsQThLRjNFZkpVTWhhMW9OSmU5RDhqX3ZqaE1sWm5EakIzVFFJcjZ0QUJCR0xWZnpSeG44UXdHZUdXQQ?oc=5",
+   "id": "aikido-quadruples-its-valuation-to-4b-becoming-europe-s-most-valuable-cybersecur",
+   "title": "Aikido quadruples its valuation to $4B, becoming Europe's most valuable cybersecurity startup",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcjdBcjRESlVfdURzRGtSbUx2UnAwSGZFVTdLeE5lWENtZlFpVUZJMlpzME5kb21tV3dhMVA2WVptcF9KYUs4UnJtdzcxMEVyMnVMWUdoQ0E2RXZJeHA4OG9kaFV1NFFqeTdXUGFwUUZySFNpeFRZZWk2dXdpMEJEWVUxWkcxM1hWeTZvV3lMdVhzaHpCY1pianY4ODZQVUYwck4tYmgyTFZ2NlhrajhPaXVsLXFyX01NYldNOWZFOHgxTXc?oc=5",
    "summary": "",
    "sources": [
-    "Tech.eu"
+    "TechCrunch",
+    "Yahoo Finance"
    ],
    "articles": [
     {
-     "source": "Tech.eu",
-     "title": "Gemell raises €1.3M to cut textile sampling waste with digital twins",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ3hLWmxBNEw5Xy1iVC1BczV2MzVkeGhXclkyNEd0YTdDdFpyVy0zM1RNV3VnUndMSlJKZVN4TmpWV1RCSklsTl9TbGVMQ2hiYlRVQ0ZrVldCQUN6OW90RXRNcEZsQThLRjNFZkpVTWhhMW9OSmU5RDhqX3ZqaE1sWm5EakIzVFFJcjZ0QUJCR0xWZnpSeG44UXdHZUdXQQ?oc=5"
+     "source": "TechCrunch",
+     "title": "Aikido quadruples its valuation to $4B, becoming Europe's most valuable cybersecurity startup",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcjdBcjRESlVfdURzRGtSbUx2UnAwSGZFVTdLeE5lWENtZlFpVUZJMlpzME5kb21tV3dhMVA2WVptcF9KYUs4UnJtdzcxMEVyMnVMWUdoQ0E2RXZJeHA4OG9kaFV1NFFqeTdXUGFwUUZySFNpeFRZZWk2dXdpMEJEWVUxWkcxM1hWeTZvV3lMdVhzaHpCY1pianY4ODZQVUYwck4tYmgyTFZ2NlhrajhPaXVsLXFyX01NYldNOWZFOHgxTXc?oc=5"
+    },
+    {
+     "source": "Yahoo Finance",
+     "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObDdsQWZxTHRRTDdwVEFHbXNKOVpTNVFMZUp0YjJuQWE1UkUtejBUNFdETGJNYlpwOTJJcUNsdHFXTWVheFJzY2k3WWdKazJxVlpYbW9xWVpSc3A0VkpNZzhEQy1XQUVtY0FxUUdvc19lanRYQTFmWFpyRkRBUV9VSjVoN1hRZ2pHV2pPa1B6LXlnb0h1Y1hmbUYzN1ZZUTV2Z19Ua013?oc=5"
     }
    ],
-   "date": "2026-12-03T06:01:13.000Z",
+   "date": "2026-12-03T16:27:49.000Z",
    "categories": [
-    "Funding"
+    "Unicorns & scale-ups"
    ],
    "score": 7
+  },
+  {
+   "id": "exclusive-vc-firm-dawn-capital-scraps-plans-for-next-fund",
+   "title": "Exclusive: VC firm Dawn Capital scraps plans for next fund",
+   "url": "https://sifted.eu/articles/dawn-capital-scraps-next-fund-departures/",
+   "summary": "",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "Exclusive: VC firm Dawn Capital scraps plans for next fund",
+     "url": "https://sifted.eu/articles/dawn-capital-scraps-next-fund-departures/"
+    }
+   ],
+   "date": "2026-12-04T16:00:53.000Z",
+   "categories": [
+    "Policy & ecosystem"
+   ],
+   "score": 6.8
+  },
+  {
+   "id": "british-bank-acquires-birmingham-startup-lender-for-its-u-s-headquarters",
+   "title": "British bank acquires Birmingham startup lender for its U.S. headquarters",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSjJfMlNGVDZvektvQ2NoVUFtSzVvTVFpSUhhZ2FxQW5wS20wWUtsSlJRUHBBWWxYdEt5RXpCR0dTUGVFOXdXQ2R2cndTVGZlVV9vWTJfRjNVLVBlN0JQeWpjSkxjSmV3R2lOVmZnaUNNcmNRT2dEU2pPemhVZUY0bEd4aENsaXRFajZQNkQtT2tDR3JrZHNnQVJyRzZtZm5tYXFz?oc=5",
+   "summary": "",
+   "sources": [
+    "Crain's Detroit"
+   ],
+   "articles": [
+    {
+     "source": "Crain's Detroit",
+     "title": "British bank acquires Birmingham startup lender for its U.S. headquarters",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSjJfMlNGVDZvektvQ2NoVUFtSzVvTVFpSUhhZ2FxQW5wS20wWUtsSlJRUHBBWWxYdEt5RXpCR0dTUGVFOXdXQ2R2cndTVGZlVV9vWTJfRjNVLVBlN0JQeWpjSkxjSmV3R2lOVmZnaUNNcmNRT2dEU2pPemhVZUY0bEd4aENsaXRFajZQNkQtT2tDR3JrZHNnQVJyRzZtZm5tYXFz?oc=5"
+    }
+   ],
+   "date": "2026-12-03T18:25:00.000Z",
+   "categories": [
+    "M&A & IPOs"
+   ],
+   "score": 6
   },
   {
    "id": "poland-leads-europe-in-share-of-advanced-ai-experts-as-tech-ecosystem-reaches-eu",
@@ -553,28 +550,7 @@
     "AI",
     "Policy & ecosystem"
    ],
-   "score": 6.4
-  },
-  {
-   "id": "british-bank-acquires-birmingham-startup-lender-for-its-u-s-headquarters",
-   "title": "British bank acquires Birmingham startup lender for its U.S. headquarters",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSjJfMlNGVDZvektvQ2NoVUFtSzVvTVFpSUhhZ2FxQW5wS20wWUtsSlJRUHBBWWxYdEt5RXpCR0dTUGVFOXdXQ2R2cndTVGZlVV9vWTJfRjNVLVBlN0JQeWpjSkxjSmV3R2lOVmZnaUNNcmNRT2dEU2pPemhVZUY0bEd4aENsaXRFajZQNkQtT2tDR3JrZHNnQVJyRzZtZm5tYXFz?oc=5",
-   "summary": "",
-   "sources": [
-    "Crain's Detroit"
-   ],
-   "articles": [
-    {
-     "source": "Crain's Detroit",
-     "title": "British bank acquires Birmingham startup lender for its U.S. headquarters",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSjJfMlNGVDZvektvQ2NoVUFtSzVvTVFpSUhhZ2FxQW5wS20wWUtsSlJRUHBBWWxYdEt5RXpCR0dTUGVFOXdXQ2R2cndTVGZlVV9vWTJfRjNVLVBlN0JQeWpjSkxjSmV3R2lOVmZnaUNNcmNRT2dEU2pPemhVZUY0bEd4aENsaXRFajZQNkQtT2tDR3JrZHNnQVJyRzZtZm5tYXFz?oc=5"
-    }
-   ],
-   "date": "2026-12-03T18:25:00.000Z",
-   "categories": [
-    "M&A & IPOs"
-   ],
-   "score": 6.4
+   "score": 6
   },
   {
    "id": "european-tech-funding-nearly-doubles-to-11-9b-in-november",
@@ -593,7 +569,7 @@
    ],
    "date": "2026-12-04T12:52:18.000Z",
    "categories": [],
-   "score": 5.9
+   "score": 5.5
   },
   {
    "id": "the-uk-growth-stage-market-mapped",
@@ -612,87 +588,7 @@
    ],
    "date": "2026-12-04T05:00:08.000Z",
    "categories": [],
-   "score": 5.3
-  },
-  {
-   "id": "exclusive-over-70-vc-firms-vulnerable-to-email-spoofing",
-   "title": "Exclusive: Over 70 VC firms vulnerable to email spoofing",
-   "url": "https://sifted.eu/articles/vc-firms-email-spoofing/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "Exclusive: Over 70 VC firms vulnerable to email spoofing",
-     "url": "https://sifted.eu/articles/vc-firms-email-spoofing/"
-    }
-   ],
-   "date": "2026-12-03T05:00:06.000Z",
-   "categories": [
-    "Policy & ecosystem"
-   ],
-   "score": 5
-  },
-  {
-   "id": "making-water-out-of-thin-air-how-diluvian-is-tackling-military-logistics-and-wat",
-   "title": "Making water out of thin air: How Diluvian is tackling military logistics and water sovereignty",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTnkzRzQyQkhuTWpiVkFOMXlhdzNob3NpWXBMc0lwbGlQcE8yTkpLcUczZlZldUlFSjVMaEI1NGJvVFhuT29OTWgzOXVEQ0gyTFRnMnJsblF1dThkdkYzVEdVYVllWVZEYUk3Mnktemx0OU1DTS00RUVkT1JNS1AzbnYwcnJoeXRBUzVWT0tWaXkxTm00YTBMVV9EYXJxVjJrMUk2eURjVUF1ZW4xTzhNenJadTdDZkFaZjdpSTZmVQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Making water out of thin air: How Diluvian is tackling military logistics and water sovereignty",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTnkzRzQyQkhuTWpiVkFOMXlhdzNob3NpWXBMc0lwbGlQcE8yTkpLcUczZlZldUlFSjVMaEI1NGJvVFhuT29OTWgzOXVEQ0gyTFRnMnJsblF1dThkdkYzVEdVYVllWVZEYUk3Mnktemx0OU1DTS00RUVkT1JNS1AzbnYwcnJoeXRBUzVWT0tWaXkxTm00YTBMVV9EYXJxVjJrMUk2eURjVUF1ZW4xTzhNenJadTdDZkFaZjdpSTZmVQ?oc=5"
-    }
-   ],
-   "date": "2026-12-03T05:00:40.000Z",
-   "categories": [
-    "Policy & ecosystem"
-   ],
-   "score": 5
-  },
-  {
-   "id": "most-european-startups-will-be-locked-out-of-the-robotics-revolution",
-   "title": "Most European startups will be locked out of the robotics revolution",
-   "url": "https://sifted.eu/articles/most-european-startups-will-be-locked-out-of-the-robotics-revolution/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "Most European startups will be locked out of the robotics revolution",
-     "url": "https://sifted.eu/articles/most-european-startups-will-be-locked-out-of-the-robotics-revolution/"
-    }
-   ],
-   "date": "2026-12-03T05:00:51.000Z",
-   "categories": [],
-   "score": 4
-  },
-  {
-   "id": "cleantech-europe-s-10-most-funded-companies-in-h1-2026",
-   "title": "Cleantech: Europe’s 10 most-funded companies in H1 2026",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGl4NEt1ckxRdjJwZy0zUXRBYy1uS0dBR3pvbl80RkpKSlVoUHZPdGhiNXRJTHRZbzg1YnhrallETHhLM3dRVzZIUy10b0VYSFhMb2pRcll2WnktWF9URTBhd0JyVGZ0anFNQXJZZW51MzBDa1B3Ul9ONWlxN1lKd0U1dVRoeGFT?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Cleantech: Europe’s 10 most-funded companies in H1 2026",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGl4NEt1ckxRdjJwZy0zUXRBYy1uS0dBR3pvbl80RkpKSlVoUHZPdGhiNXRJTHRZbzg1YnhrallETHhLM3dRVzZIUy10b0VYSFhMb2pRcll2WnktWF9URTBhd0JyVGZ0anFNQXJZZW51MzBDa1B3Ul9ONWlxN1lKd0U1dVRoeGFT?oc=5"
-    }
-   ],
-   "date": "2026-12-03T11:01:07.000Z",
-   "categories": [],
-   "score": 4
+   "score": 4.9
   },
   {
    "id": "blueprint-for-growth-a-cfo-s-lessons-on-scaling",
@@ -710,44 +606,6 @@
     }
    ],
    "date": "2026-12-03T09:36:27.000Z",
-   "categories": [],
-   "score": 3
-  },
-  {
-   "id": "the-lord-of-the-rings-inspired-startup-aiming-to-use-robots-to-rebuild-stone-cit",
-   "title": "The Lord of the Rings-inspired startup aiming to use robots to rebuild stone cities",
-   "url": "https://sifted.eu/articles/gondor-stone-masonry-robot-rebuild-exclusive/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "The Lord of the Rings-inspired startup aiming to use robots to rebuild stone cities",
-     "url": "https://sifted.eu/articles/gondor-stone-masonry-robot-rebuild-exclusive/"
-    }
-   ],
-   "date": "2026-12-03T05:00:37.000Z",
-   "categories": [],
-   "score": 3
-  },
-  {
-   "id": "what-s-next-in-biotech-and-why-investors-are-coming-back",
-   "title": "What’s next in biotech — and why investors are coming back",
-   "url": "https://sifted.eu/articles/whats-next-in-biotech-and-why-investors-are-coming-back/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "What’s next in biotech — and why investors are coming back",
-     "url": "https://sifted.eu/articles/whats-next-in-biotech-and-why-investors-are-coming-back/"
-    }
-   ],
-   "date": "2026-12-03T05:00:36.000Z",
    "categories": [],
    "score": 3
   }
