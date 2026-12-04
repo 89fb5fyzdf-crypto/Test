@@ -1,10 +1,10 @@
 {
  "date": "2026-12-04",
- "generatedAt": "2026-12-04T09:43:57.051Z",
+ "generatedAt": "2026-12-04T13:48:47.399Z",
  "windowHours": 36,
  "counts": {
-  "articles": 30,
-  "raw": 62,
+  "articles": 31,
+  "raw": 49,
   "media": 10
  },
  "scope": "eu",
@@ -13,17 +13,17 @@
   {
    "source": "City AM",
    "ok": true,
-   "items": 8
+   "items": 5
   },
   {
    "source": "EU-Startups",
-   "ok": true,
-   "items": 10
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "Financial Times",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "source": "Google News · Europe scaleup mega round billion",
@@ -33,7 +33,7 @@
   {
    "source": "Google News · European startup raises Series",
    "ok": true,
-   "items": 49
+   "items": 29
   },
   {
    "source": "Google News · European unicorn valuation",
@@ -43,7 +43,7 @@
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 30
+   "items": 64
   },
   {
    "source": "Sifted",
@@ -52,13 +52,13 @@
   },
   {
    "source": "Tech.eu",
-   "ok": true,
-   "items": 20
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "Tech.eu (via Google News)",
    "ok": true,
-   "items": 21
+   "items": 22
   },
   {
    "source": "TechCrunch Europe",
@@ -67,8 +67,8 @@
   },
   {
    "source": "UKTN",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 10
   }
  ],
  "items": [
@@ -93,66 +93,7 @@
     "M&A & IPOs",
     "AI"
    ],
-   "score": 23.6
-  },
-  {
-   "id": "planqc-raises-series-b-led-by-scaleup-europe-fund-to-scale-neutral-atom-quantum-",
-   "title": "planqc raises Series B led by Scaleup Europe Fund to scale neutral-atom quantum computers",
-   "url": "https://tech.eu/2026/12/03/planqc-raises-series-b-led-by-scaleup-europe-fund-to-scale-neutral-atom-quantum-computers/",
-   "summary": "Developer and manufacturer of neutral-atom quantum computers planqc, today announced the first stage of its Series B financing, co-led by the Scaleup Europe Fund. planqc builds digital quantum compute...",
-   "image": "https://cdn.tech.eu/uploads/2026/12/download-947.png",
-   "sources": [
-    "Tech.eu",
-    "EU-Startups",
-    "www.trendingtopics.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "planqc raises Series B led by Scaleup Europe Fund to scale neutral-atom quantum computers",
-     "url": "https://tech.eu/2026/12/03/planqc-raises-series-b-led-by-scaleup-europe-fund-to-scale-neutral-atom-quantum-computers/"
-    },
-    {
-     "source": "EU-Startups",
-     "title": "JOIN Impact Fund launches today with €50 million – Europe’s first dedicated social impact fund-of-funds",
-     "url": "https://www.eu-startups.com/2026/12/join-impact-fund-launches-today-with-e50-million-europes-first-dedicated-social-impact-fund-of-funds/"
-    },
-    {
-     "source": "www.trendingtopics.eu",
-     "title": "Planqc Brings In Europe’s Scaleup Fund to Mass-Produce Quantum Computers",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43Z0R1MGM0ei1KNk1yZUN1aGFQTDllSWxOX3RuQjRUMkVmUGQydGhHazNFNmFlWjlyMF96QnlNdXZnVEMxMTJBRmM0NjBMalJPSS1rQ0xubDVUcFhfOU1NQlVaREdadER3YWF0bnVYaDZqUQ?oc=5"
-    }
-   ],
-   "brief": {
-    "essentiel": "The company was founded in 2022 as a spin-off of the Max Planck Institute of Quantum Optics (MPQ) and LMU.",
-    "points": [
-     "Dutch impact investor Wire Group has today launched the “ first European fund-of-funds dedicated to social impact “; JOIN Impact Fund, with an initial size of €50 million and a specific focus on the Benelaux – aiming to grow to €100 million over the next year.",
-     "Targeting €5 billion, the Fund brings together public and private capital and invests across deeptech, AI apps and Life Sciences.",
-     "Germany’s Ananda Impact Ventures secured a €73 million first close for its fifth impact fund, the UK’s Eka Ventures closed its €91.5 million second fund, and Sweden’s Norrsken Evolve closed at €62 million while expanding its presence in the Netherlands.",
-     "Dutch investor LUMO Labs also secured a €6 million commitment in March, following fellow Dutch firm Rubio Impact Ventures’ €70 million-plus fund announcement in November 2025."
-    ],
-    "facts": [
-     {
-      "key": "amount",
-      "value": "€640 million"
-     },
-     {
-      "key": "round",
-      "value": "Series B"
-     },
-     {
-      "key": "investors",
-      "value": "Scaleup Europe Fund"
-     }
-    ]
-   },
-   "date": "2026-12-03T07:28:35.000Z",
-   "categories": [
-    "Funding",
-    "Unicorns & scale-ups",
-    "Policy & ecosystem"
-   ],
-   "score": 21.2
+   "score": 23.3
   },
   {
    "id": "vinted-aims-to-double-valuation-to-16bn-reports-say",
@@ -175,7 +116,7 @@
     "Funding",
     "Unicorns & scale-ups"
    ],
-   "score": 21.1
+   "score": 21
   },
   {
    "id": "belgium-s-aikido-quadruples-valuation-to-4-billion-overtaking-nord-security-as-e",
@@ -197,7 +138,7 @@
     "Funding",
     "Unicorns & scale-ups"
    ],
-   "score": 20.6
+   "score": 20.3
   },
   {
    "id": "europe-fintech-unicorns-top-10-valuations-top-180-billion-revolut-leads",
@@ -224,9 +165,8 @@
   {
    "id": "choose-europe-700m-for-research-but-silence-on-startup-reform",
    "title": "Choose Europe: €700M for research, but silence on startup reform",
-   "url": "https://tech.eu/2026/12/03/choose-europe-eur700m-for-research-but-silence-on-startup-reform/",
-   "summary": "The European Commission and the German Federal Government today jointly hosted the second high-level Choose Europe conference, Advancing Research, Innovation and Talent, at Ludwig-Maximilians-Universi...",
-   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-53-391.png",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd2lEcm5PUmxDdkhkb1E3VndyTUxYUkpWd0tuYlhSbHpZMk85SHhYcWVaaWYyandUREl3d1I1T1F3T1FfRnd6VUlLdEdnUF9Dc1d4VmV2OWR6aS1SWHlFOEc0b1V3QkFRdnZ4YUNfNW81aWM0elB4dTdDVlRza3JvWmY2dWJHQ19QR205MjdJSS1odG5odG5B?oc=5",
+   "summary": "",
    "sources": [
     "Tech.eu"
    ],
@@ -234,37 +174,20 @@
     {
      "source": "Tech.eu",
      "title": "Choose Europe: €700M for research, but silence on startup reform",
-     "url": "https://tech.eu/2026/12/03/choose-europe-eur700m-for-research-but-silence-on-startup-reform/"
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd2lEcm5PUmxDdkhkb1E3VndyTUxYUkpWd0tuYlhSbHpZMk85SHhYcWVaaWYyandUREl3d1I1T1F3T1FfRnd6VUlLdEdnUF9Dc1d4VmV2OWR6aS1SWHlFOEc0b1V3QkFRdnZ4YUNfNW81aWM0elB4dTdDVlRza3JvWmY2dWJHQ19QR205MjdJSS1odG5odG5B?oc=5"
     }
    ],
-   "brief": {
-    "essentiel": "The European Commission and the German Federal Government today jointly hosted the second high-level Choose Europe conference, Advancing Research, Innovation and Talent, at Ludwig-Maximilians-Universität in Munich.",
-    "points": [
-     "In her address, von der Leyen announced an additional €700 million in funding for the European Research Council (ERC), outlined measures to improve researcher mobility, and highlighted Europe's efforts to close the scaleup funding gap.",
-     "The conference brought together European Commission President Ursula von der Leyen, German Chancellor Friedrich Merz, European Commissioner for Startups, Research and Innovation Ekaterina Zaharieva, and representatives from academia, research institutions, government and industry.",
-     "Launched in May 2025, the Choose Europe initiative brings together more than 100 European, national and regional funding programmes to attract and retain international talent, strengthen Europe's research and innovation ecosystem, and promote academic freedom.",
-     "Scaleup Europe Fund backs Munich quantum startup planqc Von der Leyen said Europe was expected to record its second-highest annual level of venture capital investment in 2026, but acknowledged that access to growth capital remained a structural weakness."
-    ],
-    "facts": [
-     {
-      "key": "amount",
-      "value": "€700M"
-     }
-    ]
-   },
-   "date": "2026-12-03T15:32:17.000Z",
+   "date": "2026-12-03T16:21:45.000Z",
    "categories": [
-    "Funding",
-    "Policy & ecosystem"
+    "Funding"
    ],
-   "score": 19.5
+   "score": 17.2
   },
   {
    "id": "ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge",
    "title": "Ex-DeepMind researchers get Nvidia and Plural backing for UK AI startup Hiverge",
-   "url": "https://tech.eu/2026/12/03/ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge/",
-   "summary": "US chip giant Nvidia and operator-led European VC Plural are backing a UK AI startup founded by former Google DeepMind scientists, which is using AI to find better ways for software to perform calcula...",
-   "image": "https://cdn.tech.eu/uploads/2026/12/smart-3-336.jpg",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObzN3WHF3QXhlbGN6U1BEc0ZTZ2pPZEdVMlVtU2VDSXQwN2hlMnhKWkQ5VDZWa3BVUVQ3dVVzUFBxNFdweGtkTnBxVDdwVlJSSjFJQlFhTHZRWEYxN21nWGt6aGxEWUIwMXRxN1JWUUkzMWNOdWJkZ1EzbU9nTHdSbGNEVTlySGwyOXd6TW9OR09sTzY2aGdSU1dWMld6Y1Rzd1pwVTFQeVRYbkE?oc=5",
+   "summary": "",
    "sources": [
     "Tech.eu",
     "EU-Startups"
@@ -273,90 +196,88 @@
     {
      "source": "Tech.eu",
      "title": "Ex-DeepMind researchers get Nvidia and Plural backing for UK AI startup Hiverge",
-     "url": "https://tech.eu/2026/12/03/ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge/"
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObzN3WHF3QXhlbGN6U1BEc0ZTZ2pPZEdVMlVtU2VDSXQwN2hlMnhKWkQ5VDZWa3BVUVQ3dVVzUFBxNFdweGtkTnBxVDdwVlJSSjFJQlFhTHZRWEYxN21nWGt6aGxEWUIwMXRxN1JWUUkzMWNOdWJkZ1EzbU9nTHdSbGNEVTlySGwyOXd6TW9OR09sTzY2aGdSU1dWMld6Y1Rzd1pwVTFQeVRYbkE?oc=5"
     },
     {
      "source": "EU-Startups",
      "title": "NVIDIA backs British AI startup Hiverge in €37 million round to accelerate algorithm discovery",
-     "url": "https://www.eu-startups.com/2026/12/nvidia-backs-british-ai-startup-hiverge-in-e37-million-round-to-accelerate-algorithm-discovery/"
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORmNvX21hVnZORmZ2NXo3bG9iSUFub0I4eXMwR2ZzYmFtSG4yUnNBb1h4dlFCRjJ3Mm9Zc19OZDFFUng3N204YzltTmVYYTF1cXlQaWRDYVc2X012UnBYa3FRbFhOTHp5TW5KOGtOamx6OVBYNUlxdWJlNGFPYmFyQmdnZ3ktcnJSb1lhdElQeGlKNHphRnQweDFfYllLN0lxaDdNeXJrTmoxRkhqYzVhN09HckpRUGVNS20xdDRoMlQyWU9scFVNZUZjRQ?oc=5"
     }
    ],
-   "brief": {
-    "essentiel": "US chip giant Nvidia and operator-led European VC Plural are backing a UK AI startup founded by former Google DeepMind scientists, which is using AI to find better ways for software to perform calculations and solve problems.",
-    "points": [
-     "Hiverge has now raised $40 million in a Series A funding round led by new investor Plural, the operator-led European VC, with participation from another new investor, Nvidia, which is also a Hiverge customer.",
-     "In the UK, London-based Callosum raised €85.4 million to optimise AI workloads across models and chips, while Helical secured €8.4 million for its virtual AI laboratory.",
-     "He said: “I think this is really helpful for founders to be hearing from people with such experience.” The new funding, some of which has been reported before , follows Hiverge’s $5m seed round in September last year.",
-     "Elsewhere, Germany’s Daisytuner raised €6 million for automated AI performance optimisation, Finland’s Quanscient secured €10 million for computational simulation and quantum algorithms, and Switzerland’s Adaptyv Bio raised €34.35 million for automated biological experimentation."
-    ],
-    "facts": [
-     {
-      "key": "amount",
-      "value": "$40 million"
-     },
-     {
-      "key": "round",
-      "value": "Series A"
-     },
-     {
-      "key": "investors",
-      "value": "new investor Plural"
-     }
-    ]
-   },
-   "date": "2026-12-03T14:00:00.000Z",
+   "date": "2026-12-03T14:01:24.000Z",
    "categories": [
     "Funding",
-    "AI",
-    "Policy & ecosystem"
+    "AI"
    ],
-   "score": 16.4
+   "score": 14.1
   },
   {
-   "id": "balderton-and-vsquared-back-italy-s-suprema-with-25m-for-superconducting-tape",
-   "title": "Balderton and Vsquared back Italy’s Suprema with €25M for superconducting tape",
-   "url": "https://tech.eu/2026/12/03/balderton-and-vsquared-back-italys-suprema-with-eur25m-for-superconducting-tape/",
-   "summary": "Italian deeptech startup Suprema has raised €25M in aseed funding round co-led by Vsquared and Balderton to scale production ofhigh-temperature superconducting (HTS) tape. The company is a spinout of ...",
-   "image": "https://cdn.tech.eu/uploads/2026/12/suprema-featured-275.png",
+   "id": "einride-founders-launch-stockholm-founders-house-raise-over-25m-for-new-fund",
+   "title": "Einride founders launch Stockholm founders’ house, raise over €25M for new fund",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQelVTVkhlSUtzajhoU3I5dkFwUnVRMmc0V3hMRDdYSlRfbXNZY2lmLWpMM2RmVDZVdlY0Q1lqc2tqR1JCSzJjR196YXh0UWptTTMzeHRwWlZ3alNGM19WU2tyUS1MelBvV0lXaGlTY2RlemVuSXFHblV1ZkVMSmhRMnJWeDVNc0FhVDBsNnZGS0lzZURLM3lrNEhIXy1BQ2ZZZDZicHg3bTYwZVE?oc=5",
+   "summary": "",
    "sources": [
-    "Tech.eu",
-    "Sifted"
+    "Tech.eu"
    ],
    "articles": [
     {
      "source": "Tech.eu",
-     "title": "Balderton and Vsquared back Italy’s Suprema with €25M for superconducting tape",
-     "url": "https://tech.eu/2026/12/03/balderton-and-vsquared-back-italys-suprema-with-eur25m-for-superconducting-tape/"
-    },
+     "title": "Einride founders launch Stockholm founders’ house, raise over €25M for new fund",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQelVTVkhlSUtzajhoU3I5dkFwUnVRMmc0V3hMRDdYSlRfbXNZY2lmLWpMM2RmVDZVdlY0Q1lqc2tqR1JCSzJjR196YXh0UWptTTMzeHRwWlZ3alNGM19WU2tyUS1MelBvV0lXaGlTY2RlemVuSXFHblV1ZkVMSmhRMnJWeDVNc0FhVDBsNnZGS0lzZURLM3lrNEhIXy1BQ2ZZZDZicHg3bTYwZVE?oc=5"
+    }
+   ],
+   "date": "2026-12-04T11:19:49.000Z",
+   "categories": [
+    "Funding",
+    "Policy & ecosystem"
+   ],
+   "score": 13.8
+  },
+  {
+   "id": "planqc-raises-series-b-led-by-scaleup-europe-fund-to-scale-neutral-atom-quantum-",
+   "title": "planqc raises Series B led by Scaleup Europe Fund to scale neutral-atom quantum computers",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWF3V2dFOXNHNmh0bi1GSl8wZkI4YTJJbmNEVjdsaXUzQXlnUkpSSnVucExHWEpiMlJUZHF2NXh2SGpuVnZUY1RVaDVFaEt2WGl6RGpGZ0U0VE5KcWV6SWViTEZ4Z3BSYUlQd2JnakN1ZmJsRkFYb3FFR25vRWVZczB6NDczMUdoamxzQlFyaEtDdVlTa1dsckYxOE5iMEgtOHhua0pQSVVuQ3NrQjlMOFZjWnRtRVh5?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "planqc raises Series B led by Scaleup Europe Fund to scale neutral-atom quantum computers",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWF3V2dFOXNHNmh0bi1GSl8wZkI4YTJJbmNEVjdsaXUzQXlnUkpSSnVucExHWEpiMlJUZHF2NXh2SGpuVnZUY1RVaDVFaEt2WGl6RGpGZ0U0VE5KcWV6SWViTEZ4Z3BSYUlQd2JnakN1ZmJsRkFYb3FFR25vRWVZczB6NDczMUdoamxzQlFyaEtDdVlTa1dsckYxOE5iMEgtOHhua0pQSVVuQ3NrQjlMOFZjWnRtRVh5?oc=5"
+    }
+   ],
+   "date": "2026-12-03T09:56:05.000Z",
+   "categories": [
+    "Funding",
+    "Unicorns & scale-ups",
+    "Policy & ecosystem"
+   ],
+   "score": 13
+  },
+  {
+   "id": "exclusive-balderton-and-vsquared-back-suprema-in-25m-seed-round",
+   "title": "Exclusive: Balderton and Vsquared back Suprema in €25m seed round",
+   "url": "https://sifted.eu/articles/suprema-25m-seed-round-balderton/",
+   "summary": "Italian startup Suprema has raised a €25m seed round, co-led by Balderton and Vsquared, to manufacture what it says is the answer.",
+   "image": "https://images.sifted.eu/cdn-cgi/image/width=1920,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/02171414/Insieme-orizz-orange.jpg",
+   "sources": [
+    "Sifted",
+    "Tech.eu"
+   ],
+   "articles": [
     {
      "source": "Sifted",
      "title": "Exclusive: Balderton and Vsquared back Suprema in €25m seed round",
      "url": "https://sifted.eu/articles/suprema-25m-seed-round-balderton/"
+    },
+    {
+     "source": "Tech.eu",
+     "title": "Balderton and Vsquared back Italy’s Suprema with €25M for superconducting tape",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNblBnb0xLUy1yMXExcW1LRzAzSXpQUDZKZ1lnOWx1UWdfWWk4SnlQQnc4QlRZZG94U2xBRU1uVHZHNkpBb0Uyb1FyU0tGa1ZkXy0zdGFDM1ZjZXVIaWg1VDdqTGx1WThmMjk2Z1pUWmxmLXJuSFBGdlhwa1VSd1hOcVJxRkxGZ3c0LTJ6WkRFZlkxU3FxTVpMVGtvSTBKejlIUmZRMUtPMXJIdEE?oc=5"
     }
    ],
-   "brief": {
-    "essentiel": "Italian deeptech startup Suprema has raised €25M in a seed funding round co-led by Vsquared and Balderton to scale production of high-temperature superconducting (HTS) tape.",
-    "points": [
-     "The company is a spinout of ENEA, the Italian National Agency for New Technologies, Energy and Sustainable Economic Development.",
-     "Growing electricity demand and the need for more efficient power transmission are driving interest in superconducting materials across nuclear fusion, power grids and AI data centres.",
-     "HTS tape can carry high electrical currents with virtually no resistance when cooled below its critical temperature, but scaling production while maintaining consistent quality remains a challenge.",
-     "Demand for HTS tape has outpaced supply, initially driven by fusion companies developing compact reactors."
-    ],
-    "facts": [
-     {
-      "key": "amount",
-      "value": "€25M"
-     },
-     {
-      "key": "round",
-      "value": "Seed"
-     },
-     {
-      "key": "investors",
-      "value": "Vsquared and Balderton"
-     }
-    ]
-   },
    "date": "2026-12-03T05:00:27.000Z",
    "categories": [
     "Funding"
@@ -384,14 +305,63 @@
     "Funding",
     "AI"
    ],
-   "score": 11.9
+   "score": 11.6
+  },
+  {
+   "id": "13-cybersecurity-startups-to-watch-according-to-vcs",
+   "title": "13 cybersecurity startups to watch, according to VCs",
+   "url": "https://sifted.eu/articles/13-cybersecurity-startups-to-watch-according-to-vcs/",
+   "summary": "VCs pick 13 cyber startups they’re watching as tech firms call for better security standards",
+   "image": "https://images.sifted.eu/cdn-cgi/image/width=1086,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/03174218/Ornella-Krief.png",
+   "sources": [
+    "Sifted",
+    "Dealroom"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "13 cybersecurity startups to watch, according to VCs",
+     "url": "https://sifted.eu/articles/13-cybersecurity-startups-to-watch-according-to-vcs/"
+    },
+    {
+     "source": "Dealroom",
+     "title": "Thiel holds defence stakes as US VCs fund 47% of Europe's buildout",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZUpnQlFrMmJYc3dUV2xQSWZkUUpkZ2RoOHJ1WUoxTHNmMW9Kb254YWNlV2pNNW44QVhuNktqTkFaQ1Y2UG10T1k1UUxZMUZ1UXAtTGRGMmJ5eEFzejlnYnNsQjFsSTB5SDFhQUJsTHFUOUw2QkZCMlNrbmZQRzJIRDBsalNyZ0ZpUVBFTFVkaWhXbGJqRVFLYjRMaEdOQm1n?oc=5"
+    }
+   ],
+   "date": "2026-12-04T05:00:18.000Z",
+   "categories": [
+    "Policy & ecosystem"
+   ],
+   "score": 9.8
+  },
+  {
+   "id": "dutch-startup-inspace-raises-7-5-million-to-automate-seo-and-geo-in-the-age-of-a",
+   "title": "Dutch startup InSpace raises €7.5 million to automate SEO and GEO in the age of AI search",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOFQ2alhSQkczdnd1RWNMclZRQ1k4MmNmRmVLNE5zc1lORzFvZzBGbzFmb05vcF9RV3pMYWF5dWpTd3h6Ulc0V1V6T3l1dmgzaFBrNGpTQXh0YmdHWXZ2Q1daSWpSeXVwcVYwZXoxZ1cyRS1QQkJVSVh2Y2FMOW1IdnZrNjk4UkU5QTM5S1VlS2NjaHUwdDJlbVhWSy1BZVFEbXFzQW1WNE1ZdGVqSWEtMHNwcDRRWHozSHotNmZ2azI5RGFT?oc=5",
+   "summary": "",
+   "sources": [
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
+     "title": "Dutch startup InSpace raises €7.5 million to automate SEO and GEO in the age of AI search",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOFQ2alhSQkczdnd1RWNMclZRQ1k4MmNmRmVLNE5zc1lORzFvZzBGbzFmb05vcF9RV3pMYWF5dWpTd3h6Ulc0V1V6T3l1dmgzaFBrNGpTQXh0YmdHWXZ2Q1daSWpSeXVwcVYwZXoxZ1cyRS1QQkJVSVh2Y2FMOW1IdnZrNjk4UkU5QTM5S1VlS2NjaHUwdDJlbVhWSy1BZVFEbXFzQW1WNE1ZdGVqSWEtMHNwcDRRWHozSHotNmZ2azI5RGFT?oc=5"
+    }
+   ],
+   "date": "2026-12-04T09:37:49.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 9.7
   },
   {
    "id": "circeus-acquires-testersuite-to-bring-ai-to-software-testing-and-governance",
    "title": "Circeus acquires Testersuite to bring AI to software testing and governance",
-   "url": "https://tech.eu/2026/12/03/circeus-acquires-testersuite-to-bring-ai-to-software-testing-and-governance/",
-   "summary": "Dutch company Circeus has acquired Testersuite, a system of record for test management, quality governance, and release risk control in regulated IT environments. Circeus is an AI-native holding comp...",
-   "image": "https://cdn.tech.eu/uploads/2026/12/download-1-710.png",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmF1d2FlbjJlQ0g2V1V5LTVsYmxyajFWTTg0Ym1xVTlHOUhIbnFVam9uemg0Tm5yTGVhQ1NJRTlYMm1pamp3UllrajB6ekVQVVk1RlhsNGgxbkZJWjNSb01KS2JrSmYwVEN4LWVTZTQ5QUJQd2k3VEltdU5vbEVacm02dHlDN294V25wMldYV0g4OVVrOEFOd0ZVUXZIUkJMaTJsR1RR?oc=5",
+   "summary": "",
    "sources": [
     "Tech.eu"
    ],
@@ -399,211 +369,42 @@
     {
      "source": "Tech.eu",
      "title": "Circeus acquires Testersuite to bring AI to software testing and governance",
-     "url": "https://tech.eu/2026/12/03/circeus-acquires-testersuite-to-bring-ai-to-software-testing-and-governance/"
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmF1d2FlbjJlQ0g2V1V5LTVsYmxyajFWTTg0Ym1xVTlHOUhIbnFVam9uemg0Tm5yTGVhQ1NJRTlYMm1pamp3UllrajB6ekVQVVk1RlhsNGgxbkZJWjNSb01KS2JrSmYwVEN4LWVTZTQ5QUJQd2k3VEltdU5vbEVacm02dHlDN294V25wMldYV0g4OVVrOEFOd0ZVUXZIUkJMaTJsR1RR?oc=5"
     }
    ],
-   "brief": {
-    "essentiel": "Dutch company Circeus has acquired Testersuite , a system of record for test management, quality governance, and release risk control in regulated IT environments.",
-    "points": [
-     "Circeus is an AI-native holding company that acquires and evolves mission-critical software.",
-     "The platform manages the entire software testing lifecycle, from requirements and test design to execution, defect management and reporting, providing a complete audit trail that supports compliance with regulatory frameworks including DORA, NIS2 and the EU AI Act.",
-     "Through a centralised AI platform deployed across its portfolio, Circeus enhances product capabilities, improves efficiency, and expands software from systems of record into systems of action.",
-     "The acquisition brings together Testersuite’s 15 years of audit-ready test management and Circeus’s AI engineering to help healthcare, public sector and enterprise IT teams test more software, release faster and prove every release."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-03T11:21:58.000Z",
+   "date": "2026-12-03T11:26:33.000Z",
    "categories": [
     "M&A & IPOs",
-    "AI",
-    "Policy & ecosystem"
-   ],
-   "score": 11.1
-  },
-  {
-   "id": "finnish-biodegradable-knee-implant-startup-askel-healthcare-raises-10m",
-   "title": "Finnish biodegradable knee implant startup Askel Healthcare raises €10M",
-   "url": "https://tech.eu/2026/12/03/finnish-knee-implant-startup-askel-healthcare-raises-eur10m/",
-   "summary": "A Finnish startup developing a biodegradable implant to repair damaged knee cartilage has raised €10m in a new funding round.The Series A funding round in Askel Healthcare, which has two female founde...",
-   "image": "https://cdn.tech.eu/uploads/2026/12/smart-2-617.jpg",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Finnish biodegradable knee implant startup Askel Healthcare raises €10M",
-     "url": "https://tech.eu/2026/12/03/finnish-knee-implant-startup-askel-healthcare-raises-eur10m/"
-    }
-   ],
-   "brief": {
-    "essentiel": "A Finnish startup developing a biodegradable implant to repair damaged knee cartilage has raised €10m in a new funding round.",
-    "points": [
-     "The Series A funding round in Askel Healthcare , which has two female founders, was led by a consortium of private medtech investors, with a cornerstone investment from the European Innovation Council Fund.",
-     "The startup said it was a first close of the Series A, meaning it is open to further investment.",
-     "The startup has developed a knee cartilage implant, which a surgeon places into the damaged area, where it acts as a temporary scaffold for new tissue to grow.",
-     "The implant gradually breaks down as the tissue forms."
-    ],
-    "facts": [
-     {
-      "key": "amount",
-      "value": "€10M"
-     },
-     {
-      "key": "round",
-      "value": "Series A"
-     }
-    ]
-   },
-   "date": "2026-12-03T11:00:00.000Z",
-   "categories": [
-    "Funding",
-    "Policy & ecosystem"
-   ],
-   "score": 9.1
-  },
-  {
-   "id": "zurich-s-planted-secures-20-million-from-eib-to-expand-production-in-germany-and",
-   "title": "Zürich’s Planted secures €20 million from EIB to expand production in Germany and create over 100 jobs",
-   "url": "https://www.eu-startups.com/2026/12/zurichs-planted-secures-e20-million-from-eib-to-expand-production-in-germany-and-create-over-100-jobs/",
-   "summary": "Planted, a Zürich-based FoodTech company making plant-based meat from natural ingredients, has secured €20 million in venture debt from the European Investment Bank (EIB). This financing will support the expansion of fermentation capacity at its plant in Memmingen, Bavaria, and research into new fermented products. In 2022, the company announced it raised over €70 million in […]",
-   "sources": [
-    "EU-Startups"
-   ],
-   "articles": [
-    {
-     "source": "EU-Startups",
-     "title": "Zürich’s Planted secures €20 million from EIB to expand production in Germany and create over 100 jobs",
-     "url": "https://www.eu-startups.com/2026/12/zurichs-planted-secures-e20-million-from-eib-to-expand-production-in-germany-and-create-over-100-jobs/"
-    }
-   ],
-   "brief": {
-    "essentiel": "Planted , a Zürich-based FoodTech company making plant-based meat from natural ingredients, has secured €20 million in venture debt from the European Investment Bank (EIB).",
-    "points": [
-     "In 2022, the company announced it raised over €70 million in Series B funding led by L Catterton, and in August 2021, it raised an additional €17.7 million (CHF 19 million) to its nearly €15.3 million (CHF 17 million) Series A closed in March 2021 “Europe has no shortage of innovative ideas.",
-     "Together with its landlord, Planted has already invested more than €25 million to convert and expand the site and expects further investment of a similar order of magnitude for the next expansion steps.",
-     "This financing will support the expansion of fermentation capacity at its plant in Memmingen, Bavaria, and research into new fermented products.",
-     "What matters is turning them into industrial production and economic success."
-    ],
-    "facts": [
-     {
-      "key": "amount",
-      "value": "€20 million"
-     },
-     {
-      "key": "round",
-      "value": "Series B"
-     },
-     {
-      "key": "investors",
-      "value": "L Catterton, and in August 2021, it raised an additional €17"
-     }
-    ]
-   },
-   "date": "2026-12-03T11:07:54.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 9.1
-  },
-  {
-   "id": "nhs-doctor-and-ex-palantir-engineer-s-assuric-raises-2-29-million-to-accelerate-",
-   "title": "NHS doctor and ex-Palantir engineer’s Assuric raises €2.29 million to accelerate safe AI adoption in healthcare",
-   "url": "https://www.eu-startups.com/2026/12/nhs-doctor-and-ex-palantir-engineers-assuric-raises-e2-29-million-to-accelerate-safe-ai-adoption-in-healthcare/",
-   "summary": "Assuric, a London-based agentic compliance platform for HealthTech and healthcare, today announced a €2.39 million (£2 million) Seed round to help healthcare adopt AI at speed, without compromising safety and security. The round was led by Eka Ventures, with participation from Founders Capital, Proximo Ventures and angel investors. Dr. Paul Jewell, co-founder and CEO of […]",
-   "image": "https://www.eu-startups.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-03T140203.859.jpg",
-   "sources": [
-    "EU-Startups"
-   ],
-   "articles": [
-    {
-     "source": "EU-Startups",
-     "title": "NHS doctor and ex-Palantir engineer’s Assuric raises €2.29 million to accelerate safe AI adoption in healthcare",
-     "url": "https://www.eu-startups.com/2026/12/nhs-doctor-and-ex-palantir-engineers-assuric-raises-e2-29-million-to-accelerate-safe-ai-adoption-in-healthcare/"
-    }
-   ],
-   "brief": {
-    "essentiel": "Assuric, a London-based agentic compliance platform for HealthTech and healthcare, today announced a €2.39 million (£2 million) Seed round to help healthcare adopt AI at speed, without compromising safety and security.",
-    "points": [
-     "The round was led by Eka Ventures, with participation from Founders Capital, Proximo Ventures and angel investors.",
-     "Paul Jewell , co-founder and CEO of Assuric, said, “As a doctor, I want patients to benefit from new technology as soon as it is safe to do so.",
-     "Jennings , co-founder and CTO of Assuric, said, “AI has made software faster to build and faster to change.",
-     "As a Clinical Safety Officer, I have seen how long that takes, and how much of the delay is paperwork rather than patient safety."
-    ],
-    "facts": [
-     {
-      "key": "amount",
-      "value": "€2.29 million"
-     },
-     {
-      "key": "round",
-      "value": "Seed"
-     },
-     {
-      "key": "investors",
-      "value": "Eka Ventures"
-     }
-    ]
-   },
-   "date": "2026-12-03T08:33:54.000Z",
-   "categories": [
-    "Funding",
-    "AI",
-    "People"
+    "AI"
    ],
    "score": 9
   },
   {
-   "id": "cleantech-europe-s-10-most-funded-companies-in-h1-2026",
-   "title": "Cleantech: Europe’s 10 most-funded companies in H1 2026",
-   "url": "https://tech.eu/2026/12/03/cleantech-europes-10-most-funded-companies-in-h1-2026/",
-   "summary": "European cleantech companies raised approximately €2 billionin H1 2026. Sweden emerged as the leading market, attracting nearlythree-quarters of the capital raised, largely due to a single €1.4 billio...",
-   "image": "https://cdn.tech.eu/uploads/2026/12/cleantech-featured-756.png",
+   "id": "machina-games-raises-5-25m-to-develop-new-puzzle-game-experiences",
+   "title": "Machina Games raises $5.25M to develop new puzzle game experiences",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaWZ4bkRFd3N0OEZZT0xHcWFnWWJkQXhCdjB3NmRJOThEVnFHUjFURnFLeHVHQUxUOTNsQzJhZll3OVpNV0ZXa1F4cWxnTktMLW4zVmM5a1h2ZWtydDNndTVsWUROZlJVN1Fka2ZFMHdwUXk5eTFYVDFqZUxoNXg1MWN3d05xbU95U0RzTFhlVGxOSDJBVV84?oc=5",
+   "summary": "",
    "sources": [
     "Tech.eu"
    ],
    "articles": [
     {
      "source": "Tech.eu",
-     "title": "Cleantech: Europe’s 10 most-funded companies in H1 2026",
-     "url": "https://tech.eu/2026/12/03/cleantech-europes-10-most-funded-companies-in-h1-2026/"
+     "title": "Machina Games raises $5.25M to develop new puzzle game experiences",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaWZ4bkRFd3N0OEZZT0xHcWFnWWJkQXhCdjB3NmRJOThEVnFHUjFURnFLeHVHQUxUOTNsQzJhZll3OVpNV0ZXa1F4cWxnTktMLW4zVmM5a1h2ZWtydDNndTVsWUROZlJVN1Fka2ZFMHdwUXk5eTFYVDFqZUxoNXg1MWN3d05xbU95U0RzTFhlVGxOSDJBVV84?oc=5"
     }
    ],
-   "brief": {
-    "essentiel": "European cleantech companies raised approximately €2 billion in H1 2026 .",
-    "points": [
-     "Sweden emerged as the leading market, attracting nearly three-quarters of the capital raised, largely due to a single €1.4 billion financing package for green steel production, which accounted for around 70 per cent of the sector’s total funding.",
-     "In April 2026, Stegra announced a €1.4 billion rescue funding package agreed in principle with a consortium led by the Wallenberg family.",
-     "Amount raised in H1 2026: $60M Nyobolt develops ultra-fast charging, high-power battery technologies designed to address the limitations of conventional energy storage systems.",
-     "Nyobolt raised $60 million in Series C funding in May 2026 at a $1 billion valuation."
-    ],
-    "facts": [
-     {
-      "key": "amount",
-      "value": "€2 billion"
-     },
-     {
-      "key": "round",
-      "value": "Series C"
-     },
-     {
-      "key": "investors",
-      "value": "the Wallenberg family"
-     }
-    ]
-   },
-   "date": "2026-12-03T11:00:00.000Z",
+   "date": "2026-12-04T12:07:08.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 8.1
+   "score": 8.9
   },
   {
    "id": "munich-s-olivaw-raises-b2venture-led-seed-round-to-unify-robot-fleets",
    "title": "Munich’s Olivaw raises b2venture-led seed round to unify robot fleets",
-   "url": "https://tech.eu/2026/12/03/munichs-olivaw-raises-b2venture-led-seed-round-to-unify-robot-fleets/",
-   "summary": "Munich-based robotics startupOlivaw has raised a seed funding round led by b2venture, with participationfrom xdeck and DnA Ventures. The company is developing a vendor-neutralorchestration platform th...",
-   "image": "https://cdn.tech.eu/uploads/2026/12/olivaw-featured-992.png",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMjBabDVZMEctREdWSXB3a3JlUXFtUTF4eFk3cHMtOW9LYnJnSWVyRkN6OUNaMGhuS1JVOXA5QS1LQXlTUGEzcVhfNHpqQW1FODlnUlQ5T1VjaDVobEQ2MTZ0OUQwaTc1cFM0a0JxTlFFNDVYSS1nVzhPTWUyTUNRQ3N3TUR0MWl4WS1GbEZfUmNXZVJFT0k0WWhLY18?oc=5",
+   "summary": "",
    "sources": [
     "Tech.eu"
    ],
@@ -611,29 +412,35 @@
     {
      "source": "Tech.eu",
      "title": "Munich’s Olivaw raises b2venture-led seed round to unify robot fleets",
-     "url": "https://tech.eu/2026/12/03/munichs-olivaw-raises-b2venture-led-seed-round-to-unify-robot-fleets/"
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMjBabDVZMEctREdWSXB3a3JlUXFtUTF4eFk3cHMtOW9LYnJnSWVyRkN6OUNaMGhuS1JVOXA5QS1LQXlTUGEzcVhfNHpqQW1FODlnUlQ5T1VjaDVobEQ2MTZ0OUQwaTc1cFM0a0JxTlFFNDVYSS1nVzhPTWUyTUNRQ3N3TUR0MWl4WS1GbEZfUmNXZVJFT0k0WWhLY18?oc=5"
     }
    ],
-   "brief": {
-    "essentiel": "Munich-based robotics startup Olivaw has raised a seed funding round led by b2venture , with participation from xdeck and DnA Ventures .",
-    "points": [
-     "The company is developing a vendor-neutral orchestration platform that coordinates robots from different manufacturers and connects them with existing infrastructure, systems and people across commercial and public facilities.",
-     "As robots move from pilot projects into live operations, facility operators need to coordinate machines from different manufacturers with existing workflows and building infrastructure.",
-     "The lack of common standards creates a need for vendor-neutral orchestration platforms that manage robotic fleets, support reliable task execution and retain operational knowledge independently of the hardware used.",
-     "Olivaw’s technology already supports robots from more than 20 manufacturers and integrates with building infrastructure, including elevators, doors, access systems, and fire and alarm systems."
-    ],
-    "facts": [
-     {
-      "key": "round",
-      "value": "Seed"
-     }
-    ]
-   },
-   "date": "2026-12-03T08:00:00.000Z",
+   "date": "2026-12-03T08:00:58.000Z",
    "categories": [
     "Funding"
    ],
    "score": 8
+  },
+  {
+   "id": "lithuania-tech-eu",
+   "title": "Lithuania - Tech.eu",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KbjJUWkZRWlYtYjZzSG1Hc3J0Z3BJRE41Vi1DQkprYmVuTDRRSUFKeVZLbkxxRXRFaF9JV1kyVnF2aXZQYlRiSVZVWQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Lithuania - Tech.eu",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KbjJUWkZRWlYtYjZzSG1Hc3J0Z3BJRE41Vi1DQkprYmVuTDRRSUFKeVZLbkxxRXRFaF9JV1kyVnF2aXZQYlRiSVZVWQ?oc=5"
+    }
+   ],
+   "date": "2026-12-04T11:25:46.000Z",
+   "categories": [
+    "Policy & ecosystem"
+   ],
+   "score": 7.8
   },
   {
    "id": "aikido-quadruples-its-valuation-to-4b-becoming-europe-s-most-valuable-cybersecur",
@@ -660,14 +467,13 @@
    "categories": [
     "Unicorns & scale-ups"
    ],
-   "score": 7.6
+   "score": 7.2
   },
   {
    "id": "northern-gritstone-becomes-first-uk-spinout-focused-vc-to-appoint-us-based-ventu",
    "title": "Northern Gritstone becomes first UK spinout-focused VC to appoint US-based venture partner",
-   "url": "https://tech.eu/2026/12/03/northern-gritstone-becomes-first-uk-spinout-focused-vc-to-appoint-us-based-venture-partner/",
-   "summary": "Northern Gritstone supports ambitious science and technology businesses in the North of England. Today it announced it has appointed Ian Foley as its Silicon Valley venture partner to help startups an...",
-   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-45-507.png",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObXZxQWYxRGVXZWFFTnhsR2NYOHJIY0xQM2VaNHloM0dTY1JEM1c3MmtyLTVPdV9BUTlHcFRYWG9XQW5UYThLZmU4R0hDWWkzUjQtTlViMEZBeFhCVHFCNjFKQ2VXN1BzQVBVd0g5bmt4bzBwcXI3bkpaazRMcjBiVU5jRlVLQnlWN1czR1FUSTgwekwyam9PMGZfYnFpM2V4bzdEMmF0NXFsSFVlX2dMWmNfQkpoNktwZHc?oc=5",
+   "summary": "",
    "sources": [
     "Tech.eu"
    ],
@@ -675,20 +481,10 @@
     {
      "source": "Tech.eu",
      "title": "Northern Gritstone becomes first UK spinout-focused VC to appoint US-based venture partner",
-     "url": "https://tech.eu/2026/12/03/northern-gritstone-becomes-first-uk-spinout-focused-vc-to-appoint-us-based-venture-partner/"
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObXZxQWYxRGVXZWFFTnhsR2NYOHJIY0xQM2VaNHloM0dTY1JEM1c3MmtyLTVPdV9BUTlHcFRYWG9XQW5UYThLZmU4R0hDWWkzUjQtTlViMEZBeFhCVHFCNjFKQ2VXN1BzQVBVd0g5bmt4bzBwcXI3bkpaazRMcjBiVU5jRlVLQnlWN1czR1FUSTgwekwyam9PMGZfYnFpM2V4bzdEMmF0NXFsSFVlX2dMWmNfQkpoNktwZHc?oc=5"
     }
    ],
-   "brief": {
-    "essentiel": "Northern Gritstone supports ambitious science and technology businesses in the North of England.",
-    "points": [
-     "Today it announced it has appointed Ian Foley as its Silicon Valley venture partner to help startups and spinouts from the North of England access the US venture ecosystem, including winning customers and establishing commercial partnerships.",
-     "Northern Gritstone is investing in companies emerging from the Northern Arc, an economic region spanning the North West of England, which is home to more than 17,000 researchers, generating $1 billion in research funding annually.",
-     "Based in San Francisco, Foley will build on the US expansion plans Northern Gritstone announced in August.",
-     "UK companies backed by American investors typically raise larger rounds earlier and grow four times faster in revenue over 24 months post-investment than peers with only UK funding."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-03T09:14:23.000Z",
+   "date": "2026-12-03T09:16:25.000Z",
    "categories": [
     "Policy & ecosystem",
     "People"
@@ -696,11 +492,31 @@
    "score": 7
   },
   {
+   "id": "finnish-biodegradable-knee-implant-startup-askel-healthcare-raises-10m",
+   "title": "Finnish biodegradable knee implant startup Askel Healthcare raises €10M",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTWNqWjgzSWtmSUhJejFqVWlxOU90T05LZlNJZWhzSi0ydUlCaGFRZGcwLTNOMEZqUUc4TThfTnp2Si1mNU5fdmRhVjNudlRJYXBLMzRlQXRUbHFqM2hXZ0hwSXRTN0xRbkJZZUlEZG9vWk5pend4VFdRcjVucHBMT25RemVKRktOMVZTQnRrS0c?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Finnish biodegradable knee implant startup Askel Healthcare raises €10M",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTWNqWjgzSWtmSUhJejFqVWlxOU90T05LZlNJZWhzSi0ydUlCaGFRZGcwLTNOMEZqUUc4TThfTnp2Si1mNU5fdmRhVjNudlRJYXBLMzRlQXRUbHFqM2hXZ0hwSXRTN0xRbkJZZUlEZG9vWk5pend4VFdRcjVucHBMT25RemVKRktOMVZTQnRrS0c?oc=5"
+    }
+   ],
+   "date": "2026-12-03T11:01:10.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 7
+  },
+  {
    "id": "gemell-raises-1-3m-to-cut-textile-sampling-waste-with-digital-twins",
    "title": "Gemell raises €1.3M to cut textile sampling waste with digital twins",
-   "url": "https://tech.eu/2026/12/03/gemell-raises-eur13m-to-cut-textile-sampling-waste-with-digital-twins/",
-   "summary": "Irishdeeptech startup Gemell has raised €1.3 million in total pre-seed funding toscale its textile design and visualisation platform, which brings technologyrooted in computer gaming and visual effect...",
-   "image": "https://cdn.tech.eu/uploads/2026/12/gemell-featured-184.png",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ3hLWmxBNEw5Xy1iVC1BczV2MzVkeGhXclkyNEd0YTdDdFpyVy0zM1RNV3VnUndMSlJKZVN4TmpWV1RCSklsTl9TbGVMQ2hiYlRVQ0ZrVldCQUN6OW90RXRNcEZsQThLRjNFZkpVTWhhMW9OSmU5RDhqX3ZqaE1sWm5EakIzVFFJcjZ0QUJCR0xWZnpSeG44UXdHZUdXQQ?oc=5",
+   "summary": "",
    "sources": [
     "Tech.eu"
    ],
@@ -708,33 +524,10 @@
     {
      "source": "Tech.eu",
      "title": "Gemell raises €1.3M to cut textile sampling waste with digital twins",
-     "url": "https://tech.eu/2026/12/03/gemell-raises-eur13m-to-cut-textile-sampling-waste-with-digital-twins/"
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ3hLWmxBNEw5Xy1iVC1BczV2MzVkeGhXclkyNEd0YTdDdFpyVy0zM1RNV3VnUndMSlJKZVN4TmpWV1RCSklsTl9TbGVMQ2hiYlRVQ0ZrVldCQUN6OW90RXRNcEZsQThLRjNFZkpVTWhhMW9OSmU5RDhqX3ZqaE1sWm5EakIzVFFJcjZ0QUJCR0xWZnpSeG44UXdHZUdXQQ?oc=5"
     }
    ],
-   "brief": {
-    "essentiel": "Irish deeptech startup Gemell has raised €1.3 million in total pre-seed funding to scale its textile design and visualisation platform, which brings technology rooted in computer gaming and visual effects to the manufacturing industry.",
-    "points": [
-     "The round was led by Wake Up Capital , with participation from Enterprise Ireland and a syndicate of angel investors, including one of Gemell’s earliest customers.",
-     "The company’s backers also include Dogpatch Labs’ Founders Talent Accelerator programme.",
-     "Founded in 2023 by Adam Hankin and Rathe Hollingum , Gemell creates photorealistic digital twins of yarns and fabrics directly from manufacturing data.",
-     "Its platform enables manufacturers and designers to develop materials, visualise them on finished products and make design adjustments without producing or scanning physical samples."
-    ],
-    "facts": [
-     {
-      "key": "amount",
-      "value": "€1.3M"
-     },
-     {
-      "key": "round",
-      "value": "Pre-seed"
-     },
-     {
-      "key": "investors",
-      "value": "Wake Up Capital"
-     }
-    ]
-   },
-   "date": "2026-12-03T06:00:00.000Z",
+   "date": "2026-12-03T06:01:13.000Z",
    "categories": [
     "Funding"
    ],
@@ -760,7 +553,7 @@
     "AI",
     "Policy & ecosystem"
    ],
-   "score": 6.8
+   "score": 6.4
   },
   {
    "id": "british-bank-acquires-birmingham-startup-lender-for-its-u-s-headquarters",
@@ -781,35 +574,24 @@
    "categories": [
     "M&A & IPOs"
    ],
-   "score": 6.7
+   "score": 6.4
   },
   {
-   "id": "pdkinematics-and-siralab-tackle-europe-s-defence-technology-integration-gap",
-   "title": "PDKINEMATICS and Siralab tackle Europe’s defence technology integration gap",
-   "url": "https://tech.eu/2026/12/04/pdkinematics-and-siralab-tackle-europes-defence-technology-integration-gap/",
-   "summary": "Lithuanian precision guidance systems company PDKINEMATICS has unveiled the integration of its Gannet precision guidance system onto RADON-X, an unmanned aircraft platform for long-range surveillance,...",
-   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-52-596.png",
+   "id": "european-tech-funding-nearly-doubles-to-11-9b-in-november",
+   "title": "European tech funding nearly doubles to €11.9B in November",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS3lreWd2NU40YkpYUXJOemtaQnhTQm9ieVFhR3VnR0kzNGhBUzZzMlRKZGloTmE5NENmbkdfYVMxTzdCSnk0bHZ0N0R1aDVkZHJKLU1FRkk5d1lyNFpsNGZia3ZJVDVJNmsyV01TbXk3Y0JvX3FOSXRKOVh4cDdOQWczeUtES0JxZTdlYXByNEc?oc=5",
+   "summary": "",
    "sources": [
     "Tech.eu"
    ],
    "articles": [
     {
      "source": "Tech.eu",
-     "title": "PDKINEMATICS and Siralab tackle Europe’s defence technology integration gap",
-     "url": "https://tech.eu/2026/12/04/pdkinematics-and-siralab-tackle-europes-defence-technology-integration-gap/"
+     "title": "European tech funding nearly doubles to €11.9B in November",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS3lreWd2NU40YkpYUXJOemtaQnhTQm9ieVFhR3VnR0kzNGhBUzZzMlRKZGloTmE5NENmbkdfYVMxTzdCSnk0bHZ0N0R1aDVkZHJKLU1FRkk5d1lyNFpsNGZia3ZJVDVJNmsyV01TbXk3Y0JvX3FOSXRKOVh4cDdOQWczeUtES0JxZTdlYXByNEc?oc=5"
     }
    ],
-   "brief": {
-    "essentiel": "Lithuanian precision guidance systems company PDKINEMATICS has unveiled the integration of its Gannet precision guidance system onto RADON-X, an unmanned aircraft platform for long-range surveillance, border monitoring and maritime patrol, built by Italian UAV manufacturer Siralab Robotics .",
-    "points": [
-     "PDKINEMATICS’ flagship Gannet system is a low-SWaP-C (size, weight, power, cost) precision guidance system that enables accurate engagement from release altitudes of up to 800 metres – up to six times higher than with unguided munitions, without sacrificing accuracy.",
-     "RADON-X is Siralab's mini-class VTOL fixed-wing platform for long-range reconnaissance operations.",
-     "To support the integration, Gannet was lightly adapted to match the airspeed and weight requirements typical of fixed-wing UAV operations, while preserving RADON-X's original range, endurance and flight ceiling.",
-     "The jointly integrated system offers up to five hours of endurance and a 200-kilometre flight range."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-04T09:00:00.000Z",
+   "date": "2026-12-04T12:52:18.000Z",
    "categories": [],
    "score": 5.9
   },
@@ -830,7 +612,7 @@
    ],
    "date": "2026-12-04T05:00:08.000Z",
    "categories": [],
-   "score": 5.6
+   "score": 5.3
   },
   {
    "id": "exclusive-over-70-vc-firms-vulnerable-to-email-spoofing",
@@ -856,9 +638,8 @@
   {
    "id": "making-water-out-of-thin-air-how-diluvian-is-tackling-military-logistics-and-wat",
    "title": "Making water out of thin air: How Diluvian is tackling military logistics and water sovereignty",
-   "url": "https://tech.eu/2026/12/03/making-water-out-of-thin-air-how-diluvian-is-tackling-military-logistics-and-water-sovereignty/",
-   "summary": "Access to water is increasingly a question not only of scarcity but also of sovereignty. As climate change, geopolitical instability, and growing industrial demand strain existing water supplies, prod...",
-   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-59-243.png",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTnkzRzQyQkhuTWpiVkFOMXlhdzNob3NpWXBMc0lwbGlQcE8yTkpLcUczZlZldUlFSjVMaEI1NGJvVFhuT29OTWgzOXVEQ0gyTFRnMnJsblF1dThkdkYzVEdVYVllWVZEYUk3Mnktemx0OU1DTS00RUVkT1JNS1AzbnYwcnJoeXRBUzVWT0tWaXkxTm00YTBMVV9EYXJxVjJrMUk2eURjVUF1ZW4xTzhNenJadTdDZkFaZjdpSTZmVQ?oc=5",
+   "summary": "",
    "sources": [
     "Tech.eu"
    ],
@@ -866,43 +647,14 @@
     {
      "source": "Tech.eu",
      "title": "Making water out of thin air: How Diluvian is tackling military logistics and water sovereignty",
-     "url": "https://tech.eu/2026/12/03/making-water-out-of-thin-air-how-diluvian-is-tackling-military-logistics-and-water-sovereignty/"
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTnkzRzQyQkhuTWpiVkFOMXlhdzNob3NpWXBMc0lwbGlQcE8yTkpLcUczZlZldUlFSjVMaEI1NGJvVFhuT29OTWgzOXVEQ0gyTFRnMnJsblF1dThkdkYzVEdVYVllWVZEYUk3Mnktemx0OU1DTS00RUVkT1JNS1AzbnYwcnJoeXRBUzVWT0tWaXkxTm00YTBMVV9EYXJxVjJrMUk2eURjVUF1ZW4xTzhNenJadTdDZkFaZjdpSTZmVQ?oc=5"
     }
    ],
-   "brief": {
-    "essentiel": "Access to water is increasingly a question not only of scarcity but also of sovereignty.",
-    "points": [
-     "As climate change, geopolitical instability, and growing industrial demand strain existing water supplies, producing drinking water independently of centralised infrastructure and complex supply chains is becoming a strategic priority.",
-     "According to the WHO and UNICEF, 2.1 billion people still lack access to safely managed drinking water, f while drylands cover approximately 41 per cent of the planet's land surface.",
-     "What if drinking water could instead be produced wherever it is needed?",
-     "Belgian watertech startup Diluvian is working to make this a reality."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-03T05:00:00.000Z",
+   "date": "2026-12-03T05:00:40.000Z",
    "categories": [
     "Policy & ecosystem"
    ],
    "score": 5
-  },
-  {
-   "id": "13-cybersecurity-startups-to-watch-according-to-vcs",
-   "title": "13 cybersecurity startups to watch, according to VCs",
-   "url": "https://sifted.eu/articles/13-cybersecurity-startups-to-watch-according-to-vcs/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "13 cybersecurity startups to watch, according to VCs",
-     "url": "https://sifted.eu/articles/13-cybersecurity-startups-to-watch-according-to-vcs/"
-    }
-   ],
-   "date": "2026-12-04T05:00:18.000Z",
-   "categories": [],
-   "score": 4.6
   },
   {
    "id": "most-european-startups-will-be-locked-out-of-the-robotics-revolution",
@@ -924,35 +676,22 @@
    "score": 4
   },
   {
-   "id": "meout-summit-2026-bringing-innovation-back-at-the-heart-of-cee",
-   "title": "MeOut Summit 2026: Bringing innovation back at the heart of CEE",
-   "url": "https://www.eu-startups.com/2026/12/meout-summit-2026-bringing-innovation-back-at-the-heart-of-cee/",
-   "summary": "On 25 and 26 November 2026, startups, investors, corporations and key ecosystem stakeholders gathered at Budapest’s Akvárium Klub for the inaugural MeOut Summit, which in addition to the official side-events, welcomed more than 1,600 attendees and 800 businesses from over 35 countries. Held across two stages, the two-day flagship event was complemented by a dedicated […]",
-   "image": "http://www.eu-startups.com/wp-content/uploads/2026/12/MeOut-Summit-2026-Bringing-innovation-back-at-the-heart-of-CEE-Hungary-is-back.png",
+   "id": "cleantech-europe-s-10-most-funded-companies-in-h1-2026",
+   "title": "Cleantech: Europe’s 10 most-funded companies in H1 2026",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGl4NEt1ckxRdjJwZy0zUXRBYy1uS0dBR3pvbl80RkpKSlVoUHZPdGhiNXRJTHRZbzg1YnhrallETHhLM3dRVzZIUy10b0VYSFhMb2pRcll2WnktWF9URTBhd0JyVGZ0anFNQXJZZW51MzBDa1B3Ul9ONWlxN1lKd0U1dVRoeGFT?oc=5",
+   "summary": "",
    "sources": [
-    "EU-Startups"
+    "Tech.eu"
    ],
    "articles": [
     {
-     "source": "EU-Startups",
-     "title": "MeOut Summit 2026: Bringing innovation back at the heart of CEE",
-     "url": "https://www.eu-startups.com/2026/12/meout-summit-2026-bringing-innovation-back-at-the-heart-of-cee/"
+     "source": "Tech.eu",
+     "title": "Cleantech: Europe’s 10 most-funded companies in H1 2026",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGl4NEt1ckxRdjJwZy0zUXRBYy1uS0dBR3pvbl80RkpKSlVoUHZPdGhiNXRJTHRZbzg1YnhrallETHhLM3dRVzZIUy10b0VYSFhMb2pRcll2WnktWF9URTBhd0JyVGZ0anFNQXJZZW51MzBDa1B3Ul9ONWlxN1lKd0U1dVRoeGFT?oc=5"
     }
    ],
-   "brief": {
-    "essentiel": "On 25 and 26 November 2026, startups, investors, corporations and key ecosystem stakeholders gathered at Budapest’s Akvárium Klub for the inaugural MeOut Summit , which in addition to the official side-events, welcomed more than 1,600 attendees and 800 businesses from over 35 countries.",
-    "points": [
-     "Held across two stages, the two-day flagship event was complemented by a dedicated Day Zero programme, 17 side events organised by professional partners and four regional events extending its reach beyond the Hungarian capital.",
-     "The programme created opportunities for networking, knowledge exchange and international collaboration, with more than 2,000 business meeting requests registered.",
-     "Through its diverse programme and nationwide reach, the Summit brought together a broad spectrum of the domestic and international innovation ecosystem, from young people at the beginning of their entrepreneurial journeys to growth-stage businesses, investors, corporations and institutional stakeholders.",
-     "Speakers reflected on the renewed momentum of the CEE startup ecosystem and explored what it takes for businesses originating in the region to compete internationally, drawing on first-hand entrepreneurial experiences."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-03T09:18:14.000Z",
-   "categories": [
-    "Policy & ecosystem"
-   ],
+   "date": "2026-12-03T11:01:07.000Z",
+   "categories": [],
    "score": 4
   },
   {
