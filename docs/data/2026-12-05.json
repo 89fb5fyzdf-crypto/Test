@@ -1,11 +1,11 @@
 {
  "date": "2026-12-05",
- "generatedAt": "2026-12-05T09:24:08.410Z",
+ "generatedAt": "2026-12-05T13:40:08.713Z",
  "windowHours": 36,
  "counts": {
-  "articles": 43,
-  "raw": 87,
-  "media": 38
+  "articles": 41,
+  "raw": 89,
+  "media": 37
  },
  "scope": "fr",
  "lang": "fr",
@@ -28,12 +28,12 @@
   {
    "source": "Google News · \"French Tech\"",
    "ok": true,
-   "items": 11
+   "items": 10
   },
   {
    "source": "Google News · Bpifrance startup",
    "ok": true,
-   "items": 3
+   "items": 2
   },
   {
    "source": "Google News · licorne française",
@@ -43,7 +43,7 @@
   {
    "source": "Google News · Mistral AI",
    "ok": true,
-   "items": 57
+   "items": 53
   },
   {
    "source": "Google News · startup française levée de fonds",
@@ -63,7 +63,7 @@
   {
    "source": "L'Usine Digitale",
    "ok": true,
-   "items": 3
+   "items": 1
   },
   {
    "source": "Les Echos (start-up)",
@@ -145,7 +145,52 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 22.2
+   "score": 22
+  },
+  {
+   "id": "mistral-ai-publie-crashtral-un-modele-de-1-5-milliard-de-parametres-qui-predit-l",
+   "title": "Mistral AI publie Crashtral, un modèle de 1,5 milliard de paramètres qui prédit la déformation d'un véhicule en collision frontale",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOa3lJWUVFSWNvY1BWQTY2R0hSWW5BRVMwV1RNX1ByOGFra2tqZkV1a1BGbllaenc3dDhpMHZyVDRZT2F3dGZhYXRCX1FDc1BlM1Q0RFBmWjZhRXpiMEdZYkVPTUQyVTdHbnd4aFBsUm9fVTNGR28tMzJ0Ulh4dkFSYlp3aDhnekcwWkNFczlKcHNBVkNmTGxKelExQUlaakJzVDZDSEFUZndIbHpNelFtVUVOZWJvdFdzc2h3QW1KbS14ZVIyWndWNW5RZFE2a2g2Y2FSYTVJSUZMNVp0Vlo3WDdCanh0SkpYMWQ5TnNxVlJ2UUxNS1BUYU9pSms?oc=5",
+   "summary": "",
+   "sources": [
+    "lefilia.fr",
+    "business-times.fr",
+    "BFM Bourse",
+    "BlogNT",
+    "Linformatique.org"
+   ],
+   "articles": [
+    {
+     "source": "lefilia.fr",
+     "title": "Mistral AI publie Crashtral, un modèle de 1,5 milliard de paramètres qui prédit la déformation d'un véhicule en collision frontale",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOa3lJWUVFSWNvY1BWQTY2R0hSWW5BRVMwV1RNX1ByOGFra2tqZkV1a1BGbllaenc3dDhpMHZyVDRZT2F3dGZhYXRCX1FDc1BlM1Q0RFBmWjZhRXpiMEdZYkVPTUQyVTdHbnd4aFBsUm9fVTNGR28tMzJ0Ulh4dkFSYlp3aDhnekcwWkNFczlKcHNBVkNmTGxKelExQUlaakJzVDZDSEFUZndIbHpNelFtVUVOZWJvdFdzc2h3QW1KbS14ZVIyWndWNW5RZFE2a2g2Y2FSYTVJSUZMNVp0Vlo3WDdCanh0SkpYMWQ5TnNxVlJ2UUxNS1BUYU9pSms?oc=5"
+    },
+    {
+     "source": "business-times.fr",
+     "title": "Crashtral : Mistral AI veut prédire un crash automobile en quelques secondes",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aUUNyWlJpUWZYN1JlQjhlODhLamxtNmZZbnhSN3FyWXNtR1pXNUhnM1Z5Si1sQXp6eXgwc210RnZJNWJTRTI1ZjFhcVNGMk9YX2kyVkpHWFFPcWp0QW9ZWldndjV4cXdvV0ZMN1RENmdxdw?oc=5"
+    },
+    {
+     "source": "BFM Bourse",
+     "title": "Dassault systemes : Le nouveau modèle de simulation de crash automobile de Mistral IA peut-il vraiment devenir une menace sérieuse pour Dassault Systèmes et son offre SIMULIA?",
+     "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPZkIxRkYtNS1jNUtTNm1HQmF5NTNiZkdqdURiZkF2Uy1SOXR1em4wbzNHWWhFZkZ5bk9zM2RQR2lGZ0lhSHgzTU5iZW9GZXdTSHM0b19uMzFKMUFRVFNrYzQ4UENTTkNIakxDazhuZnBPV0tGaWVxNW45QXVBMEpES2JNNlB5bURKVWxOYWJ0aTVmRlRjRGw3Q0ljWmd5YjlVOHQzTGNiV1Z4ODBmeVE3TUwwYWxqNW91OVdnak41MktTV0RhZEVkcWs3Z3Mzb2dPSmRlVFVGRGhtN09LNndkeUJ2bVZOYXY2bVhyVElxVGtUUzZJZ2c2TFNJYXlEWDZFMzNKdlBJNHpRSWpNQ2FFYlNnZ21tOUJSVS1GaUozN3lGdnVOX0JhSlhfX0pOREhOb1I3V1BTSjdZRmVWX1hjR3FSN2kwblY1TEY2WkI5emFNX01EYUVaRXY5YXV5Tm9EeUZRTF9kYk5jbEctMDNV?oc=5"
+    },
+    {
+     "source": "BlogNT",
+     "title": "Mistral Crashtral : l’IA qui simule les crash-tests",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdzJaUVNWMTVpTGlERkltQXFRdXNfZ1BmOEZDUWticDF3R0FBcjVhQ3p2TTQ5VXRhMi1BSHVncUVoWC1nNGZVZ2Y5Vkx6TmVPcEZCVWNpZGtEQkk3MlZnbU8xX2RrSlg4cWsxOTZQdnhTaEZRMlZiTGg2c0tDUnpVMmN5SF8xR2NTSHhyWUYzTlU0Qm4ybnhKbzBiUGxBdVdHbWVZaUt6VFlpZw?oc=5"
+    },
+    {
+     "source": "Linformatique.org",
+     "title": "Mistral défie Dassault Systèmes avec Crashtral pour les crash-tests",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hMGJWRlZfTExxaVV0UGdHcDVYNlllcnN4ZUJGSGFGX0dKa1FUTGpVRVVacEluTnJ3N252MUt1UkcybXdYZVNlcFRXeUxsdnE0SEI3Wlk2NGloc05UMnNoV3VQclhTa1VRZFJyT1RUYTBTSGMza0ZBM2hEakdqdw?oc=5"
+    }
+   ],
+   "date": "2026-12-04T06:02:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 16.7
   },
   {
    "id": "presidentielle-2027-ce-qu-il-faut-retenir-du-debat-sur-l-ia-avec-le-pen-retaille",
@@ -155,8 +200,7 @@
    "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Gkbebc3olk-WAIiAMDwUt5y88Ak=/0x0:1280x720/800x0/images/Des-puces-IA-francaises-Vif-echange-entre-Marine-Le-Pen-et-Gabriel-Attal-2396004.jpg",
    "sources": [
     "Maddyness",
-    "BFM Tech",
-    "BFM"
+    "BFM Tech"
    ],
    "articles": [
     {
@@ -168,11 +212,6 @@
      "source": "BFM Tech",
      "title": "Des puces IA françaises ? Vif échange entre Marine Le Pen et Gabriel Attal",
      "url": "https://www.bfmtv.com/tech/actualites/video-des-puces-ia-francaises-vif-echange-entre-marine-le-pen-et-gabriel-attal_VN-202612040725.html"
-    },
-    {
-     "source": "BFM",
-     "title": "VRAI/FAUX. Le géant français de l’IA Mistral n’a-t-il qu’\"un retard de six à huit mois sur les Américains\" comme l’affirme Marine Le Pen?",
-     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPcERhWTYzd1dXeW5GMjhqdC1RZkllMXVjc2R4ckFyNGN2bEhtWFFvUXI3VXZMdGo3cjNCcFFXYVQ1eUxROGgyT3BtdEVYMkRLNVJURnVDc2dzc29DZ2doRGMwMkZqNjdDQ3BCYnVUdFpKRHNMSXRHNk54cTBiaTMzd2cyMllQUTRPSno5LXBNRVpVbEdnTGs0SjZfWHpMMFdhMEZDTzV1dzZoaUk4Y0UwQlB4bC1XWktoX3dQTFREQm91b0s0a0dsTkFuUzZGaU9UZDNVUU9wRUdWNThOcVlMOGtKQ1JDQ2lEOXp0UWVJM3FjN0JlQTA3Y1FsbGpZZXY2bEk0SVNjWC00YkVST3FqR0Z4WUpsTTZYdE5ZTGdTVEtsRVk?oc=5"
     }
    ],
    "brief": {
@@ -187,7 +226,7 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 15.8
+   "score": 12.4
   },
   {
    "id": "stmicroelectronics-veut-racheter-picadvanced-pour-renforcer-son-offre-de-connexi",
@@ -221,7 +260,7 @@
     "Rachats & IPO",
     "IA"
    ],
-   "score": 12.5
+   "score": 12.2
   },
   {
    "id": "le-gouvernement-francais-prevoit-200-millions-d-euros-pour-renforcer-la-cybersec",
@@ -255,7 +294,40 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 12.5
+   "score": 12.1
+  },
+  {
+   "id": "vrai-faux-le-geant-francais-de-l-ia-mistral-n-a-t-il-qu-un-retard-de-six-a-huit-",
+   "title": "VRAI/FAUX. Le géant français de l’IA Mistral n’a-t-il qu’\"un retard de six à huit mois sur les Américains\" comme l’affirme Marine Le Pen?",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPcERhWTYzd1dXeW5GMjhqdC1RZkllMXVjc2R4ckFyNGN2bEhtWFFvUXI3VXZMdGo3cjNCcFFXYVQ1eUxROGgyT3BtdEVYMkRLNVJURnVDc2dzc29DZ2doRGMwMkZqNjdDQ3BCYnVUdFpKRHNMSXRHNk54cTBiaTMzd2cyMllQUTRPSno5LXBNRVpVbEdnTGs0SjZfWHpMMFdhMEZDTzV1dzZoaUk4Y0UwQlB4bC1XWktoX3dQTFREQm91b0s0a0dsTkFuUzZGaU9UZDNVUU9wRUdWNThOcVlMOGtKQ1JDQ2lEOXp0UWVJM3FjN0JlQTA3Y1FsbGpZZXY2bEk0SVNjWC00YkVST3FqR0Z4WUpsTTZYdE5ZTGdTVEtsRVk?oc=5",
+   "summary": "",
+   "sources": [
+    "BFM",
+    "Dosya Haber",
+    "Frandroid"
+   ],
+   "articles": [
+    {
+     "source": "BFM",
+     "title": "VRAI/FAUX. Le géant français de l’IA Mistral n’a-t-il qu’\"un retard de six à huit mois sur les Américains\" comme l’affirme Marine Le Pen?",
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPcERhWTYzd1dXeW5GMjhqdC1RZkllMXVjc2R4ckFyNGN2bEhtWFFvUXI3VXZMdGo3cjNCcFFXYVQ1eUxROGgyT3BtdEVYMkRLNVJURnVDc2dzc29DZ2doRGMwMkZqNjdDQ3BCYnVUdFpKRHNMSXRHNk54cTBiaTMzd2cyMllQUTRPSno5LXBNRVpVbEdnTGs0SjZfWHpMMFdhMEZDTzV1dzZoaUk4Y0UwQlB4bC1XWktoX3dQTFREQm91b0s0a0dsTkFuUzZGaU9UZDNVUU9wRUdWNThOcVlMOGtKQ1JDQ2lEOXp0UWVJM3FjN0JlQTA3Y1FsbGpZZXY2bEk0SVNjWC00YkVST3FqR0Z4WUpsTTZYdE5ZTGdTVEtsRVk?oc=5"
+    },
+    {
+     "source": "Dosya Haber",
+     "title": "Mistral AI face aux géants américains : quel est son retard réel ?",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdl9jVkxULXpwSWJ5bkdLMDMxTjd6UEdYQUpwMElBZEZqSGVqNU9naTlSZzRsQUN6OGxrWDE1ejVNeVFuVEpwbmFxaUNvVmtPZXVRMFVSblhCQ2Y3NU9ZdzBXbjhpVWRtLTRxUEtHaHVoMlRzbkRJbkNkMTdjZzhhSkppTFRRNXlOQ3R6amZYV3JTOXRlUFRiTXpnWlhHams0aUhqaUdJbGc?oc=5"
+    },
+    {
+     "source": "Frandroid",
+     "title": "Mistral AI face à OpenAI, Google et Anthropic : Marine Le Pen parle de « 6 à 8 mois de retard », voici ce que disent vraiment les chiffres",
+     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOV1JnT3FnRUE5aUtaa2E0ZlViLW02TjVmRTYwM25Qai1FUnBLNlFDNVUwVURWZ3ByaExqOVdyd3J6NTFjcFZFU0NSbk5OUXcyODB0b1A4dS1UMWo3c3dXN1poVENFaFNVSUlQUngwZXJtVnd2MVYwdjRUT2NnT1NmTDA1N0t4TUFZSU9Jc2Z0UmVaNjRjLVNlUFR6UkZ6UldfbjhBeU9CMHBxbk4yNmlmM2tEMnZRRW5GYVpwbm1sOW1TdVdwUmFLOEwxdmVvR3UtMXQwZXlpVkh6X2NNZVlUalZnX1VSQTh2Sk81TjZKbmF3S0thcjUyNHVINk9DUWFVNDlYYTBUY3hyXzZnWlprUmhKRVZvZENNcTM1QUVSNEdmVmpLRHBWcFdRZw?oc=5"
+    }
+   ],
+   "date": "2026-12-04T17:29:58.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 12
   },
   {
    "id": "avec-theon-safran-veut-prendre-la-main-sur-la-consolidation-de-l-optronique-euro",
@@ -299,39 +371,6 @@
    "score": 10
   },
   {
-   "id": "dassault-systemes-le-nouveau-modele-de-simulation-de-crash-automobile-de-mistral",
-   "title": "Dassault systemes : Le nouveau modèle de simulation de crash automobile de Mistral IA peut-il vraiment devenir une menace sérieuse pour Dassault Systèmes et son offre SIMULIA?",
-   "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPZkIxRkYtNS1jNUtTNm1HQmF5NTNiZkdqdURiZkF2Uy1SOXR1em4wbzNHWWhFZkZ5bk9zM2RQR2lGZ0lhSHgzTU5iZW9GZXdTSHM0b19uMzFKMUFRVFNrYzQ4UENTTkNIakxDazhuZnBPV0tGaWVxNW45QXVBMEpES2JNNlB5bURKVWxOYWJ0aTVmRlRjRGw3Q0ljWmd5YjlVOHQzTGNiV1Z4ODBmeVE3TUwwYWxqNW91OVdnak41MktTV0RhZEVkcWs3Z3Mzb2dPSmRlVFVGRGhtN09LNndkeUJ2bVZOYXY2bVhyVElxVGtUUzZJZ2c2TFNJYXlEWDZFMzNKdlBJNHpRSWpNQ2FFYlNnZ21tOUJSVS1GaUozN3lGdnVOX0JhSlhfX0pOREhOb1I3V1BTSjdZRmVWX1hjR3FSN2kwblY1TEY2WkI5emFNX01EYUVaRXY5YXV5Tm9EeUZRTF9kYk5jbEctMDNV?oc=5",
-   "summary": "",
-   "sources": [
-    "BFM Bourse",
-    "business-times.fr",
-    "Linformatique.org"
-   ],
-   "articles": [
-    {
-     "source": "BFM Bourse",
-     "title": "Dassault systemes : Le nouveau modèle de simulation de crash automobile de Mistral IA peut-il vraiment devenir une menace sérieuse pour Dassault Systèmes et son offre SIMULIA?",
-     "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPZkIxRkYtNS1jNUtTNm1HQmF5NTNiZkdqdURiZkF2Uy1SOXR1em4wbzNHWWhFZkZ5bk9zM2RQR2lGZ0lhSHgzTU5iZW9GZXdTSHM0b19uMzFKMUFRVFNrYzQ4UENTTkNIakxDazhuZnBPV0tGaWVxNW45QXVBMEpES2JNNlB5bURKVWxOYWJ0aTVmRlRjRGw3Q0ljWmd5YjlVOHQzTGNiV1Z4ODBmeVE3TUwwYWxqNW91OVdnak41MktTV0RhZEVkcWs3Z3Mzb2dPSmRlVFVGRGhtN09LNndkeUJ2bVZOYXY2bVhyVElxVGtUUzZJZ2c2TFNJYXlEWDZFMzNKdlBJNHpRSWpNQ2FFYlNnZ21tOUJSVS1GaUozN3lGdnVOX0JhSlhfX0pOREhOb1I3V1BTSjdZRmVWX1hjR3FSN2kwblY1TEY2WkI5emFNX01EYUVaRXY5YXV5Tm9EeUZRTF9kYk5jbEctMDNV?oc=5"
-    },
-    {
-     "source": "business-times.fr",
-     "title": "Crashtral : Mistral AI veut prédire un crash automobile en quelques secondes",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aUUNyWlJpUWZYN1JlQjhlODhLamxtNmZZbnhSN3FyWXNtR1pXNUhnM1Z5Si1sQXp6eXgwc210RnZJNWJTRTI1ZjFhcVNGMk9YX2kyVkpHWFFPcWp0QW9ZWldndjV4cXdvV0ZMN1RENmdxdw?oc=5"
-    },
-    {
-     "source": "Linformatique.org",
-     "title": "Mistral défie Dassault Systèmes avec Crashtral pour les crash-tests",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hMGJWRlZfTExxaVV0UGdHcDVYNlllcnN4ZUJGSGFGX0dKa1FUTGpVRVVacEluTnJ3N252MUt1UkcybXdYZVNlcFRXeUxsdnE0SEI3Wlk2NGloc05UMnNoV3VQclhTa1VRZFJyT1RUYTBTSGMza0ZBM2hEakdqdw?oc=5"
-    }
-   ],
-   "date": "2026-12-04T06:02:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 9.2
-  },
-  {
    "id": "french-tech-nova-36-laureats-moitie-hors-ile-de-france",
    "title": "French Tech Nova : 36 lauréats, moitié hors Île-de-France",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONDRwTFJPeUlRdFlneW04S2hkZGl0VXlYdWhMdFNTSktFLVpGVTFYZlE2WVVSN0MxZzZqWXNMUm9xYjFwZXIyWm0wUG9Da1lHbHdPc29oYWFpQU1qczhpdEtLSXN5YlRnV3JBNnpqaWJqUjRPeHZhTWI1bVhzS2xiMGhiTDBWNEVHZDBSbmhseXJ1Zk1wTkJKSVlibEQ?oc=5",
@@ -356,7 +395,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 8.2
+   "score": 8
   },
   {
    "id": "compiegne-la-french-tech-picardie-organise-une-soiree-consacree-a-l-intelligence",
@@ -378,7 +417,7 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 8
+   "score": 7.7
   },
   {
    "id": "french-tech-artefact-organise-le-sommet-adopt-ai-au-grand-palais-04-12",
@@ -421,7 +460,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6.6
+   "score": 6.3
   },
   {
    "id": "quelles-sont-les-entreprises-lorraines-nommees-aux-trophees-de-la-french-tech-es",
@@ -442,33 +481,6 @@
    "categories": [
     "Politique & écosystème",
     "Talents & nominations"
-   ],
-   "score": 6
-  },
-  {
-   "id": "macron-federe-huit-geants-industriels-europeens-pour-tenter-de-reprendre-la-main",
-   "title": "Macron fédère huit géants industriels européens pour tenter de reprendre la main face aux États-Unis et à la Chine",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM0xrSm5OSW1jdjVINlp0WmFrZGoyNXpFQUFYaWlZbkFmZVREcDZiYllrMzI3TGJxUVZVRFliQlNlZGRNVllXaEI3dExVTXBhSHVjRzhDdHZ3cWZ4RDlyQ0d1Xy0tcDZ3SlZTLVpycmV1WWJRcHNBYkxQUXUyMUtNVE43NnU5Y2ZCYlpEOVpZc0p3OTVHcDRQUm42dVczc0FxSXZHVVV4ZHhJY0NranlqWlg1QmY0dHAzWnB2bFh4c3BPSklJUU5mNVdiekNPUlNFeGliMllWX1c?oc=5",
-   "summary": "",
-   "sources": [
-    "Infos Gabon",
-    "Infos-Israel.News"
-   ],
-   "articles": [
-    {
-     "source": "Infos Gabon",
-     "title": "Macron fédère huit géants industriels européens pour tenter de reprendre la main face aux États-Unis et à la Chine",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM0xrSm5OSW1jdjVINlp0WmFrZGoyNXpFQUFYaWlZbkFmZVREcDZiYllrMzI3TGJxUVZVRFliQlNlZGRNVllXaEI3dExVTXBhSHVjRzhDdHZ3cWZ4RDlyQ0d1Xy0tcDZ3SlZTLVpycmV1WWJRcHNBYkxQUXUyMUtNVE43NnU5Y2ZCYlpEOVpZc0p3OTVHcDRQUm42dVczc0FxSXZHVVV4ZHhJY0NranlqWlg1QmY0dHAzWnB2bFh4c3BPSklJUU5mNVdiekNPUlNFeGliMllWX1c?oc=5"
-    },
-    {
-     "source": "Infos-Israel.News",
-     "title": "Macron annonce une alliance de huit géants industriels européens pour « gagner la course » à l’IA",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XcHVRNW1xd1VLeTZmWDhiTjZNeHpfZno2Mi0wa2xUMU9felFNRTlUMWc0R0FwMkVRNzBySzBZZ3ZFMDZRd2s2MXo1eTlkbk9IbjdpanlwVjJWc0JiODZVOWNqVzdzZmRXWm9FVnRCZE9kQQ?oc=5"
-    }
-   ],
-   "date": "2026-12-04T00:45:00.000Z",
-   "categories": [
-    "IA"
    ],
    "score": 6
   },
@@ -524,7 +536,29 @@
    ],
    "date": "2026-12-04T08:54:00.000Z",
    "categories": [],
-   "score": 5.9
+   "score": 5.5
+  },
+  {
+   "id": "le-potentiel-de-l-ia-se-mesure-a-la-valeur-creee-pas-aux-seuls-gains-de-producti",
+   "title": "Le potentiel de l’IA se mesure à la valeur créée, pas aux seuls gains de productivité",
+   "url": "https://www.maddyness.com/2026/12/04/le-potentiel-de-lia-se-mesure-a-la-valeur-creee-pas-aux-seuls-gains-de-productivite/",
+   "summary": "Comment mesurer la valeur créée par l’IA en entreprise au-delà des gains de productivité ? ALTEN détaille les indicateurs qui comptent.",
+   "image": "https://www.maddyness.com/app/uploads/2026/12/Illus-V5-1.png",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "Le potentiel de l’IA se mesure à la valeur créée, pas aux seuls gains de productivité",
+     "url": "https://www.maddyness.com/2026/12/04/le-potentiel-de-lia-se-mesure-a-la-valeur-creee-pas-aux-seuls-gains-de-productivite/"
+    }
+   ],
+   "date": "2026-12-04T10:00:25.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 5
   },
   {
    "id": "la-troisieme-edition-du-tour-de-france-de-nos-industries-organisee-par-bpifrance",
@@ -545,55 +579,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 5.4
-  },
-  {
-   "id": "cybersecurite-l-etat-fleche-130-millions-d-euros-vers-l-ia-et-annonce-deux-appel",
-   "title": "Cybersécurité : l’État flèche 130 millions d’euros vers l’IA et annonce deux appels à projets",
-   "url": "https://www.frenchweb.fr/breaking-news/cybersecurite-l-etat-fleche-130-millions-d-euros-vers-l-ia-et-annonce-deux-appels-a-projets/f36faa49-273f-4db6-841d-962489ef7026?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "summary": "Cybersécurité : l’État flèche 130 millions d’euros vers l’IA et annonce deux appels à projets",
-   "image": "https://www.frenchweb.fr/breaking-news/images/r23/ai.jpg",
-   "sources": [
-    "FrenchWeb"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "Cybersécurité : l’État flèche 130 millions d’euros vers l’IA et annonce deux appels à projets",
-     "url": "https://www.frenchweb.fr/breaking-news/cybersecurite-l-etat-fleche-130-millions-d-euros-vers-l-ia-et-annonce-deux-appels-a-projets/f36faa49-273f-4db6-841d-962489ef7026?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
-    }
-   ],
-   "brief": {
-    "essentiel": "Cybersécurité : l’État flèche 130 millions d’euros vers l’IA et annonce deux appels à projets",
-    "points": [],
-    "facts": []
-   },
-   "date": "2026-12-04T11:53:23.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 5.2
-  },
-  {
-   "id": "le-potentiel-de-l-ia-se-mesure-a-la-valeur-creee-pas-aux-seuls-gains-de-producti",
-   "title": "Le potentiel de l’IA se mesure à la valeur créée, pas aux seuls gains de productivité",
-   "url": "https://www.maddyness.com/2026/12/04/le-potentiel-de-lia-se-mesure-a-la-valeur-creee-pas-aux-seuls-gains-de-productivite/",
-   "summary": "",
-   "sources": [
-    "Maddyness"
-   ],
-   "articles": [
-    {
-     "source": "Maddyness",
-     "title": "Le potentiel de l’IA se mesure à la valeur créée, pas aux seuls gains de productivité",
-     "url": "https://www.maddyness.com/2026/12/04/le-potentiel-de-lia-se-mesure-a-la-valeur-creee-pas-aux-seuls-gains-de-productivite/"
-    }
-   ],
-   "date": "2026-12-04T10:00:25.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 5.1
+   "score": 5
   },
   {
    "id": "fundora-annonce-une-levee-de-10-m",
@@ -638,6 +624,33 @@
    "score": 5
   },
   {
+   "id": "cybersecurite-l-etat-fleche-130-millions-d-euros-vers-l-ia-et-annonce-deux-appel",
+   "title": "Cybersécurité : l’État flèche 130 millions d’euros vers l’IA et annonce deux appels à projets",
+   "url": "https://www.frenchweb.fr/breaking-news/cybersecurite-l-etat-fleche-130-millions-d-euros-vers-l-ia-et-annonce-deux-appels-a-projets/f36faa49-273f-4db6-841d-962489ef7026?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "summary": "Cybersécurité : l’État flèche 130 millions d’euros vers l’IA et annonce deux appels à projets",
+   "image": "https://www.frenchweb.fr/breaking-news/images/r23/ai.jpg",
+   "sources": [
+    "FrenchWeb"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "Cybersécurité : l’État flèche 130 millions d’euros vers l’IA et annonce deux appels à projets",
+     "url": "https://www.frenchweb.fr/breaking-news/cybersecurite-l-etat-fleche-130-millions-d-euros-vers-l-ia-et-annonce-deux-appels-a-projets/f36faa49-273f-4db6-841d-962489ef7026?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
+    }
+   ],
+   "brief": {
+    "essentiel": "Cybersécurité : l’État flèche 130 millions d’euros vers l’IA et annonce deux appels à projets",
+    "points": [],
+    "facts": []
+   },
+   "date": "2026-12-04T11:53:23.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 5
+  },
+  {
    "id": "depuis-que-je-l-ai-adopte-je-ne-peux-plus-m-en-passer-pourquoi-youtube-premium-c",
    "title": "Depuis que je l'ai adopté, je ne peux plus m'en passer : pourquoi Youtube Premium change tout pour des milliers de Français",
    "url": "https://www.bfmtv.com/tech/bons-plans/depuis-que-je-l-ai-adopte-je-ne-peux-plus-m-en-passer-pourquoi-youtube-premium-change-tout-pour-des-milliers-de-francais_AB-202612040013.html",
@@ -665,7 +678,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.8
+   "score": 4.4
   },
   {
    "id": "mistral-recrute-un-privacy-legal-counsel-le-poste-propose-aux-juristes-en-decemb",
@@ -687,7 +700,7 @@
     "IA",
     "Talents & nominations"
    ],
-   "score": 4.8
+   "score": 4.4
   },
   {
    "id": "minimax-m4-vs-mistral-large-4-21-points-une-licence-ouverte",
@@ -708,7 +721,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.7
+   "score": 4.3
   },
   {
    "id": "lana-nova-the-unicorn-au-theatre-bo-saint-martin-2027-billets",
@@ -728,48 +741,6 @@
    "date": "2026-12-04T14:51:00.000Z",
    "categories": [
     "Licornes & scale-ups"
-   ],
-   "score": 4.5
-  },
-  {
-   "id": "le-milliardaire-bill-gates-l-ia-est-la-premiere-technologie-capable-de-penser-co",
-   "title": "Le milliardaire Bill Gates : L'IA est la première technologie capable de penser comme les humains.",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOVc5ZzVhWjB4UFBRSnd0cXJsYjBnYWxPSm91M1BoV2Z0WTBpNVBuSC1zdERkdjdmZVJZRW95QzVmODdqRjJ5bGZfQVhtU1RkMVhDbEVGLXFyUXhnZmlVRDM0OUVLN0F1MlpWczE1MzBhMEhFam9tdXpEcnJkY3hmNmY2NnhlZG9WeXBxb1dEOXhEckdaenl3VG1Nc09VcUE?oc=5",
-   "summary": "",
-   "sources": [
-    "Vietnam.vn"
-   ],
-   "articles": [
-    {
-     "source": "Vietnam.vn",
-     "title": "Le milliardaire Bill Gates : L'IA est la première technologie capable de penser comme les humains.",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOVc5ZzVhWjB4UFBRSnd0cXJsYjBnYWxPSm91M1BoV2Z0WTBpNVBuSC1zdERkdjdmZVJZRW95QzVmODdqRjJ5bGZfQVhtU1RkMVhDbEVGLXFyUXhnZmlVRDM0OUVLN0F1MlpWczE1MzBhMEhFam9tdXpEcnJkY3hmNmY2NnhlZG9WeXBxb1dEOXhEckdaenl3VG1Nc09VcUE?oc=5"
-    }
-   ],
-   "date": "2026-12-05T00:55:03.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.3
-  },
-  {
-   "id": "des-pastilles-pour-la-gorge-pour-une-chanteuse-on-a-demande-aux-ia-de-trouver-de",
-   "title": "« Des pastilles pour la gorge » pour une chanteuse… On a demandé aux IA de trouver des idées de cadeaux de Noël",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNLUJVVHJ5eUMtYWs5RVRNZU1JRFd0S01DaDEyaUxLSE5UUThWS1BsQ2FyYnZRTmFIRGl5bEM5VmJiVkl6VmRhRlVkSDRVVVAtZGdyRGFZZmNJeXo0emtCS0MzWjdRdHhGUWVGaEpwQ0dKakJLNEtyX09TYVBxZ1FjRkZXbUFxRkMxSDF6NzNUM1dCaG5BUmdUcTQzcUxCVm1uamVYa29ENzY5V0dFYWtuM2dqOFRkcV9RLVlOd25YcjZKMGNiRmpJVHdVNUlvMm9USjdOcjg5VXg5U0tPeDQzaDAweXZ2dmY2MEswbXppemlFV1RXRE04eE1RY2ItY3RWcl9KSnRkeEp5cHNSS1dmdTIydW9OVU9XSTVtNDI0UjAtMlU?oc=5",
-   "summary": "",
-   "sources": [
-    "Ouest-France"
-   ],
-   "articles": [
-    {
-     "source": "Ouest-France",
-     "title": "« Des pastilles pour la gorge » pour une chanteuse… On a demandé aux IA de trouver des idées de cadeaux de Noël",
-     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNLUJVVHJ5eUMtYWs5RVRNZU1JRFd0S01DaDEyaUxLSE5UUThWS1BsQ2FyYnZRTmFIRGl5bEM5VmJiVkl6VmRhRlVkSDRVVVAtZGdyRGFZZmNJeXo0emtCS0MzWjdRdHhGUWVGaEpwQ0dKakJLNEtyX09TYVBxZ1FjRkZXbUFxRkMxSDF6NzNUM1dCaG5BUmdUcTQzcUxCVm1uamVYa29ENzY5V0dFYWtuM2dqOFRkcV9RLVlOd25YcjZKMGNiRmpJVHdVNUlvMm9USjdOcjg5VXg5U0tPeDQzaDAweXZ2dmY2MEswbXppemlFV1RXRE04eE1RY2ItY3RWcl9KSnRkeEp5cHNSS1dmdTIydW9OVU9XSTVtNDI0UjAtMlU?oc=5"
-    }
-   ],
-   "date": "2026-12-04T23:09:41.000Z",
-   "categories": [
-    "IA"
    ],
    "score": 4.1
   },
@@ -793,25 +764,46 @@
    "score": 4
   },
   {
-   "id": "mistral-ai-face-aux-geants-americains-quel-est-son-retard-reel",
-   "title": "Mistral AI face aux géants américains : quel est son retard réel ?",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdl9jVkxULXpwSWJ5bkdLMDMxTjd6UEdYQUpwMElBZEZqSGVqNU9naTlSZzRsQUN6OGxrWDE1ejVNeVFuVEpwbmFxaUNvVmtPZXVRMFVSblhCQ2Y3NU9ZdzBXbjhpVWRtLTRxUEtHaHVoMlRzbkRJbkNkMTdjZzhhSkppTFRRNXlOQ3R6amZYV3JTOXRlUFRiTXpnWlhHams0aUhqaUdJbGc?oc=5",
+   "id": "le-milliardaire-bill-gates-l-ia-est-la-premiere-technologie-capable-de-penser-co",
+   "title": "Le milliardaire Bill Gates : L'IA est la première technologie capable de penser comme les humains.",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOVc5ZzVhWjB4UFBRSnd0cXJsYjBnYWxPSm91M1BoV2Z0WTBpNVBuSC1zdERkdjdmZVJZRW95QzVmODdqRjJ5bGZfQVhtU1RkMVhDbEVGLXFyUXhnZmlVRDM0OUVLN0F1MlpWczE1MzBhMEhFam9tdXpEcnJkY3hmNmY2NnhlZG9WeXBxb1dEOXhEckdaenl3VG1Nc09VcUE?oc=5",
    "summary": "",
    "sources": [
-    "Dosya Haber"
+    "Vietnam.vn"
    ],
    "articles": [
     {
-     "source": "Dosya Haber",
-     "title": "Mistral AI face aux géants américains : quel est son retard réel ?",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdl9jVkxULXpwSWJ5bkdLMDMxTjd6UEdYQUpwMElBZEZqSGVqNU9naTlSZzRsQUN6OGxrWDE1ejVNeVFuVEpwbmFxaUNvVmtPZXVRMFVSblhCQ2Y3NU9ZdzBXbjhpVWRtLTRxUEtHaHVoMlRzbkRJbkNkMTdjZzhhSkppTFRRNXlOQ3R6amZYV3JTOXRlUFRiTXpnWlhHams0aUhqaUdJbGc?oc=5"
+     "source": "Vietnam.vn",
+     "title": "Le milliardaire Bill Gates : L'IA est la première technologie capable de penser comme les humains.",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOVc5ZzVhWjB4UFBRSnd0cXJsYjBnYWxPSm91M1BoV2Z0WTBpNVBuSC1zdERkdjdmZVJZRW95QzVmODdqRjJ5bGZfQVhtU1RkMVhDbEVGLXFyUXhnZmlVRDM0OUVLN0F1MlpWczE1MzBhMEhFam9tdXpEcnJkY3hmNmY2NnhlZG9WeXBxb1dEOXhEckdaenl3VG1Nc09VcUE?oc=5"
     }
    ],
-   "date": "2026-12-04T20:08:00.000Z",
+   "date": "2026-12-05T00:55:03.000Z",
    "categories": [
     "IA"
    ],
    "score": 3.9
+  },
+  {
+   "id": "des-pastilles-pour-la-gorge-pour-une-chanteuse-on-a-demande-aux-ia-de-trouver-de",
+   "title": "« Des pastilles pour la gorge » pour une chanteuse… On a demandé aux IA de trouver des idées de cadeaux de Noël",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNLUJVVHJ5eUMtYWs5RVRNZU1JRFd0S01DaDEyaUxLSE5UUThWS1BsQ2FyYnZRTmFIRGl5bEM5VmJiVkl6VmRhRlVkSDRVVVAtZGdyRGFZZmNJeXo0emtCS0MzWjdRdHhGUWVGaEpwQ0dKakJLNEtyX09TYVBxZ1FjRkZXbUFxRkMxSDF6NzNUM1dCaG5BUmdUcTQzcUxCVm1uamVYa29ENzY5V0dFYWtuM2dqOFRkcV9RLVlOd25YcjZKMGNiRmpJVHdVNUlvMm9USjdOcjg5VXg5U0tPeDQzaDAweXZ2dmY2MEswbXppemlFV1RXRE04eE1RY2ItY3RWcl9KSnRkeEp5cHNSS1dmdTIydW9OVU9XSTVtNDI0UjAtMlU?oc=5",
+   "summary": "",
+   "sources": [
+    "Ouest-France"
+   ],
+   "articles": [
+    {
+     "source": "Ouest-France",
+     "title": "« Des pastilles pour la gorge » pour une chanteuse… On a demandé aux IA de trouver des idées de cadeaux de Noël",
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNLUJVVHJ5eUMtYWs5RVRNZU1JRFd0S01DaDEyaUxLSE5UUThWS1BsQ2FyYnZRTmFIRGl5bEM5VmJiVkl6VmRhRlVkSDRVVVAtZGdyRGFZZmNJeXo0emtCS0MzWjdRdHhGUWVGaEpwQ0dKakJLNEtyX09TYVBxZ1FjRkZXbUFxRkMxSDF6NzNUM1dCaG5BUmdUcTQzcUxCVm1uamVYa29ENzY5V0dFYWtuM2dqOFRkcV9RLVlOd25YcjZKMGNiRmpJVHdVNUlvMm9USjdOcjg5VXg5U0tPeDQzaDAweXZ2dmY2MEswbXppemlFV1RXRE04eE1RY2ItY3RWcl9KSnRkeEp5cHNSS1dmdTIydW9OVU9XSTVtNDI0UjAtMlU?oc=5"
+    }
+   ],
+   "date": "2026-12-04T23:09:41.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.8
   },
   {
    "id": "mistral-devoile-une-ia-capable-de-simuler-un-accident-de-voiture-en-quelques-sec",
@@ -832,7 +824,28 @@
    "categories": [
     "IA"
    ],
-   "score": 3.6
+   "score": 3.3
+  },
+  {
+   "id": "cinq-candidats-a-2027-debattent-d-ia-a-adopt-ai-mais-le-debat-vire-vite-a-l-empo",
+   "title": "Cinq candidats à 2027 débattent d'IA à Adopt AI, mais le débat vire vite à l'empoignade politique",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZWo2cWdGR3pxdzB5TmZ2Q0NrcXUwaTVodXlZcWJ6dVpmT24ySW95UkozX0JsaDQyU1hzRGE0NklpRWh1d0t6RERNMGRsVmItc2Ftc0d6WU5XQm1ZTl9PZWk1Qmc4WDRWWVR5dnYybGtVUXo1TDQ3LWZtY0ZOc2lvUFFCMGVMZWZlbURJcFlmd0xQOUxBczJPb1FBNWlEMzFBWUx0RW9ET3E3cC1XNDVGNS1fZ1ZlVkVRb19lYjZQSFhDNnhrdU5YMFZ6a01nQXpS?oc=5",
+   "summary": "",
+   "sources": [
+    "lefilia.fr"
+   ],
+   "articles": [
+    {
+     "source": "lefilia.fr",
+     "title": "Cinq candidats à 2027 débattent d'IA à Adopt AI, mais le débat vire vite à l'empoignade politique",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZWo2cWdGR3pxdzB5TmZ2Q0NrcXUwaTVodXlZcWJ6dVpmT24ySW95UkozX0JsaDQyU1hzRGE0NklpRWh1d0t6RERNMGRsVmItc2Ftc0d6WU5XQm1ZTl9PZWk1Qmc4WDRWWVR5dnYybGtVUXo1TDQ3LWZtY0ZOc2lvUFFCMGVMZWZlbURJcFlmd0xQOUxBczJPb1FBNWlEMzFBWUx0RW9ET3E3cC1XNDVGNS1fZ1ZlVkVRb19lYjZQSFhDNnhrdU5YMFZ6a01nQXpS?oc=5"
+    }
+   ],
+   "date": "2026-12-04T17:26:12.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.3
   },
   {
    "id": "anticiper-sa-tresorerie-plutot-que-la-subir-le-nouveau-reflexe-des-startups-qui-",
@@ -851,7 +864,7 @@
    ],
    "date": "2026-12-04T15:00:15.000Z",
    "categories": [],
-   "score": 3.5
+   "score": 3.1
   },
   {
    "id": "l-europe-annonce-700-millions-d-euros-supplementaires-pour-attirer-et-retenir-le",
@@ -876,70 +889,26 @@
    },
    "date": "2026-12-04T15:05:21.000Z",
    "categories": [],
-   "score": 3.5
+   "score": 3.1
   },
   {
-   "id": "intelligence-artificielle-pres-d-un-responsable-de-la-tech-sur-deux-considere-de",
-   "title": "Intelligence artificielle : près d'un responsable de la tech sur deux considère déjà l'IA comme un collègue",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeXF1ODZka2QyN0xGUl9Uc3B4VzNCZHBfbTgwV01pWExSUEk2TGNUNy1nYXhrRzJ1SUJpUEpMbDhLWFY5OHlsVlNCMzhZeldNNEUwSW41SjUtclZsZ2Rud3VQNWotQWRqNGI3SVdncXBwV214ZFR1U2VsXzZFejFhS1JhcXNtZjN4eks3SkpfNDdmTjhJNElQazlDWG8zbHlpRVZRWWRRYm42S3hpbGxKelVmbk5oVFNUOE5uc0N2WXhIdlF3aXBGQklGNjRtcE5mZnVoYmxHVVprcXczbWpwRFNsZjA5NkZONFI4bk9LZ3dUbFJBRk1sSXh3?oc=5",
+   "id": "la-suede-bloque-chatgpt-et-claude-ses-fonctionnaires-ont-deja-sorti-leur-telepho",
+   "title": "La Suède bloque ChatGPT et Claude. Ses fonctionnaires ont déjà sorti leur téléphone",
+   "url": "https://www.maddyness.com/2026/12/04/shadow-ai-interdiction-ia-travail-risques/",
    "summary": "",
    "sources": [
-    "Capcampus"
+    "Maddyness"
    ],
    "articles": [
     {
-     "source": "Capcampus",
-     "title": "Intelligence artificielle : près d'un responsable de la tech sur deux considère déjà l'IA comme un collègue",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeXF1ODZka2QyN0xGUl9Uc3B4VzNCZHBfbTgwV01pWExSUEk2TGNUNy1nYXhrRzJ1SUJpUEpMbDhLWFY5OHlsVlNCMzhZeldNNEUwSW41SjUtclZsZ2Rud3VQNWotQWRqNGI3SVdncXBwV214ZFR1U2VsXzZFejFhS1JhcXNtZjN4eks3SkpfNDdmTjhJNElQazlDWG8zbHlpRVZRWWRRYm42S3hpbGxKelVmbk5oVFNUOE5uc0N2WXhIdlF3aXBGQklGNjRtcE5mZnVoYmxHVVprcXczbWpwRFNsZjA5NkZONFI4bk9LZ3dUbFJBRk1sSXh3?oc=5"
+     "source": "Maddyness",
+     "title": "La Suède bloque ChatGPT et Claude. Ses fonctionnaires ont déjà sorti leur téléphone",
+     "url": "https://www.maddyness.com/2026/12/04/shadow-ai-interdiction-ia-travail-risques/"
     }
    ],
-   "date": "2026-12-04T13:49:58.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.4
-  },
-  {
-   "id": "l-ia-de-crash-test-de-mistral-a-besoin-de-donnees-que-les-constructeurs-automobi",
-   "title": "L'IA de crash-test de Mistral a besoin de données que les constructeurs automobiles refusent de partager",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQjI0M2hxZVFUMUJZT3oyLWIzcTVuRjR6VjFtOWhtMEdqcGdkMFV0S0ptQVBRdnRISWRKV2c1VHZFQWUxb0x0RWdvRG5nb0g5LW9uMEJISWs0eW51eG90bDhXYjZvUnFZMFljMTZFU1dnWjM2NmpfeHZSTXpQdU1BX0NxRzNKRmhfbW8wdl9VWkwtanpQcU5rUXJhek9tVTR4ODFBYkh3?oc=5",
-   "summary": "",
-   "sources": [
-    "Business Model Analyst"
-   ],
-   "articles": [
-    {
-     "source": "Business Model Analyst",
-     "title": "L'IA de crash-test de Mistral a besoin de données que les constructeurs automobiles refusent de partager",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQjI0M2hxZVFUMUJZT3oyLWIzcTVuRjR6VjFtOWhtMEdqcGdkMFV0S0ptQVBRdnRISWRKV2c1VHZFQWUxb0x0RWdvRG5nb0g5LW9uMEJISWs0eW51eG90bDhXYjZvUnFZMFljMTZFU1dnWjM2NmpfeHZSTXpQdU1BX0NxRzNKRmhfbW8wdl9VWkwtanpQcU5rUXJhek9tVTR4ODFBYkh3?oc=5"
-    }
-   ],
-   "date": "2026-12-04T13:00:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.3
-  },
-  {
-   "id": "l-ia-vocale-de-mistral-prend-en-charge-53-langues-et-rivalise-avec-google-et-mic",
-   "title": "L’IA vocale de Mistral prend en charge 53 langues et rivalise avec Google et Microsoft",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWUctaktoQmEtNDdYWTlRUnVPLW5fVjVDVi1RSGQxZ1pTVHYtcVdLMTQtMUg0VExydUM3RVZMdmU5eTlsRElmRzVSNFBPbEgtS1pQNGRYdjZrWDlVRGR2aGxjVjhta0tOWjEyLTFhVGlWNjRzOUxfTG9DZWRUZ0Q3VEF1UkZncU8zOVNtRFVmR3F0bnkzX1ZxUFJKQ1F5ZEVsUmg5eUtIaHNkZjROMDl3TUd6elN2X0U?oc=5",
-   "summary": "",
-   "sources": [
-    "eWeek"
-   ],
-   "articles": [
-    {
-     "source": "eWeek",
-     "title": "L’IA vocale de Mistral prend en charge 53 langues et rivalise avec Google et Microsoft",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWUctaktoQmEtNDdYWTlRUnVPLW5fVjVDVi1RSGQxZ1pTVHYtcVdLMTQtMUg0VExydUM3RVZMdmU5eTlsRElmRzVSNFBPbEgtS1pQNGRYdjZrWDlVRGR2aGxjVjhta0tOWjEyLTFhVGlWNjRzOUxfTG9DZWRUZ0Q3VEF1UkZncU8zOVNtRFVmR3F0bnkzX1ZxUFJKQ1F5ZEVsUmg5eUtIaHNkZjROMDl3TUd6elN2X0U?oc=5"
-    }
-   ],
-   "date": "2026-12-04T12:01:41.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.2
+   "date": "2026-12-04T08:00:52.000Z",
+   "categories": [],
+   "score": 3
   },
   {
    "id": "le-dernier-modele-d-ia-de-mistral-est-concu-pour-simuler-des-accidents-de-voitur",
@@ -984,21 +953,21 @@
    "score": 3
   },
   {
-   "id": "l-europe-s-allie-pour-developper-les-puces-et-l-ia",
-   "title": "L'Europe s'allie pour développer les puces et l'IA",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdnNMRFVwOWJGdjd4OVNCZzFEcmEtcFM1MXRzTjRzbGtxTzBHM21PTVJMZFpsTURuTU5vb2l3NXJDUnBfV1lPZkhhaXkzaWs3M05aOWZmRmZISlBEaHlBVjFEY3VGVWh2M2d5MVJEN2U2TGswNGhRcjVVUEIyLUVzUW5KZGF1UzR0d3BDQWZaNUhxZ1duWHdoNHk2N3JOZG9ocVZOWE9MclZEV0RjblpMcmQ3YUJHNU1wVTlfREhTTQ?oc=5",
+   "id": "l-ia-de-crash-test-de-mistral-a-besoin-de-donnees-que-les-constructeurs-automobi",
+   "title": "L'IA de crash-test de Mistral a besoin de données que les constructeurs automobiles refusent de partager",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQjI0M2hxZVFUMUJZT3oyLWIzcTVuRjR6VjFtOWhtMEdqcGdkMFV0S0ptQVBRdnRISWRKV2c1VHZFQWUxb0x0RWdvRG5nb0g5LW9uMEJISWs0eW51eG90bDhXYjZvUnFZMFljMTZFU1dnWjM2NmpfeHZSTXpQdU1BX0NxRzNKRmhfbW8wdl9VWkwtanpQcU5rUXJhek9tVTR4ODFBYkh3?oc=5",
    "summary": "",
    "sources": [
-    "KarloBag.eu"
+    "Business Model Analyst"
    ],
    "articles": [
     {
-     "source": "KarloBag.eu",
-     "title": "L'Europe s'allie pour développer les puces et l'IA",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdnNMRFVwOWJGdjd4OVNCZzFEcmEtcFM1MXRzTjRzbGtxTzBHM21PTVJMZFpsTURuTU5vb2l3NXJDUnBfV1lPZkhhaXkzaWs3M05aOWZmRmZISlBEaHlBVjFEY3VGVWh2M2d5MVJEN2U2TGswNGhRcjVVUEIyLUVzUW5KZGF1UzR0d3BDQWZaNUhxZ1duWHdoNHk2N3JOZG9ocVZOWE9MclZEV0RjblpMcmQ3YUJHNU1wVTlfREhTTQ?oc=5"
+     "source": "Business Model Analyst",
+     "title": "L'IA de crash-test de Mistral a besoin de données que les constructeurs automobiles refusent de partager",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQjI0M2hxZVFUMUJZT3oyLWIzcTVuRjR6VjFtOWhtMEdqcGdkMFV0S0ptQVBRdnRISWRKV2c1VHZFQWUxb0x0RWdvRG5nb0g5LW9uMEJISWs0eW51eG90bDhXYjZvUnFZMFljMTZFU1dnWjM2NmpfeHZSTXpQdU1BX0NxRzNKRmhfbW8wdl9VWkwtanpQcU5rUXJhek9tVTR4ODFBYkh3?oc=5"
     }
    ],
-   "date": "2026-12-04T04:20:41.000Z",
+   "date": "2026-12-04T13:00:00.000Z",
    "categories": [
     "IA"
    ],
@@ -1026,6 +995,27 @@
    "score": 3
   },
   {
+   "id": "l-europe-s-allie-pour-developper-les-puces-et-l-ia",
+   "title": "L'Europe s'allie pour développer les puces et l'IA",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdnNMRFVwOWJGdjd4OVNCZzFEcmEtcFM1MXRzTjRzbGtxTzBHM21PTVJMZFpsTURuTU5vb2l3NXJDUnBfV1lPZkhhaXkzaWs3M05aOWZmRmZISlBEaHlBVjFEY3VGVWh2M2d5MVJEN2U2TGswNGhRcjVVUEIyLUVzUW5KZGF1UzR0d3BDQWZaNUhxZ1duWHdoNHk2N3JOZG9ocVZOWE9MclZEV0RjblpMcmQ3YUJHNU1wVTlfREhTTQ?oc=5",
+   "summary": "",
+   "sources": [
+    "KarloBag.eu"
+   ],
+   "articles": [
+    {
+     "source": "KarloBag.eu",
+     "title": "L'Europe s'allie pour développer les puces et l'IA",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdnNMRFVwOWJGdjd4OVNCZzFEcmEtcFM1MXRzTjRzbGtxTzBHM21PTVJMZFpsTURuTU5vb2l3NXJDUnBfV1lPZkhhaXkzaWs3M05aOWZmRmZISlBEaHlBVjFEY3VGVWh2M2d5MVJEN2U2TGswNGhRcjVVUEIyLUVzUW5KZGF1UzR0d3BDQWZaNUhxZ1duWHdoNHk2N3JOZG9ocVZOWE9MclZEV0RjblpMcmQ3YUJHNU1wVTlfREhTTQ?oc=5"
+    }
+   ],
+   "date": "2026-12-04T04:20:41.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
    "id": "projets-d-ia-industrielle-en-europe-cinq-axes",
    "title": "Projets d’IA industrielle en Europe : cinq axes",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTDB4RnZwb3hZSUw4TU1RNkNFeWpVbHd0c1N4dElwa2tWY2NDS0x3eTFSendNZmcwYjJ0V2ZXRHJHYktJa28yM1drRktnU1ctQThpcWVlbjRNa3hoOU9MNkgwdWRRV0p0QnVUdEFLaEZOeTZMd0FrQkIwMXRJdU5pMHV4VnNYNEczdm9HYXZ2cExxTFV3NzhZ?oc=5",
@@ -1044,25 +1034,6 @@
    "categories": [
     "IA"
    ],
-   "score": 3
-  },
-  {
-   "id": "la-suede-bloque-chatgpt-et-claude-ses-fonctionnaires-ont-deja-sorti-leur-telepho",
-   "title": "La Suède bloque ChatGPT et Claude. Ses fonctionnaires ont déjà sorti leur téléphone",
-   "url": "https://www.maddyness.com/2026/12/04/shadow-ai-interdiction-ia-travail-risques/",
-   "summary": "",
-   "sources": [
-    "Maddyness"
-   ],
-   "articles": [
-    {
-     "source": "Maddyness",
-     "title": "La Suède bloque ChatGPT et Claude. Ses fonctionnaires ont déjà sorti leur téléphone",
-     "url": "https://www.maddyness.com/2026/12/04/shadow-ai-interdiction-ia-travail-risques/"
-    }
-   ],
-   "date": "2026-12-04T08:00:52.000Z",
-   "categories": [],
    "score": 3
   },
   {
@@ -1109,7 +1080,7 @@
    "categories": [
     "Talents & nominations"
    ],
-   "score": 2.9
+   "score": 2.5
   },
   {
    "id": "gta-vi-une-commune-bretonne-figure-t-elle-dans-le-jeu-video",
@@ -1138,7 +1109,7 @@
    "categories": [
     "Talents & nominations"
    ],
-   "score": 2.6
+   "score": 2.3
   },
   {
    "id": "france-pays-bas-macron-et-jetten-cartographient-les-chaines-de-valeur-technologi",
