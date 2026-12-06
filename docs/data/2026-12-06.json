@@ -1,10 +1,10 @@
 {
  "date": "2026-12-06",
- "generatedAt": "2026-12-06T13:33:23.438Z",
+ "generatedAt": "2026-12-06T18:13:19.832Z",
  "windowHours": 36,
  "counts": {
   "articles": 30,
-  "raw": 55,
+  "raw": 59,
   "media": 30
  },
  "scope": "fr",
@@ -28,22 +28,22 @@
   {
    "source": "Google News · \"French Tech\"",
    "ok": true,
-   "items": 10
+   "items": 9
   },
   {
    "source": "Google News · Bpifrance startup",
    "ok": true,
-   "items": 1
+   "items": 0
   },
   {
    "source": "Google News · licorne française",
    "ok": true,
-   "items": 3
+   "items": 1
   },
   {
    "source": "Google News · Mistral AI",
    "ok": true,
-   "items": 47
+   "items": 41
   },
   {
    "source": "Google News · startup française levée de fonds",
@@ -53,7 +53,7 @@
   {
    "source": "Google News · Station F",
    "ok": true,
-   "items": 7
+   "items": 3
   },
   {
    "source": "Journal du Net",
@@ -68,7 +68,7 @@
   {
    "source": "Les Echos (start-up)",
    "ok": true,
-   "items": 100
+   "items": 92
   },
   {
    "source": "Maddyness",
@@ -123,7 +123,7 @@
    "categories": [
     "IA"
    ],
-   "score": 9.4
+   "score": 9
   },
   {
    "id": "adopt-ai-2026-a-paris-le-maroc-affirme-son-ambition-de-devenir-un-pole-de-refere",
@@ -132,7 +132,7 @@
    "summary": "",
    "sources": [
     "Maroc Hebdo",
-    "lopinion.ma"
+    "L'Opinion"
    ],
    "articles": [
     {
@@ -141,7 +141,7 @@
      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNc2Z6el81NlJMNTVvT0xCOWxvcURPLWpRX2RnMUx4LXlSR1cxY056blo0R2M5ck9meXhHUV9fdVNfdWZSRzJmczFkSE44alVITXM1UGlZZTVSaDBoejl1bVJ4Nlk0ZEJ2X2ZFLTNlbkhSdXR5VUhMbFNuMzROdV9MNnctMkhSb2lINUpfdGdIejl5NHRaREY2bHpnQjRuSFhOUVlQbm1qQkowZG1kV1dEY2c5M1ViSUVrMmc3TnBROVRYeHNGRUxfOW5VM1dRaVdNU3lLWGpuWmdBZzY4elZtclhhYjR1SHlydDA0QS1HN1Mwbm9GZVhtdEVjd0NfVVhYTW1RckR2WGhtd1U5?oc=5"
     },
     {
-     "source": "lopinion.ma",
+     "source": "L'Opinion",
      "title": "Sommet “Adopt AI” à Paris : Rahhou présente la stratégie et l’offre du Maroc en matière d’Intelligence artificielle",
      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPaVh1UVFoY0gyQ0ZSMGwwVUwyazlyNGpZSEI0UTRlVktHSUx4WTlRRHZLZ1dXNnpFRk9xUnI1MjNoaVpmQ2Q5VHVBVTVtVUxpR0FMMDVOMHgzTUZrc0E0aWtZdnkwNDZjOFZEb0VpdmdrRk4ycENQNWtFTm9FeDRhTzU3WVFkMGE4NU1YNnVMa1VwS2RZOW5KSllYVGZJNk0tUHUzVjJvZWNzeS1kV0I1aExQaWk5OHJhYVlMa3dQY0VHNzBwbHRBYjdENHozelRZMk1VcmxCLV82X09SZ2R5WE5FcVBzXzlkbUlYMV9GTHVDVXpBSHlESVlqVXJ6VGxvbjctWktxSzZwcHNUbWRIRmo4aW5PYTBhbGZSTFRUVXIzUTRl?oc=5"
     }
@@ -150,7 +150,7 @@
    "categories": [
     "IA"
    ],
-   "score": 8.9
+   "score": 8.5
   },
   {
    "id": "l-ia-un-enjeu-majeur-de-l-election-presidentielle-francaise-de-2027",
@@ -172,7 +172,7 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 8.6
+   "score": 8.2
   },
   {
    "id": "discovery-loop-leve-1-2-milliard-de-dollars-pour-decupler-le-rythme-des-decouver",
@@ -194,7 +194,29 @@
     "Levées de fonds",
     "IA"
    ],
-   "score": 8.3
+   "score": 7.9
+  },
+  {
+   "id": "ovhcloud-et-mistral-ai-comment-batir-une-souverainete-technologique-europeenne-q",
+   "title": "OVHcloud et Mistral AI : comment bâtir une souveraineté technologique européenne quand les intérêts de ceux qui la défendent divergent ?",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOMUtDMF83RTFSYl82c2g1cGw3cDBiQ0M0cFkyRjZOR0FLSGtsenQtNVNZazdFWTdOQ013bjNPalljZXhVdkYtNlZfbWtRRlFacnhzdzhpWlJIX1poS04zYWdDaFNjMHY4TDNEdTV4Xy0wQjYtRWFjOFF3d3NEWmlsaUVGODhOOHVmNWVlWWNuWG95eGxYNEJxbEtxbDM1MUVfRnFkcUp1UldoLTBsLV9sRUZhaDRBY1lPLXdkSEpNX21XeTdYRE5DR191UUJvcW1ObTdZSDRvNWhlTDFTM0Jmdnk3VVJ4UjE4cHZTSWRXYlZBQWN6a2JsQTVuZktkWHVpYmdSeGVR?oc=5",
+   "summary": "",
+   "sources": [
+    "Clubic.com"
+   ],
+   "articles": [
+    {
+     "source": "Clubic.com",
+     "title": "OVHcloud et Mistral AI : comment bâtir une souveraineté technologique européenne quand les intérêts de ceux qui la défendent divergent ?",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOMUtDMF83RTFSYl82c2g1cGw3cDBiQ0M0cFkyRjZOR0FLSGtsenQtNVNZazdFWTdOQ013bjNPalljZXhVdkYtNlZfbWtRRlFacnhzdzhpWlJIX1poS04zYWdDaFNjMHY4TDNEdTV4Xy0wQjYtRWFjOFF3d3NEWmlsaUVGODhOOHVmNWVlWWNuWG95eGxYNEJxbEtxbDM1MUVfRnFkcUp1UldoLTBsLV9sRUZhaDRBY1lPLXdkSEpNX21XeTdYRE5DR191UUJvcW1ObTdZSDRvNWhlTDFTM0Jmdnk3VVJ4UjE4cHZTSWRXYlZBQWN6a2JsQTVuZktkWHVpYmdSeGVR?oc=5"
+    }
+   ],
+   "date": "2026-12-06T15:18:00.000Z",
+   "categories": [
+    "IA",
+    "Politique & écosystème"
+   ],
+   "score": 7.8
   },
   {
    "id": "les-senateurs-ne-veulent-plus-rembourser-les-francais-tous-les-deux-ans-pour-leu",
@@ -221,7 +243,29 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 7.4
+   "score": 7
+  },
+  {
+   "id": "mistral-vibe-fusionne-le-chat-et-l-agent-de-code-a-partir-de-14-99-dollars-par-m",
+   "title": "Mistral Vibe fusionne Le Chat et l'agent de code, à partir de 14,99 dollars par mois",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTkZOVWtBTWlLQTlOS1J2WXJzdTVfa0hfX05BelZRSkMxbEp4TFV4dEpQTG13MmF5LWltbWs3Zk16dzFEWHFNbmtZdW92aU44UlZudlRXbmdqc2huT3h4ZVI0NjVmZUFGRmtZN3dpbEpOSUZrYV9QRGZPdnNlSWF1Z0N4UHM4WlEwc0VPQ0dnRjA0NHpVZ1E?oc=5",
+   "summary": "",
+   "sources": [
+    "Meteora Web"
+   ],
+   "articles": [
+    {
+     "source": "Meteora Web",
+     "title": "Mistral Vibe fusionne Le Chat et l'agent de code, à partir de 14,99 dollars par mois",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTkZOVWtBTWlLQTlOS1J2WXJzdTVfa0hfX05BelZRSkMxbEp4TFV4dEpQTG13MmF5LWltbWs3Zk16dzFEWHFNbmtZdW92aU44UlZudlRXbmdqc2huT3h4ZVI0NjVmZUFGRmtZN3dpbEpOSUZrYV9QRGZPdnNlSWF1Z0N4UHM4WlEwc0VPQ0dnRjA0NHpVZ1E?oc=5"
+    }
+   ],
+   "date": "2026-12-05T17:04:15.000Z",
+   "categories": [
+    "Rachats & IPO",
+    "IA"
+   ],
+   "score": 7
   },
   {
    "id": "si-vous-l-adoptez-vous-ne-pourrez-plus-vous-en-passer-des-milliers-de-francais-s",
@@ -250,51 +294,28 @@
    "categories": [
     "Rachats & IPO"
    ],
-   "score": 7.3
+   "score": 6.9
   },
   {
-   "id": "mistral-vibe-fusionne-le-chat-et-l-agent-de-code-a-partir-de-14-99-dollars-par-m",
-   "title": "Mistral Vibe fusionne Le Chat et l'agent de code, à partir de 14,99 dollars par mois",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTkZOVWtBTWlLQTlOS1J2WXJzdTVfa0hfX05BelZRSkMxbEp4TFV4dEpQTG13MmF5LWltbWs3Zk16dzFEWHFNbmtZdW92aU44UlZudlRXbmdqc2huT3h4ZVI0NjVmZUFGRmtZN3dpbEpOSUZrYV9QRGZPdnNlSWF1Z0N4UHM4WlEwc0VPQ0dnRjA0NHpVZ1E?oc=5",
+   "id": "french-tech-2030-decouvrez-les-80-laureats-de-la-promotion",
+   "title": "French Tech 2030 : découvrez les 80 lauréats de la promotion",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQkR0Q0ZnYk5acEEwWFc3bjNrWXZ0TDA2Zkp0NGxhb2NLWE9ISmFUVUE5WTN1LUNWZlV0M2psRWNyalNLX2lIcThQNkdZOFVFR0RTSUFOR1N4aXBjN01TZWhpUGlvaXBqZ2xVbl9uNkpxRnBOTHpVaVNqMXd5Y25QRlNRVGxZQXJYNHZCVU1GX21fV2FQZ1c2czFKSTBXWXN2RXhucS1RbUJTNXZXRlFTN242dWNFbktJdFJJ?oc=5",
    "summary": "",
    "sources": [
-    "Meteora Web"
+    "Presse Agence"
    ],
    "articles": [
     {
-     "source": "Meteora Web",
-     "title": "Mistral Vibe fusionne Le Chat et l'agent de code, à partir de 14,99 dollars par mois",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTkZOVWtBTWlLQTlOS1J2WXJzdTVfa0hfX05BelZRSkMxbEp4TFV4dEpQTG13MmF5LWltbWs3Zk16dzFEWHFNbmtZdW92aU44UlZudlRXbmdqc2huT3h4ZVI0NjVmZUFGRmtZN3dpbEpOSUZrYV9QRGZPdnNlSWF1Z0N4UHM4WlEwc0VPQ0dnRjA0NHpVZ1E?oc=5"
+     "source": "Presse Agence",
+     "title": "French Tech 2030 : découvrez les 80 lauréats de la promotion",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQkR0Q0ZnYk5acEEwWFc3bjNrWXZ0TDA2Zkp0NGxhb2NLWE9ISmFUVUE5WTN1LUNWZlV0M2psRWNyalNLX2lIcThQNkdZOFVFR0RTSUFOR1N4aXBjN01TZWhpUGlvaXBqZ2xVbl9uNkpxRnBOTHpVaVNqMXd5Y25QRlNRVGxZQXJYNHZCVU1GX21fV2FQZ1c2czFKSTBXWXN2RXhucS1RbUJTNXZXRlFTN242dWNFbktJdFJJ?oc=5"
     }
    ],
-   "date": "2026-12-05T17:04:15.000Z",
+   "date": "2026-12-06T17:00:00.000Z",
    "categories": [
-    "Rachats & IPO",
-    "IA"
+    "Politique & écosystème"
    ],
-   "score": 7.3
-  },
-  {
-   "id": "youtube-exclut-les-titres-entierement-generes-par-ia-des-revenus-d-abonnement",
-   "title": "YOUTUBE exclut les titres entièrement générés par IA des revenus d’abonnement",
-   "url": "https://www.frenchweb.fr/breaking-news/youtube-exclut-les-titres-entierement-generes-par-ia-des-revenus-d-abonnement/d45fe937-5fb7-4d9f-9f30-0fdf960e2006?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "summary": "YOUTUBE exclut les titres entièrement générés par IA des revenus d’abonnement",
-   "image": "https://www.frenchweb.fr/breaking-news/images/r23/ai.jpg",
-   "sources": [
-    "FrenchWeb"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "YOUTUBE exclut les titres entièrement générés par IA des revenus d’abonnement",
-     "url": "https://www.frenchweb.fr/breaking-news/youtube-exclut-les-titres-entierement-generes-par-ia-des-revenus-d-abonnement/d45fe937-5fb7-4d9f-9f30-0fdf960e2006?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
-    }
-   ],
-   "date": "2026-12-06T06:34:37.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 6.4
+   "score": 6.9
   },
   {
    "id": "imposer-l-anglais-comme-langue-de-travail-en-france-est-ce-legal",
@@ -321,7 +342,29 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6.3
+   "score": 6
+  },
+  {
+   "id": "youtube-exclut-les-titres-entierement-generes-par-ia-des-revenus-d-abonnement",
+   "title": "YOUTUBE exclut les titres entièrement générés par IA des revenus d’abonnement",
+   "url": "https://www.frenchweb.fr/breaking-news/youtube-exclut-les-titres-entierement-generes-par-ia-des-revenus-d-abonnement/d45fe937-5fb7-4d9f-9f30-0fdf960e2006?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "summary": "YOUTUBE exclut les titres entièrement générés par IA des revenus d’abonnement",
+   "image": "https://www.frenchweb.fr/breaking-news/images/r23/ai.jpg",
+   "sources": [
+    "FrenchWeb"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "YOUTUBE exclut les titres entièrement générés par IA des revenus d’abonnement",
+     "url": "https://www.frenchweb.fr/breaking-news/youtube-exclut-les-titres-entierement-generes-par-ia-des-revenus-d-abonnement/d45fe937-5fb7-4d9f-9f30-0fdf960e2006?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
+    }
+   ],
+   "date": "2026-12-06T06:34:37.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 6
   },
   {
    "id": "revenu-actualise-openai-en-fait-son-indicateur-avant-l-ipo",
@@ -342,55 +385,7 @@
    "categories": [
     "Rachats & IPO"
    ],
-   "score": 6.3
-  },
-  {
-   "id": "minimax-m4-vs-mistral-large-4-21-points-une-licence-ouverte",
-   "title": "MiniMax M4 vs Mistral Large 4 : 21 points, une licence ouverte",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WQnNGZ3ZCVUNVZGVLM05iTmVjUGhnekdHQWJoVlpyYXVfTEE5WGpSeFJMWGYtSGJ1RkhVVDVKcGwxbnhmZVZxUV9kTl9PV0c5UHBvZ0hKYmh4dTJqS2NYbXJORng2V1MwbUdDeXp0MGM?oc=5",
-   "summary": "",
-   "sources": [
-    "OrcaRouter",
-    "lefilia.fr"
-   ],
-   "articles": [
-    {
-     "source": "OrcaRouter",
-     "title": "MiniMax M4 vs Mistral Large 4 : 21 points, une licence ouverte",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WQnNGZ3ZCVUNVZGVLM05iTmVjUGhnekdHQWJoVlpyYXVfTEE5WGpSeFJMWGYtSGJ1RkhVVDVKcGwxbnhmZVZxUV9kTl9PV0c5UHBvZ0hKYmh4dTJqS2NYbXJORng2V1MwbUdDeXp0MGM?oc=5"
-    },
-    {
-     "source": "lefilia.fr",
-     "title": "MiniMax M4 égale Kimi K3.1 Pro (47 points) sur l'indice d'Artificial Analysis, pour moins de la moitié du coût par tâche",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbjhkUDNDdGFfa0NhdWhSdERKeXNod0JVZHE3YmFTcHBqdGxBMkozVGk2N3U3a3NGZnBPcE8wV0dsMWVMRS1jQ3BxQkptb3VnVk04eV9sT01qZzhFYzNpSkswUTJKRWRvY3hIbWVrSndSR1FRcXY3REp3S1I0UlNtR2xUVjZhMzQtU0djTnJVSHFDWmM0VFR0bDFTRG9OdUxISXQ0WVJUWHNWWERNdjlDZFVtTlhkcHRMTlZwMU9NNklmbFFuMEdDbl9XV2ctX0VsVDRzclFZeU15UXo0eXpOYjlyNnlCSkU5VkI2LQ?oc=5"
-    }
-   ],
-   "date": "2026-12-05T05:13:39.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 6.1
-  },
-  {
-   "id": "french-tech-sf-la-tech-francaise-de-la-baie-fete-la-fin-d-annee-chez-planisware",
-   "title": "French Tech SF : la tech française de la Baie fête la fin d'année chez Planisware",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNlg0WW81REgxTndYaVEyc0lQOERxSGI0aFpjNTRGVGJCWk9jeU9jZGIweS1QYjFFb0d2YXVNc3NDV1ZQOVh2MGs4QjNGdm5aSTROQmZlem92S1JUN0hOalJXcGJDTU1OOV9ITDdoVmFuLU4yMk5VaVp3bzI5NFBjYThCaDJkOFRMZm51Nm9nMXBDR0RBNFBjbjhySW5lMktOdkxTQXdVSnU0OFoxT3drMkJmTkgxdjFvRTZFWktXcDFwYXlfcDhaVlA5Y2puTHlYdUtj?oc=5",
-   "summary": "",
-   "sources": [
-    "Lepetitjournal.com"
-   ],
-   "articles": [
-    {
-     "source": "Lepetitjournal.com",
-     "title": "French Tech SF : la tech française de la Baie fête la fin d'année chez Planisware",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNlg0WW81REgxTndYaVEyc0lQOERxSGI0aFpjNTRGVGJCWk9jeU9jZGIweS1QYjFFb0d2YXVNc3NDV1ZQOVh2MGs4QjNGdm5aSTROQmZlem92S1JUN0hOalJXcGJDTU1OOV9ITDdoVmFuLU4yMk5VaVp3bzI5NFBjYThCaDJkOFRMZm51Nm9nMXBDR0RBNFBjbjhySW5lMktOdkxTQXdVSnU0OFoxT3drMkJmTkgxdjFvRTZFWktXcDFwYXlfcDhaVlA5Y2puTHlYdUtj?oc=5"
-    }
-   ],
-   "date": "2026-12-05T04:49:39.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
-   "score": 5
+   "score": 5.9
   },
   {
    "id": "le-campus-technologique-lituanien-sera-bientot-trop-grand-pour-la-station-f-le-f",
@@ -414,6 +409,48 @@
    "score": 5
   },
   {
+   "id": "teven-le-scao-de-bloom-a-mistral-ai-dans-la-recherche-ouverte",
+   "title": "Teven Le Scao : de BLOOM à Mistral AI dans la recherche ouverte",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa0x3MldHX0JPQWhTLVoyZWJ2TWRLTTNMWUt1NXVEcnRkNlhBN3R2emp1VWpsYlFEcFZ6c0phbGdJSnJ6ZkE0WDA0ZWJ4UV9TdHZWTjA4RGZvdWxDQjBlSlhrNmVpWG5kX21YYVZrVGNuZnV3b1F4YjVjRXg0TVIwY2hmYlp4TXV5Y0tXVWhMTnlvVjRSUjN6MThTZVBjamY2eTMzbFBzZHg?oc=5",
+   "summary": "",
+   "sources": [
+    "Foro3D"
+   ],
+   "articles": [
+    {
+     "source": "Foro3D",
+     "title": "Teven Le Scao : de BLOOM à Mistral AI dans la recherche ouverte",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa0x3MldHX0JPQWhTLVoyZWJ2TWRLTTNMWUt1NXVEcnRkNlhBN3R2emp1VWpsYlFEcFZ6c0phbGdJSnJ6ZkE0WDA0ZWJ4UV9TdHZWTjA4RGZvdWxDQjBlSlhrNmVpWG5kX21YYVZrVGNuZnV3b1F4YjVjRXg0TVIwY2hmYlp4TXV5Y0tXVWhMTnlvVjRSUjN6MThTZVBjamY2eTMzbFBzZHg?oc=5"
+    }
+   ],
+   "date": "2026-12-06T13:26:27.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.8
+  },
+  {
+   "id": "parcours-d-alexandre-sablayrolles-dans-l-efficacite-des-modeles-d-ia",
+   "title": "Parcours d'Alexandre Sablayrolles dans l'efficacité des modèles d'IA",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONnNRdFZrcnd6VEoyTVhQamNUODVxU0MwVkJGVDdqNlVIUkYzVy01cW5FRHdRM0x1dFVVeUhwQXlETHg1bzJBVDRNRmVNaGt5bEQ5VVRIS0xkMzhGQ3NUX2ExZWhOQ1lVSTcwSHBEdndZbkJiSDlXSm1fU3BMTzNXU3c3bUJqWlI3ck93RHp0ZDdqQVZKdUZscFNCZ0kzSVd5Zm9qbEFlM1lrUnBPTmpZ?oc=5",
+   "summary": "",
+   "sources": [
+    "Foro3D"
+   ],
+   "articles": [
+    {
+     "source": "Foro3D",
+     "title": "Parcours d'Alexandre Sablayrolles dans l'efficacité des modèles d'IA",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONnNRdFZrcnd6VEoyTVhQamNUODVxU0MwVkJGVDdqNlVIUkYzVy01cW5FRHdRM0x1dFVVeUhwQXlETHg1bzJBVDRNRmVNaGt5bEQ5VVRIS0xkMzhGQ3NUX2ExZWhOQ1lVSTcwSHBEdndZbkJiSDlXSm1fU3BMTzNXU3c3bUJqWlI3ck93RHp0ZDdqQVZKdUZscFNCZ0kzSVd5Zm9qbEFlM1lrUnBPTmpZ?oc=5"
+    }
+   ],
+   "date": "2026-12-06T15:31:21.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.8
+  },
+  {
    "id": "elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-c-est-quoi-une-m",
    "title": "Elle fait tourner des IA géantes sans faire exploser la facture, c'est quoi une mixture of experts",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQmpHX3JJWEVoYzQ2cExKcjdYSkwwRlBTb1plMHJ2VktxYjZWWmI4UHJvSzFPYkVsOTlMMXZva1BzSlRWRmxZbXhYdkY5NWdlTWtzNlVVYnptUVFEbk9RdDZqc3NneUxMUFdjVWtwOWs2cTZXYXd4Wnk0bko2SGlFa0hVNFJ0Mno3Q2dPRjNjN3JqeDZVUnZhdm5ERXh5RVN5VEY3MTBEODVBRmRBSVN4eXZKaElIaFlZNkFhbWZmRWFKYjYtNWppLXpTdFBzYmdDbGRSUmFB?oc=5",
@@ -432,28 +469,7 @@
    "categories": [
     "IA"
    ],
-   "score": 5
-  },
-  {
-   "id": "clipstral-de-mistral-ai-recherche-des-images-par-texte-et-laisse-la-decision-fin",
-   "title": "Clipstral de Mistral AI recherche des images par texte et laisse la décision finale à l'œil humain",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdlQta2JJTnoyX1pNQjdPOFFZV2x3SklnUGdVblp3QlhsRnFySGVTaGNrc0VndWtIVW5pOWlsZ0RKLUZZbVFJeHdSX09EbXU0RHZRclFPZ2J2N25TbFM5MWlYWU9Wa2E1UGVVZVlXdkZXMGFBdUNkUC1xWjVOMDUzbWJKWFdrQ2tOUllLMU90emE5RjZaX2E4MFJDVU1GcFkyQmp5S0QwbVpYS0NKVVdGRUpn?oc=5",
-   "summary": "",
-   "sources": [
-    "Foro3D"
-   ],
-   "articles": [
-    {
-     "source": "Foro3D",
-     "title": "Clipstral de Mistral AI recherche des images par texte et laisse la décision finale à l'œil humain",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdlQta2JJTnoyX1pNQjdPOFFZV2x3SklnUGdVblp3QlhsRnFySGVTaGNrc0VndWtIVW5pOWlsZ0RKLUZZbVFJeHdSX09EbXU0RHZRclFPZ2J2N25TbFM5MWlYWU9Wa2E1UGVVZVlXdkZXMGFBdUNkUC1xWjVOMDUzbWJKWFdrQ2tOUllLMU90emE5RjZaX2E4MFJDVU1GcFkyQmp5S0QwbVpYS0NKVVdGRUpn?oc=5"
-    }
-   ],
-   "date": "2026-12-06T13:26:27.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 5
+   "score": 4.6
   },
   {
    "id": "mistral-ai-et-asml-presentent-des-centres-de-calcul-europeens-d-un-gigawatt-pour",
@@ -474,7 +490,7 @@
    "categories": [
     "IA"
    ],
-   "score": 5
+   "score": 4.6
   },
   {
    "id": "la-roche-chalais-pierre-lacombe-developpe-une-ia-locale-et-independante",
@@ -495,7 +511,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.8
+   "score": 4.4
   },
   {
    "id": "economie-et-marche-de-l-ia",
@@ -512,11 +528,11 @@
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkUjJXNWpZMGsxZXFhS1JzYzk2dnR3T2hsUzFBUVphb1FRbVhyLVBQUTAxZUc3eWkyZFZjVFJ2RFJtcDN2c3l4dlNEX21DLVZLRTNOcEVVMHNIbXZHRGdVZkdPbw?oc=5"
     }
    ],
-   "date": "2026-12-06T11:02:38.000Z",
+   "date": "2026-12-06T10:53:44.000Z",
    "categories": [
     "IA"
    ],
-   "score": 4.8
+   "score": 4.4
   },
   {
    "id": "ia-le-maroc-veut-passer-de-l-adoption-a-la-production-technologique",
@@ -533,11 +549,11 @@
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FQlQzUGdFbGp4eVRGMVZkeDI3bFRnSFRFN3phZkY3RDh0RW02dkJ5YXhmYkdKUk1UMFVJckV3LVFCaEx5REd2RGJMRjl0ejQyQVRmMUNvRGk2SmhudjRaWEFtTHBCak1MRGxjZW8xXzdxV2FaTWVCRFZqdw?oc=5"
     }
    ],
-   "date": "2026-12-06T10:23:40.000Z",
+   "date": "2026-12-06T10:32:31.000Z",
    "categories": [
     "IA"
    ],
-   "score": 4.7
+   "score": 4.4
   },
   {
    "id": "innovation-en-outre-mer-le-vice-president-du-gouvernement-de-la-nouvelle-caledon",
@@ -558,7 +574,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 4.4
+   "score": 4
   },
   {
    "id": "crash-tests-en-10-secondes-comment-l-ia-francaise-doit-aider-stellantis-a-rattra",
@@ -582,90 +598,6 @@
    "score": 4
   },
   {
-   "id": "un-robot-pour-promouvoir-l-ia-a-new-york-airbus-nokia-et-mistral-a-la-rescousse-",
-   "title": "Un robot pour promouvoir l'IA à New York, Airbus, Nokia et Mistral à la rescousse de l'UE : les temps forts de la semaine",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZWRqSlBSVy1LRXVVQjE0S3FRcXJYUlpzNmVmYWhzMU9aVGszN01aaGdhYmdkQTFWX24tU00yS0ZleHRSYWJtWTVqTzJFdG1jOXZnNzVrdHV2YlJKRzR6TmxPSFM3QTBWajk4QzJiTGtXYkstb2Iya0VCdjJXTFRtT2ZpWG15OG9ReXpnbHI4Z2p6dVkwMm04Z3oyRmdNT2t5cmVqVEZobFZtVml2dG1XZ1o1SGhoLWZNcElrOXRFNGFNbFBLVXdNc3J2RGNHWEFEcDhLNFZ4T2hQZVRUamxNTlhGMTRmS1dLNkdRTHF4MlpDeHRUaGNzd19n?oc=5",
-   "summary": "",
-   "sources": [
-    "L'Orient-Le Jour"
-   ],
-   "articles": [
-    {
-     "source": "L'Orient-Le Jour",
-     "title": "Un robot pour promouvoir l'IA à New York, Airbus, Nokia et Mistral à la rescousse de l'UE : les temps forts de la semaine",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZWRqSlBSVy1LRXVVQjE0S3FRcXJYUlpzNmVmYWhzMU9aVGszN01aaGdhYmdkQTFWX24tU00yS0ZleHRSYWJtWTVqTzJFdG1jOXZnNzVrdHV2YlJKRzR6TmxPSFM3QTBWajk4QzJiTGtXYkstb2Iya0VCdjJXTFRtT2ZpWG15OG9ReXpnbHI4Z2p6dVkwMm04Z3oyRmdNT2t5cmVqVEZobFZtVml2dG1XZ1o1SGhoLWZNcElrOXRFNGFNbFBLVXdNc3J2RGNHWEFEcDhLNFZ4T2hQZVRUamxNTlhGMTRmS1dLNkdRTHF4MlpDeHRUaGNzd19n?oc=5"
-    }
-   ],
-   "date": "2026-12-05T15:43:07.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.2
-  },
-  {
-   "id": "mistral-ai-face-a-openai-google-et-anthropic-marine-le-pen-parle-de-6-a-8-mois-d",
-   "title": "Mistral AI face à OpenAI, Google et Anthropic : Marine Le Pen parle de « 6 à 8 mois de retard », voici ce que disent vraiment les chiffres",
-   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOV1JnT3FnRUE5aUtaa2E0ZlViLW02TjVmRTYwM25Qai1FUnBLNlFDNVUwVURWZ3ByaExqOVdyd3J6NTFjcFZFU0NSbk5OUXcyODB0b1A4dS1UMWo3c3dXN1poVENFaFNVSUlQUngwZXJtVnd2MVYwdjRUT2NnT1NmTDA1N0t4TUFZSU9Jc2Z0UmVaNjRjLVNlUFR6UkZ6UldfbjhBeU9CMHBxbk4yNmlmM2tEMnZRRW5GYVpwbm1sOW1TdVdwUmFLOEwxdmVvR3UtMXQwZXlpVkh6X2NNZVlUalZnX1VSQTh2Sk81TjZKbmF3S0thcjUyNHVINk9DUWFVNDlYYTBUY3hyXzZnWlprUmhKRVZvZENNcTM1QUVSNEdmVmpLRHBWcFdRZw?oc=5",
-   "summary": "",
-   "sources": [
-    "Frandroid"
-   ],
-   "articles": [
-    {
-     "source": "Frandroid",
-     "title": "Mistral AI face à OpenAI, Google et Anthropic : Marine Le Pen parle de « 6 à 8 mois de retard », voici ce que disent vraiment les chiffres",
-     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOV1JnT3FnRUE5aUtaa2E0ZlViLW02TjVmRTYwM25Qai1FUnBLNlFDNVUwVURWZ3ByaExqOVdyd3J6NTFjcFZFU0NSbk5OUXcyODB0b1A4dS1UMWo3c3dXN1poVENFaFNVSUlQUngwZXJtVnd2MVYwdjRUT2NnT1NmTDA1N0t4TUFZSU9Jc2Z0UmVaNjRjLVNlUFR6UkZ6UldfbjhBeU9CMHBxbk4yNmlmM2tEMnZRRW5GYVpwbm1sOW1TdVdwUmFLOEwxdmVvR3UtMXQwZXlpVkh6X2NNZVlUalZnX1VSQTh2Sk81TjZKbmF3S0thcjUyNHVINk9DUWFVNDlYYTBUY3hyXzZnWlprUmhKRVZvZENNcTM1QUVSNEdmVmpLRHBWcFdRZw?oc=5"
-    }
-   ],
-   "date": "2026-12-05T15:17:56.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.1
-  },
-  {
-   "id": "le-retard-de-mistral-sur-les-americains-irait-jusqu-a-11-mois-selon-des-mesures-",
-   "title": "Le retard de Mistral sur les Américains irait jusqu'à 11 mois, selon des mesures indépendantes",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSjhNU1p5X19rQnppUlQwUXEwQ3JURU51LXlFbkttRjdjVkJ5NWNncExkT3lhdFBVUFFwdF9qbHpCT2pkc3VDSWlERW5RTG1zeHdidmVZZzlyRjNyQ2VYWXRyenZIRFlITzlyOEhHTHNZUm0wVC1GRUJTd201U1laZzVNYVY3MmtVWlhyZ05MdWdBazJ1dVk4UkswQWpXbkdEcE45cklJdUFycDI3TnlBekRyTVBtSWEzcTJadDNNaVE2S05lMTIwM3Z4SGg?oc=5",
-   "summary": "",
-   "sources": [
-    "lefilia.fr"
-   ],
-   "articles": [
-    {
-     "source": "lefilia.fr",
-     "title": "Le retard de Mistral sur les Américains irait jusqu'à 11 mois, selon des mesures indépendantes",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSjhNU1p5X19rQnppUlQwUXEwQ3JURU51LXlFbkttRjdjVkJ5NWNncExkT3lhdFBVUFFwdF9qbHpCT2pkc3VDSWlERW5RTG1zeHdidmVZZzlyRjNyQ2VYWXRyenZIRFlITzlyOEhHTHNZUm0wVC1GRUJTd201U1laZzVNYVY3MmtVWlhyZ05MdWdBazJ1dVk4UkswQWpXbkdEcE45cklJdUFycDI3TnlBekRyTVBtSWEzcTJadDNNaVE2S05lMTIwM3Z4SGg?oc=5"
-    }
-   ],
-   "date": "2026-12-05T14:26:19.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.1
-  },
-  {
-   "id": "ia-credit-agricole-mise-sur-un-assistant-commun-et-la-formation-des-employes",
-   "title": "IA : Crédit Agricole mise sur un assistant commun et la formation des employés",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZkZ1ejRSa09WaFBRWWlPTnk3QkVVQjFWNWs0SlhBUVFfVjVVUV96SWEyaXFaRjFGY2V3cVUtWF80Rko0NWdBd2hmOTFzRE9YSks5eHM3QmtRaHFpdWxVOWVzdjBmWnNJY08zbkV3bWpJcGJjZjNQaUtZNlBvcVdxMHFDWHBXU0FxdC1QQUpfZUQyNnE3MHZfMFh3c3B1blUzMWd5YXZHSmJoS0FuSE5z?oc=5",
-   "summary": "",
-   "sources": [
-    "La Revue du Digital"
-   ],
-   "articles": [
-    {
-     "source": "La Revue du Digital",
-     "title": "IA : Crédit Agricole mise sur un assistant commun et la formation des employés",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZkZ1ejRSa09WaFBRWWlPTnk3QkVVQjFWNWs0SlhBUVFfVjVVUV96SWEyaXFaRjFGY2V3cVUtWF80Rko0NWdBd2hmOTFzRE9YSks5eHM3QmtRaHFpdWxVOWVzdjBmWnNJY08zbkV3bWpJcGJjZjNQaUtZNlBvcVdxMHFDWHBXU0FxdC1QQUpfZUQyNnE3MHZfMFh3c3B1blUzMWd5YXZHSmJoS0FuSE5z?oc=5"
-    }
-   ],
-   "date": "2026-12-05T15:10:23.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.1
-  },
-  {
    "id": "l-intelligence-artificielle-s-invite-dans-le-quotidien-des-varois-et-ce-n-est-qu",
    "title": "L’intelligence artificielle s’invite dans le quotidien des Varois, et ce n’est que le début",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbkhPenlKSTM5NlRVdlk2WnZRSmkyeGsxaUdMWTh5SER3ZzFxNkNLUnBYc3NXdFN0aGc5NnFaQ1d2S09iTi1ES01ZTTdfTF83RENGcWV1UnZvbEdseVJmNEFQTmlYdlJLZG13XzVDNklLSkNSQ0haZHRxOXFYejMwVnh4WlV6a1RXaUM0SFFxd2pLOFMwbGs3R3NYbmZicWR2eHJzRWJzbXJFdG1WQUMyWQ?oc=5",
@@ -687,6 +619,27 @@
    "score": 3
   },
   {
+   "id": "mistral-ai-face-a-openai-google-et-anthropic-marine-le-pen-parle-de-6-a-8-mois-d",
+   "title": "Mistral AI face à OpenAI, Google et Anthropic : Marine Le Pen parle de « 6 à 8 mois de retard », voici ce que disent vraiment les chiffres",
+   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOV1JnT3FnRUE5aUtaa2E0ZlViLW02TjVmRTYwM25Qai1FUnBLNlFDNVUwVURWZ3ByaExqOVdyd3J6NTFjcFZFU0NSbk5OUXcyODB0b1A4dS1UMWo3c3dXN1poVENFaFNVSUlQUngwZXJtVnd2MVYwdjRUT2NnT1NmTDA1N0t4TUFZSU9Jc2Z0UmVaNjRjLVNlUFR6UkZ6UldfbjhBeU9CMHBxbk4yNmlmM2tEMnZRRW5GYVpwbm1sOW1TdVdwUmFLOEwxdmVvR3UtMXQwZXlpVkh6X2NNZVlUalZnX1VSQTh2Sk81TjZKbmF3S0thcjUyNHVINk9DUWFVNDlYYTBUY3hyXzZnWlprUmhKRVZvZENNcTM1QUVSNEdmVmpLRHBWcFdRZw?oc=5",
+   "summary": "",
+   "sources": [
+    "Frandroid"
+   ],
+   "articles": [
+    {
+     "source": "Frandroid",
+     "title": "Mistral AI face à OpenAI, Google et Anthropic : Marine Le Pen parle de « 6 à 8 mois de retard », voici ce que disent vraiment les chiffres",
+     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOV1JnT3FnRUE5aUtaa2E0ZlViLW02TjVmRTYwM25Qai1FUnBLNlFDNVUwVURWZ3ByaExqOVdyd3J6NTFjcFZFU0NSbk5OUXcyODB0b1A4dS1UMWo3c3dXN1poVENFaFNVSUlQUngwZXJtVnd2MVYwdjRUT2NnT1NmTDA1N0t4TUFZSU9Jc2Z0UmVaNjRjLVNlUFR6UkZ6UldfbjhBeU9CMHBxbk4yNmlmM2tEMnZRRW5GYVpwbm1sOW1TdVdwUmFLOEwxdmVvR3UtMXQwZXlpVkh6X2NNZVlUalZnX1VSQTh2Sk81TjZKbmF3S0thcjUyNHVINk9DUWFVNDlYYTBUY3hyXzZnWlprUmhKRVZvZENNcTM1QUVSNEdmVmpLRHBWcFdRZw?oc=5"
+    }
+   ],
+   "date": "2026-12-05T15:17:56.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
    "id": "nous-voulons-gagner-cette-course-airbus-au-c-ur-de-l-offensive-europeenne-sur-l-",
    "title": "\"Nous voulons gagner cette course\" : Airbus au cœur de l'offensive européenne sur l'intelligence artificielle",
    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQWXBmMWwyZFp6UVlNM20wODJ6c3NvQV9ZSVVULXl4ZjcweWZScHhXZDYwaV9mMVBqSUUxZ3BqM3NVMWF3c0RTSFdqUDZtckQwc29RU3NFZTE4MEVNc0ZhcDJjcjRzUG9XcnRaa2t6Sy0yYllJWF9QN3RwM1B4RUdGM0tvVDlTSG0wZXIzbkd6Y21WanV0UjUxUU5rM3c1U0lhY0VURjVGdEk4ZkpSUW9JWHVtM1F2VDRNeGd3cFNra0JBTy1Ya1ZMUDR2SGxibEU0ZnVIN0Y3dlJGMTRYRG80ajhaU1VLUkpNejZVc1VPUnVicWlGQTdRTFBvTktTeXlMWkNCY2hpd0JuenFWZG9KX1k1UUxpNlJY?oc=5",
@@ -702,6 +655,69 @@
     }
    ],
    "date": "2026-12-05T11:00:02.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
+   "id": "un-robot-pour-promouvoir-l-ia-a-new-york-airbus-nokia-et-mistral-a-la-rescousse-",
+   "title": "Un robot pour promouvoir l'IA à New York, Airbus, Nokia et Mistral à la rescousse de l'UE : les temps forts de la semaine",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZWRqSlBSVy1LRXVVQjE0S3FRcXJYUlpzNmVmYWhzMU9aVGszN01aaGdhYmdkQTFWX24tU00yS0ZleHRSYWJtWTVqTzJFdG1jOXZnNzVrdHV2YlJKRzR6TmxPSFM3QTBWajk4QzJiTGtXYkstb2Iya0VCdjJXTFRtT2ZpWG15OG9ReXpnbHI4Z2p6dVkwMm04Z3oyRmdNT2t5cmVqVEZobFZtVml2dG1XZ1o1SGhoLWZNcElrOXRFNGFNbFBLVXdNc3J2RGNHWEFEcDhLNFZ4T2hQZVRUamxNTlhGMTRmS1dLNkdRTHF4MlpDeHRUaGNzd19n?oc=5",
+   "summary": "",
+   "sources": [
+    "L'Orient-Le Jour"
+   ],
+   "articles": [
+    {
+     "source": "L'Orient-Le Jour",
+     "title": "Un robot pour promouvoir l'IA à New York, Airbus, Nokia et Mistral à la rescousse de l'UE : les temps forts de la semaine",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZWRqSlBSVy1LRXVVQjE0S3FRcXJYUlpzNmVmYWhzMU9aVGszN01aaGdhYmdkQTFWX24tU00yS0ZleHRSYWJtWTVqTzJFdG1jOXZnNzVrdHV2YlJKRzR6TmxPSFM3QTBWajk4QzJiTGtXYkstb2Iya0VCdjJXTFRtT2ZpWG15OG9ReXpnbHI4Z2p6dVkwMm04Z3oyRmdNT2t5cmVqVEZobFZtVml2dG1XZ1o1SGhoLWZNcElrOXRFNGFNbFBLVXdNc3J2RGNHWEFEcDhLNFZ4T2hQZVRUamxNTlhGMTRmS1dLNkdRTHF4MlpDeHRUaGNzd19n?oc=5"
+    }
+   ],
+   "date": "2026-12-05T15:43:07.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
+   "id": "le-retard-de-mistral-sur-les-americains-irait-jusqu-a-11-mois-selon-des-mesures-",
+   "title": "Le retard de Mistral sur les Américains irait jusqu'à 11 mois, selon des mesures indépendantes",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSjhNU1p5X19rQnppUlQwUXEwQ3JURU51LXlFbkttRjdjVkJ5NWNncExkT3lhdFBVUFFwdF9qbHpCT2pkc3VDSWlERW5RTG1zeHdidmVZZzlyRjNyQ2VYWXRyenZIRFlITzlyOEhHTHNZUm0wVC1GRUJTd201U1laZzVNYVY3MmtVWlhyZ05MdWdBazJ1dVk4UkswQWpXbkdEcE45cklJdUFycDI3TnlBekRyTVBtSWEzcTJadDNNaVE2S05lMTIwM3Z4SGg?oc=5",
+   "summary": "",
+   "sources": [
+    "lefilia.fr"
+   ],
+   "articles": [
+    {
+     "source": "lefilia.fr",
+     "title": "Le retard de Mistral sur les Américains irait jusqu'à 11 mois, selon des mesures indépendantes",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSjhNU1p5X19rQnppUlQwUXEwQ3JURU51LXlFbkttRjdjVkJ5NWNncExkT3lhdFBVUFFwdF9qbHpCT2pkc3VDSWlERW5RTG1zeHdidmVZZzlyRjNyQ2VYWXRyenZIRFlITzlyOEhHTHNZUm0wVC1GRUJTd201U1laZzVNYVY3MmtVWlhyZ05MdWdBazJ1dVk4UkswQWpXbkdEcE45cklJdUFycDI3TnlBekRyTVBtSWEzcTJadDNNaVE2S05lMTIwM3Z4SGg?oc=5"
+    }
+   ],
+   "date": "2026-12-05T14:26:19.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
+   "id": "ia-credit-agricole-mise-sur-un-assistant-commun-et-la-formation-des-employes",
+   "title": "IA : Crédit Agricole mise sur un assistant commun et la formation des employés",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZkZ1ejRSa09WaFBRWWlPTnk3QkVVQjFWNWs0SlhBUVFfVjVVUV96SWEyaXFaRjFGY2V3cVUtWF80Rko0NWdBd2hmOTFzRE9YSks5eHM3QmtRaHFpdWxVOWVzdjBmWnNJY08zbkV3bWpJcGJjZjNQaUtZNlBvcVdxMHFDWHBXU0FxdC1QQUpfZUQyNnE3MHZfMFh3c3B1blUzMWd5YXZHSmJoS0FuSE5z?oc=5",
+   "summary": "",
+   "sources": [
+    "La Revue du Digital"
+   ],
+   "articles": [
+    {
+     "source": "La Revue du Digital",
+     "title": "IA : Crédit Agricole mise sur un assistant commun et la formation des employés",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZkZ1ejRSa09WaFBRWWlPTnk3QkVVQjFWNWs0SlhBUVFfVjVVUV96SWEyaXFaRjFGY2V3cVUtWF80Rko0NWdBd2hmOTFzRE9YSks5eHM3QmtRaHFpdWxVOWVzdjBmWnNJY08zbkV3bWpJcGJjZjNQaUtZNlBvcVdxMHFDWHBXU0FxdC1QQUpfZUQyNnE3MHZfMFh3c3B1blUzMWd5YXZHSmJoS0FuSE5z?oc=5"
+    }
+   ],
+   "date": "2026-12-05T15:10:23.000Z",
    "categories": [
     "IA"
    ],
@@ -748,25 +764,6 @@
     "IA"
    ],
    "score": 3
-  },
-  {
-   "id": "parcours-de-xavier-niel-du-minitel-a-free-et-iliad",
-   "title": "Parcours de Xavier Niel : du Minitel à Free et Iliad",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84MUhPUmV6bnBmdU5FM09EX1BLSVA3NmJnVFpQU1dqdGc1YlB1VGxSLU1WbncyekFRMXFCY2k1OEVOUVNpc1c1c1NEVkVkSEJsQ1JndzhkVFV2UjZSblc1Vkp0aVllNzZOQldrZi1jU3J5TFhs?oc=5",
-   "summary": "",
-   "sources": [
-    "business-times.fr"
-   ],
-   "articles": [
-    {
-     "source": "business-times.fr",
-     "title": "Parcours de Xavier Niel : du Minitel à Free et Iliad",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84MUhPUmV6bnBmdU5FM09EX1BLSVA3NmJnVFpQU1dqdGc1YlB1VGxSLU1WbncyekFRMXFCY2k1OEVOUVNpc1c1c1NEVkVkSEJsQ1JndzhkVFV2UjZSblc1Vkp0aVllNzZOQldrZi1jU3J5TFhs?oc=5"
-    }
-   ],
-   "date": "2026-12-05T10:23:00.000Z",
-   "categories": [],
-   "score": 1
   }
  ]
 }
