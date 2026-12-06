@@ -1,11 +1,11 @@
 {
  "date": "2026-12-06",
- "generatedAt": "2026-12-06T09:20:43.580Z",
+ "generatedAt": "2026-12-06T13:33:27.099Z",
  "windowHours": 36,
  "counts": {
-  "articles": 2,
+  "articles": 3,
   "raw": 3,
-  "media": 2
+  "media": 3
  },
  "scope": "eu",
  "lang": "en",
@@ -33,17 +33,17 @@
   {
    "source": "Google News · European startup raises Series",
    "ok": true,
-   "items": 21
+   "items": 13
   },
   {
    "source": "Google News · European unicorn valuation",
    "ok": true,
-   "items": 5
+   "items": 4
   },
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 28
+   "items": 18
   },
   {
    "source": "Sifted",
@@ -58,7 +58,7 @@
   {
    "source": "Tech.eu (via Google News)",
    "ok": true,
-   "items": 7
+   "items": 1
   },
   {
    "source": "TechCrunch Europe",
@@ -72,6 +72,28 @@
   }
  ],
  "items": [
+  {
+   "id": "monzo-pursues-new-funding-round-to-accelerate-european-expansion",
+   "title": "Monzo Pursues New Funding Round to Accelerate European Expansion",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUS1OYWpOYVVldTJPV0xQZHFoQkEyZFhSMVhOby1aeXlxeU1YSlh1N1lQY25tOVkwRHloaEUtRnFaWHp3NEhMdW9RTS1jWDRjcXNDWXpfTG5Sdm9YWWkyZ2Z3ZGd6ejJSMEpRQkJkOFJmbzVuMWNWTFB0SHFfVjVsRS1JRk9Ma0dQd2RCVHZpNzdkbmt3?oc=5",
+   "summary": "",
+   "sources": [
+    "NewsAffinity"
+   ],
+   "articles": [
+    {
+     "source": "NewsAffinity",
+     "title": "Monzo Pursues New Funding Round to Accelerate European Expansion",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUS1OYWpOYVVldTJPV0xQZHFoQkEyZFhSMVhOby1aeXlxeU1YSlh1N1lQY25tOVkwRHloaEUtRnFaWHp3NEhMdW9RTS1jWDRjcXNDWXpfTG5Sdm9YWWkyZ2Z3ZGd6ejJSMEpRQkJkOFJmbzVuMWNWTFB0SHFfVjVsRS1JRk9Ma0dQd2RCVHZpNzdkbmt3?oc=5"
+    }
+   ],
+   "date": "2026-12-05T21:03:10.000Z",
+   "categories": [
+    "Funding",
+    "Policy & ecosystem"
+   ],
+   "score": 8.6
+  },
   {
    "id": "tracking-the-maturation-of-the-uk-tech-ecosystem-ai-fintech-and-digital-platform",
    "title": "Tracking the Maturation of the UK Tech Ecosystem: AI, Fintech, and Digital Platforms",
@@ -92,7 +114,7 @@
     "AI",
     "Policy & ecosystem"
    ],
-   "score": 6.3
+   "score": 6
   },
   {
    "id": "aikido-s-usd-4-billion-valuation-makes-it-europe-s-most-valuable-cybersecurity-s",
@@ -113,7 +135,7 @@
    "categories": [
     "Unicorns & scale-ups"
    ],
-   "score": 5.3
+   "score": 5
   }
  ]
 }
