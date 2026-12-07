@@ -1,11 +1,11 @@
 {
  "date": "2026-12-07",
- "generatedAt": "2026-12-07T09:50:36.046Z",
+ "generatedAt": "2026-12-07T13:53:03.608Z",
  "windowHours": 36,
  "counts": {
-  "articles": 9,
-  "raw": 22,
-  "media": 8
+  "articles": 14,
+  "raw": 44,
+  "media": 12
  },
  "scope": "eu",
  "lang": "en",
@@ -13,7 +13,7 @@
   {
    "source": "City AM",
    "ok": true,
-   "items": 0
+   "items": 3
   },
   {
    "source": "EU-Startups",
@@ -23,7 +23,7 @@
   {
    "source": "Financial Times",
    "ok": true,
-   "items": 1
+   "items": 2
   },
   {
    "source": "Google News · Europe scaleup mega round billion",
@@ -33,17 +33,17 @@
   {
    "source": "Google News · European startup raises Series",
    "ok": true,
-   "items": 14
+   "items": 21
   },
   {
    "source": "Google News · European unicorn valuation",
    "ok": true,
-   "items": 1
+   "items": 3
   },
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 30
+   "items": 43
   },
   {
    "source": "Sifted",
@@ -58,7 +58,7 @@
   {
    "source": "Tech.eu (via Google News)",
    "ok": true,
-   "items": 3
+   "items": 7
   },
   {
    "source": "TechCrunch Europe",
@@ -73,17 +73,36 @@
  ],
  "items": [
   {
-   "id": "arondite-raises-30m-series-a-to-expand-cobalt-ai-across-europe",
-   "title": "Arondite Raises $30M Series A to Expand Cobalt AI Across Europe",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZVBscm1ManRmMmNoTmhxT2RyM0otaVpTanhjeGozUjlDcVZRZHROdzNzc3JOTjVUdFZTSGxXTXZzXzM0VmtWVjJjRl92UDlUSUJuaEdXa3lIeG1nSDNyaVVXdjByWlV6WUZnemZTZlAyMHJLTUpVbG5INlNPZTViZTJDOE5Ib0VVd2s1eA?oc=5",
+   "id": "defence-startup-arondite-raises-30m-led-by-hv-after-securing-uk-military-contrac",
+   "title": "Defence startup Arondite raises $30m led by HV after securing UK military contracts",
+   "url": "https://sifted.eu/articles/defence-startup-arondite-fundraise-uk-military-contracts/",
    "summary": "",
    "sources": [
+    "Sifted",
+    "Tech.eu",
+    "EU-Startups",
     "Unite.AI",
     "The Next Web",
+    "Dealroom",
     "Tech Funding News",
-    "Dealroom"
+    "The Recursive"
    ],
    "articles": [
+    {
+     "source": "Sifted",
+     "title": "Defence startup Arondite raises $30m led by HV after securing UK military contracts",
+     "url": "https://sifted.eu/articles/defence-startup-arondite-fundraise-uk-military-contracts/"
+    },
+    {
+     "source": "Tech.eu",
+     "title": "Former Palantir exec’s UK defence startup Arondite raises $30M",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcXZhbWZsNENfWVo0QVBicGJMd3A2YzNtZzVGQjFCQkFmS1dsSmdkeEtPQV9Fck0xUTdkTUgzVzVmendiSkZUQ3I3REJlanlja3FUSUhxT0RlSEd1R2NNbDQzc0dTc2FheTNTTmgzcDBMeERieXJxVmdfU1hMRmhka2Z6U1VXNUJZcW9fbVRrQU16dw?oc=5"
+    },
+    {
+     "source": "EU-Startups",
+     "title": "British AI DefenceTech startup Arondite raises €27.64 million with backing from HV and Index Ventures",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc0FXb251dnk1MGdhZkNNdXdXTEhnaXFOQ1RSNTh4b1FqeC1RZDBsWS1vRnZqckpONDQyTXNWQXctT2xOWjNtUjI3ZVFhbDVUTEF1U0pQejRPcnliQ2JUQlk2cDluc25kTFUtTU5xbmJJVDhCdlZaY1Y0U2FrcVZRTVpaU3FTNjZzbkxJblFud0RDY2xrUWNpU1ZLSTVIWTFUb2RpZGticlV5cDBNRmFUQXI4R0YtZHhFOEgxbUljczhGbHBORzBtb0EzRl9xUjY3enNEMw?oc=5"
+    },
     {
      "source": "Unite.AI",
      "title": "Arondite Raises $30M Series A to Expand Cobalt AI Across Europe",
@@ -95,27 +114,32 @@
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzdTlBNzRMZnVSSUFNZDV3cVlZcUdKMU9TWDNwcFVxNnd0ZzZlY01QRDluOXVPZ0kzOWJmU0JzaG9QVk9lZFVpMXBEcGcyN0ljV2lBUF9TVTRpLS1Qc0hpM1BFQ3M5TUZTelZtSEx0c2k?oc=5"
     },
     {
+     "source": "Dealroom",
+     "title": "Estonian SIGINT startup Sky Spy raises $6.7M seed for drone sensors",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRDB0cjAzUDI4alN5UGRqM2tXVjFFUHNLMFhzWU1iUkc1SXhER1pXNlhvOVdjNjhvUzVJSTNINnBlLWE4TVdKVEpMLUpvRTRabWZtTXFSM1c3cVhvdjBXNjRGSUpyd196OXcwY0tOOERrYjFfbTFBcFVKV1VZLVpNZVhkMWNDZWh3b3dNTHpqaWZ4YS1faXZMQVc0b3RqWXpuMHc?oc=5"
+    },
+    {
      "source": "Tech Funding News",
      "title": "UK defence AI startup Arondite raises $30M led by HV after first Sovereign AI defence contract",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb0dOWnNicW0tb0ZGTEV2VVVyZ2E4QmxUcnF0el9fZUJQMHZYQkVtQkJLWlNfR1c5bUphaldFNUFhLUQ1OGFRS3ZSN2w1M05RbmRndDdDUm5TaXZFRGdDendqeHp4SzQxd2NaZExudmI1WV9hWEF6UDB2MFM4c0FqZVpiZ3daVGpJdmVESUY0UFp0R3VTdEphNDByaVZWWE9PeV9EZjJDcUFoNmlQZzh5WXJndUQ3SkwzeVVSNWJYbw?oc=5"
     },
     {
-     "source": "Dealroom",
-     "title": "UK's Arondite raises $30M Series A after first Sovereign AI defence contract",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUndPOURfQjZNQzhhUllMTk1TWnJKcUdOakhVLWlOYmtjMGRlcGNSeWF6amVVY0VJdjR1SmxOeFA5aVBJTUhIU2U3MHNPakIzM0JuQ0ppM1VBRlpWVUdycmI2SS02bDJWU1Q2YXFJanhTZ2lTbEpBYnpSSFN1b19OLThDZjBoLWRzODhBRFhHRWJLRHR3bEc2b1ZJQm82dFdTZWhnc0tvSWphdVhJdEE?oc=5"
+     "source": "The Recursive",
+     "title": "American-Estonian Sky Spy Raises €5.8M Seed to Scale Signals Intelligence Systems Tested in Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPek5KTDVadmtST2VNYWI2UnFzc1Q3Q2VyWlBCcWg2TVNHa1dvQzdfWVJkT1BzZXZFbFVReWcyaHFkbVowaEZrLTVhYWduRlNXSGc3UkdaS042aXJ1UDhHQlNncGxoS29xUlJSb2NtSDBXVk51MFh5dnVEMjVGaG83TTZVWC11ZGtmeGYxU2lWYkFkb0s2dDNCeElWbVdTVlhIdVgzVFllbjRPeVBOQll1dnNPQTF6c3VUMW5KU3ZvV0xaTUw2cFJPUUNTaw?oc=5"
     }
    ],
-   "date": "2026-12-07T08:29:07.000Z",
+   "date": "2026-12-07T06:31:39.000Z",
    "categories": [
     "Funding",
     "AI",
     "Policy & ecosystem"
    ],
-   "score": 20
+   "score": 25.9
   },
   {
-   "id": "uk-backs-quantum-computing-with-140-million-in-push-to-reindustrialise-britain",
-   "title": "UK backs quantum computing with £140 million in push to reindustrialise Britain",
+   "id": "uk-commits-286-8m-to-quantum-computing-and-ai-hardware-in-push-to-reindustrialis",
+   "title": "UK commits £286.8M to quantum computing and AI hardware in push to reindustrialise Britain",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcV9UWU1ibjRUbzR3VkhVd1hhejVhMm1MVlgtcEdaMTJuNzV2SVZ6Um9tRjhOV2I0UHFoekZIVUZTblZrN3hsNzkwOVc5bW53akswa2hwT0oxTVZNNFVpVS1sUVlYaHNwRjhSM0VqeUFVNTY5SUVocC16MHNwN2lJbHZZdkdtUzJRM2NBeUZ2WmxyR0JDUjlCRFBPM2JDQ0tyZW9Gd2VDU3IyQQ?oc=5",
    "summary": "",
    "sources": [
@@ -124,58 +148,121 @@
    "articles": [
     {
      "source": "Tech.eu",
-     "title": "UK backs quantum computing with £140 million in push to reindustrialise Britain",
+     "title": "UK commits £286.8M to quantum computing and AI hardware in push to reindustrialise Britain",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcV9UWU1ibjRUbzR3VkhVd1hhejVhMm1MVlgtcEdaMTJuNzV2SVZ6Um9tRjhOV2I0UHFoekZIVUZTblZrN3hsNzkwOVc5bW53akswa2hwT0oxTVZNNFVpVS1sUVlYaHNwRjhSM0VqeUFVNTY5SUVocC16MHNwN2lJbHZZdkdtUzJRM2NBeUZ2WmxyR0JDUjlCRFBPM2JDQ0tyZW9Gd2VDU3IyQQ?oc=5"
     }
    ],
-   "date": "2026-12-07T09:42:14.000Z",
+   "date": "2026-12-07T09:41:03.000Z",
    "categories": [
-    "Funding"
+    "Funding",
+    "AI"
    ],
-   "score": 17
+   "score": 20.6
   },
   {
-   "id": "sky-spy-raises-6-7m-to-expand-its-signal-intelligence-capabilities-following-suc",
-   "title": "Sky Spy raises $6.7M to expand its signal intelligence capabilities following successful deployments in Ukraine",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNkFLQXVKbndYSE5RVURTYm1JamtIWEtpUF9XelNWUXYxb3pYNjQ5cGlEdno3VGE1czEydUJZcFEzRklkTnVfaXFJeWNiQkxLbDQ4Y1ljVm1tc3dDcWc1VnhXMkdDenpPbzFkQi1KS3BqR21ldGNxaTFGVUxLOHZJdjNhTUJOMjZ2Mzd3WERnRExoSVB5bnVBMlBJNURhZW5JekhPa1JUcTJteXFvLW9tYVpKYkRnTlppanJoWWNLSUpVeFAxU21RRkVDUW04eFNTR3V3?oc=5",
+   "id": "britain-backs-next-generation-ai-hardware-startups-with-175-5-million-in-governm",
+   "title": "Britain backs next-generation AI hardware startups with €175.5 million in government contracts",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcndtdE5nVFBsX3RQX0JlVlhpQ09PeC14VW1FVklvUUI4MDZpVGp0XzRDdGp6Slp1dFRXby1pNWI1enViYkFmb1hBbjRablJreVFfbU5wdWlVcm43aWtsRXA3MEVPVTJFaDRaOXFubkp2anJTU1pzdnZqUWlRQjYzUkdIYTU3MFZaOGFIRkY1SUxva3RORmFiTXBvdnhzU0p3clFLaVc5dWZvd29aNE15Z09fTy1MYVF5Qk52Q182ZHoxNUpJaURBUUVOcw?oc=5",
    "summary": "",
    "sources": [
-    "Tech.eu",
-    "EU-Startups",
-    "Dealroom"
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
+     "title": "Britain backs next-generation AI hardware startups with €175.5 million in government contracts",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcndtdE5nVFBsX3RQX0JlVlhpQ09PeC14VW1FVklvUUI4MDZpVGp0XzRDdGp6Slp1dFRXby1pNWI1enViYkFmb1hBbjRablJreVFfbU5wdWlVcm43aWtsRXA3MEVPVTJFaDRaOXFubkp2anJTU1pzdnZqUWlRQjYzUkdIYTU3MFZaOGFIRkY1SUxva3RORmFiTXBvdnhzU0p3clFLaVc5dWZvd29aNE15Z09fTy1MYVF5Qk52Q182ZHoxNUpJaURBUUVOcw?oc=5"
+    }
+   ],
+   "date": "2026-12-07T12:15:10.000Z",
+   "categories": [
+    "Funding",
+    "AI",
+    "Policy & ecosystem"
+   ],
+   "score": 18.9
+  },
+  {
+   "id": "uk-gov-t-to-purchase-146-8m-worth-of-chips-from-fractile-lumai-and-olix-for-ai-s",
+   "title": "UK gov’t to purchase £146.8m worth of chips from Fractile, Lumai, and Olix for AI supercomputer",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZHI5c3ZEY3ZkSWVZU3ByNXpkenhsQ2pYWFg5MHlONndrWHNRNW04ckJkTU5vNDNUT2E3LURkQjJ1Y0ctQ1RPVTEtUGxZQVZIRjBHeDV2Y3gtYmd3LWhzcEdnZFFtcDJ1NGJmSzlNcFZyMGEzdGRrbGtCOWwycFZCNVpkMzBVMGQzX3RlUTFJVHNoaTVFQUNUcHVPaEZoVzd4OW4yMkdabDVORWExLUl4Mkd5UGlucXVCVFZ5OTJB?oc=5",
+   "summary": "",
+   "sources": [
+    "BeBeez International"
+   ],
+   "articles": [
+    {
+     "source": "BeBeez International",
+     "title": "UK gov’t to purchase £146.8m worth of chips from Fractile, Lumai, and Olix for AI supercomputer",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZHI5c3ZEY3ZkSWVZU3ByNXpkenhsQ2pYWFg5MHlONndrWHNRNW04ckJkTU5vNDNUT2E3LURkQjJ1Y0ctQ1RPVTEtUGxZQVZIRjBHeDV2Y3gtYmd3LWhzcEdnZFFtcDJ1NGJmSzlNcFZyMGEzdGRrbGtCOWwycFZCNVpkMzBVMGQzX3RlUTFJVHNoaTVFQUNUcHVPaEZoVzd4OW4yMkdabDVORWExLUl4Mkd5UGlucXVCVFZ5OTJB?oc=5"
+    }
+   ],
+   "date": "2026-12-07T12:11:04.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 16.9
+  },
+  {
+   "id": "bill-ackman-s-hedge-fund-invests-20m-in-legora-as-multi-billionaire-hits-out-at-",
+   "title": "Bill Ackman’s hedge fund invests $20M in Legora, as multi-billionaire hits out at Harvey",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX0hWYmkteEhJS3ZxMF9EUjl6WkhObVRZdVNqRm83VU02aHlzcGlwT1Z4WmoyYUhzNmRxT0NHQUFNRVpUWmhsN2hhTVBrSTZaeHY3a25QVVM0S1pmYVhHM2xTU3FCRE96LVNYMjkzYW1TVFBOVm5Xb1lWY0kybU01dFhraTUxVEUxVHdIMVdIMWJ4VnNBb2REZDNpYlUtZENveXRGQkM5cXFRdUhmX0t4OENFSng?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
    ],
    "articles": [
     {
      "source": "Tech.eu",
-     "title": "Sky Spy raises $6.7M to expand its signal intelligence capabilities following successful deployments in Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNkFLQXVKbndYSE5RVURTYm1JamtIWEtpUF9XelNWUXYxb3pYNjQ5cGlEdno3VGE1czEydUJZcFEzRklkTnVfaXFJeWNiQkxLbDQ4Y1ljVm1tc3dDcWc1VnhXMkdDenpPbzFkQi1KS3BqR21ldGNxaTFGVUxLOHZJdjNhTUJOMjZ2Mzd3WERnRExoSVB5bnVBMlBJNURhZW5JekhPa1JUcTJteXFvLW9tYVpKYkRnTlppanJoWWNLSUpVeFAxU21RRkVDUW04eFNTR3V3?oc=5"
-    },
-    {
-     "source": "EU-Startups",
-     "title": "American-Estonian DefenceTech startup Sky Spy raises €6.18 million to scale its signals intelligence technology",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNLXdXdFFUSnJrQ2NyTm9qRFQ2X3NkSDV0RnU5ZlhLcEpfRHJLd2FINkMySTBaMENqdWpaRWZwbVAxamNsSDRxLXJKaDRFd2NQZFplYXNUYk1yMVFMT1FfQzdMR2Nwd1RNQmY5UmJsR0JXZjZrS2NLc19keW5BZWR4Q2NxUXBMLUEzaE1YbThFWmMtSkt5X0NrSU9QczRFcml3eVE3WmFTVExSbXEyM0IzX1drd3VhRERWdGMySHJBVmctNjJlTTFPTG9sbW1LanEtZ3hzdWNLb1BZMlBYRUtrMUJn?oc=5"
-    },
-    {
-     "source": "Dealroom",
-     "title": "Estonian SIGINT startup Sky Spy raises $6.7M seed for drone sensors",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRDB0cjAzUDI4alN5UGRqM2tXVjFFUHNLMFhzWU1iUkc1SXhER1pXNlhvOVdjNjhvUzVJSTNINnBlLWE4TVdKVEpMLUpvRTRabWZtTXFSM1c3cVhvdjBXNjRGSUpyd196OXcwY0tOOERrYjFfbTFBcFVKV1VZLVpNZVhkMWNDZWh3b3dNTHpqaWZ4YS1faXZMQVc0b3RqWXpuMHc?oc=5"
+     "title": "Bill Ackman’s hedge fund invests $20M in Legora, as multi-billionaire hits out at Harvey",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX0hWYmkteEhJS3ZxMF9EUjl6WkhObVRZdVNqRm83VU02aHlzcGlwT1Z4WmoyYUhzNmRxT0NHQUFNRVpUWmhsN2hhTVBrSTZaeHY3a25QVVM0S1pmYVhHM2xTU3FCRE96LVNYMjkzYW1TVFBOVm5Xb1lWY0kybU01dFhraTUxVEUxVHdIMVdIMWJ4VnNBb2REZDNpYlUtZENveXRGQkM5cXFRdUhmX0t4OENFSng?oc=5"
     }
    ],
-   "date": "2026-12-07T06:31:39.000Z",
+   "date": "2026-12-07T12:01:29.000Z",
    "categories": [
-    "Funding"
+    "Funding",
+    "Policy & ecosystem"
    ],
-   "score": 13.8
+   "score": 12.8
+  },
+  {
+   "id": "amsterdam-s-founda-health-secures-majority-investment-from-emh-partners-and-acqu",
+   "title": "Amsterdam’s Founda Health secures majority investment from EMH Partners and acquires FHIR specialist Firely",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQajNCd2lBRVFrcmVTczJuSE9IdHJNbVVUbThqT3hKLVFqbHVqRTl6Y1Z0UlpPN2ttTDIteG5uSjVTVlhWTHIxb1llNVJZLWJ6MVEzZEd6UkhDUWJCOHc0WTBCMFZuZnZ5VGZMT1VQdmtRNXR0akJPNVJvTzdXRFdpNkhZaWdDb1JkQUh0MUpzam1ZV0VENkFybU9ONkdFMEl3bTZzblpTN2YyQTRjM1ZBVXBtV0lscFVCUXYyNlFkWmtNbUs5aVV6UWluck16Q09MOW5YalRaaHU4TTQ?oc=5",
+   "summary": "",
+   "sources": [
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
+     "title": "Amsterdam’s Founda Health secures majority investment from EMH Partners and acquires FHIR specialist Firely",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQajNCd2lBRVFrcmVTczJuSE9IdHJNbVVUbThqT3hKLVFqbHVqRTl6Y1Z0UlpPN2ttTDIteG5uSjVTVlhWTHIxb1llNVJZLWJ6MVEzZEd6UkhDUWJCOHc0WTBCMFZuZnZ5VGZMT1VQdmtRNXR0akJPNVJvTzdXRFdpNkhZaWdDb1JkQUh0MUpzam1ZV0VENkFybU9ONkdFMEl3bTZzblpTN2YyQTRjM1ZBVXBtV0lscFVCUXYyNlFkWmtNbUs5aVV6UWluck16Q09MOW5YalRaaHU4TTQ?oc=5"
+    }
+   ],
+   "date": "2026-12-07T12:35:54.000Z",
+   "categories": [
+    "Funding",
+    "M&A & IPOs"
+   ],
+   "score": 11.9
   },
   {
    "id": "eu-overhauls-merger-rules-raising-hope-for-european-champion-deals",
    "title": "EU overhauls merger rules, raising hope for European champion deals",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kU0o3cDZqbTBoQVFKQWpManZPT2ViOXAxeWxzLWtQZ3RqNUJOcVpiX1dkcWRxX3d2V1FUY1R5LXYwWHN5cnBqcHN4TW1OeUFy?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOUVISGFJcWNUMmdPN1BWY1JtWWVmMUdIN3plOGEyWXBxdGZVYTJqdFBXNEdFNnE0ZXM5SnptXzlpbEtRQlN0MWxJU2pOdWFRYmsxVVpuS2lXQlo1emJUUHJsa0NQNmVFdjdSU05IMTNrQWtpYThjQ0oxVUZCSTVEa2swSjFEM3RkektEdmI1clZ3UTAzUXJtMHJBOWdRUkZwLWpONm1veWNhRW5mT1dTcWlIM3o2Zw?oc=5",
    "summary": "",
    "sources": [
+    "Reuters",
     "The Edge Malaysia"
    ],
    "articles": [
+    {
+     "source": "Reuters",
+     "title": "EU overhauls merger rules, raising hope for European champion deals",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOUVISGFJcWNUMmdPN1BWY1JtWWVmMUdIN3plOGEyWXBxdGZVYTJqdFBXNEdFNnE0ZXM5SnptXzlpbEtRQlN0MWxJU2pOdWFRYmsxVVpuS2lXQlo1emJUUHJsa0NQNmVFdjdSU05IMTNrQWtpYThjQ0oxVUZCSTVEa2swSjFEM3RkektEdmI1clZ3UTAzUXJtMHJBOWdRUkZwLWpONm1veWNhRW5mT1dTcWlIM3o2Zw?oc=5"
+    },
     {
      "source": "The Edge Malaysia",
      "title": "EU overhauls merger rules, raising hope for European champion deals",
@@ -187,13 +274,14 @@
     "M&A & IPOs",
     "Policy & ecosystem"
    ],
-   "score": 9.9
+   "score": 11.7
   },
   {
    "id": "europe-s-eu-inc-fiasco-is-proving-its-american-critics-rights",
    "title": "Europe’s EU Inc fiasco is proving its American critics rights",
    "url": "https://sifted.eu/articles/eu-inc-fiasco/",
-   "summary": "",
+   "summary": "Founders are losing patience as Europe's answer to Delaware slips away",
+   "image": "https://images.sifted.eu/cdn-cgi/image/width=336,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/06211403/Screenshot-2026-04-16-at-14.27.05-1.png",
    "sources": [
     "Sifted"
    ],
@@ -208,7 +296,7 @@
    "categories": [
     "Policy & ecosystem"
    ],
-   "score": 7.6
+   "score": 7.3
   },
   {
    "id": "exclusive-early-stage-deeptech-valuations-soar-more-than-50-this-year-report-fin",
@@ -230,7 +318,26 @@
    "categories": [
     "Unicorns & scale-ups"
    ],
-   "score": 7.6
+   "score": 7.3
+  },
+  {
+   "id": "november-2026-s-top-10-european-tech-deals-you-need-to-know-about",
+   "title": "November 2026's top 10 European tech deals you need to know about",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVHpQeHBrc0IzRkQ0SDh0NVQ4OGowbG5MdWN2QmpWN0lfQUJpaFlGcDNEbTlxa0Nrci1heFF4a3ZvMFB3aEhnSHpWTDVUcVdrNHJuMFcwbktLZ1Qxb09xSXl1dFJmMDRTa3E5UENIbmZFRkRTNVBGRFdOczhHRXlLTWpIclNqWUZaQlJfUXdnYlhKN2lnZW9N?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "November 2026's top 10 European tech deals you need to know about",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVHpQeHBrc0IzRkQ0SDh0NVQ4OGowbG5MdWN2QmpWN0lfQUJpaFlGcDNEbTlxa0Nrci1heFF4a3ZvMFB3aEhnSHpWTDVUcVdrNHJuMFcwbktLZ1Qxb09xSXl1dFJmMDRTa3E5UENIbmZFRkRTNVBGRFdOczhHRXlLTWpIclNqWUZaQlJfUXdnYlhKN2lnZW9N?oc=5"
+    }
+   ],
+   "date": "2026-12-07T12:00:30.000Z",
+   "categories": [],
+   "score": 5.8
   },
   {
    "id": "european-tech-weekly-recap-1-7b-in-deals-and-november-s-highlights",
@@ -249,7 +356,37 @@
    ],
    "date": "2026-12-07T08:30:02.000Z",
    "categories": [],
-   "score": 5.9
+   "score": 5.6
+  },
+  {
+   "id": "behind-the-deal-inside-lava-advisory-partners-work-on-svl-s-sale-to-fournet",
+   "title": "Behind the deal: Inside LAVA Advisory Partners’ work on SVL’s sale to FourNet",
+   "url": "https://www.uktech.news/news/founder-interviews/behind-the-deal-lava-svl-fournet-20261207",
+   "summary": "Hamish Martin, partner at LAVA Advisory Partners, on preparing SVL for sale, testing the market anonymously and selling to a buyer that was also a competitor.",
+   "image": "https://www.uktech.news/wp-content/uploads/2026/12/hamish-martin-lava-advisory-partners-landscape-1.webp",
+   "sources": [
+    "UKTN"
+   ],
+   "articles": [
+    {
+     "source": "UKTN",
+     "title": "Behind the deal: Inside LAVA Advisory Partners’ work on SVL’s sale to FourNet",
+     "url": "https://www.uktech.news/news/founder-interviews/behind-the-deal-lava-svl-fournet-20261207"
+    }
+   ],
+   "brief": {
+    "essentiel": "Hamish Martin, partner at LAVA Advisory Partners, on preparing a contact centre specialist for sale, testing the market without naming the business, and selling to a buyer that was also a competitor.",
+    "points": [
+     "When FourNet announced its acquisition of SVL Business Solutions in October, the headline numbers were clear enough: a combined group of more than 230 people, over 450 customers and revenues of around £65m.",
+     "The deal, for an undisclosed sum, was the fifth since 2020 for the Manchester-based, Palatine-backed company, and it joined two businesses that had worked alongside each other for nearly a decade.",
+     "What the announcement did not show was the work required to get there.",
+     "Glasgow-headquartered SVL, a 41-strong contact centre and customer experience specialist, counts emergency services and financial institutions among its customers."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-07T13:06:26.000Z",
+   "categories": [],
+   "score": 4.9
   },
   {
    "id": "introducing-sifted-spinouts",
@@ -269,7 +406,7 @@
    ],
    "date": "2026-12-07T05:00:59.000Z",
    "categories": [],
-   "score": 4.6
+   "score": 4.3
   },
   {
    "id": "cybersecurity-phishes-and-loads-of-money",
@@ -289,7 +426,7 @@
    ],
    "date": "2026-12-07T05:00:26.000Z",
    "categories": [],
-   "score": 4.6
+   "score": 4.3
   }
  ]
 }

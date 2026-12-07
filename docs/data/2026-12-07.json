@@ -1,11 +1,11 @@
 {
  "date": "2026-12-07",
- "generatedAt": "2026-12-07T09:50:32.258Z",
+ "generatedAt": "2026-12-07T13:52:57.941Z",
  "windowHours": 36,
  "counts": {
-  "articles": 41,
-  "raw": 68,
-  "media": 34
+  "articles": 49,
+  "raw": 78,
+  "media": 39
  },
  "scope": "fr",
  "lang": "fr",
@@ -28,12 +28,12 @@
   {
    "source": "Google News · \"French Tech\"",
    "ok": true,
-   "items": 9
+   "items": 8
   },
   {
    "source": "Google News · Bpifrance startup",
    "ok": true,
-   "items": 0
+   "items": 1
   },
   {
    "source": "Google News · licorne française",
@@ -43,17 +43,17 @@
   {
    "source": "Google News · Mistral AI",
    "ok": true,
-   "items": 43
+   "items": 40
   },
   {
    "source": "Google News · startup française levée de fonds",
    "ok": true,
-   "items": 3
+   "items": 4
   },
   {
    "source": "Google News · Station F",
    "ok": true,
-   "items": 6
+   "items": 3
   },
   {
    "source": "Journal du Net",
@@ -68,7 +68,7 @@
   {
    "source": "Les Echos (start-up)",
    "ok": true,
-   "items": 94
+   "items": 100
   },
   {
    "source": "Maddyness",
@@ -100,7 +100,7 @@
    "sources": [
     "mistral.ai",
     "Revue économique de France",
-    "stephanelarue.com"
+    "Stéphane Larue News"
    ],
    "articles": [
     {
@@ -114,7 +114,7 @@
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY09tVmV4QXU2Tm50cm0xY0ZCQ1dEcVZLOWpQeDVfbENscWFGWEdDZjNma1FVUVpXUmVsSFlQTmNOVVlsM0JrNG14NlJOV3dRMktEZTBYLXNUaW5YX1FmZDJHejN6dG5Gc0ZDMEhra0dNcDZaWG1ZSmItRU52ZkhEeVNDVDRrWU0wdjVGSlhHVklXc1l1dlJjQ0c5TTdISW1IY2NKTE5mTFRfQVN1eDlLMEV5VDhVWWFtX3FLNTNnWTZhZURFMUg3ZGl5TUVObmFrcXo4?oc=5"
     },
     {
-     "source": "stephanelarue.com",
+     "source": "Stéphane Larue News",
      "title": "Crashtral : l’IA de Mistral calcule un crash frontal en secondes, Stellantis la teste",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUzRXZ21tUFBvQ3VKUVkzS0lnMldzdnFwZm5XQkFSMnI2NkdnTmZiZTRQWmN2YWY4TXFKOGxxSVd3RWNMajFpZzNkWXE2dGJqYzVWeWFSN2M2eGZRWEpfX29meWpwOGtXR0dybWVXMjZvdFdrSmxXTkFKdm9JVm5OUFlDV3J1ZXUwZHRWRmotUUlhdW9ZaFlxbUUtVjF4YmpjWmQyWF8yekd2MXh1?oc=5"
     }
@@ -123,7 +123,50 @@
    "categories": [
     "IA"
    ],
-   "score": 10.8
+   "score": 10.5
+  },
+  {
+   "id": "eau-de-paris-investit-640-millions-d-euros-dans-son-reseau-d-eau-potable",
+   "title": "Eau de Paris investit 640 millions d'euros dans son réseau d'eau potable",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNejlnUEJHQXUxNVBlVkppd2d1NUlWNF9pNWdGbXA3el8ybUE3Y0VsOFpIY1ZFS0diSEFSbl9pN3ZCNDFuRWdjdS1jZkIxWkFucDR5aVJMbzJjMnlOdFVCU0dMdnhnd3M1RDZEcWlZWTd1SFR1TnN0QVFsRzN3dVhKcTlaajVXaFhzcTIxaGNvaVlsRWlvYzhiU0RiMVp3emREODY0ZTlRVVM1X1pvYjlxWDM0Nl9sLXRtejk5QzFrZHMtQ1Qtc3lN?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Eau de Paris investit 640 millions d'euros dans son réseau d'eau potable",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNejlnUEJHQXUxNVBlVkppd2d1NUlWNF9pNWdGbXA3el8ybUE3Y0VsOFpIY1ZFS0diSEFSbl9pN3ZCNDFuRWdjdS1jZkIxWkFucDR5aVJMbzJjMnlOdFVCU0dMdnhnd3M1RDZEcWlZWTd1SFR1TnN0QVFsRzN3dVhKcTlaajVXaFhzcTIxaGNvaVlsRWlvYzhiU0RiMVp3emREODY0ZTlRVVM1X1pvYjlxWDM0Nl9sLXRtejk5QzFrZHMtQ1Qtc3lN?oc=5"
+    }
+   ],
+   "date": "2026-12-07T12:00:08.000Z",
+   "categories": [
+    "Levées de fonds"
+   ],
+   "score": 9.8
+  },
+  {
+   "id": "presidentielle-francaise-2027-a-qui-appartiennent-les-deux-heures-gagnees-par-l-",
+   "title": "Présidentielle française 2027 : à qui appartiennent les deux heures gagnées par l’IA ?",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFdYUjVid3Bwd0FDcFhNSFlBbU15R1ZFZkpNcTJqUXhSVDJCVFlGUFo0emVZN0ZTSWFIYzlueUFTNnlvenZCWHA0UklFWUJIeW5rZVc5Q2MyTFlFbEtVbHR6em1oQS0wMWxuSzU3SzFYTERIa1cyWDBHVmlGOVZPeGd3ZHRjZks2NFZlTC0tMTNWN0NLc0wtN1gwanhvQlFLdi0tLQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Atlasinfo"
+   ],
+   "articles": [
+    {
+     "source": "Atlasinfo",
+     "title": "Présidentielle française 2027 : à qui appartiennent les deux heures gagnées par l’IA ?",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFdYUjVid3Bwd0FDcFhNSFlBbU15R1ZFZkpNcTJqUXhSVDJCVFlGUFo0emVZN0ZTSWFIYzlueUFTNnlvenZCWHA0UklFWUJIeW5rZVc5Q2MyTFlFbEtVbHR6em1oQS0wMWxuSzU3SzFYTERIa1cyWDBHVmlGOVZPeGd3ZHRjZks2NFZlTC0tMTNWN0NLc0wtN1gwanhvQlFLdi0tLQ?oc=5"
+    }
+   ],
+   "date": "2026-12-07T12:05:10.000Z",
+   "categories": [
+    "IA",
+    "Politique & écosystème"
+   ],
+   "score": 8.9
   },
   {
    "id": "avant-son-entree-en-bourse-openai-fait-du-chiffre-d-affaires-sa-priorite",
@@ -150,7 +193,28 @@
    "categories": [
     "Rachats & IPO"
    ],
-   "score": 9.1
+   "score": 8.8
+  },
+  {
+   "id": "feu-de-paille-ou-lame-de-fond-les-marches-de-prediction-peuvent-ils-prevoir-l-is",
+   "title": "Feu de paille ou lame de fond : les marchés de prédiction peuvent-ils prévoir l'issue de la présidentielle française",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNcFB5RzlSX01fSjBuUHNicmRqUzNRMm8wa2cxazhyR3kzTG9DYzFBSjNUdHFKMFVfNmhFM3M2c3lfVVJDSnB1VmR6RDhBV0F0aHp6LW1BX1IyMGR3OGFXQVBiT3Q4ckVzQmkxUFlhVWM3OWxYMXMyVmZGeElfcFZXYk1wa2E3WkI0VTBZNkVfcmJrWlJXNXVZTHNYbVptSkdJMVJEMG5hcmNWbC1VbVJ4ZnlJSGxhU0NKUFdzMFlEd1NmS1ZuRFVnX1FkeEljMXlLQk5mQmtBR2QxMjNGM2xPZUtnN1J4dmZ0YkYteHZCQ281UUtWcXhneEV3N3ItSmZmd2RmeEVVd0xOS0tTaGc?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Feu de paille ou lame de fond : les marchés de prédiction peuvent-ils prévoir l'issue de la présidentielle française",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNcFB5RzlSX01fSjBuUHNicmRqUzNRMm8wa2cxazhyR3kzTG9DYzFBSjNUdHFKMFVfNmhFM3M2c3lfVVJDSnB1VmR6RDhBV0F0aHp6LW1BX1IyMGR3OGFXQVBiT3Q4ckVzQmkxUFlhVWM3OWxYMXMyVmZGeElfcFZXYk1wa2E3WkI0VTBZNkVfcmJrWlJXNXVZTHNYbVptSkdJMVJEMG5hcmNWbC1VbVJ4ZnlJSGxhU0NKUFdzMFlEd1NmS1ZuRFVnX1FkeEljMXlLQk5mQmtBR2QxMjNGM2xPZUtnN1J4dmZ0YkYteHZCQ281UUtWcXhneEV3N3ItSmZmd2RmeEVVd0xOS0tTaGc?oc=5"
+    }
+   ],
+   "date": "2026-12-07T11:51:17.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 8.8
   },
   {
    "id": "french-tech-a-droite-l-ia-est-un-levier-pour-economiser-des-postes-07-12",
@@ -172,7 +236,7 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 8.8
+   "score": 8.5
   },
   {
    "id": "enquete-harmattan-ai-revelations-sur-la-maison-mere-cachee-dans-le-delaware-de-l",
@@ -194,7 +258,7 @@
     "Licornes & scale-ups",
     "IA"
    ],
-   "score": 8.6
+   "score": 8.3
   },
   {
    "id": "perplexity-20-bat-mistral-et-mode-ia-google-2026",
@@ -216,7 +280,36 @@
     "Rachats & IPO",
     "IA"
    ],
-   "score": 8
+   "score": 7.7
+  },
+  {
+   "id": "les-demarches-administratives-barometre-le-plus-honnete-de-la-vie-reelle-des-fra",
+   "title": "Les démarches administratives, baromètre le plus honnête de la vie réelle des Français",
+   "url": "https://www.journaldunet.com/management/direction-generale/1559905-les-demarches-administratives-barometre-le-plus-honnete-de-la-vie-reelle-des-francais/",
+   "summary": "Achat d'occasion, déménagement, papiers perdus : les démarches administratives révèlent les vrais moments de vie des clients. Les entreprises qui s'organisent autour d'eux gagnent en clarté.",
+   "image": "https://img-0.journaldunet.com/4r8ioOBQrEccJGdd6elzVSHsiso=/1280x/smart/6f14b7204ae94ea392cd3b96097f7b19/user-jdn/39510414-soraya-anrar.jpg",
+   "sources": [
+    "Journal du Net"
+   ],
+   "articles": [
+    {
+     "source": "Journal du Net",
+     "title": "Les démarches administratives, baromètre le plus honnête de la vie réelle des Français",
+     "url": "https://www.journaldunet.com/management/direction-generale/1559905-les-demarches-administratives-barometre-le-plus-honnete-de-la-vie-reelle-des-francais/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Achat d'occasion, déménagement, papiers perdus : les démarches administratives révèlent les vrais moments de vie des clients.",
+    "points": [
+     "Les entreprises qui s'organisent autour d'eux gagnent en clarté."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-07T10:44:27.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 7.7
   },
   {
    "id": "adopt-ai-le-maroc-ambitionne-de-generer-10-mmdh-de-pib-additionnel-grace-a-l-ia-",
@@ -243,7 +336,7 @@
    "categories": [
     "IA"
    ],
-   "score": 7.7
+   "score": 7.4
   },
   {
    "id": "discovery-loop-leve-1-2-milliard-de-dollars-pour-decupler-le-rythme-des-decouver",
@@ -266,6 +359,70 @@
     "IA"
    ],
    "score": 7
+  },
+  {
+   "id": "l-ia-un-enjeu-majeur-de-l-election-presidentielle-francaise-de-2027",
+   "title": "L’IA, un enjeu majeur de l’élection présidentielle française de 2027",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZVhXMXVIby1ac3gtY1hzS1FHZUMzb2NsMzZiX2U1Q0JwOFZXdGhLWXNySUFCZEFlaklNdWdYOGo3dkFwT0xnWWl2XzNSczhWQkZpd05YQjZNcHhqQTZET1kyLWp2UlhIR3Z0M05nNm01cm9nTHVfci05WWpDSjB5dkV4dFpvdHI2djhNM3JGd2huQ0xDcEE?oc=5",
+   "summary": "",
+   "sources": [
+    "Business AM"
+   ],
+   "articles": [
+    {
+     "source": "Business AM",
+     "title": "L’IA, un enjeu majeur de l’élection présidentielle française de 2027",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZVhXMXVIby1ac3gtY1hzS1FHZUMzb2NsMzZiX2U1Q0JwOFZXdGhLWXNySUFCZEFlaklNdWdYOGo3dkFwT0xnWWl2XzNSczhWQkZpd05YQjZNcHhqQTZET1kyLWp2UlhIR3Z0M05nNm01cm9nTHVfci05WWpDSjB5dkV4dFpvdHI2djhNM3JGd2huQ0xDcEE?oc=5"
+    }
+   ],
+   "date": "2026-12-06T08:46:00.000Z",
+   "categories": [
+    "IA",
+    "Politique & écosystème"
+   ],
+   "score": 7
+  },
+  {
+   "id": "nucleaire-stellaria-renforce-sa-direction-avant-une-nouvelle-levee-de-fonds",
+   "title": "Nucléaire : Stellaria renforce sa direction avant une nouvelle levée de fonds",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT2ViWUx3X3ZXQno5VmlZX2E0MEhtcGJUNjBlTTdjMXl2SUFDZmVNRmNReHozaklGSmhwX2pNTldJMGtPdTgxQVRBMTBFLTM4Tk1kWThJeDJZT0JjR3BBazhFSkdIMlNqN3lNQUt1TkZBaGFUbzZpQ25pWDBoOElwd21QNHRjSkNIVGNTZFlnYkx5Q2VLZWxEcXpKcjFQd3c1UHNpcHNiVFhhbGo2YTZUX01LX3VfajA0NUNiZzFGSzEwMGY2N0E?oc=5",
+   "summary": "",
+   "sources": [
+    "Lyon Entreprises [LE]"
+   ],
+   "articles": [
+    {
+     "source": "Lyon Entreprises [LE]",
+     "title": "Nucléaire : Stellaria renforce sa direction avant une nouvelle levée de fonds",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT2ViWUx3X3ZXQno5VmlZX2E0MEhtcGJUNjBlTTdjMXl2SUFDZmVNRmNReHozaklGSmhwX2pNTldJMGtPdTgxQVRBMTBFLTM4Tk1kWThJeDJZT0JjR3BBazhFSkdIMlNqN3lNQUt1TkZBaGFUbzZpQ25pWDBoOElwd21QNHRjSkNIVGNTZFlnYkx5Q2VLZWxEcXpKcjFQd3c1UHNpcHNiVFhhbGo2YTZUX01LX3VfajA0NUNiZzFGSzEwMGY2N0E?oc=5"
+    }
+   ],
+   "date": "2026-12-07T11:15:30.000Z",
+   "categories": [
+    "Levées de fonds"
+   ],
+   "score": 6.8
+  },
+  {
+   "id": "nimes-la-french-tech-mediterranee-donne-rendez-vous-aux-entrepreneurs-ce-jeudi",
+   "title": "NÎMES La French Tech Méditerranée donne rendez-vous aux entrepreneurs ce jeudi",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORUxmTldDVXNSMlk0Y0Q2U3pnbFhyMnhWczl6eEJOcGJrR2NTcFUwTkxOQnBGbHJJbTRnRjRfVk1CazRvWmNEVEsyZ0l1UFFaenZRekNETDlHMHBQZVBhOHRtZDVTbTJFek1GblhtNVM1N2p2UExweThTcDAxMmZhZUJTLVVrX2tLeWEyV1FxdjRYRFVtYVZNLU56WGZNVXM4ODFJTFRGck84MFZOVHFIdHZsUGxqQ21WTXNUZUxHT1FUQzg?oc=5",
+   "summary": "",
+   "sources": [
+    "www.objectifsud.fr"
+   ],
+   "articles": [
+    {
+     "source": "www.objectifsud.fr",
+     "title": "NÎMES La French Tech Méditerranée donne rendez-vous aux entrepreneurs ce jeudi",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORUxmTldDVXNSMlk0Y0Q2U3pnbFhyMnhWczl6eEJOcGJrR2NTcFUwTkxOQnBGbHJJbTRnRjRfVk1CazRvWmNEVEsyZ0l1UFFaenZRekNETDlHMHBQZVBhOHRtZDVTbTJFek1GblhtNVM1N2p2UExweThTcDAxMmZhZUJTLVVrX2tLeWEyV1FxdjRYRFVtYVZNLU56WGZNVXM4ODFJTFRGck84MFZOVHFIdHZsUGxqQ21WTXNUZUxHT1FUQzg?oc=5"
+    }
+   ],
+   "date": "2026-12-07T09:51:32.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 6.7
   },
   {
    "id": "ai-overviews-ce-que-les-francais-nous-disent-vraiment",
@@ -294,29 +451,7 @@
    "categories": [
     "IA"
    ],
-   "score": 7
-  },
-  {
-   "id": "l-ia-un-enjeu-majeur-de-l-election-presidentielle-francaise-de-2027",
-   "title": "L’IA, un enjeu majeur de l’élection présidentielle française de 2027",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZVhXMXVIby1ac3gtY1hzS1FHZUMzb2NsMzZiX2U1Q0JwOFZXdGhLWXNySUFCZEFlaklNdWdYOGo3dkFwT0xnWWl2XzNSczhWQkZpd05YQjZNcHhqQTZET1kyLWp2UlhIR3Z0M05nNm01cm9nTHVfci05WWpDSjB5dkV4dFpvdHI2djhNM3JGd2huQ0xDcEE?oc=5",
-   "summary": "",
-   "sources": [
-    "Business AM"
-   ],
-   "articles": [
-    {
-     "source": "Business AM",
-     "title": "L’IA, un enjeu majeur de l’élection présidentielle française de 2027",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZVhXMXVIby1ac3gtY1hzS1FHZUMzb2NsMzZiX2U1Q0JwOFZXdGhLWXNySUFCZEFlaklNdWdYOGo3dkFwT0xnWWl2XzNSczhWQkZpd05YQjZNcHhqQTZET1kyLWp2UlhIR3Z0M05nNm01cm9nTHVfci05WWpDSjB5dkV4dFpvdHI2djhNM3JGd2huQ0xDcEE?oc=5"
-    }
-   ],
-   "date": "2026-12-06T08:46:00.000Z",
-   "categories": [
-    "IA",
-    "Politique & écosystème"
-   ],
-   "score": 7
+   "score": 6.7
   },
   {
    "id": "influenceurs-accuses-d-arnaques-ou-de-pratiques-trompeuses",
@@ -346,7 +481,7 @@
    "categories": [
     "Rachats & IPO"
    ],
-   "score": 6.9
+   "score": 6.6
   },
   {
    "id": "chutes-de-deux-metres-boue-immersion-prolongee-ce-smartphone-francais-concu-pour",
@@ -373,28 +508,7 @@
    "categories": [
     "Rachats & IPO"
    ],
-   "score": 6.8
-  },
-  {
-   "id": "tech-zity-vilnius-vise-un-campus-de-startups-plus-grand-que-station-f",
-   "title": "Tech Zity Vilnius vise un campus de startups plus grand que Station F",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUVJ1VU5hbjFpSkFwYXVlNDItWklUV0FwX0dfWTg5TV9XbVhZUnhtaHIwZVJ3OUY3LU5GcTNpc2NWSWV6aTNGVzdiUnV2RjR5S1hORE1iamxjU0tMTk5Db2kyZU04UEY2RHBsNVlNMGpoZlU2ZWlQMWJ1Z0lVNm1USEZuSUo4c0xVeTRseUo4ZThidVk0VEZ1TDFZUQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Servicesmobiles.fr"
-   ],
-   "articles": [
-    {
-     "source": "Servicesmobiles.fr",
-     "title": "Tech Zity Vilnius vise un campus de startups plus grand que Station F",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUVJ1VU5hbjFpSkFwYXVlNDItWklUV0FwX0dfWTg5TV9XbVhZUnhtaHIwZVJ3OUY3LU5GcTNpc2NWSWV6aTNGVzdiUnV2RjR5S1hORE1iamxjU0tMTk5Db2kyZU04UEY2RHBsNVlNMGpoZlU2ZWlQMWJ1Z0lVNm1USEZuSUo4c0xVeTRseUo4ZThidVk0VEZ1TDFZUQ?oc=5"
-    }
-   ],
-   "date": "2026-12-07T07:00:19.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
-   "score": 6.8
+   "score": 6.5
   },
   {
    "id": "seo-geo-quand-google-repond-que-vaut-encore-le-clic-en-2027",
@@ -423,7 +537,28 @@
    "categories": [
     "IA"
    ],
-   "score": 6.8
+   "score": 6.5
+  },
+  {
+   "id": "tech-zity-vilnius-vise-un-campus-de-startups-plus-grand-que-station-f",
+   "title": "Tech Zity Vilnius vise un campus de startups plus grand que Station F",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUVJ1VU5hbjFpSkFwYXVlNDItWklUV0FwX0dfWTg5TV9XbVhZUnhtaHIwZVJ3OUY3LU5GcTNpc2NWSWV6aTNGVzdiUnV2RjR5S1hORE1iamxjU0tMTk5Db2kyZU04UEY2RHBsNVlNMGpoZlU2ZWlQMWJ1Z0lVNm1USEZuSUo4c0xVeTRseUo4ZThidVk0VEZ1TDFZUQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Servicesmobiles.fr"
+   ],
+   "articles": [
+    {
+     "source": "Servicesmobiles.fr",
+     "title": "Tech Zity Vilnius vise un campus de startups plus grand que Station F",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUVJ1VU5hbjFpSkFwYXVlNDItWklUV0FwX0dfWTg5TV9XbVhZUnhtaHIwZVJ3OUY3LU5GcTNpc2NWSWV6aTNGVzdiUnV2RjR5S1hORE1iamxjU0tMTk5Db2kyZU04UEY2RHBsNVlNMGpoZlU2ZWlQMWJ1Z0lVNm1USEZuSUo4c0xVeTRseUo4ZThidVk0VEZ1TDFZUQ?oc=5"
+    }
+   ],
+   "date": "2026-12-07T07:00:19.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 6.4
   },
   {
    "id": "ovhcloud-et-mistral-ai-comment-batir-une-souverainete-technologique-europeenne-q",
@@ -445,105 +580,7 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 6.5
-  },
-  {
-   "id": "crowdfunding-equity-ce-que-le-fondateur-doit-verifier-avant-de-lancer-la-levee-d",
-   "title": "Crowdfunding equity : ce que le fondateur doit vérifier avant de lancer la levée de fonds de sa startup",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYUljeXp5Y2xKSURBZXdfOUY2emtQY1NRSXlhTVBhY0tzZnRxUndvVFFNQ2p6V2tRNDJnY0ZXNzgyeTRkRklFX2lROXE0YnNaX1VRYVdVVkxIM3RCcjRYOFViWDh3S09IYVI2TkExdUVVQy1LOVlzdFUwMmhkSEF1WmkzZVZLSDE4eUI5a05mdE11S0p6bGhNNg?oc=5",
-   "summary": "",
-   "sources": [
-    "Hassan KOHEN"
-   ],
-   "articles": [
-    {
-     "source": "Hassan KOHEN",
-     "title": "Crowdfunding equity : ce que le fondateur doit vérifier avant de lancer la levée de fonds de sa startup",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYUljeXp5Y2xKSURBZXdfOUY2emtQY1NRSXlhTVBhY0tzZnRxUndvVFFNQ2p6V2tRNDJnY0ZXNzgyeTRkRklFX2lROXE0YnNaX1VRYVdVVkxIM3RCcjRYOFViWDh3S09IYVI2TkExdUVVQy1LOVlzdFUwMmhkSEF1WmkzZVZLSDE4eUI5a05mdE11S0p6bGhNNg?oc=5"
-    }
-   ],
-   "date": "2026-12-07T00:31:00.000Z",
-   "categories": [
-    "Levées de fonds"
-   ],
-   "score": 6.2
-  },
-  {
-   "id": "si-vous-l-adoptez-vous-ne-pourrez-plus-vous-en-passer-des-milliers-de-francais-s",
-   "title": "Si vous l'adoptez, vous ne pourrez plus vous en passer : des milliers de Français sont déjà passés à YouTube Premium et ils l'adorent",
-   "url": "https://www.bfmtv.com/tech/bons-plans/si-vous-l-adoptez-vous-ne-pourrez-plus-vous-en-passer-des-milliers-de-francais-sont-deja-passes-a-you-tube-premium-et-ils-l-adorent_AB-202612060004.html",
-   "summary": "Oubliez Deezer ou Spotify, YouTube vous offre un mois d’abonnement à YouTube Premium avec plus de 100 millions de titres et la publicité en moins sur vos contenus vidéos et écoute musicale. Retrouvez tout YouTube sans interruption et un forfait à moins de 8 euros par mois.",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9I1p52I1dCk754WVvESeyolg_5k=/0x106:2048x1258/800x0/images/Videos-sans-pub-telechargement-illimite-musiques-incluses-Pourquoi-l-offre-Youtube-Premium-change-la-donne-2391914.jpg",
-   "sources": [
-    "BFM Tech"
-   ],
-   "articles": [
-    {
-     "source": "BFM Tech",
-     "title": "Si vous l'adoptez, vous ne pourrez plus vous en passer : des milliers de Français sont déjà passés à YouTube Premium et ils l'adorent",
-     "url": "https://www.bfmtv.com/tech/bons-plans/si-vous-l-adoptez-vous-ne-pourrez-plus-vous-en-passer-des-milliers-de-francais-sont-deja-passes-a-you-tube-premium-et-ils-l-adorent_AB-202612060004.html"
-    }
-   ],
-   "brief": {
-    "essentiel": "Retrouvez tout YouTube sans interruption et un forfait à moins de 8 euros par mois.",
-    "points": [],
-    "facts": []
-   },
-   "date": "2026-12-06T05:26:00.000Z",
-   "categories": [
-    "Rachats & IPO"
-   ],
-   "score": 6
-  },
-  {
-   "id": "startup-en-attente-d-une-levee-de-fonds-faut-il-deposer-le-bilan",
-   "title": "Startup en attente d'une levée de fonds : faut-il déposer le bilan ?",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSUVfaGh3elVuLUVpSWVJZWVmV3d5MFBCbG51OGhlT0dNU0pTRXNINmMxWW1LM0xEVmdtUmRhVWpNalFKXzZhU2NmLW95cTU2WXp0eU9Ld3kwRlZ6RmF3VDR3eDAyaTdBWnhUcUhkSm5OSndDWW9vWVVaRlhJWVlnYzdBQ1hETTFQbzdaMXVpd2cyZnJTWVB1Y1pJa05iZw?oc=5",
-   "summary": "",
-   "sources": [
-    "Hassan KOHEN"
-   ],
-   "articles": [
-    {
-     "source": "Hassan KOHEN",
-     "title": "Startup en attente d'une levée de fonds : faut-il déposer le bilan ?",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSUVfaGh3elVuLUVpSWVJZWVmV3d5MFBCbG51OGhlT0dNU0pTRXNINmMxWW1LM0xEVmdtUmRhVWpNalFKXzZhU2NmLW95cTU2WXp0eU9Ld3kwRlZ6RmF3VDR3eDAyaTdBWnhUcUhkSm5OSndDWW9vWVVaRlhJWVlnYzdBQ1hETTFQbzdaMXVpd2cyZnJTWVB1Y1pJa05iZw?oc=5"
-    }
-   ],
-   "date": "2026-12-06T21:26:00.000Z",
-   "categories": [
-    "Levées de fonds"
-   ],
-   "score": 6
-  },
-  {
-   "id": "en-sante-l-intelligence-artificielle-doit-rester-un-outil-jamais-un-arbitre",
-   "title": "En santé, l'intelligence artificielle doit rester un outil, jamais un arbitre",
-   "url": "https://www.journaldunet.com/intelligence-artificielle/1559713-en-sante-l-intelligence-artificielle-doit-rester-un-outil-jamais-un-arbitre/",
-   "summary": "De plus en plus de Français interrogent l'IA sur leur santé. La question n'est plus de savoir si elle transformera la médecine, mais quelle place lui accorder.",
-   "image": "https://img-0.journaldunet.com/8GJP1nH2l5emkZ_qQ2tTU0P0CaI=/1280x/smart/0399ea8242a34f85bc713227a81146dd/user-jdn/39547394-elie-dan-mimouni.jpg",
-   "sources": [
-    "Journal du Net"
-   ],
-   "articles": [
-    {
-     "source": "Journal du Net",
-     "title": "En santé, l'intelligence artificielle doit rester un outil, jamais un arbitre",
-     "url": "https://www.journaldunet.com/intelligence-artificielle/1559713-en-sante-l-intelligence-artificielle-doit-rester-un-outil-jamais-un-arbitre/"
-    }
-   ],
-   "brief": {
-    "essentiel": "De plus en plus de Français interrogent l'IA sur leur santé.",
-    "points": [
-     "La question n'est plus de savoir si elle transformera la médecine, mais quelle place lui accorder."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-07T09:47:11.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 6
+   "score": 6.1
   },
   {
    "id": "les-senateurs-ne-veulent-plus-rembourser-les-francais-tous-les-deux-ans-pour-leu",
@@ -573,6 +610,119 @@
    "score": 6
   },
   {
+   "id": "crowdfunding-equity-ce-que-le-fondateur-doit-verifier-avant-de-lancer-la-levee-d",
+   "title": "Crowdfunding equity : ce que le fondateur doit vérifier avant de lancer la levée de fonds de sa startup",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYUljeXp5Y2xKSURBZXdfOUY2emtQY1NRSXlhTVBhY0tzZnRxUndvVFFNQ2p6V2tRNDJnY0ZXNzgyeTRkRklFX2lROXE0YnNaX1VRYVdVVkxIM3RCcjRYOFViWDh3S09IYVI2TkExdUVVQy1LOVlzdFUwMmhkSEF1WmkzZVZLSDE4eUI5a05mdE11S0p6bGhNNg?oc=5",
+   "summary": "",
+   "sources": [
+    "Hassan KOHEN"
+   ],
+   "articles": [
+    {
+     "source": "Hassan KOHEN",
+     "title": "Crowdfunding equity : ce que le fondateur doit vérifier avant de lancer la levée de fonds de sa startup",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYUljeXp5Y2xKSURBZXdfOUY2emtQY1NRSXlhTVBhY0tzZnRxUndvVFFNQ2p6V2tRNDJnY0ZXNzgyeTRkRklFX2lROXE0YnNaX1VRYVdVVkxIM3RCcjRYOFViWDh3S09IYVI2TkExdUVVQy1LOVlzdFUwMmhkSEF1WmkzZVZLSDE4eUI5a05mdE11S0p6bGhNNg?oc=5"
+    }
+   ],
+   "date": "2026-12-07T00:31:00.000Z",
+   "categories": [
+    "Levées de fonds"
+   ],
+   "score": 5.9
+  },
+  {
+   "id": "elle-s-empare-enfin-du-sujet-de-l-intelligence-artificielle-la-france-accelere-s",
+   "title": "Elle s’empare enfin du sujet de l’intelligence artificielle : la France accélère sur tous les fronts, de la recherche européenne jusqu’aux PME",
+   "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPS0cyVl9WNXFkVGhRYnJ0M2pzR0htZnlyUWx1amtWZWp5SlFibmxjTmFYQ3d0RlpYWmJiRHNEZ0dkNUtiZFliMlg2WlhJcUxRSmJSTFRpNEhRVl9BV0U2alNOV0Q5SkZsOTZHUjVORGxwZmxLX19FWDdQU3R0N2FRUXBYRGQyNHhrWmhueGxqN25xMkxBY1hSVlJ0VzVJaVNPaHRod0VmUDVVWmVvOGFvMlQ2SzQ3NE84OHloNElFZExYbWZQbktjLWFEYThubnNzMVY4QmkxMzRLdldhREd0Qm55UGdlV2NTT2lnY0JHNExjVnBiNm96Ymh0NkNqYlBXYldFcTRBODFZUjJfblBjTDVkRDZva29CMjBtbmd2SWs3eHVnZTgwazdndTdpYnExU3RJWGs0Ynh6S0dQTFN4aEFYOWlIYUdubkt4eGJBZWVWT2lpN21XRlZn?oc=5",
+   "summary": "",
+   "sources": [
+    "L'Usine Digitale"
+   ],
+   "articles": [
+    {
+     "source": "L'Usine Digitale",
+     "title": "Elle s’empare enfin du sujet de l’intelligence artificielle : la France accélère sur tous les fronts, de la recherche européenne jusqu’aux PME",
+     "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPS0cyVl9WNXFkVGhRYnJ0M2pzR0htZnlyUWx1amtWZWp5SlFibmxjTmFYQ3d0RlpYWmJiRHNEZ0dkNUtiZFliMlg2WlhJcUxRSmJSTFRpNEhRVl9BV0U2alNOV0Q5SkZsOTZHUjVORGxwZmxLX19FWDdQU3R0N2FRUXBYRGQyNHhrWmhueGxqN25xMkxBY1hSVlJ0VzVJaVNPaHRod0VmUDVVWmVvOGFvMlQ2SzQ3NE84OHloNElFZExYbWZQbktjLWFEYThubnNzMVY4QmkxMzRLdldhREd0Qm55UGdlV2NTT2lnY0JHNExjVnBiNm96Ymh0NkNqYlBXYldFcTRBODFZUjJfblBjTDVkRDZva29CMjBtbmd2SWs3eHVnZTgwazdndTdpYnExU3RJWGs0Ynh6S0dQTFN4aEFYOWlIYUdubkt4eGJBZWVWT2lpN21XRlZn?oc=5"
+    }
+   ],
+   "date": "2026-12-07T12:35:10.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 5.9
+  },
+  {
+   "id": "ia-agentique-dans-l-evenementiel-comparatif-des-plateformes-francaises-les-plus-",
+   "title": "IA agentique dans l’événementiel : comparatif des plateformes françaises les plus utilisées",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORXZpVTlYUHh6TG1FTzZqWV9oUm54Zkp4WTl4TG42OFZrSzZMTHNjTGxPZHZ0UUNwUkxDSmhwdHFYeDFQQzB6NjlIaENLZ2JZQm92VURSd1BNcG1INkVyZjdOYVdjNnF6bEpzT0VZcms5X3pYMTlNdHY2NDZ2OTNFY29KSjhlb2Z2MHE2bTktaG9SX29GUFRhVkRuUFR0U0JiU1d4SUtSR3FKUHBGM3lBRzV3MUdjV3JtYkFMWnY1elJGZw?oc=5",
+   "summary": "",
+   "sources": [
+    "evenement.com"
+   ],
+   "articles": [
+    {
+     "source": "evenement.com",
+     "title": "IA agentique dans l’événementiel : comparatif des plateformes françaises les plus utilisées",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORXZpVTlYUHh6TG1FTzZqWV9oUm54Zkp4WTl4TG42OFZrSzZMTHNjTGxPZHZ0UUNwUkxDSmhwdHFYeDFQQzB6NjlIaENLZ2JZQm92VURSd1BNcG1INkVyZjdOYVdjNnF6bEpzT0VZcms5X3pYMTlNdHY2NDZ2OTNFY29KSjhlb2Z2MHE2bTktaG9SX29GUFRhVkRuUFR0U0JiU1d4SUtSR3FKUHBGM3lBRzV3MUdjV3JtYkFMWnY1elJGZw?oc=5"
+    }
+   ],
+   "date": "2026-12-07T11:56:07.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 5.8
+  },
+  {
+   "id": "en-sante-l-intelligence-artificielle-doit-rester-un-outil-jamais-un-arbitre",
+   "title": "En santé, l'intelligence artificielle doit rester un outil, jamais un arbitre",
+   "url": "https://www.journaldunet.com/intelligence-artificielle/1559713-en-sante-l-intelligence-artificielle-doit-rester-un-outil-jamais-un-arbitre/",
+   "summary": "De plus en plus de Français interrogent l'IA sur leur santé. La question n'est plus de savoir si elle transformera la médecine, mais quelle place lui accorder.",
+   "image": "https://img-0.journaldunet.com/8GJP1nH2l5emkZ_qQ2tTU0P0CaI=/1280x/smart/0399ea8242a34f85bc713227a81146dd/user-jdn/39547394-elie-dan-mimouni.jpg",
+   "sources": [
+    "Journal du Net"
+   ],
+   "articles": [
+    {
+     "source": "Journal du Net",
+     "title": "En santé, l'intelligence artificielle doit rester un outil, jamais un arbitre",
+     "url": "https://www.journaldunet.com/intelligence-artificielle/1559713-en-sante-l-intelligence-artificielle-doit-rester-un-outil-jamais-un-arbitre/"
+    }
+   ],
+   "brief": {
+    "essentiel": "De plus en plus de Français interrogent l'IA sur leur santé.",
+    "points": [
+     "La question n'est plus de savoir si elle transformera la médecine, mais quelle place lui accorder."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-07T09:47:11.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 5.7
+  },
+  {
+   "id": "startup-en-attente-d-une-levee-de-fonds-faut-il-deposer-le-bilan",
+   "title": "Startup en attente d'une levée de fonds : faut-il déposer le bilan ?",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSUVfaGh3elVuLUVpSWVJZWVmV3d5MFBCbG51OGhlT0dNU0pTRXNINmMxWW1LM0xEVmdtUmRhVWpNalFKXzZhU2NmLW95cTU2WXp0eU9Ld3kwRlZ6RmF3VDR3eDAyaTdBWnhUcUhkSm5OSndDWW9vWVVaRlhJWVlnYzdBQ1hETTFQbzdaMXVpd2cyZnJTWVB1Y1pJa05iZw?oc=5",
+   "summary": "",
+   "sources": [
+    "Hassan KOHEN"
+   ],
+   "articles": [
+    {
+     "source": "Hassan KOHEN",
+     "title": "Startup en attente d'une levée de fonds : faut-il déposer le bilan ?",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSUVfaGh3elVuLUVpSWVJZWVmV3d5MFBCbG51OGhlT0dNU0pTRXNINmMxWW1LM0xEVmdtUmRhVWpNalFKXzZhU2NmLW95cTU2WXp0eU9Ld3kwRlZ6RmF3VDR3eDAyaTdBWnhUcUhkSm5OSndDWW9vWVVaRlhJWVlnYzdBQ1hETTFQbzdaMXVpd2cyZnJTWVB1Y1pJa05iZw?oc=5"
+    }
+   ],
+   "date": "2026-12-06T21:26:00.000Z",
+   "categories": [
+    "Levées de fonds"
+   ],
+   "score": 5.6
+  },
+  {
    "id": "crashtral-l-ia-francaise-qui-prend-un-malin-plaisir-a-casser-des-voitures",
    "title": "Crashtral : l’IA française qui prend un malin plaisir à casser des voitures",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbUVibkhRT3kxUWN2cTdlVDhiWklsbHFZWTdCWncyWUtjc3o0WGNHaTFJVDhwVHVaSmhSZld1U3B6d0xFR3FYYjN6dm0tdk5JSERSVHgyc1N3YzdEQUFMZ2JuTEhEazR0M0o0a3FFLUtGQlo1bkFPc2h2NU5HVEppVUVEQXZicTV0ZmpSVG1sZkRiM24xMTVOR1FxN0N6MGtPS3ozaDR3bzh2a1Y0MkV6dDNZa0o?oc=5",
@@ -591,7 +741,7 @@
    "categories": [
     "IA"
    ],
-   "score": 5.8
+   "score": 5.4
   },
   {
    "id": "le-french-tech-tour-fait-etape-dans-la-metropole-dijonnaise",
@@ -612,27 +762,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 5.7
-  },
-  {
-   "id": "whop-vyro-agences-americaines-quelles-alternatives-francaises-pour-vos-campagnes",
-   "title": "Whop, Vyro, agences américaines : quelles alternatives françaises pour vos campagnes de clipping en 2027 ?",
-   "url": "https://www.frenchweb.fr/whop-vyro-agences-americaines-quelles-alternatives-francaises-pour-vos-campagnes-de-clipping-en-2027/900000094?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/abcfd2dfa19a96608f5becd847da3eb8a1488a6f7d84bb917bb392404e92ff31.png",
-   "sources": [
-    "FrenchWeb"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "Whop, Vyro, agences américaines : quelles alternatives françaises pour vos campagnes de clipping en 2027 ?",
-     "url": "https://www.frenchweb.fr/whop-vyro-agences-americaines-quelles-alternatives-francaises-pour-vos-campagnes-de-clipping-en-2027/900000094?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-    }
-   ],
-   "date": "2026-12-07T05:44:46.000Z",
-   "categories": [],
-   "score": 5.7
+   "score": 5.3
   },
   {
    "id": "french-tech-2030-decouvrez-les-80-laureats-de-la-promotion",
@@ -653,28 +783,27 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 5.6
+   "score": 5.3
   },
   {
-   "id": "les-deux-seuls-pays-au-monde-dans-l-ia-derriere-les-etats-unis-et-la-chine-pourq",
-   "title": "« Les deux seuls pays au monde » dans l’IA derrière les États-Unis et la Chine : pourquoi Macron se trompe",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWGtDV2doSkpXdHBYcVlsVU5JbkZFS3pKZDhDeC1fOFlGUDFPRjZGRVVSaDdvUGllNGpjOWxtNmVkWW81UERyWGNmMlBfSWFiTXdZOXBJMHcxXzNYZUxNWDE0LWJuaWtJSXl2TXNqazJHc2l0X2dXVFdPOWMtbEFSZTZ4bTU5QTZxdHhwNUhITUhUdVNhNHIxR0FUeTljREtqRU9GRWZCYmRuRHkzalROTHJCa3dkS0VvdmlENmhvdTF3R0x6NUFTTEh1ak9XeEZRMjVOaGxQaXhzMm8tR2VjQU9IYlR1VERPdkgxaHJrZzlwcDBWUE1IYTNNb2tETlNmclE?oc=5",
+   "id": "whop-vyro-agences-americaines-quelles-alternatives-francaises-pour-vos-campagnes",
+   "title": "Whop, Vyro, agences américaines : quelles alternatives françaises pour vos campagnes de clipping en 2027 ?",
+   "url": "https://www.frenchweb.fr/whop-vyro-agences-americaines-quelles-alternatives-francaises-pour-vos-campagnes-de-clipping-en-2027/900000094?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
    "summary": "",
+   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/abcfd2dfa19a96608f5becd847da3eb8a1488a6f7d84bb917bb392404e92ff31.png",
    "sources": [
-    "Frandroid"
+    "FrenchWeb"
    ],
    "articles": [
     {
-     "source": "Frandroid",
-     "title": "« Les deux seuls pays au monde » dans l’IA derrière les États-Unis et la Chine : pourquoi Macron se trompe",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWGtDV2doSkpXdHBYcVlsVU5JbkZFS3pKZDhDeC1fOFlGUDFPRjZGRVVSaDdvUGllNGpjOWxtNmVkWW81UERyWGNmMlBfSWFiTXdZOXBJMHcxXzNYZUxNWDE0LWJuaWtJSXl2TXNqazJHc2l0X2dXVFdPOWMtbEFSZTZ4bTU5QTZxdHhwNUhITUhUdVNhNHIxR0FUeTljREtqRU9GRWZCYmRuRHkzalROTHJCa3dkS0VvdmlENmhvdTF3R0x6NUFTTEh1ak9XeEZRMjVOaGxQaXhzMm8tR2VjQU9IYlR1VERPdkgxaHJrZzlwcDBWUE1IYTNNb2tETlNmclE?oc=5"
+     "source": "FrenchWeb",
+     "title": "Whop, Vyro, agences américaines : quelles alternatives françaises pour vos campagnes de clipping en 2027 ?",
+     "url": "https://www.frenchweb.fr/whop-vyro-agences-americaines-quelles-alternatives-francaises-pour-vos-campagnes-de-clipping-en-2027/900000094?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
     }
    ],
-   "date": "2026-12-07T09:15:28.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 5
+   "date": "2026-12-07T05:44:46.000Z",
+   "categories": [],
+   "score": 5.3
   },
   {
    "id": "youtube-exclut-les-titres-entierement-generes-par-ia-des-revenus-d-abonnement",
@@ -699,6 +828,89 @@
    "score": 5
   },
   {
+   "id": "economie-et-marche-de-l-ia",
+   "title": "Économie et marché de l'IA",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkUjJXNWpZMGsxZXFhS1JzYzk2dnR3T2hsUzFBUVphb1FRbVhyLVBQUTAxZUc3eWkyZFZjVFJ2RFJtcDN2c3l4dlNEX21DLVZLRTNOcEVVMHNIbXZHRGdVZkdPbw?oc=5",
+   "summary": "",
+   "sources": [
+    "ActuIA"
+   ],
+   "articles": [
+    {
+     "source": "ActuIA",
+     "title": "Économie et marché de l'IA",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkUjJXNWpZMGsxZXFhS1JzYzk2dnR3T2hsUzFBUVphb1FRbVhyLVBQUTAxZUc3eWkyZFZjVFJ2RFJtcDN2c3l4dlNEX21DLVZLRTNOcEVVMHNIbXZHRGdVZkdPbw?oc=5"
+    }
+   ],
+   "date": "2026-12-07T12:39:51.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.9
+  },
+  {
+   "id": "l-outil-ia-artex-vise-apres-des-intrusions-aux-etats-unis",
+   "title": "L’outil IA ARTEX visé après des intrusions aux États-Unis",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQclFDelRqeTFvTUhkdVpfS1lFc090MUdtS2dZaHRwd1FzdmJFU3Y5MjBaNzhiV3RiMUlHdHZ3YTJSczM4R1FSMUJ0SEt0NWh1Z19yWVk5bDd6ZmRPRzljeEJhbklqdWNGMnkteFVxUEJ0b3JtX3NLYTRvRWEtU0dDeUxUREM3RVV1RFo3LXhGTlFwbnpkR2hGc2JlWDZiTzVfMFFR?oc=5",
+   "summary": "",
+   "sources": [
+    "BlogNT"
+   ],
+   "articles": [
+    {
+     "source": "BlogNT",
+     "title": "L’outil IA ARTEX visé après des intrusions aux États-Unis",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQclFDelRqeTFvTUhkdVpfS1lFc090MUdtS2dZaHRwd1FzdmJFU3Y5MjBaNzhiV3RiMUlHdHZ3YTJSczM4R1FSMUJ0SEt0NWh1Z19yWVk5bDd6ZmRPRzljeEJhbklqdWNGMnkteFVxUEJ0b3JtX3NLYTRvRWEtU0dDeUxUREM3RVV1RFo3LXhGTlFwbnpkR2hGc2JlWDZiTzVfMFFR?oc=5"
+    }
+   ],
+   "date": "2026-12-07T10:00:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.7
+  },
+  {
+   "id": "l-objet-media-durable-le-nouveau-levier-de-croissance-des-entreprises-du-numeriq",
+   "title": "L'objet média durable : le nouveau levier de croissance des entreprises du numérique",
+   "url": "https://www.frenchweb.fr/l-objet-media-durable-le-nouveau-levier-de-croissance-des-entreprises-du-numerique/900000096?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "summary": "",
+   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/09d00b5aad4eb8bfe95e6029926dae586c6d77062e59ff3a2d23202638c2954d.png",
+   "sources": [
+    "FrenchWeb"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "L'objet média durable : le nouveau levier de croissance des entreprises du numérique",
+     "url": "https://www.frenchweb.fr/l-objet-media-durable-le-nouveau-levier-de-croissance-des-entreprises-du-numerique/900000096?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+    }
+   ],
+   "date": "2026-12-07T09:55:02.000Z",
+   "categories": [],
+   "score": 4.7
+  },
+  {
+   "id": "les-deux-seuls-pays-au-monde-dans-l-ia-derriere-les-etats-unis-et-la-chine-pourq",
+   "title": "« Les deux seuls pays au monde » dans l’IA derrière les États-Unis et la Chine : pourquoi Macron se trompe",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWGtDV2doSkpXdHBYcVlsVU5JbkZFS3pKZDhDeC1fOFlGUDFPRjZGRVVSaDdvUGllNGpjOWxtNmVkWW81UERyWGNmMlBfSWFiTXdZOXBJMHcxXzNYZUxNWDE0LWJuaWtJSXl2TXNqazJHc2l0X2dXVFdPOWMtbEFSZTZ4bTU5QTZxdHhwNUhITUhUdVNhNHIxR0FUeTljREtqRU9GRWZCYmRuRHkzalROTHJCa3dkS0VvdmlENmhvdTF3R0x6NUFTTEh1ak9XeEZRMjVOaGxQaXhzMm8tR2VjQU9IYlR1VERPdkgxaHJrZzlwcDBWUE1IYTNNb2tETlNmclE?oc=5",
+   "summary": "",
+   "sources": [
+    "Frandroid"
+   ],
+   "articles": [
+    {
+     "source": "Frandroid",
+     "title": "« Les deux seuls pays au monde » dans l’IA derrière les États-Unis et la Chine : pourquoi Macron se trompe",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWGtDV2doSkpXdHBYcVlsVU5JbkZFS3pKZDhDeC1fOFlGUDFPRjZGRVVSaDdvUGllNGpjOWxtNmVkWW81UERyWGNmMlBfSWFiTXdZOXBJMHcxXzNYZUxNWDE0LWJuaWtJSXl2TXNqazJHc2l0X2dXVFdPOWMtbEFSZTZ4bTU5QTZxdHhwNUhITUhUdVNhNHIxR0FUeTljREtqRU9GRWZCYmRuRHkzalROTHJCa3dkS0VvdmlENmhvdTF3R0x6NUFTTEh1ak9XeEZRMjVOaGxQaXhzMm8tR2VjQU9IYlR1VERPdkgxaHJrZzlwcDBWUE1IYTNNb2tETlNmclE?oc=5"
+    }
+   ],
+   "date": "2026-12-07T09:15:28.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.6
+  },
+  {
    "id": "se-lancer-dans-la-publicite-tiktok-avec-un-petit-budget-par-ou-commencer-quoi-te",
    "title": "Se lancer dans la publicité TikTok avec un petit budget : par où commencer, quoi tester, et ce qu'on ne saura pas tout de suite",
    "url": "https://www.maddyness.com/2026/12/07/publicite-tiktok-petit-budget-campagne/",
@@ -715,28 +927,7 @@
    ],
    "date": "2026-12-07T08:00:18.000Z",
    "categories": [],
-   "score": 4.8
-  },
-  {
-   "id": "weweb-comment-gemini-flash-a-rendu-l-ia-generative-economiquement-viable-au-c-ur",
-   "title": "WeWeb : Comment Gemini Flash a rendu l'IA générative économiquement viable au cœur de notre produit",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON1Vhem9pbVUzVHNYQU1UUzFRQ0g5RzZIaE5qaFJONjdmcUlMQzJkRld2YW01cEYweTFSN1ZJbHNrcW8xUDFuYzJlajhhbXhIQzFtYUhNWVRybTBhNmR0WDRjRV9VMGIyc1VfVXZ0Mi12NVdaQTc1LUJLbzRmbHBSSldiR2MyUlZYTTVucnB4X1g5ZHppU0FTUk5TWFVuOS1yRURBdzFmZ3d5ZjREZGZlX2FJMzJPSFBrMG8xMnVrSjAxdmV3bEgtTzNTMFZnQzNmOGZ3NXdFSlV1M2U4M0E?oc=5",
-   "summary": "",
-   "sources": [
-    "Google Cloud"
-   ],
-   "articles": [
-    {
-     "source": "Google Cloud",
-     "title": "WeWeb : Comment Gemini Flash a rendu l'IA générative économiquement viable au cœur de notre produit",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON1Vhem9pbVUzVHNYQU1UUzFRQ0g5RzZIaE5qaFJONjdmcUlMQzJkRld2YW01cEYweTFSN1ZJbHNrcW8xUDFuYzJlajhhbXhIQzFtYUhNWVRybTBhNmR0WDRjRV9VMGIyc1VfVXZ0Mi12NVdaQTc1LUJLbzRmbHBSSldiR2MyUlZYTTVucnB4X1g5ZHppU0FTUk5TWFVuOS1yRURBdzFmZ3d5ZjREZGZlX2FJMzJPSFBrMG8xMnVrSjAxdmV3bEgtTzNTMFZnQzNmOGZ3NXdFSlV1M2U4M0E?oc=5"
-    }
-   ],
-   "date": "2026-12-07T07:16:18.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.8
+   "score": 4.5
   },
   {
    "id": "cern-de-l-ia-nous-devons-mettre-des-efforts-et-de-l-argent-dans-le-developpement",
@@ -757,28 +948,28 @@
    "categories": [
     "IA"
    ],
-   "score": 4.8
+   "score": 4.4
   },
   {
-   "id": "ia-outscale-ou-l-art-de-donner-quatre-vies-a-un-gpu",
-   "title": "IA : Outscale, ou l’art de donner quatre vies à un GPU",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMGZfQXZLbzR5RmVyMjktZnhmeE50WHRUT1lYWTJLQU1SMEcxN0diczJ6UmpTbTFWeE9RVUZxM2d5M2JPZkpoRDB4QmVncUU4YTVmbTUzeWwtU0ZGYjhpdVBwQ2piSVNXZklkdy1VSDJNeFZNRXVIenhfRV9HTTZKbg?oc=5",
+   "id": "weweb-comment-gemini-flash-a-rendu-l-ia-generative-economiquement-viable-au-c-ur",
+   "title": "WeWeb : Comment Gemini Flash a rendu l'IA générative économiquement viable au cœur de notre produit",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON1Vhem9pbVUzVHNYQU1UUzFRQ0g5RzZIaE5qaFJONjdmcUlMQzJkRld2YW01cEYweTFSN1ZJbHNrcW8xUDFuYzJlajhhbXhIQzFtYUhNWVRybTBhNmR0WDRjRV9VMGIyc1VfVXZ0Mi12NVdaQTc1LUJLbzRmbHBSSldiR2MyUlZYTTVucnB4X1g5ZHppU0FTUk5TWFVuOS1yRURBdzFmZ3d5ZjREZGZlX2FJMzJPSFBrMG8xMnVrSjAxdmV3bEgtTzNTMFZnQzNmOGZ3NXdFSlV1M2U4M0E?oc=5",
    "summary": "",
    "sources": [
-    "InformatiqueNews"
+    "Google Cloud"
    ],
    "articles": [
     {
-     "source": "InformatiqueNews",
-     "title": "IA : Outscale, ou l’art de donner quatre vies à un GPU",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMGZfQXZLbzR5RmVyMjktZnhmeE50WHRUT1lYWTJLQU1SMEcxN0diczJ6UmpTbTFWeE9RVUZxM2d5M2JPZkpoRDB4QmVncUU4YTVmbTUzeWwtU0ZGYjhpdVBwQ2piSVNXZklkdy1VSDJNeFZNRXVIenhfRV9HTTZKbg?oc=5"
+     "source": "Google Cloud",
+     "title": "WeWeb : Comment Gemini Flash a rendu l'IA générative économiquement viable au cœur de notre produit",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON1Vhem9pbVUzVHNYQU1UUzFRQ0g5RzZIaE5qaFJONjdmcUlMQzJkRld2YW01cEYweTFSN1ZJbHNrcW8xUDFuYzJlajhhbXhIQzFtYUhNWVRybTBhNmR0WDRjRV9VMGIyc1VfVXZ0Mi12NVdaQTc1LUJLbzRmbHBSSldiR2MyUlZYTTVucnB4X1g5ZHppU0FTUk5TWFVuOS1yRURBdzFmZ3d5ZjREZGZlX2FJMzJPSFBrMG8xMnVrSjAxdmV3bEgtTzNTMFZnQzNmOGZ3NXdFSlV1M2U4M0E?oc=5"
     }
    ],
-   "date": "2026-12-07T06:30:00.000Z",
+   "date": "2026-12-07T07:16:18.000Z",
    "categories": [
     "IA"
    ],
-   "score": 4.7
+   "score": 4.4
   },
   {
    "id": "deutsche-telekom-entre-chez-mistral-par-la-porte-de-service",
@@ -799,7 +990,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.6
+   "score": 4.3
   },
   {
    "id": "subq-savant-vs-mistral-large-4-poids-ouverts-ou-4m",
@@ -820,7 +1011,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.3
+   "score": 4
   },
   {
    "id": "ia-au-travail-chatgpt-cite-par-58-des-actifs-qui-l-utilisent-contre-8-pour-mistr",
@@ -841,49 +1032,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.1
-  },
-  {
-   "id": "economie-et-marche-de-l-ia",
-   "title": "Économie et marché de l'IA",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkUjJXNWpZMGsxZXFhS1JzYzk2dnR3T2hsUzFBUVphb1FRbVhyLVBQUTAxZUc3eWkyZFZjVFJ2RFJtcDN2c3l4dlNEX21DLVZLRTNOcEVVMHNIbXZHRGdVZkdPbw?oc=5",
-   "summary": "",
-   "sources": [
-    "ActuIA"
-   ],
-   "articles": [
-    {
-     "source": "ActuIA",
-     "title": "Économie et marché de l'IA",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkUjJXNWpZMGsxZXFhS1JzYzk2dnR3T2hsUzFBUVphb1FRbVhyLVBQUTAxZUc3eWkyZFZjVFJ2RFJtcDN2c3l4dlNEX21DLVZLRTNOcEVVMHNIbXZHRGdVZkdPbw?oc=5"
-    }
-   ],
-   "date": "2026-12-06T21:27:25.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4
-  },
-  {
-   "id": "on-ne-rend-pas-un-pays-souverain-en-lui-livrant-une-boite-noire-interview-clever",
-   "title": "« On ne rend pas un pays souverain en lui livrant une boîte noire » - Interview Clever Cloud",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BTElkN0c2dmR4MWdRRTVDTzE5T2F5cEV0VVdZUnN0NTZneGhXai1TNDJfcTAzMDB2azZUNlhXYnZra01jdWM0THdmMF9vWXhNWGE1S1JqdURpWnNQdVBvSHNfeGwzNFZBQkF1ck03bmtZUXM?oc=5",
-   "summary": "",
-   "sources": [
-    "Clubic.com"
-   ],
-   "articles": [
-    {
-     "source": "Clubic.com",
-     "title": "« On ne rend pas un pays souverain en lui livrant une boîte noire » - Interview Clever Cloud",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BTElkN0c2dmR4MWdRRTVDTzE5T2F5cEV0VVdZUnN0NTZneGhXai1TNDJfcTAzMDB2azZUNlhXYnZra01jdWM0THdmMF9vWXhNWGE1S1JqdURpWnNQdVBvSHNfeGwzNFZBQkF1ck03bmtZUXM?oc=5"
-    }
-   ],
-   "date": "2026-12-06T10:06:00.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
-   "score": 4
+   "score": 3.7
   },
   {
    "id": "l-ia-tuera-l-inflation-et-predira-le-crime-le-futur-selon-saxo-bank",
@@ -904,7 +1053,7 @@
    "categories": [
     "IA"
    ],
-   "score": 3.7
+   "score": 3.4
   },
   {
    "id": "teven-le-scao-de-bloom-a-mistral-ai-dans-la-recherche-ouverte",
@@ -925,7 +1074,7 @@
    "categories": [
     "IA"
    ],
-   "score": 3.5
+   "score": 3.1
   },
   {
    "id": "parcours-d-alexandre-sablayrolles-dans-l-efficacite-des-modeles-d-ia",
@@ -946,7 +1095,28 @@
    "categories": [
     "IA"
    ],
-   "score": 3.5
+   "score": 3.1
+  },
+  {
+   "id": "intelligence-artificielle",
+   "title": "intelligence artificielle",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTW84Zkh4UzFxdWJQcXFFQjA0MENVaWMtLVNwU0JRbWh3UWRSYXhNcU1pZ0NoVGRua2I4eF9vMGlBUzFzU3JWM25IMC0wRkx4dHFZd3p5c0JCeEkzVXB4b0d6Qi1vZ0lwa3lTRVhFbkNqTTFwcHVscGtGTGd3NjJWamlraDVhWXZBVmFPSUNya0VWMXhleVdRNm11MGZCcmpHcGJiQTRB?oc=5",
+   "summary": "",
+   "sources": [
+    "French Tech Bordeaux"
+   ],
+   "articles": [
+    {
+     "source": "French Tech Bordeaux",
+     "title": "intelligence artificielle",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTW84Zkh4UzFxdWJQcXFFQjA0MENVaWMtLVNwU0JRbWh3UWRSYXhNcU1pZ0NoVGRua2I4eF9vMGlBUzFzU3JWM25IMC0wRkx4dHFZd3p5c0JCeEkzVXB4b0d6Qi1vZ0lwa3lTRVhFbkNqTTFwcHVscGtGTGd3NjJWamlraDVhWXZBVmFPSUNya0VWMXhleVdRNm11MGZCcmpHcGJiQTRB?oc=5"
+    }
+   ],
+   "date": "2026-12-06T08:00:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
   },
   {
    "id": "elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-c-est-quoi-une-m",
@@ -967,7 +1137,7 @@
    "categories": [
     "IA"
    ],
-   "score": 3.3
+   "score": 3
   },
   {
    "id": "mistral-ai-et-asml-presentent-des-centres-de-calcul-europeens-d-un-gigawatt-pour",
@@ -988,7 +1158,28 @@
    "categories": [
     "IA"
    ],
-   "score": 3.3
+   "score": 3
+  },
+  {
+   "id": "lucile-saulnier-et-la-continuite-de-l-equipe-fondatrice-de-mistral-ai",
+   "title": "Lucile Saulnier et la continuité de l'équipe fondatrice de Mistral AI",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSnBVSkttUFBHenVmMXA2clJsaG1KLU9ETEZNX3JBUFVfUGloQmNVQ1hDdzdBQTlndWVCZ2RTQjVHVnZVT1RBYVQ3Z1JhWDRkTnlTN29obE0tVThuRjA5NmdUbVZYV0RqSUR2TG04SFBmS1p4S1IwcWExYmwyYWMzZnppODBUcnc2elhHbnFaX1pPaTM5eDJ0RzY1WTVGc1p1THk5WkpMY08xT0FqaGd2eA?oc=5",
+   "summary": "",
+   "sources": [
+    "Foro3D"
+   ],
+   "articles": [
+    {
+     "source": "Foro3D",
+     "title": "Lucile Saulnier et la continuité de l'équipe fondatrice de Mistral AI",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSnBVSkttUFBHenVmMXA2clJsaG1KLU9ETEZNX3JBUFVfUGloQmNVQ1hDdzdBQTlndWVCZ2RTQjVHVnZVT1RBYVQ3Z1JhWDRkTnlTN29obE0tVThuRjA5NmdUbVZYV0RqSUR2TG04SFBmS1p4S1IwcWExYmwyYWMzZnppODBUcnc2elhHbnFaX1pPaTM5eDJ0RzY1WTVGc1p1THk5WkpMY08xT0FqaGd2eA?oc=5"
+    }
+   ],
+   "date": "2026-12-06T08:00:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
   },
   {
    "id": "la-roche-chalais-pierre-lacombe-developpe-une-ia-locale-et-independante",
@@ -1009,28 +1200,7 @@
    "categories": [
     "IA"
    ],
-   "score": 3.1
-  },
-  {
-   "id": "ia-le-maroc-veut-passer-de-l-adoption-a-la-production-technologique",
-   "title": "IA : le Maroc veut passer de l’adoption à la production technologique",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FQlQzUGdFbGp4eVRGMVZkeDI3bFRnSFRFN3phZkY3RDh0RW02dkJ5YXhmYkdKUk1UMFVJckV3LVFCaEx5REd2RGJMRjl0ejQyQVRmMUNvRGk2SmhudjRaWEFtTHBCak1MRGxjZW8xXzdxV2FaTWVCRFZqdw?oc=5",
-   "summary": "",
-   "sources": [
-    "la vérité"
-   ],
-   "articles": [
-    {
-     "source": "la vérité",
-     "title": "IA : le Maroc veut passer de l’adoption à la production technologique",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FQlQzUGdFbGp4eVRGMVZkeDI3bFRnSFRFN3phZkY3RDh0RW02dkJ5YXhmYkdKUk1UMFVJckV3LVFCaEx5REd2RGJMRjl0ejQyQVRmMUNvRGk2SmhudjRaWEFtTHBCak1MRGxjZW8xXzdxV2FaTWVCRFZqdw?oc=5"
-    }
-   ],
-   "date": "2026-12-06T10:32:31.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.1
+   "score": 3
   }
  ]
 }
