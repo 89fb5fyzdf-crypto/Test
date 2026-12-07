@@ -1,11 +1,11 @@
 {
  "date": "2026-12-07",
- "generatedAt": "2026-12-07T13:53:03.608Z",
+ "generatedAt": "2026-12-07T18:22:25.847Z",
  "windowHours": 36,
  "counts": {
-  "articles": 14,
-  "raw": 44,
-  "media": 12
+  "articles": 19,
+  "raw": 57,
+  "media": 15
  },
  "scope": "eu",
  "lang": "en",
@@ -13,7 +13,7 @@
   {
    "source": "City AM",
    "ok": true,
-   "items": 3
+   "items": 5
   },
   {
    "source": "EU-Startups",
@@ -33,17 +33,17 @@
   {
    "source": "Google News · European startup raises Series",
    "ok": true,
-   "items": 21
+   "items": 34
   },
   {
    "source": "Google News · European unicorn valuation",
    "ok": true,
-   "items": 3
+   "items": 5
   },
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 43
+   "items": 55
   },
   {
    "source": "Sifted",
@@ -58,7 +58,7 @@
   {
    "source": "Tech.eu (via Google News)",
    "ok": true,
-   "items": 7
+   "items": 9
   },
   {
    "source": "TechCrunch Europe",
@@ -73,16 +73,53 @@
  ],
  "items": [
   {
-   "id": "defence-startup-arondite-raises-30m-led-by-hv-after-securing-uk-military-contrac",
-   "title": "Defence startup Arondite raises $30m led by HV after securing UK military contracts",
-   "url": "https://sifted.eu/articles/defence-startup-arondite-fundraise-uk-military-contracts/",
+   "id": "ai-startup-viktor-raises-100m-series-b-at-2bn-valuation",
+   "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
+   "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round/",
    "summary": "",
    "sources": [
     "Sifted",
     "Tech.eu",
-    "EU-Startups",
+    "The Recursive"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
+     "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round/"
+    },
+    {
+     "source": "Tech.eu",
+     "title": "Polish AI startup Viktor raises $100M at $2BN valuation",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSGF0UTQ4TElqeG54UmR4REcwdkFETW9XTDVFTlJCSXl5N19mczVrblZzVWN0MGpzRzdYWENDQzFoTVRCdjlDLWFJOXl1dDBHb2U3MFNTb0J1WC01TGQ0dmhQUGg5enFYQTNPcmVBRmVJd1lySmwtblpua0REdlF4dTlKbDFTMGJm?oc=5"
+    },
+    {
+     "source": "The Recursive",
+     "title": "Warsaw-Based Viktor Raises $100M Series B at a $2B Valuation Ten Months After Launch",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX1lBcTJwbEQ2dFkwV19aT0J4Ykh2UGRzRi1fOENKU2xHTEFueWJkWVpJWTI1OVlpQnpRY21kWlktNHpZbW5qd3FNcWwxUUpqdk9WU0tTZnpXTS1BUld3Nmo3blQtRVFVQW1sN1daMnRyT1NuYWUtYnVLbmRrUWFtRjFscktNcXJNc05FenJEc3JpSVB0b0VacG9NaHE1NVRSSk9RbnUtRzMwT0lrUmNySjln?oc=5"
+    }
+   ],
+   "date": "2026-12-07T15:57:10.000Z",
+   "categories": [
+    "Funding",
+    "Unicorns & scale-ups",
+    "AI"
+   ],
+   "score": 25.9
+  },
+  {
+   "id": "defence-startup-arondite-raises-30m-led-by-hv-after-securing-uk-military-contrac",
+   "title": "Defence startup Arondite raises $30m led by HV after securing UK military contracts",
+   "url": "https://sifted.eu/articles/defence-startup-arondite-fundraise-uk-military-contracts/",
+   "summary": "",
+   "image": "https://images.sifted.eu/cdn-cgi/image/width=2000,quality=75,fit=cover,format=auto/wp-content/uploads/2025/02/06165749/Will-Blyth-scaled-e1738861121677.jpeg",
+   "sources": [
+    "Sifted",
+    "Tech.eu",
+    "AI Insider",
     "Unite.AI",
     "The Next Web",
+    "EU-Startups",
     "Dealroom",
     "Tech Funding News",
     "The Recursive"
@@ -99,9 +136,9 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcXZhbWZsNENfWVo0QVBicGJMd3A2YzNtZzVGQjFCQkFmS1dsSmdkeEtPQV9Fck0xUTdkTUgzVzVmendiSkZUQ3I3REJlanlja3FUSUhxT0RlSEd1R2NNbDQzc0dTc2FheTNTTmgzcDBMeERieXJxVmdfU1hMRmhka2Z6U1VXNUJZcW9fbVRrQU16dw?oc=5"
     },
     {
-     "source": "EU-Startups",
-     "title": "British AI DefenceTech startup Arondite raises €27.64 million with backing from HV and Index Ventures",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc0FXb251dnk1MGdhZkNNdXdXTEhnaXFOQ1RSNTh4b1FqeC1RZDBsWS1vRnZqckpONDQyTXNWQXctT2xOWjNtUjI3ZVFhbDVUTEF1U0pQejRPcnliQ2JUQlk2cDluc25kTFUtTU5xbmJJVDhCdlZaY1Y0U2FrcVZRTVpaU3FTNjZzbkxJblFud0RDY2xrUWNpU1ZLSTVIWTFUb2RpZGticlV5cDBNRmFUQXI4R0YtZHhFOEgxbUljczhGbHBORzBtb0EzRl9xUjY3enNEMw?oc=5"
+     "source": "AI Insider",
+     "title": "Arondite Raises $30M in Series A Funding to Expand AI Defense Platform Across Europe",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUGtyLTBNRUROdkVYYjVTTHJiSlQxUGlBb0RUTGN5cnV5c3hWdlZkOWtfNVA1eGk2UW1fVjNtVUZ4dlRyQkNwalk2TndwTW1aZnB1WGJob0JMWlRxUDRZLWk2bjQ2aGpoUlpZRVoxMG5MU2dqcjUyZm5iSEo0Uzh1cnVYWXc1WklpbDNoWWRTLTZxZE94ZHhaSmRjS0FPZFRLeV94TG5JbERWaURkM3YxWmxTa0ozTWJmVW1kdUhR?oc=5"
     },
     {
      "source": "Unite.AI",
@@ -112,6 +149,11 @@
      "source": "The Next Web",
      "title": "UK defence AI startup Arondite raises $30M Series A led by HV",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzdTlBNzRMZnVSSUFNZDV3cVlZcUdKMU9TWDNwcFVxNnd0ZzZlY01QRDluOXVPZ0kzOWJmU0JzaG9QVk9lZFVpMXBEcGcyN0ljV2lBUF9TVTRpLS1Qc0hpM1BFQ3M5TUZTelZtSEx0c2k?oc=5"
+    },
+    {
+     "source": "EU-Startups",
+     "title": "British AI DefenceTech startup Arondite raises €27.64 million with backing from HV and Index Ventures",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc0FXb251dnk1MGdhZkNNdXdXTEhnaXFOQ1RSNTh4b1FqeC1RZDBsWS1vRnZqckpONDQyTXNWQXctT2xOWjNtUjI3ZVFhbDVUTEF1U0pQejRPcnliQ2JUQlk2cDluc25kTFUtTU5xbmJJVDhCdlZaY1Y0U2FrcVZRTVpaU3FTNjZzbkxJblFud0RDY2xrUWNpU1ZLSTVIWTFUb2RpZGticlV5cDBNRmFUQXI4R0YtZHhFOEgxbUljczhGbHBORzBtb0EzRl9xUjY3enNEMw?oc=5"
     },
     {
      "source": "Dealroom",
@@ -135,7 +177,73 @@
     "AI",
     "Policy & ecosystem"
    ],
-   "score": 25.9
+   "score": 25.7
+  },
+  {
+   "id": "uk-government-buys-146-8-million-of-ai-chips-from-three-homegrown-startups",
+   "title": "UK government buys £146.8 million of AI chips from three homegrown startups",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMGJ4LWp5d1JCX3dNZEdtZUNNdTE3RW00LTNNclphVFdqTm9VZTVSaXZGb21pdlMzU3RiV2hwS19zRDVXNktlbWt4Z1JLSlhDLWlpbU5XVUtCREQwSFRTb0htaXFCYzNFNlowc2FSTC1JMnB2NlZIUEo0SWU3SHpZa1ZMVUdiUXhHQ3djSDZvRG00TEo0MkY2b3lvMjE3TXdxSDJsR3hUeFl0bDVWT3dMdw?oc=5",
+   "summary": "",
+   "sources": [
+    "Daily Voice Of Asia"
+   ],
+   "articles": [
+    {
+     "source": "Daily Voice Of Asia",
+     "title": "UK government buys £146.8 million of AI chips from three homegrown startups",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMGJ4LWp5d1JCX3dNZEdtZUNNdTE3RW00LTNNclphVFdqTm9VZTVSaXZGb21pdlMzU3RiV2hwS19zRDVXNktlbWt4Z1JLSlhDLWlpbU5XVUtCREQwSFRTb0htaXFCYzNFNlowc2FSTC1JMnB2NlZIUEo0SWU3SHpZa1ZMVUdiUXhHQ3djSDZvRG00TEo0MkY2b3lvMjE3TXdxSDJsR3hUeFl0bDVWT3dMdw?oc=5"
+    }
+   ],
+   "date": "2026-12-07T14:14:38.000Z",
+   "categories": [
+    "Funding",
+    "M&A & IPOs",
+    "AI",
+    "Policy & ecosystem"
+   ],
+   "score": 22.7
+  },
+  {
+   "id": "lightyear-lets-customers-plug-ai-agents-into-their-investment-accounts",
+   "title": "Lightyear lets customers plug AI agents into their investment accounts",
+   "url": "https://www.uktech.news/fintech/lightyear-lets-customers-plug-ai-agents-into-their-investment-accounts-20261207",
+   "summary": "The London-based investment platform, founded by two early Wise employees, has launched Agentic Investing as customer assets pass $2bn",
+   "image": "https://www.uktech.news/wp-content/uploads/2026/12/lightyear-founders-martin-sokk-mihkel-aamer-1.webp",
+   "sources": [
+    "UKTN"
+   ],
+   "articles": [
+    {
+     "source": "UKTN",
+     "title": "Lightyear lets customers plug AI agents into their investment accounts",
+     "url": "https://www.uktech.news/fintech/lightyear-lets-customers-plug-ai-agents-into-their-investment-accounts-20261207"
+    }
+   ],
+   "brief": {
+    "essentiel": "London-based investment platform Lightyear has launched a tool that lets customers connect AI assistants such as Claude and ChatGPT to their investment accounts, as it confirms it has reached $2bn in customer assets.",
+    "points": [
+     "The $2bn milestone is double the $1bn in customer assets it reported in July 2025, when it closed a $23m Series B and released its first AI-powered market analysis features.",
+     "Called Agentic Investing, the feature works through the Model Context Protocol (MCP), a standard for linking AI assistants to outside services.",
+     "It has raised $58m to date from backers including Lightspeed Venture Partners, NordicNinja and Mosaic Ventures.",
+     "Once connected, a customer’s assistant can read their portfolio, research stocks and funds, build watchlists and automated investment plans, set price alerts and draft buy and sell orders."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "$2bn"
+     },
+     {
+      "key": "round",
+      "value": "Series B"
+     }
+    ]
+   },
+   "date": "2026-12-07T15:28:07.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 21.8
   },
   {
    "id": "uk-commits-286-8m-to-quantum-computing-and-ai-hardware-in-push-to-reindustrialis",
@@ -152,12 +260,12 @@
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcV9UWU1ibjRUbzR3VkhVd1hhejVhMm1MVlgtcEdaMTJuNzV2SVZ6Um9tRjhOV2I0UHFoekZIVUZTblZrN3hsNzkwOVc5bW53akswa2hwT0oxTVZNNFVpVS1sUVlYaHNwRjhSM0VqeUFVNTY5SUVocC16MHNwN2lJbHZZdkdtUzJRM2NBeUZ2WmxyR0JDUjlCRFBPM2JDQ0tyZW9Gd2VDU3IyQQ?oc=5"
     }
    ],
-   "date": "2026-12-07T09:41:03.000Z",
+   "date": "2026-12-07T09:47:14.000Z",
    "categories": [
     "Funding",
     "AI"
    ],
-   "score": 20.6
+   "score": 20.3
   },
   {
    "id": "britain-backs-next-generation-ai-hardware-startups-with-175-5-million-in-governm",
@@ -180,29 +288,57 @@
     "AI",
     "Policy & ecosystem"
    ],
-   "score": 18.9
+   "score": 18.5
   },
   {
    "id": "uk-gov-t-to-purchase-146-8m-worth-of-chips-from-fractile-lumai-and-olix-for-ai-s",
    "title": "UK gov’t to purchase £146.8m worth of chips from Fractile, Lumai, and Olix for AI supercomputer",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZHI5c3ZEY3ZkSWVZU3ByNXpkenhsQ2pYWFg5MHlONndrWHNRNW04ckJkTU5vNDNUT2E3LURkQjJ1Y0ctQ1RPVTEtUGxZQVZIRjBHeDV2Y3gtYmd3LWhzcEdnZFFtcDJ1NGJmSzlNcFZyMGEzdGRrbGtCOWwycFZCNVpkMzBVMGQzX3RlUTFJVHNoaTVFQUNUcHVPaEZoVzd4OW4yMkdabDVORWExLUl4Mkd5UGlucXVCVFZ5OTJB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd2tZOS1keVVTcFBXZjNNOEdPblRPZlloQWs5N01vM2UtQ0dkT25UdHBPR3FjLUZxTzZuMkw1Wm1vUnNGNmRRYmVzT0NESVlMUk8yeERBaElmZEpRN2UxSXFxb2dpc1d2enFmTVNDQUVQTnhrRm1lUUhnZFFqOEdSZm9fVjdBVjFianh0R090X05zSEtvMDRYVS1QMmQ3dVp0dXZJZ2FRSTA5VE9HUjVrODdmUDhpb2RqOVRFUk5JWXd0MnVaUjBZRE5lRzBRWkE?oc=5",
    "summary": "",
    "sources": [
-    "BeBeez International"
+    "Data Center Dynamics"
    ],
    "articles": [
     {
-     "source": "BeBeez International",
+     "source": "Data Center Dynamics",
      "title": "UK gov’t to purchase £146.8m worth of chips from Fractile, Lumai, and Olix for AI supercomputer",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZHI5c3ZEY3ZkSWVZU3ByNXpkenhsQ2pYWFg5MHlONndrWHNRNW04ckJkTU5vNDNUT2E3LURkQjJ1Y0ctQ1RPVTEtUGxZQVZIRjBHeDV2Y3gtYmd3LWhzcEdnZFFtcDJ1NGJmSzlNcFZyMGEzdGRrbGtCOWwycFZCNVpkMzBVMGQzX3RlUTFJVHNoaTVFQUNUcHVPaEZoVzd4OW4yMkdabDVORWExLUl4Mkd5UGlucXVCVFZ5OTJB?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd2tZOS1keVVTcFBXZjNNOEdPblRPZlloQWs5N01vM2UtQ0dkT25UdHBPR3FjLUZxTzZuMkw1Wm1vUnNGNmRRYmVzT0NESVlMUk8yeERBaElmZEpRN2UxSXFxb2dpc1d2enFmTVNDQUVQTnhrRm1lUUhnZFFqOEdSZm9fVjdBVjFianh0R090X05zSEtvMDRYVS1QMmQ3dVp0dXZJZ2FRSTA5VE9HUjVrODdmUDhpb2RqOVRFUk5JWXd0MnVaUjBZRE5lRzBRWkE?oc=5"
     }
    ],
-   "date": "2026-12-07T12:11:04.000Z",
+   "date": "2026-12-07T11:47:30.000Z",
    "categories": [
     "Funding",
     "AI"
    ],
-   "score": 16.9
+   "score": 16.5
+  },
+  {
+   "id": "founda-health-acquires-firely-to-advance-global-healthcare-interoperability",
+   "title": "Founda Health acquires Firely to advance global healthcare interoperability",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUXpWbFhRUDRuUVdVM0ZwakFHVXE4VHlKTGpHaFBjbEo2WWZveUViUkg2QlhYUHY2QlB0RU9qMUdBQUd5T0NUV25MN3JQS1FEcGpDRUJWdUVwUF9ieWxMYk94NlZ6RTkwYjd6S3dhRG5uVmRWOFdSM2RERUY5ZTRmU01mRTZTY0NYOXpjLS16dlNZbjNEQ0VyYXVudE11RUhoWG1VQkZR?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu",
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Founda Health acquires Firely to advance global healthcare interoperability",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUXpWbFhRUDRuUVdVM0ZwakFHVXE4VHlKTGpHaFBjbEo2WWZveUViUkg2QlhYUHY2QlB0RU9qMUdBQUd5T0NUV25MN3JQS1FEcGpDRUJWdUVwUF9ieWxMYk94NlZ6RTkwYjd6S3dhRG5uVmRWOFdSM2RERUY5ZTRmU01mRTZTY0NYOXpjLS16dlNZbjNEQ0VyYXVudE11RUhoWG1VQkZR?oc=5"
+    },
+    {
+     "source": "EU-Startups",
+     "title": "Amsterdam’s Founda Health secures majority investment from EMH Partners and acquires FHIR specialist Firely",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQajNCd2lBRVFrcmVTczJuSE9IdHJNbVVUbThqT3hKLVFqbHVqRTl6Y1Z0UlpPN2ttTDIteG5uSjVTVlhWTHIxb1llNVJZLWJ6MVEzZEd6UkhDUWJCOHc0WTBCMFZuZnZ5VGZMT1VQdmtRNXR0akJPNVJvTzdXRFdpNkhZaWdDb1JkQUh0MUpzam1ZV0VENkFybU9ONkdFMEl3bTZzblpTN2YyQTRjM1ZBVXBtV0lscFVCUXYyNlFkWmtNbUs5aVV6UWluck16Q09MOW5YalRaaHU4TTQ?oc=5"
+    }
+   ],
+   "date": "2026-12-07T12:35:54.000Z",
+   "categories": [
+    "Funding",
+    "M&A & IPOs"
+   ],
+   "score": 15.8
   },
   {
    "id": "bill-ackman-s-hedge-fund-invests-20m-in-legora-as-multi-billionaire-hits-out-at-",
@@ -219,34 +355,12 @@
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX0hWYmkteEhJS3ZxMF9EUjl6WkhObVRZdVNqRm83VU02aHlzcGlwT1Z4WmoyYUhzNmRxT0NHQUFNRVpUWmhsN2hhTVBrSTZaeHY3a25QVVM0S1pmYVhHM2xTU3FCRE96LVNYMjkzYW1TVFBOVm5Xb1lWY0kybU01dFhraTUxVEUxVHdIMVdIMWJ4VnNBb2REZDNpYlUtZENveXRGQkM5cXFRdUhmX0t4OENFSng?oc=5"
     }
    ],
-   "date": "2026-12-07T12:01:29.000Z",
+   "date": "2026-12-07T12:02:28.000Z",
    "categories": [
     "Funding",
     "Policy & ecosystem"
    ],
-   "score": 12.8
-  },
-  {
-   "id": "amsterdam-s-founda-health-secures-majority-investment-from-emh-partners-and-acqu",
-   "title": "Amsterdam’s Founda Health secures majority investment from EMH Partners and acquires FHIR specialist Firely",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQajNCd2lBRVFrcmVTczJuSE9IdHJNbVVUbThqT3hKLVFqbHVqRTl6Y1Z0UlpPN2ttTDIteG5uSjVTVlhWTHIxb1llNVJZLWJ6MVEzZEd6UkhDUWJCOHc0WTBCMFZuZnZ5VGZMT1VQdmtRNXR0akJPNVJvTzdXRFdpNkhZaWdDb1JkQUh0MUpzam1ZV0VENkFybU9ONkdFMEl3bTZzblpTN2YyQTRjM1ZBVXBtV0lscFVCUXYyNlFkWmtNbUs5aVV6UWluck16Q09MOW5YalRaaHU4TTQ?oc=5",
-   "summary": "",
-   "sources": [
-    "EU-Startups"
-   ],
-   "articles": [
-    {
-     "source": "EU-Startups",
-     "title": "Amsterdam’s Founda Health secures majority investment from EMH Partners and acquires FHIR specialist Firely",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQajNCd2lBRVFrcmVTczJuSE9IdHJNbVVUbThqT3hKLVFqbHVqRTl6Y1Z0UlpPN2ttTDIteG5uSjVTVlhWTHIxb1llNVJZLWJ6MVEzZEd6UkhDUWJCOHc0WTBCMFZuZnZ5VGZMT1VQdmtRNXR0akJPNVJvTzdXRFdpNkhZaWdDb1JkQUh0MUpzam1ZV0VENkFybU9ONkdFMEl3bTZzblpTN2YyQTRjM1ZBVXBtV0lscFVCUXYyNlFkWmtNbUs5aVV6UWluck16Q09MOW5YalRaaHU4TTQ?oc=5"
-    }
-   ],
-   "date": "2026-12-07T12:35:54.000Z",
-   "categories": [
-    "Funding",
-    "M&A & IPOs"
-   ],
-   "score": 11.9
+   "score": 12.5
   },
   {
    "id": "eu-overhauls-merger-rules-raising-hope-for-european-champion-deals",
@@ -274,7 +388,7 @@
     "M&A & IPOs",
     "Policy & ecosystem"
    ],
-   "score": 11.7
+   "score": 12
   },
   {
    "id": "europe-s-eu-inc-fiasco-is-proving-its-american-critics-rights",
@@ -296,7 +410,7 @@
    "categories": [
     "Policy & ecosystem"
    ],
-   "score": 7.3
+   "score": 6.9
   },
   {
    "id": "exclusive-early-stage-deeptech-valuations-soar-more-than-50-this-year-report-fin",
@@ -318,7 +432,7 @@
    "categories": [
     "Unicorns & scale-ups"
    ],
-   "score": 7.3
+   "score": 6.9
   },
   {
    "id": "november-2026-s-top-10-european-tech-deals-you-need-to-know-about",
@@ -335,9 +449,9 @@
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVHpQeHBrc0IzRkQ0SDh0NVQ4OGowbG5MdWN2QmpWN0lfQUJpaFlGcDNEbTlxa0Nrci1heFF4a3ZvMFB3aEhnSHpWTDVUcVdrNHJuMFcwbktLZ1Qxb09xSXl1dFJmMDRTa3E5UENIbmZFRkRTNVBGRFdOczhHRXlLTWpIclNqWUZaQlJfUXdnYlhKN2lnZW9N?oc=5"
     }
    ],
-   "date": "2026-12-07T12:00:30.000Z",
+   "date": "2026-12-07T12:02:31.000Z",
    "categories": [],
-   "score": 5.8
+   "score": 5.5
   },
   {
    "id": "european-tech-weekly-recap-1-7b-in-deals-and-november-s-highlights",
@@ -354,16 +468,54 @@
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSWhrbVB4R3pHXzdkOHl6THdBZ1dXbWpqUVVFTHlFZUp2T2RNTEhJM2RuejAzNGVwUHZlQUZwVF9xVEY0RHlZZndnYlRXTnliMUl3WmYxWWkwUDh1b25qb0NBa05lWnZSYnBpdkRDemtqd2dfdE9ieV9kQjF4TDFKTVZmZjU1ajdVS3FkVzJrekdmVndndUFMV0RwWQ?oc=5"
     }
    ],
-   "date": "2026-12-07T08:30:02.000Z",
+   "date": "2026-12-07T08:32:03.000Z",
    "categories": [],
-   "score": 5.6
+   "score": 5.2
+  },
+  {
+   "id": "revolut-denies-pushing-out-staff-for-raising-money-laundering-concerns",
+   "title": "Revolut denies pushing out staff for raising money laundering concerns",
+   "url": "https://sifted.eu/articles/revolut-money-laundering-report-denies/",
+   "summary": "Former compliance employees alleged the fintech discouraged staff from flagging shortcomings in its financial crime controls.",
+   "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/09/14213130/revolut-hack-scaled.png",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "Revolut denies pushing out staff for raising money laundering concerns",
+     "url": "https://sifted.eu/articles/revolut-money-laundering-report-denies/"
+    }
+   ],
+   "date": "2026-12-07T16:17:38.000Z",
+   "categories": [],
+   "score": 4.8
+  },
+  {
+   "id": "revealed-fractile-and-wayve-among-britain-s-100-fastest-growing-startups",
+   "title": "Revealed: Fractile and Wayve among Britain’s 100 fastest-growing startups",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaHFYSzBKQUJnMWJsNjFsUGtLUGljVUs2TXVUV1IzTnBudlQxY1ZQNERTcHcyU0swNXBWNXEzbGhtUk9rUE10ZTE3SU15N0dueU0teXlkQnplYnc3djRwYkN1bzNDZzM1bXZDaDBQZW5udV9XWW9ISmVCME1XdmotRS12cXgwM09WcE80b1BLRG5Zam5zM21uN1ZaYw?oc=5",
+   "summary": "",
+   "sources": [
+    "City AM"
+   ],
+   "articles": [
+    {
+     "source": "City AM",
+     "title": "Revealed: Fractile and Wayve among Britain’s 100 fastest-growing startups",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaHFYSzBKQUJnMWJsNjFsUGtLUGljVUs2TXVUV1IzTnBudlQxY1ZQNERTcHcyU0swNXBWNXEzbGhtUk9rUE10ZTE3SU15N0dueU0teXlkQnplYnc3djRwYkN1bzNDZzM1bXZDaDBQZW5udV9XWW9ISmVCME1XdmotRS12cXgwM09WcE80b1BLRG5Zam5zM21uN1ZaYw?oc=5"
+    }
+   ],
+   "date": "2026-12-07T15:09:11.000Z",
+   "categories": [],
+   "score": 4.7
   },
   {
    "id": "behind-the-deal-inside-lava-advisory-partners-work-on-svl-s-sale-to-fournet",
    "title": "Behind the deal: Inside LAVA Advisory Partners’ work on SVL’s sale to FourNet",
    "url": "https://www.uktech.news/news/founder-interviews/behind-the-deal-lava-svl-fournet-20261207",
    "summary": "Hamish Martin, partner at LAVA Advisory Partners, on preparing SVL for sale, testing the market anonymously and selling to a buyer that was also a competitor.",
-   "image": "https://www.uktech.news/wp-content/uploads/2026/12/hamish-martin-lava-advisory-partners-landscape-1.webp",
    "sources": [
     "UKTN"
    ],
@@ -386,14 +538,13 @@
    },
    "date": "2026-12-07T13:06:26.000Z",
    "categories": [],
-   "score": 4.9
+   "score": 4.6
   },
   {
    "id": "introducing-sifted-spinouts",
    "title": "Introducing Sifted Spinouts",
    "url": "https://sifted.eu/articles/introducing-sifted-spinouts/",
-   "summary": "Some of Europe's best founders start in a lab. Sifted Spinouts is built to help you meet them there",
-   "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/04161829/Intro-article-picture%402x-scaled.png",
+   "summary": "",
    "sources": [
     "Sifted"
    ],
@@ -406,14 +557,13 @@
    ],
    "date": "2026-12-07T05:00:59.000Z",
    "categories": [],
-   "score": 4.3
+   "score": 3.9
   },
   {
    "id": "cybersecurity-phishes-and-loads-of-money",
    "title": "Cybersecurity: phishes and loads (of money)",
    "url": "https://sifted.eu/articles/cybersecurity-phishes-and-loads-of-money/",
-   "summary": "Almost half of British businesses have experienced a security incident in the past year.",
-   "image": "https://images.sifted.eu/cdn-cgi/image/width=1600,quality=75,fit=cover,format=auto/wp-content/uploads/2025/02/12101528/john-thornhill-headshot-for-column.jpeg",
+   "summary": "",
    "sources": [
     "Sifted"
    ],
@@ -426,7 +576,7 @@
    ],
    "date": "2026-12-07T05:00:26.000Z",
    "categories": [],
-   "score": 4.3
+   "score": 3.9
   }
  ]
 }
