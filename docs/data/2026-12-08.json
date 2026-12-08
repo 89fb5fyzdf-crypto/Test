@@ -1,11 +1,11 @@
 {
  "date": "2026-12-08",
- "generatedAt": "2026-12-08T18:14:55.364Z",
+ "generatedAt": "2026-12-08T21:20:06.207Z",
  "windowHours": 36,
  "counts": {
-  "articles": 49,
-  "raw": 88,
-  "media": 33
+  "articles": 44,
+  "raw": 81,
+  "media": 30
  },
  "scope": "fr",
  "lang": "fr",
@@ -43,7 +43,7 @@
   {
    "source": "Google News · Mistral AI",
    "ok": true,
-   "items": 33
+   "items": 30
   },
   {
    "source": "Google News · startup française levée de fonds",
@@ -53,7 +53,7 @@
   {
    "source": "Google News · Station F",
    "ok": true,
-   "items": 3
+   "items": 4
   },
   {
    "source": "Journal du Net",
@@ -92,54 +92,6 @@
   }
  ],
  "items": [
-  {
-   "id": "data-centers-apres-amazon-et-microsoft-meta-renonce-a-imposer-le-secret-aux-elus",
-   "title": "Data centers : après AMAZON et MICROSOFT, META renonce à imposer le secret aux élus",
-   "url": "https://www.frenchweb.fr/breaking-news/data-centers-apres-amazon-et-microsoft-meta-renonce-a-imposer-le-secret-aux-elus/3685fbb6-b50e-42c1-93b2-e2f01b6c1336?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "summary": "Data centers : après AMAZON et MICROSOFT, META renonce à imposer le secret aux élus",
-   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
-   "sources": [
-    "FrenchWeb",
-    "BFM Tech",
-    "Politique Matin",
-    "Clubic.com"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "Data centers : après AMAZON et MICROSOFT, META renonce à imposer le secret aux élus",
-     "url": "https://www.frenchweb.fr/breaking-news/data-centers-apres-amazon-et-microsoft-meta-renonce-a-imposer-le-secret-aux-elus/3685fbb6-b50e-42c1-93b2-e2f01b6c1336?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
-    },
-    {
-     "source": "BFM Tech",
-     "title": "Après Dots d'OpenAI, Muse arrive en France: Meta lance ses agents autonomes dans la bataille de l'assistance IA au quotidien",
-     "url": "https://www.bfmtv.com/tech/intelligence-artificielle/apres-dots-d-open-ai-muse-arrive-en-france-meta-lance-ses-agents-autonomes-dans-la-bataille-de-l-assistance-ia-au-quotidien_AV-202612080122.html"
-    },
-    {
-     "source": "Politique Matin",
-     "title": "Régulation de l’IA : Microsoft presse le Congrès américain",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83RGRIcVlvYi0waUZSR2tqZlhUbGxMSW1kdmIybWZpQ1ZyUDV0aFJURFFWbGlDSWFXMkp3RDMxQkZfT0xyZ1ZHNWFhaWtHRlJKUDlDSkhBQ19DYk9vdE9LeW1vRFFRdXZvX2ZvYTVHaVNjR1JMeXBYOTZEQzB5Zw?oc=5"
-    },
-    {
-     "source": "Clubic.com",
-     "title": "Nvidia, Microsoft et OpenAI s’allient pour connecter la nouvelle génération d’agents IA",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV2VpcGVfaE9abUZjTkpseWx1aWx6dFJIeHRseDRVWkVyTzZ1b2dLbVZFdmRnV3I1TTNuanFvSGlQLThoNTJUMURkS2NjMzl2OXhicHhfT18td0hoMmMyQ0FuZ205MzJTWlF4MmxBRUs0N2Q5UXVjNHlkWnQxUnlQMXhVWWxxRWk0WHViWnV1UU8zTFFaRTlhNlRMQ0cxb2hjRWZGdG96OHExV3RTVk9UV29nRTNEdDNWdi11QVoyMVotNkg5Z1BjMDZyYw?oc=5"
-    }
-   ],
-   "brief": {
-    "essentiel": "Après une phase de rodage aux Etats-Unis, Muse, l'agent IA de Meta qui agit pour ses utilisateurs est désormais disponible en France, sur iOS et Android.",
-    "points": [
-     "Data centers : après AMAZON et MICROSOFT, META renonce à imposer le secret aux élus",
-     "Une semaine après le lancement de Dots, ses homologues chez OpenAI, Muse veut vous épauler au quotidien en se muant en véritable assistant pour gérer seul les tâches à votre place."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-08T05:31:37.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 16.8
-  },
   {
    "id": "dotfile-leve-10-2-millions-d-euros-pour-accelerer-aux-etats-unis",
    "title": "DOTFILE lève 10,2 millions d’euros pour accélérer aux États-Unis",
@@ -193,7 +145,7 @@
     "Levées de fonds",
     "IA"
    ],
-   "score": 16.6
+   "score": 16.3
   },
   {
    "id": "accor-carrefour-leboncoin-quand-l-agent-ia-de-meta-s-invite-dans-le-choix-du-cli",
@@ -230,7 +182,7 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 16.2
+   "score": 16
   },
   {
    "id": "white-circle-fondee-par-un-ancien-chercheur-en-securite-d-anthropic-leve-60-mill",
@@ -258,7 +210,30 @@
     "Levées de fonds",
     "IA"
    ],
-   "score": 11.4
+   "score": 11.2
+  },
+  {
+   "id": "serveur-ia-souverain-la-livraison-precede-les-preuves",
+   "title": "Serveur IA souverain : la livraison précède les preuves",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qbHZCNUU0TkxDZDVIcGU3U1JFaHpzQThFbS1IWXRVR18ycDBKME1GSjV5QkdMRGRyYVZST2I1MTVWX21DVUdxMnY5T2RWMHdVN3c1LWdyUGRwVHpfTWlKVHh4c3JQV1NLSWgzeDdWNWU2cVhyMF9RR2dERTc?oc=5",
+   "summary": "",
+   "sources": [
+    "InformatiqueNews"
+   ],
+   "articles": [
+    {
+     "source": "InformatiqueNews",
+     "title": "Serveur IA souverain : la livraison précède les preuves",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qbHZCNUU0TkxDZDVIcGU3U1JFaHpzQThFbS1IWXRVR18ycDBKME1GSjV5QkdMRGRyYVZST2I1MTVWX21DVUdxMnY5T2RWMHdVN3c1LWdyUGRwVHpfTWlKVHh4c3JQV1NLSWgzeDdWNWU2cVhyMF9RR2dERTc?oc=5"
+    }
+   ],
+   "date": "2026-12-07T11:30:00.000Z",
+   "categories": [
+    "Rachats & IPO",
+    "IA",
+    "Politique & écosystème"
+   ],
+   "score": 10
   },
   {
    "id": "3-jours-au-grand-palais-et-une-edition-americaine-adopt-ai-veut-s-elargir-en-202",
@@ -287,30 +262,40 @@
     "IA",
     "Talents & nominations"
    ],
-   "score": 10.2
+   "score": 9.9
   },
   {
-   "id": "serveur-ia-souverain-la-livraison-precede-les-preuves",
-   "title": "Serveur IA souverain : la livraison précède les preuves",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qbHZCNUU0TkxDZDVIcGU3U1JFaHpzQThFbS1IWXRVR18ycDBKME1GSjV5QkdMRGRyYVZST2I1MTVWX21DVUdxMnY5T2RWMHdVN3c1LWdyUGRwVHpfTWlKVHh4c3JQV1NLSWgzeDdWNWU2cVhyMF9RR2dERTc?oc=5",
-   "summary": "",
+   "id": "data-centers-apres-amazon-et-microsoft-meta-renonce-a-imposer-le-secret-aux-elus",
+   "title": "Data centers : après AMAZON et MICROSOFT, META renonce à imposer le secret aux élus",
+   "url": "https://www.frenchweb.fr/breaking-news/data-centers-apres-amazon-et-microsoft-meta-renonce-a-imposer-le-secret-aux-elus/3685fbb6-b50e-42c1-93b2-e2f01b6c1336?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "summary": "Data centers : après AMAZON et MICROSOFT, META renonce à imposer le secret aux élus",
+   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
    "sources": [
-    "InformatiqueNews"
+    "FrenchWeb",
+    "Politique Matin"
    ],
    "articles": [
     {
-     "source": "InformatiqueNews",
-     "title": "Serveur IA souverain : la livraison précède les preuves",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qbHZCNUU0TkxDZDVIcGU3U1JFaHpzQThFbS1IWXRVR18ycDBKME1GSjV5QkdMRGRyYVZST2I1MTVWX21DVUdxMnY5T2RWMHdVN3c1LWdyUGRwVHpfTWlKVHh4c3JQV1NLSWgzeDdWNWU2cVhyMF9RR2dERTc?oc=5"
+     "source": "FrenchWeb",
+     "title": "Data centers : après AMAZON et MICROSOFT, META renonce à imposer le secret aux élus",
+     "url": "https://www.frenchweb.fr/breaking-news/data-centers-apres-amazon-et-microsoft-meta-renonce-a-imposer-le-secret-aux-elus/3685fbb6-b50e-42c1-93b2-e2f01b6c1336?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
+    },
+    {
+     "source": "Politique Matin",
+     "title": "Régulation de l’IA : Microsoft presse le Congrès américain",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83RGRIcVlvYi0waUZSR2tqZlhUbGxMSW1kdmIybWZpQ1ZyUDV0aFJURFFWbGlDSWFXMkp3RDMxQkZfT0xyZ1ZHNWFhaWtHRlJKUDlDSkhBQ19DYk9vdE9LeW1vRFFRdXZvX2ZvYTVHaVNjR1JMeXBYOTZEQzB5Zw?oc=5"
     }
    ],
-   "date": "2026-12-07T11:30:00.000Z",
+   "brief": {
+    "essentiel": "Data centers : après AMAZON et MICROSOFT, META renonce à imposer le secret aux élus",
+    "points": [],
+    "facts": []
+   },
+   "date": "2026-12-08T05:31:37.000Z",
    "categories": [
-    "Rachats & IPO",
-    "IA",
-    "Politique & écosystème"
+    "IA"
    ],
-   "score": 10
+   "score": 9.5
   },
   {
    "id": "bpifrance-entre-au-capital-du-groupe-data-major-dans-le-cadre-d-une-primo-ouvert",
@@ -368,7 +353,7 @@
    "categories": [
     "IA"
    ],
-   "score": 8.8
+   "score": 8.6
   },
   {
    "id": "face-a-la-multiplication-des-attaques-le-plan-de-la-filiere-cyber-francaise-pour",
@@ -389,7 +374,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 8.7
+   "score": 8.5
   },
   {
    "id": "quantique-quobly-porte-sa-serie-a-a-140-millions-d-euros-pour-industrialiser-son",
@@ -411,7 +396,34 @@
    "categories": [
     "Levées de fonds"
    ],
-   "score": 8.1
+   "score": 7.8
+  },
+  {
+   "id": "mistral-crash-dynamics-crashtral-modele-de-base-physique",
+   "title": "Mistral Crash Dynamics (Crashtral) : modèle de base physique",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTEE2Qmdsa0VBd29kMWFQdUF3eE9FUmhBOVpSaWdsQXFrMi1mN2cycGJwc3pSeHdNNS1qMGxOek9FNW5TcU9VYnRrdlkwd0Jnd2NlQ2ZSUzB2cXBSVWJv?oc=5",
+   "summary": "",
+   "sources": [
+    "mistral.ai",
+    "LeMagIT"
+   ],
+   "articles": [
+    {
+     "source": "mistral.ai",
+     "title": "Mistral Crash Dynamics (Crashtral) : modèle de base physique",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTEE2Qmdsa0VBd29kMWFQdUF3eE9FUmhBOVpSaWdsQXFrMi1mN2cycGJwc3pSeHdNNS1qMGxOek9FNW5TcU9VYnRrdlkwd0Jnd2NlQ2ZSUzB2cXBSVWJv?oc=5"
+    },
+    {
+     "source": "LeMagIT",
+     "title": "Crashstral : Mistral AI tient son premier modèle IA de simulation physique",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcTI0RWtBWERuQjR6aWU3TWx6ZmNOOXYtNFZycVZ0WWJVN3BDZDlGcFo5d25BNnNtM1dmeXVhY1FqQndGQjI4dmhHMUNZRHhsSlotVWJ2VHBBeWNZcWxETTJNWXdtVXlnLUZSWHVObW1YdnoxZ0pTRnJ3c0pGYzBncXhXVlgxdHRLVjJES3BFMFVtTThCeXd3LXFndFdhMVRHMGhoRGRIWFN0YUJ6bEFacHQ3S0NFU1k?oc=5"
+    }
+   ],
+   "date": "2026-12-08T14:42:47.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 7.8
   },
   {
    "id": "hugo-mercier-co-fondateur-de-l-agent-ia-twin-engage-dans-un-bras-de-fer-avec-met",
@@ -434,34 +446,7 @@
     "IA",
     "Talents & nominations"
    ],
-   "score": 7.7
-  },
-  {
-   "id": "mistral-crash-dynamics-crashtral-modele-de-base-physique",
-   "title": "Mistral Crash Dynamics (Crashtral) : modèle de base physique",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTEE2Qmdsa0VBd29kMWFQdUF3eE9FUmhBOVpSaWdsQXFrMi1mN2cycGJwc3pSeHdNNS1qMGxOek9FNW5TcU9VYnRrdlkwd0Jnd2NlQ2ZSUzB2cXBSVWJv?oc=5",
-   "summary": "",
-   "sources": [
-    "mistral.ai",
-    "Stéphane Larue News"
-   ],
-   "articles": [
-    {
-     "source": "mistral.ai",
-     "title": "Mistral Crash Dynamics (Crashtral) : modèle de base physique",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTEE2Qmdsa0VBd29kMWFQdUF3eE9FUmhBOVpSaWdsQXFrMi1mN2cycGJwc3pSeHdNNS1qMGxOek9FNW5TcU9VYnRrdlkwd0Jnd2NlQ2ZSUzB2cXBSVWJv?oc=5"
-    },
-    {
-     "source": "Stéphane Larue News",
-     "title": "Crashtral : l’IA de Mistral calcule un crash frontal en secondes, Stellantis la teste",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUzRXZ21tUFBvQ3VKUVkzS0lnMldzdnFwZm5XQkFSMnI2NkdnTmZiZTRQWmN2YWY4TXFKOGxxSVd3RWNMajFpZzNkWXE2dGJqYzVWeWFSN2M2eGZRWEpfX29meWpwOGtXR0dybWVXMjZvdFdrSmxXTkFKdm9JVm5OUFlDV3J1ZXUwZHRWRmotUUlhdW9ZaFlxbUUtVjF4YmpjWmQyWF8yekd2MXh1?oc=5"
-    }
-   ],
-   "date": "2026-12-07T07:18:45.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 7.7
+   "score": 7.5
   },
   {
    "id": "le-maroc-veut-attirer-sur-son-sol-l-un-des-plus-puissants-groupes-d-armement-bri",
@@ -488,7 +473,29 @@
    "categories": [
     "IA"
    ],
-   "score": 7.4
+   "score": 7.1
+  },
+  {
+   "id": "presidentielle-francaise-2027-a-qui-appartiennent-les-deux-heures-gagnees-par-l-",
+   "title": "Présidentielle française 2027 : à qui appartiennent les deux heures gagnées par l’IA ?",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFdYUjVid3Bwd0FDcFhNSFlBbU15R1ZFZkpNcTJqUXhSVDJCVFlGUFo0emVZN0ZTSWFIYzlueUFTNnlvenZCWHA0UklFWUJIeW5rZVc5Q2MyTFlFbEtVbHR6em1oQS0wMWxuSzU3SzFYTERIa1cyWDBHVmlGOVZPeGd3ZHRjZks2NFZlTC0tMTNWN0NLc0wtN1gwanhvQlFLdi0tLQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Atlasinfo"
+   ],
+   "articles": [
+    {
+     "source": "Atlasinfo",
+     "title": "Présidentielle française 2027 : à qui appartiennent les deux heures gagnées par l’IA ?",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFdYUjVid3Bwd0FDcFhNSFlBbU15R1ZFZkpNcTJqUXhSVDJCVFlGUFo0emVZN0ZTSWFIYzlueUFTNnlvenZCWHA0UklFWUJIeW5rZVc5Q2MyTFlFbEtVbHR6em1oQS0wMWxuSzU3SzFYTERIa1cyWDBHVmlGOVZPeGd3ZHRjZks2NFZlTC0tMTNWN0NLc0wtN1gwanhvQlFLdi0tLQ?oc=5"
+    }
+   ],
+   "date": "2026-12-07T13:52:56.000Z",
+   "categories": [
+    "IA",
+    "Politique & écosystème"
+   ],
+   "score": 7
   },
   {
    "id": "visibilite-dans-les-ia-en-francais-les-moteurs-nomment-plus-de-marques-francaise",
@@ -517,50 +524,6 @@
    "categories": [
     "IA",
     "Talents & nominations"
-   ],
-   "score": 7.2
-  },
-  {
-   "id": "french-tech-a-droite-l-ia-est-un-levier-pour-economiser-des-postes-07-12",
-   "title": "French Tech : À droite, l'IA est un levier pour économiser des postes - 07/12",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdWlUS1FKMGJlTmNxVTNPcktFbmRNMzNyS0k2RzlJU1VyVnBQNjJLVDViVFN4ZklTZDFCQ3JEZXA1Z0laRy04ZFpRMS1lQnJQUXZFcjQ2RWJtalBBcTNESzRBSk9ZUUVkdkt5S0NEMWltMUlpMU53azF2dDN2UVJUblV6a3d4UlB1cklROV9sYTA2cC1KakNIbnFyWGRKTVpjTVBNTElJYTZRY09YQ0JQSlJ1RC05azZRR0NyUGJYRTZOZERiTGxUOVAxcFJyMmFCOTM1cnMyUDliUjktcThEaHd6TGpqNEM3dUl4YnJaazQ?oc=5",
-   "summary": "",
-   "sources": [
-    "BFM"
-   ],
-   "articles": [
-    {
-     "source": "BFM",
-     "title": "French Tech : À droite, l'IA est un levier pour économiser des postes - 07/12",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdWlUS1FKMGJlTmNxVTNPcktFbmRNMzNyS0k2RzlJU1VyVnBQNjJLVDViVFN4ZklTZDFCQ3JEZXA1Z0laRy04ZFpRMS1lQnJQUXZFcjQ2RWJtalBBcTNESzRBSk9ZUUVkdkt5S0NEMWltMUlpMU53azF2dDN2UVJUblV6a3d4UlB1cklROV9sYTA2cC1KakNIbnFyWGRKTVpjTVBNTElJYTZRY09YQ0JQSlJ1RC05azZRR0NyUGJYRTZOZERiTGxUOVAxcFJyMmFCOTM1cnMyUDliUjktcThEaHd6TGpqNEM3dUl4YnJaazQ?oc=5"
-    }
-   ],
-   "date": "2026-12-07T07:33:34.000Z",
-   "categories": [
-    "IA",
-    "Politique & écosystème"
-   ],
-   "score": 7
-  },
-  {
-   "id": "presidentielle-francaise-2027-a-qui-appartiennent-les-deux-heures-gagnees-par-l-",
-   "title": "Présidentielle française 2027 : à qui appartiennent les deux heures gagnées par l’IA ?",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFdYUjVid3Bwd0FDcFhNSFlBbU15R1ZFZkpNcTJqUXhSVDJCVFlGUFo0emVZN0ZTSWFIYzlueUFTNnlvenZCWHA0UklFWUJIeW5rZVc5Q2MyTFlFbEtVbHR6em1oQS0wMWxuSzU3SzFYTERIa1cyWDBHVmlGOVZPeGd3ZHRjZks2NFZlTC0tMTNWN0NLc0wtN1gwanhvQlFLdi0tLQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Atlasinfo"
-   ],
-   "articles": [
-    {
-     "source": "Atlasinfo",
-     "title": "Présidentielle française 2027 : à qui appartiennent les deux heures gagnées par l’IA ?",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFdYUjVid3Bwd0FDcFhNSFlBbU15R1ZFZkpNcTJqUXhSVDJCVFlGUFo0emVZN0ZTSWFIYzlueUFTNnlvenZCWHA0UklFWUJIeW5rZVc5Q2MyTFlFbEtVbHR6em1oQS0wMWxuSzU3SzFYTERIa1cyWDBHVmlGOVZPeGd3ZHRjZks2NFZlTC0tMTNWN0NLc0wtN1gwanhvQlFLdi0tLQ?oc=5"
-    }
-   ],
-   "date": "2026-12-07T13:52:56.000Z",
-   "categories": [
-    "IA",
-    "Politique & écosystème"
    ],
    "score": 7
   },
@@ -613,6 +576,27 @@
    "score": 7
   },
   {
+   "id": "opmed-boucle-une-serie-b-de-30-millions-de-dollars",
+   "title": "Opmed boucle une série B de 30 millions de dollars",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVhRd01ncTJpRFdCNGVXaEhUdkJXdXJIYXJUV003SlpuUGsya3BLYWdwVWFJZzFmS2RVVVRKYU94VnVfVlkweFFjelVzdUh4N2oybzhNcUdqRjF3WVBJRFpQVjhaazE3TGVXai1nQkwxQzh1eFVmT1JRZXdyMFBUYld6WlU1cU4t?oc=5",
+   "summary": "",
+   "sources": [
+    "Brief IA"
+   ],
+   "articles": [
+    {
+     "source": "Brief IA",
+     "title": "Opmed boucle une série B de 30 millions de dollars",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVhRd01ncTJpRFdCNGVXaEhUdkJXdXJIYXJUV003SlpuUGsya3BLYWdwVWFJZzFmS2RVVVRKYU94VnVfVlkweFFjelVzdUh4N2oybzhNcUdqRjF3WVBJRFpQVjhaazE3TGVXai1nQkwxQzh1eFVmT1JRZXdyMFBUYld6WlU1cU4t?oc=5"
+    }
+   ],
+   "date": "2026-12-08T15:07:02.000Z",
+   "categories": [
+    "Levées de fonds"
+   ],
+   "score": 6.5
+  },
+  {
    "id": "powerpoint-95-des-decideurs-utilisent-l-ia-mais-s-en-contentent-rarement-quand-l",
    "title": "PowerPoint : 95 % des décideurs utilisent l’IA, mais s’en contentent rarement quand l’enjeu monte",
    "url": "https://www.maddyness.com/2026/12/08/ia-presentations-professionnelles-decideurs/",
@@ -631,7 +615,41 @@
    "categories": [
     "IA"
    ],
-   "score": 6.7
+   "score": 6.4
+  },
+  {
+   "id": "frichti-salaries-aux-prud-hommes-independants-au-penal",
+   "title": "FRICHTI : salariés aux prud’hommes, indépendants au pénal ?",
+   "url": "https://www.frenchweb.fr/frichti-salaries-aux-prud-hommes-independants-au-penal/900000097?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "summary": "Accès réservé — consultez les conditions sur FrenchWeb Des anciens livreurs de FRICHTI ont été reconnus salariés par les prud’hommes. Le 2 décembre, le tribunal correctionnel de Paris a toutefois relaxé les deux anciens dirigeants de la plateforme. Pour comprendre ces décisions, il faut revenir à une question concrète : qui décidait du travail des coursiers ?",
+   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/bc94921566240006d776a322537053efd91a1920c05fea5da70131c2c34fff21.webp",
+   "sources": [
+    "FrenchWeb",
+    "FrenchWeb.fr"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "FRICHTI : salariés aux prud’hommes, indépendants au pénal ?",
+     "url": "https://www.frenchweb.fr/frichti-salaries-aux-prud-hommes-independants-au-penal/900000097?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+    },
+    {
+     "source": "FrenchWeb.fr",
+     "title": "FRICHTI : salariés aux prud’hommes, indépendants au pénal ?",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMHZjRjlIWmlnWS1sM3Z2Vm43eG50Y3RzdlhmLXI2SEhyUFNybnFuc3JQUy1TSnl2R0hGSDVyOEg2NG03Z3pEOFN5NnA5NWwzM2dPSVVQT1FGT0hpU2ppYUdFUlR4bFc1TXFIRmp0RnBYcGc1Yi0wbWJiWFltX3lkZVEwbHZPNV90MmlkbV9RaDJDNjQ?oc=5"
+    }
+   ],
+   "brief": {
+    "essentiel": "Accès réservé — consultez les conditions sur FrenchWeb Des anciens livreurs de FRICHTI ont été reconnus salariés par les prud’hommes.",
+    "points": [
+     "Le 2 décembre, le tribunal correctionnel de Paris a toutefois relaxé les deux anciens dirigeants de la plateforme.",
+     "Pour comprendre ces décisions, il faut revenir à une question concrète : qui décidait du travail des coursiers ?"
+    ],
+    "facts": []
+   },
+   "date": "2026-12-07T14:15:44.000Z",
+   "categories": [],
+   "score": 6
   },
   {
    "id": "le-french-tech-day-veut-mettre-toute-l-innovation-en-lumiere",
@@ -651,48 +669,6 @@
    "date": "2026-12-08T09:42:15.000Z",
    "categories": [
     "Politique & écosystème"
-   ],
-   "score": 6.3
-  },
-  {
-   "id": "french-tech-fundora-democratise-l-investissement-dans-le-non-cote-08-12",
-   "title": "French Tech : Fundora démocratise l'investissement dans le non coté - 08/12",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNTR0NHVYWnhhNmo1cUtLTHdjQzdXQk8tVHVjTFhhSDB1QmVsTVRUODBBMzl3MWJyT3FEbmhwT3o0Y05qaHl5bklBWFZGS3FKQ2tFMmVfY0Q5VnhJRTVFOEdSLW9hb1VaM1Jrcm56eEs5aHgxeE05eFNPd29TUXRYOS01YkdwS0VESlJUWVYtYy1Mc291cWtOZmZhMDBHaTlzUlZzRGk5UlJZamJTZmJQY3ltOXNwazZ4bVV5S2ZhMmEzbXlOaHhua3R3VzI5bWZGTnNkdUxXSVFtZmJTZkhvcjFVdG5jQVV6TjU3MHlNRQ?oc=5",
-   "summary": "",
-   "sources": [
-    "BFM"
-   ],
-   "articles": [
-    {
-     "source": "BFM",
-     "title": "French Tech : Fundora démocratise l'investissement dans le non coté - 08/12",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNTR0NHVYWnhhNmo1cUtLTHdjQzdXQk8tVHVjTFhhSDB1QmVsTVRUODBBMzl3MWJyT3FEbmhwT3o0Y05qaHl5bklBWFZGS3FKQ2tFMmVfY0Q5VnhJRTVFOEdSLW9hb1VaM1Jrcm56eEs5aHgxeE05eFNPd29TUXRYOS01YkdwS0VESlJUWVYtYy1Mc291cWtOZmZhMDBHaTlzUlZzRGk5UlJZamJTZmJQY3ltOXNwazZ4bVV5S2ZhMmEzbXlOaHhua3R3VzI5bWZGTnNkdUxXSVFtZmJTZkhvcjFVdG5jQVV6TjU3MHlNRQ?oc=5"
-    }
-   ],
-   "date": "2026-12-08T07:35:24.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
-   "score": 6.1
-  },
-  {
-   "id": "saas-les-multiples-de-valorisation-des-entreprises-sans-ia-s-effondrent",
-   "title": "SaaS : les multiples de valorisation des entreprises sans IA s'effondrent",
-   "url": "https://www.maddyness.com/2026/12/08/saas-les-multiples-de-valorisation-des-entreprises-sans-ia-seffondrent/",
-   "summary": "",
-   "sources": [
-    "Maddyness"
-   ],
-   "articles": [
-    {
-     "source": "Maddyness",
-     "title": "SaaS : les multiples de valorisation des entreprises sans IA s'effondrent",
-     "url": "https://www.maddyness.com/2026/12/08/saas-les-multiples-de-valorisation-des-entreprises-sans-ia-seffondrent/"
-    }
-   ],
-   "date": "2026-12-08T06:00:03.000Z",
-   "categories": [
-    "IA"
    ],
    "score": 6
   },
@@ -753,38 +729,46 @@
    "score": 6
   },
   {
-   "id": "frichti-salaries-aux-prud-hommes-independants-au-penal",
-   "title": "FRICHTI : salariés aux prud’hommes, indépendants au pénal ?",
-   "url": "https://www.frenchweb.fr/frichti-salaries-aux-prud-hommes-independants-au-penal/900000097?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Accès réservé — consultez les conditions sur FrenchWeb Des anciens livreurs de FRICHTI ont été reconnus salariés par les prud’hommes. Le 2 décembre, le tribunal correctionnel de Paris a toutefois relaxé les deux anciens dirigeants de la plateforme. Pour comprendre ces décisions, il faut revenir à une question concrète : qui décidait du travail des coursiers ?",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/bc94921566240006d776a322537053efd91a1920c05fea5da70131c2c34fff21.webp",
+   "id": "french-tech-fundora-democratise-l-investissement-dans-le-non-cote-08-12",
+   "title": "French Tech : Fundora démocratise l'investissement dans le non coté - 08/12",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNTR0NHVYWnhhNmo1cUtLTHdjQzdXQk8tVHVjTFhhSDB1QmVsTVRUODBBMzl3MWJyT3FEbmhwT3o0Y05qaHl5bklBWFZGS3FKQ2tFMmVfY0Q5VnhJRTVFOEdSLW9hb1VaM1Jrcm56eEs5aHgxeE05eFNPd29TUXRYOS01YkdwS0VESlJUWVYtYy1Mc291cWtOZmZhMDBHaTlzUlZzRGk5UlJZamJTZmJQY3ltOXNwazZ4bVV5S2ZhMmEzbXlOaHhua3R3VzI5bWZGTnNkdUxXSVFtZmJTZkhvcjFVdG5jQVV6TjU3MHlNRQ?oc=5",
+   "summary": "",
    "sources": [
-    "FrenchWeb",
-    "FrenchWeb.fr"
+    "BFM"
    ],
    "articles": [
     {
-     "source": "FrenchWeb",
-     "title": "FRICHTI : salariés aux prud’hommes, indépendants au pénal ?",
-     "url": "https://www.frenchweb.fr/frichti-salaries-aux-prud-hommes-independants-au-penal/900000097?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-    },
-    {
-     "source": "FrenchWeb.fr",
-     "title": "FRICHTI : salariés aux prud’hommes, indépendants au pénal ?",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMHZjRjlIWmlnWS1sM3Z2Vm43eG50Y3RzdlhmLXI2SEhyUFNybnFuc3JQUy1TSnl2R0hGSDVyOEg2NG03Z3pEOFN5NnA5NWwzM2dPSVVQT1FGT0hpU2ppYUdFUlR4bFc1TXFIRmp0RnBYcGc1Yi0wbWJiWFltX3lkZVEwbHZPNV90MmlkbV9RaDJDNjQ?oc=5"
+     "source": "BFM",
+     "title": "French Tech : Fundora démocratise l'investissement dans le non coté - 08/12",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNTR0NHVYWnhhNmo1cUtLTHdjQzdXQk8tVHVjTFhhSDB1QmVsTVRUODBBMzl3MWJyT3FEbmhwT3o0Y05qaHl5bklBWFZGS3FKQ2tFMmVfY0Q5VnhJRTVFOEdSLW9hb1VaM1Jrcm56eEs5aHgxeE05eFNPd29TUXRYOS01YkdwS0VESlJUWVYtYy1Mc291cWtOZmZhMDBHaTlzUlZzRGk5UlJZamJTZmJQY3ltOXNwazZ4bVV5S2ZhMmEzbXlOaHhua3R3VzI5bWZGTnNkdUxXSVFtZmJTZkhvcjFVdG5jQVV6TjU3MHlNRQ?oc=5"
     }
    ],
-   "brief": {
-    "essentiel": "Accès réservé — consultez les conditions sur FrenchWeb Des anciens livreurs de FRICHTI ont été reconnus salariés par les prud’hommes.",
-    "points": [
-     "Le 2 décembre, le tribunal correctionnel de Paris a toutefois relaxé les deux anciens dirigeants de la plateforme.",
-     "Pour comprendre ces décisions, il faut revenir à une question concrète : qui décidait du travail des coursiers ?"
-    ],
-    "facts": []
-   },
-   "date": "2026-12-07T14:15:44.000Z",
-   "categories": [],
-   "score": 6
+   "date": "2026-12-08T07:35:24.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 5.9
+  },
+  {
+   "id": "saas-les-multiples-de-valorisation-des-entreprises-sans-ia-s-effondrent",
+   "title": "SaaS : les multiples de valorisation des entreprises sans IA s'effondrent",
+   "url": "https://www.maddyness.com/2026/12/08/saas-les-multiples-de-valorisation-des-entreprises-sans-ia-seffondrent/",
+   "summary": "",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "SaaS : les multiples de valorisation des entreprises sans IA s'effondrent",
+     "url": "https://www.maddyness.com/2026/12/08/saas-les-multiples-de-valorisation-des-entreprises-sans-ia-seffondrent/"
+    }
+   ],
+   "date": "2026-12-08T06:00:03.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 5.8
   },
   {
    "id": "il-fallait-jusqu-a-24-heures-pour-simuler-un-accident-de-voiture-une-intelligenc",
@@ -805,7 +789,7 @@
    "categories": [
     "IA"
    ],
-   "score": 6
+   "score": 5.7
   },
   {
    "id": "saint-lo-la-licorne-d-alma-part-en-campagne-pour-ouvrir-sa-premiere-boutique",
@@ -826,7 +810,28 @@
    "categories": [
     "Licornes & scale-ups"
    ],
-   "score": 5.4
+   "score": 5.2
+  },
+  {
+   "id": "herault-tassadit-quivy-french-tech-mediterranee-passe-au-shaker-a-id",
+   "title": "Hérault - Tassadit Quivy (French Tech Méditerranée) passe au Shaker à ID",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUJEdU9nbHRYTmhlX2thUzhCRTV5UTczTjl2SEVSUU1yWlZVOW5CajRiR1hmQTdWWUFWdVg5RDV5QmZMdGtSb3FhU0JqV0t3YUhMN1pmSUd5UVFTYnc1WUI3V1A1TDB6aHdfLU9FUHNUdi1JTTZya09GSjU3aWw3Z2ZEQ2xiWjFkakp2MGZrV2dSVTZ5RXV6Nldn?oc=5",
+   "summary": "",
+   "sources": [
+    "La Lettre M"
+   ],
+   "articles": [
+    {
+     "source": "La Lettre M",
+     "title": "Hérault - Tassadit Quivy (French Tech Méditerranée) passe au Shaker à ID",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUJEdU9nbHRYTmhlX2thUzhCRTV5UTczTjl2SEVSUU1yWlZVOW5CajRiR1hmQTdWWUFWdVg5RDV5QmZMdGtSb3FhU0JqV0t3YUhMN1pmSUd5UVFTYnc1WUI3V1A1TDB6aHdfLU9FUHNUdi1JTTZya09GSjU3aWw3Z2ZEQ2xiWjFkakp2MGZrV2dSVTZ5RXV6Nldn?oc=5"
+    }
+   ],
+   "date": "2026-12-07T16:59:41.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 5
   },
   {
    "id": "presidentielle-2027-startupeurs-reveillez-vous",
@@ -847,26 +852,26 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 5.2
+   "score": 5
   },
   {
-   "id": "france-2030-cinq-ans-apres-les-premiers-chiffres-d-impact-donnent-du-poids-a-la-",
-   "title": "France 2030 : cinq ans après, les premiers chiffres d’impact donnent du poids à la promesse industrielle",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORXhnUTdXVHBDWjlqTG9aUzczVFlhdWVsXzM3b2JSNlFGMEx4R1I5TjRQSW5mWnB0SUJvWEs5V2stX3R5VGduazNPRDAzcnRLdFVTNy1oOV9mQzZsVWZHNzVsbnBOYXNRbUFXdFUyREJCWm5xWkRUejRLLXZZS3NneVhTQVFyQkdFWFc0VXZSSVpEdmtoV1FuNEhZeFd1UHYzTlctME9HU183X2tXWEZPenB5OWpWYmZROC1fbTNKd1VfVndnNDYzalBZeWk4Szd0VWloTmVWdw?oc=5",
+   "id": "cern-de-l-ia-nous-devons-mettre-des-efforts-et-de-l-argent-dans-le-developpement",
+   "title": "Cern de l'IA : \"Nous devons mettre des efforts et de l'argent dans le développement de nos propres capacités\" (Anne Bouverot, CIANum)",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONkpOOExiY25PN095NlpyclRiM0xZSE5JNjZCZXJaZE9RVzZFVjA5T0hadGxhQVFhLUFIWXpIcWhHTU5aVTNnem14Y2R2Z05LdzduSXpUN2VMaDkzUTUtbHpFaG5Mb2hOV2xFU1M1T294cW1TMWVZZXI0S25hamxnZ3VxaG9iZGFZOWVfZ0Mxc2ZwN3NQcWdLT2lrbzA4NFladXB5SnkyNU1PVFFXc3J2cmE4T05FNFhtS05lNmg2bzczOU9RMkFmTTFlN2szanFENmRvSU9jWWJhMkVyRUxIRmFjTWRYbDhrWHRLVDBUNUpvYjhS?oc=5",
    "summary": "",
    "sources": [
-    "Bpifrance"
+    "AEF info"
    ],
    "articles": [
     {
-     "source": "Bpifrance",
-     "title": "France 2030 : cinq ans après, les premiers chiffres d’impact donnent du poids à la promesse industrielle",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORXhnUTdXVHBDWjlqTG9aUzczVFlhdWVsXzM3b2JSNlFGMEx4R1I5TjRQSW5mWnB0SUJvWEs5V2stX3R5VGduazNPRDAzcnRLdFVTNy1oOV9mQzZsVWZHNzVsbnBOYXNRbUFXdFUyREJCWm5xWkRUejRLLXZZS3NneVhTQVFyQkdFWFc0VXZSSVpEdmtoV1FuNEhZeFd1UHYzTlctME9HU183X2tXWEZPenB5OWpWYmZROC1fbTNKd1VfVndnNDYzalBZeWk4Szd0VWloTmVWdw?oc=5"
+     "source": "AEF info",
+     "title": "Cern de l'IA : \"Nous devons mettre des efforts et de l'argent dans le développement de nos propres capacités\" (Anne Bouverot, CIANum)",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONkpOOExiY25PN095NlpyclRiM0xZSE5JNjZCZXJaZE9RVzZFVjA5T0hadGxhQVFhLUFIWXpIcWhHTU5aVTNnem14Y2R2Z05LdzduSXpUN2VMaDkzUTUtbHpFaG5Mb2hOV2xFU1M1T294cW1TMWVZZXI0S25hamxnZ3VxaG9iZGFZOWVfZ0Mxc2ZwN3NQcWdLT2lrbzA4NFladXB5SnkyNU1PVFFXc3J2cmE4T05FNFhtS05lNmg2bzczOU9RMkFmTTFlN2szanFENmRvSU9jWWJhMkVyRUxIRmFjTWRYbDhrWHRLVDBUNUpvYjhS?oc=5"
     }
    ],
-   "date": "2026-12-07T08:47:29.000Z",
+   "date": "2026-12-08T20:51:12.000Z",
    "categories": [
-    "Politique & écosystème"
+    "IA"
    ],
    "score": 5
   },
@@ -900,46 +905,33 @@
    "score": 5
   },
   {
-   "id": "herault-tassadit-quivy-french-tech-mediterranee-passe-au-shaker-a-id",
-   "title": "Hérault - Tassadit Quivy (French Tech Méditerranée) passe au Shaker à ID",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUJEdU9nbHRYTmhlX2thUzhCRTV5UTczTjl2SEVSUU1yWlZVOW5CajRiR1hmQTdWWUFWdVg5RDV5QmZMdGtSb3FhU0JqV0t3YUhMN1pmSUd5UVFTYnc1WUI3V1A1TDB6aHdfLU9FUHNUdi1JTTZya09GSjU3aWw3Z2ZEQ2xiWjFkakp2MGZrV2dSVTZ5RXV6Nldn?oc=5",
-   "summary": "",
+   "id": "apres-dots-d-openai-muse-arrive-en-france-meta-lance-ses-agents-autonomes-dans-l",
+   "title": "Après Dots d'OpenAI, Muse arrive en France: Meta lance ses agents autonomes dans la bataille de l'assistance IA au quotidien",
+   "url": "https://www.bfmtv.com/tech/intelligence-artificielle/apres-dots-d-open-ai-muse-arrive-en-france-meta-lance-ses-agents-autonomes-dans-la-bataille-de-l-assistance-ia-au-quotidien_AV-202612080122.html",
+   "summary": "Après une phase de rodage aux Etats-Unis, Muse, l'agent IA de Meta qui agit pour ses utilisateurs est désormais disponible en France, sur iOS et Android. Une semaine après le lancement de Dots, ses homologues chez OpenAI, Muse veut vous épauler au quotidien en se muant en véritable assistant pour gérer seul les tâches à votre place.",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/1MxynMapB7HwtxBDhC1Aw3d4t7g=/0x175:640x535/800x0/images/Meta-Muse-France-2397532.jpg",
    "sources": [
-    "La Lettre M"
+    "BFM Tech"
    ],
    "articles": [
     {
-     "source": "La Lettre M",
-     "title": "Hérault - Tassadit Quivy (French Tech Méditerranée) passe au Shaker à ID",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUJEdU9nbHRYTmhlX2thUzhCRTV5UTczTjl2SEVSUU1yWlZVOW5CajRiR1hmQTdWWUFWdVg5RDV5QmZMdGtSb3FhU0JqV0t3YUhMN1pmSUd5UVFTYnc1WUI3V1A1TDB6aHdfLU9FUHNUdi1JTTZya09GSjU3aWw3Z2ZEQ2xiWjFkakp2MGZrV2dSVTZ5RXV6Nldn?oc=5"
+     "source": "BFM Tech",
+     "title": "Après Dots d'OpenAI, Muse arrive en France: Meta lance ses agents autonomes dans la bataille de l'assistance IA au quotidien",
+     "url": "https://www.bfmtv.com/tech/intelligence-artificielle/apres-dots-d-open-ai-muse-arrive-en-france-meta-lance-ses-agents-autonomes-dans-la-bataille-de-l-assistance-ia-au-quotidien_AV-202612080122.html"
     }
    ],
-   "date": "2026-12-07T16:59:41.000Z",
+   "brief": {
+    "essentiel": "Après une phase de rodage aux Etats-Unis, Muse, l'agent IA de Meta qui agit pour ses utilisateurs est désormais disponible en France, sur iOS et Android.",
+    "points": [
+     "Une semaine après le lancement de Dots, ses homologues chez OpenAI, Muse veut vous épauler au quotidien en se muant en véritable assistant pour gérer seul les tâches à votre place."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-08T06:32:59.000Z",
    "categories": [
-    "Politique & écosystème"
+    "IA"
    ],
-   "score": 5
-  },
-  {
-   "id": "tech-zity-vilnius-vise-un-campus-de-startups-plus-grand-que-station-f",
-   "title": "Tech Zity Vilnius vise un campus de startups plus grand que Station F",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUVJ1VU5hbjFpSkFwYXVlNDItWklUV0FwX0dfWTg5TV9XbVhZUnhtaHIwZVJ3OUY3LU5GcTNpc2NWSWV6aTNGVzdiUnV2RjR5S1hORE1iamxjU0tMTk5Db2kyZU04UEY2RHBsNVlNMGpoZlU2ZWlQMWJ1Z0lVNm1USEZuSUo4c0xVeTRseUo4ZThidVk0VEZ1TDFZUQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Servicesmobiles.fr"
-   ],
-   "articles": [
-    {
-     "source": "Servicesmobiles.fr",
-     "title": "Tech Zity Vilnius vise un campus de startups plus grand que Station F",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUVJ1VU5hbjFpSkFwYXVlNDItWklUV0FwX0dfWTg5TV9XbVhZUnhtaHIwZVJ3OUY3LU5GcTNpc2NWSWV6aTNGVzdiUnV2RjR5S1hORE1iamxjU0tMTk5Db2kyZU04UEY2RHBsNVlNMGpoZlU2ZWlQMWJ1Z0lVNm1USEZuSUo4c0xVeTRseUo4ZThidVk0VEZ1TDFZUQ?oc=5"
-    }
-   ],
-   "date": "2026-12-07T07:00:19.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
-   "score": 5
+   "score": 4.8
   },
   {
    "id": "consultants-et-freelances-organiser-son-activite-a-lyon",
@@ -959,36 +951,7 @@
    ],
    "date": "2026-12-08T06:21:10.000Z",
    "categories": [],
-   "score": 5
-  },
-  {
-   "id": "seo-geo-quand-google-repond-que-vaut-encore-le-clic-en-2027",
-   "title": "SEO/GEO : Quand GOOGLE répond, que vaut encore le clic en 2027?",
-   "url": "https://www.frenchweb.fr/seo-geo-quand-google-repond-que-vaut-encore-le-clic-en-2027/900000095?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Les assistants IA peuvent faire entrer une marque dans la sélection d’un acheteur avant sa première visite sur un site marchand. Dans cet entretien avec FRENCHWEB, Alban Renard et Julien Vottero reviennent sur les enseignements SEO et GEO de 2026, de la mesure des recommandations à leur contribution aux ventes.",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/b29b0cd21af26607210304bb96d420be36ff5e019e6c4a6d6bbf4652ea669d03.webp",
-   "sources": [
-    "FrenchWeb"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "SEO/GEO : Quand GOOGLE répond, que vaut encore le clic en 2027?",
-     "url": "https://www.frenchweb.fr/seo-geo-quand-google-repond-que-vaut-encore-le-clic-en-2027/900000095?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-    }
-   ],
-   "brief": {
-    "essentiel": "Les assistants IA peuvent faire entrer une marque dans la sélection d’un acheteur avant sa première visite sur un site marchand.",
-    "points": [
-     "Dans cet entretien avec FRENCHWEB, Alban Renard et Julien Vottero reviennent sur les enseignements SEO et GEO de 2026, de la mesure des recommandations à leur contribution aux ventes."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-07T08:01:14.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 5
+   "score": 4.8
   },
   {
    "id": "livraison-en-deux-heures-comment-shopopop-defie-les-geants-mondiaux-de-la-logist",
@@ -1007,7 +970,7 @@
    ],
    "date": "2026-12-08T16:00:56.000Z",
    "categories": [],
-   "score": 4.8
+   "score": 4.6
   },
   {
    "id": "copilot-gratuit-ou-business-a-18-4-ia-comparees",
@@ -1028,47 +991,28 @@
    "categories": [
     "IA"
    ],
-   "score": 4.6
+   "score": 4.3
   },
   {
-   "id": "micron-se-retire-du-stockage-des-smartphones-apres-avoir-multiplie-par-10-ses-ve",
-   "title": "Micron se retire du stockage des smartphones après avoir multiplié par 10 ses ventes de SSD pour les data centers IA",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcVFOcFZ3TUVLUW5XTGQ4SFFzNWpEQklhSXozLWtabXk4Z1lQdnVibTNRRUlldnhrNFNoa3RfQktxM1FFZG1ydHJBMG9Qd0hKSmhtY1Q5RG95WG1OZ1NIaDl6UE12VHF6ZHVTSi1CUUJuUUpqMTJqRS0tWWZYTnNsSkpUei1DdUxVWnB5dzFZbWpfUXNTU1pINFktaTdWT1JpdFNoNXhzdjJwck5HVk9nR3BPVDJYdHJlX093cTVJZ1IzQlBtcDVRcE5KTzFaUm0ycmRuVVoyTUtENk9LaDBoUjlnaFlLcWZUWTFNaXZ2SFRLcUk?oc=5",
+   "id": "elle-s-empare-enfin-du-sujet-de-l-intelligence-artificielle-la-france-accelere-s",
+   "title": "Elle s’empare enfin du sujet de l’intelligence artificielle : la France accélère sur tous les fronts, de la recherche européenne jusqu’aux PME",
+   "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPS0cyVl9WNXFkVGhRYnJ0M2pzR0htZnlyUWx1amtWZWp5SlFibmxjTmFYQ3d0RlpYWmJiRHNEZ0dkNUtiZFliMlg2WlhJcUxRSmJSTFRpNEhRVl9BV0U2alNOV0Q5SkZsOTZHUjVORGxwZmxLX19FWDdQU3R0N2FRUXBYRGQyNHhrWmhueGxqN25xMkxBY1hSVlJ0VzVJaVNPaHRod0VmUDVVWmVvOGFvMlQ2SzQ3NE84OHloNElFZExYbWZQbktjLWFEYThubnNzMVY4QmkxMzRLdldhREd0Qm55UGdlV2NTT2lnY0JHNExjVnBiNm96Ymh0NkNqYlBXYldFcTRBODFZUjJfblBjTDVkRDZva29CMjBtbmd2SWs3eHVnZTgwazdndTdpYnExU3RJWGs0Ynh6S0dQTFN4aEFYOWlIYUdubkt4eGJBZWVWT2lpN21XRlZn?oc=5",
    "summary": "",
    "sources": [
-    "Clubic.com"
+    "L'Usine Digitale"
    ],
    "articles": [
     {
-     "source": "Clubic.com",
-     "title": "Micron se retire du stockage des smartphones après avoir multiplié par 10 ses ventes de SSD pour les data centers IA",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcVFOcFZ3TUVLUW5XTGQ4SFFzNWpEQklhSXozLWtabXk4Z1lQdnVibTNRRUlldnhrNFNoa3RfQktxM1FFZG1ydHJBMG9Qd0hKSmhtY1Q5RG95WG1OZ1NIaDl6UE12VHF6ZHVTSi1CUUJuUUpqMTJqRS0tWWZYTnNsSkpUei1DdUxVWnB5dzFZbWpfUXNTU1pINFktaTdWT1JpdFNoNXhzdjJwck5HVk9nR3BPVDJYdHJlX093cTVJZ1IzQlBtcDVRcE5KTzFaUm0ycmRuVVoyTUtENk9LaDBoUjlnaFlLcWZUWTFNaXZ2SFRLcUk?oc=5"
+     "source": "L'Usine Digitale",
+     "title": "Elle s’empare enfin du sujet de l’intelligence artificielle : la France accélère sur tous les fronts, de la recherche européenne jusqu’aux PME",
+     "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPS0cyVl9WNXFkVGhRYnJ0M2pzR0htZnlyUWx1amtWZWp5SlFibmxjTmFYQ3d0RlpYWmJiRHNEZ0dkNUtiZFliMlg2WlhJcUxRSmJSTFRpNEhRVl9BV0U2alNOV0Q5SkZsOTZHUjVORGxwZmxLX19FWDdQU3R0N2FRUXBYRGQyNHhrWmhueGxqN25xMkxBY1hSVlJ0VzVJaVNPaHRod0VmUDVVWmVvOGFvMlQ2SzQ3NE84OHloNElFZExYbWZQbktjLWFEYThubnNzMVY4QmkxMzRLdldhREd0Qm55UGdlV2NTT2lnY0JHNExjVnBiNm96Ymh0NkNqYlBXYldFcTRBODFZUjJfblBjTDVkRDZva29CMjBtbmd2SWs3eHVnZTgwazdndTdpYnExU3RJWGs0Ynh6S0dQTFN4aEFYOWlIYUdubkt4eGJBZWVWT2lpN21XRlZn?oc=5"
     }
    ],
-   "date": "2026-12-08T11:21:00.000Z",
+   "date": "2026-12-07T12:35:10.000Z",
    "categories": [
     "IA"
    ],
-   "score": 4.4
-  },
-  {
-   "id": "retail-tech-la-solution-face-au-blues-des-editeurs-saas",
-   "title": "Retail tech : la solution face au blues des éditeurs SaaS",
-   "url": "https://www.maddyness.com/2026/12/08/saas-retail-roi-solutions-ia-contrats/",
-   "summary": "",
-   "sources": [
-    "Maddyness"
-   ],
-   "articles": [
-    {
-     "source": "Maddyness",
-     "title": "Retail tech : la solution face au blues des éditeurs SaaS",
-     "url": "https://www.maddyness.com/2026/12/08/saas-retail-roi-solutions-ia-contrats/"
-    }
-   ],
-   "date": "2026-12-08T08:00:52.000Z",
-   "categories": [],
-   "score": 4.1
+   "score": 4
   },
   {
    "id": "la-france-avance-ses-pions-dans-la-securite-de-l-ia",
@@ -1089,7 +1033,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.1
+   "score": 4
   },
   {
    "id": "en-sante-l-intelligence-artificielle-doit-rester-un-outil-jamais-un-arbitre",
@@ -1121,46 +1065,23 @@
    "score": 4
   },
   {
-   "id": "elle-s-empare-enfin-du-sujet-de-l-intelligence-artificielle-la-france-accelere-s",
-   "title": "Elle s’empare enfin du sujet de l’intelligence artificielle : la France accélère sur tous les fronts, de la recherche européenne jusqu’aux PME",
-   "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPS0cyVl9WNXFkVGhRYnJ0M2pzR0htZnlyUWx1amtWZWp5SlFibmxjTmFYQ3d0RlpYWmJiRHNEZ0dkNUtiZFliMlg2WlhJcUxRSmJSTFRpNEhRVl9BV0U2alNOV0Q5SkZsOTZHUjVORGxwZmxLX19FWDdQU3R0N2FRUXBYRGQyNHhrWmhueGxqN25xMkxBY1hSVlJ0VzVJaVNPaHRod0VmUDVVWmVvOGFvMlQ2SzQ3NE84OHloNElFZExYbWZQbktjLWFEYThubnNzMVY4QmkxMzRLdldhREd0Qm55UGdlV2NTT2lnY0JHNExjVnBiNm96Ymh0NkNqYlBXYldFcTRBODFZUjJfblBjTDVkRDZva29CMjBtbmd2SWs3eHVnZTgwazdndTdpYnExU3RJWGs0Ynh6S0dQTFN4aEFYOWlIYUdubkt4eGJBZWVWT2lpN21XRlZn?oc=5",
+   "id": "retail-tech-la-solution-face-au-blues-des-editeurs-saas",
+   "title": "Retail tech : la solution face au blues des éditeurs SaaS",
+   "url": "https://www.maddyness.com/2026/12/08/saas-retail-roi-solutions-ia-contrats/",
    "summary": "",
    "sources": [
-    "L'Usine Digitale"
+    "Maddyness"
    ],
    "articles": [
     {
-     "source": "L'Usine Digitale",
-     "title": "Elle s’empare enfin du sujet de l’intelligence artificielle : la France accélère sur tous les fronts, de la recherche européenne jusqu’aux PME",
-     "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPS0cyVl9WNXFkVGhRYnJ0M2pzR0htZnlyUWx1amtWZWp5SlFibmxjTmFYQ3d0RlpYWmJiRHNEZ0dkNUtiZFliMlg2WlhJcUxRSmJSTFRpNEhRVl9BV0U2alNOV0Q5SkZsOTZHUjVORGxwZmxLX19FWDdQU3R0N2FRUXBYRGQyNHhrWmhueGxqN25xMkxBY1hSVlJ0VzVJaVNPaHRod0VmUDVVWmVvOGFvMlQ2SzQ3NE84OHloNElFZExYbWZQbktjLWFEYThubnNzMVY4QmkxMzRLdldhREd0Qm55UGdlV2NTT2lnY0JHNExjVnBiNm96Ymh0NkNqYlBXYldFcTRBODFZUjJfblBjTDVkRDZva29CMjBtbmd2SWs3eHVnZTgwazdndTdpYnExU3RJWGs0Ynh6S0dQTFN4aEFYOWlIYUdubkt4eGJBZWVWT2lpN21XRlZn?oc=5"
+     "source": "Maddyness",
+     "title": "Retail tech : la solution face au blues des éditeurs SaaS",
+     "url": "https://www.maddyness.com/2026/12/08/saas-retail-roi-solutions-ia-contrats/"
     }
    ],
-   "date": "2026-12-07T12:35:10.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4
-  },
-  {
-   "id": "crashtral-l-ia-francaise-qui-prend-un-malin-plaisir-a-casser-des-voitures",
-   "title": "Crashtral : l’IA française qui prend un malin plaisir à casser des voitures",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbUVibkhRT3kxUWN2cTdlVDhiWklsbHFZWTdCWncyWUtjc3o0WGNHaTFJVDhwVHVaSmhSZld1U3B6d0xFR3FYYjN6dm0tdk5JSERSVHgyc1N3YzdEQUFMZ2JuTEhEazR0M0o0a3FFLUtGQlo1bkFPc2h2NU5HVEppVUVEQXZicTV0ZmpSVG1sZkRiM24xMTVOR1FxN0N6MGtPS3ozaDR3bzh2a1Y0MkV6dDNZa0o?oc=5",
-   "summary": "",
-   "sources": [
-    "Journal du Geek"
-   ],
-   "articles": [
-    {
-     "source": "Journal du Geek",
-     "title": "Crashtral : l’IA française qui prend un malin plaisir à casser des voitures",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbUVibkhRT3kxUWN2cTdlVDhiWklsbHFZWTdCWncyWUtjc3o0WGNHaTFJVDhwVHVaSmhSZld1U3B6d0xFR3FYYjN6dm0tdk5JSERSVHgyc1N3YzdEQUFMZ2JuTEhEazR0M0o0a3FFLUtGQlo1bkFPc2h2NU5HVEppVUVEQXZicTV0ZmpSVG1sZkRiM24xMTVOR1FxN0N6MGtPS3ozaDR3bzh2a1Y0MkV6dDNZa0o?oc=5"
-    }
-   ],
-   "date": "2026-12-07T07:00:51.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4
+   "date": "2026-12-08T08:00:52.000Z",
+   "categories": [],
+   "score": 3.9
   },
   {
    "id": "assurance-en-ligne-ce-que-les-comparateurs-et-le-courtage-digital-changent-pour-",
@@ -1187,7 +1108,7 @@
    },
    "date": "2026-12-08T06:00:55.000Z",
    "categories": [],
-   "score": 4
+   "score": 3.7
   },
   {
    "id": "de-y-combinator-a-baseten-l-ascension-express-de-blaxel-soutenue-par-blast",
@@ -1209,67 +1130,6 @@
    "score": 3
   },
   {
-   "id": "se-lancer-dans-la-publicite-tiktok-avec-un-petit-budget-par-ou-commencer-quoi-te",
-   "title": "Se lancer dans la publicité TikTok avec un petit budget : par où commencer, quoi tester, et ce qu'on ne saura pas tout de suite",
-   "url": "https://www.maddyness.com/2026/12/07/publicite-tiktok-petit-budget-campagne/",
-   "summary": "",
-   "sources": [
-    "Maddyness"
-   ],
-   "articles": [
-    {
-     "source": "Maddyness",
-     "title": "Se lancer dans la publicité TikTok avec un petit budget : par où commencer, quoi tester, et ce qu'on ne saura pas tout de suite",
-     "url": "https://www.maddyness.com/2026/12/07/publicite-tiktok-petit-budget-campagne/"
-    }
-   ],
-   "date": "2026-12-07T08:00:18.000Z",
-   "categories": [],
-   "score": 3
-  },
-  {
-   "id": "les-deux-seuls-pays-au-monde-dans-l-ia-derriere-les-etats-unis-et-la-chine-pourq",
-   "title": "« Les deux seuls pays au monde » dans l’IA derrière les États-Unis et la Chine : pourquoi Macron se trompe",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWGtDV2doSkpXdHBYcVlsVU5JbkZFS3pKZDhDeC1fOFlGUDFPRjZGRVVSaDdvUGllNGpjOWxtNmVkWW81UERyWGNmMlBfSWFiTXdZOXBJMHcxXzNYZUxNWDE0LWJuaWtJSXl2TXNqazJHc2l0X2dXVFdPOWMtbEFSZTZ4bTU5QTZxdHhwNUhITUhUdVNhNHIxR0FUeTljREtqRU9GRWZCYmRuRHkzalROTHJCa3dkS0VvdmlENmhvdTF3R0x6NUFTTEh1ak9XeEZRMjVOaGxQaXhzMm8tR2VjQU9IYlR1VERPdkgxaHJrZzlwcDBWUE1IYTNNb2tETlNmclE?oc=5",
-   "summary": "",
-   "sources": [
-    "Frandroid"
-   ],
-   "articles": [
-    {
-     "source": "Frandroid",
-     "title": "« Les deux seuls pays au monde » dans l’IA derrière les États-Unis et la Chine : pourquoi Macron se trompe",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWGtDV2doSkpXdHBYcVlsVU5JbkZFS3pKZDhDeC1fOFlGUDFPRjZGRVVSaDdvUGllNGpjOWxtNmVkWW81UERyWGNmMlBfSWFiTXdZOXBJMHcxXzNYZUxNWDE0LWJuaWtJSXl2TXNqazJHc2l0X2dXVFdPOWMtbEFSZTZ4bTU5QTZxdHhwNUhITUhUdVNhNHIxR0FUeTljREtqRU9GRWZCYmRuRHkzalROTHJCa3dkS0VvdmlENmhvdTF3R0x6NUFTTEh1ak9XeEZRMjVOaGxQaXhzMm8tR2VjQU9IYlR1VERPdkgxaHJrZzlwcDBWUE1IYTNNb2tETlNmclE?oc=5"
-    }
-   ],
-   "date": "2026-12-07T09:15:28.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3
-  },
-  {
-   "id": "cern-de-l-ia-nous-devons-mettre-des-efforts-et-de-l-argent-dans-le-developpement",
-   "title": "Cern de l'IA : \"Nous devons mettre des efforts et de l'argent dans le développement de nos propres capacités\" (Anne Bouverot, CIANum)",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONkpOOExiY25PN095NlpyclRiM0xZSE5JNjZCZXJaZE9RVzZFVjA5T0hadGxhQVFhLUFIWXpIcWhHTU5aVTNnem14Y2R2Z05LdzduSXpUN2VMaDkzUTUtbHpFaG5Mb2hOV2xFU1M1T294cW1TMWVZZXI0S25hamxnZ3VxaG9iZGFZOWVfZ0Mxc2ZwN3NQcWdLT2lrbzA4NFladXB5SnkyNU1PVFFXc3J2cmE4T05FNFhtS05lNmg2bzczOU9RMkFmTTFlN2szanFENmRvSU9jWWJhMkVyRUxIRmFjTWRYbDhrWHRLVDBUNUpvYjhS?oc=5",
-   "summary": "",
-   "sources": [
-    "AEF info"
-   ],
-   "articles": [
-    {
-     "source": "AEF info",
-     "title": "Cern de l'IA : \"Nous devons mettre des efforts et de l'argent dans le développement de nos propres capacités\" (Anne Bouverot, CIANum)",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONkpOOExiY25PN095NlpyclRiM0xZSE5JNjZCZXJaZE9RVzZFVjA5T0hadGxhQVFhLUFIWXpIcWhHTU5aVTNnem14Y2R2Z05LdzduSXpUN2VMaDkzUTUtbHpFaG5Mb2hOV2xFU1M1T294cW1TMWVZZXI0S25hamxnZ3VxaG9iZGFZOWVfZ0Mxc2ZwN3NQcWdLT2lrbzA4NFladXB5SnkyNU1PVFFXc3J2cmE4T05FNFhtS05lNmg2bzczOU9RMkFmTTFlN2szanFENmRvSU9jWWJhMkVyRUxIRmFjTWRYbDhrWHRLVDBUNUpvYjhS?oc=5"
-    }
-   ],
-   "date": "2026-12-07T07:00:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3
-  },
-  {
    "id": "airbus-anticipe-une-facture-d-ia-multipliee-par-5-et-impose-un-plan-b-humain-a-l",
    "title": "Airbus anticipe une facture d'IA multipliée par 5 et impose un plan B humain à la création de chaque agent",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdXJvVjZKNWswS0k4dFZOcW5Cd0FCUjN2SGd5ZDRjaFhVbzU5M0FVNjZ6d01UYm1sdGt1NElVSlJ3cHB4alVGeThCR1hVdWVHenQtVllIejhZX1hDU01WbWJUbk5fbkJXdF9rRGo2NlVJYUNlSnZCdk03d1ZoVDcwekN3V1Bpd053VXlmb3Q5Z180SldsV1gwT3BXMEpKakp4VjVhZGwwb3BqWkRIRFdCNzBPUzdyUkdUQnVvNjNmNVlRTmlMLTNnRzg4RV9FOGdNdDRaOVFlc1dKNEdoQTlNNkRzU2Qydw?oc=5",
@@ -1285,6 +1145,27 @@
     }
    ],
    "date": "2026-12-07T16:27:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
+   "id": "l-outil-ia-artex-vise-apres-des-intrusions-aux-etats-unis",
+   "title": "L’outil IA ARTEX visé après des intrusions aux États-Unis",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQclFDelRqeTFvTUhkdVpfS1lFc090MUdtS2dZaHRwd1FzdmJFU3Y5MjBaNzhiV3RiMUlHdHZ3YTJSczM4R1FSMUJ0SEt0NWh1Z19yWVk5bDd6ZmRPRzljeEJhbklqdWNGMnkteFVxUEJ0b3JtX3NLYTRvRWEtU0dDeUxUREM3RVV1RFo3LXhGTlFwbnpkR2hGc2JlWDZiTzVfMFFR?oc=5",
+   "summary": "",
+   "sources": [
+    "BlogNT"
+   ],
+   "articles": [
+    {
+     "source": "BlogNT",
+     "title": "L’outil IA ARTEX visé après des intrusions aux États-Unis",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQclFDelRqeTFvTUhkdVpfS1lFc090MUdtS2dZaHRwd1FzdmJFU3Y5MjBaNzhiV3RiMUlHdHZ3YTJSczM4R1FSMUJ0SEt0NWh1Z19yWVk5bDd6ZmRPRzljeEJhbklqdWNGMnkteFVxUEJ0b3JtX3NLYTRvRWEtU0dDeUxUREM3RVV1RFo3LXhGTlFwbnpkR2hGc2JlWDZiTzVfMFFR?oc=5"
+    }
+   ],
+   "date": "2026-12-07T10:00:00.000Z",
    "categories": [
     "IA"
    ],

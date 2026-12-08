@@ -1,11 +1,11 @@
 {
  "date": "2026-12-08",
- "generatedAt": "2026-12-08T18:15:00.784Z",
+ "generatedAt": "2026-12-08T21:20:13.605Z",
  "windowHours": 36,
  "counts": {
-  "articles": 32,
-  "raw": 75,
-  "media": 16
+  "articles": 33,
+  "raw": 67,
+  "media": 14
  },
  "scope": "eu",
  "lang": "en",
@@ -23,7 +23,7 @@
   {
    "source": "Financial Times",
    "ok": true,
-   "items": 3
+   "items": 4
   },
   {
    "source": "Google News · Europe scaleup mega round billion",
@@ -33,7 +33,7 @@
   {
    "source": "Google News · European startup raises Series",
    "ok": true,
-   "items": 56
+   "items": 59
   },
   {
    "source": "Google News · European unicorn valuation",
@@ -43,7 +43,7 @@
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 65
+   "items": 64
   },
   {
    "source": "Sifted",
@@ -80,14 +80,12 @@
    "sources": [
     "Sifted",
     "Tech.eu",
-    "Ventureburn",
     "AI Insider",
+    "Ventureburn",
     "EU-Startups",
     "Unite.AI",
-    "Tech Funding News",
     "The Next Web",
-    "Dealroom",
-    "The Recursive"
+    "Dealroom"
    ],
    "articles": [
     {
@@ -101,14 +99,14 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcXZhbWZsNENfWVo0QVBicGJMd3A2YzNtZzVGQjFCQkFmS1dsSmdkeEtPQV9Fck0xUTdkTUgzVzVmendiSkZUQ3I3REJlanlja3FUSUhxT0RlSEd1R2NNbDQzc0dTc2FheTNTTmgzcDBMeERieXJxVmdfU1hMRmhka2Z6U1VXNUJZcW9fbVRrQU16dw?oc=5"
     },
     {
-     "source": "Ventureburn",
-     "title": "Arondite Raises $30M to Expand AI Defence Platform Across Europe",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUTc4a2RYRHRVOVpBYTdSU0NzOG5XRHc4NFk2T0JuVXZvVkhCMVoxY01TOERTYTJqclc0emhXRmxRSUlCS1R1QVBOcWlObFlKTDZDZ2t2WFllNlNJNXFERlk0TDN6dmh0S0FpNHk1NTN2a2NHUG5pS3JDMENyUzBOOHUtUUbSAYQBQVVfeXFMUFE3OGtkWER0VTlaQWE3UlNDczhuV0R3ODRZNk9CblV2b1ZIQjFaMWNNUzhEU2EyanJXNHpoV0ZsUUlJQktUdUFQTnFpTmxZSkw2Q2drdlhZZTZTSTVxREZZNEwzenZodEtBaTR5NTUzdmtjR1BuaUtyQzBDclMwTjh1LVFG?oc=5"
-    },
-    {
      "source": "AI Insider",
      "title": "Arondite Raises $30M in Series A Funding to Expand AI Defense Platform Across Europe",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUGtyLTBNRUROdkVYYjVTTHJiSlQxUGlBb0RUTGN5cnV5c3hWdlZkOWtfNVA1eGk2UW1fVjNtVUZ4dlRyQkNwalk2TndwTW1aZnB1WGJob0JMWlRxUDRZLWk2bjQ2aGpoUlpZRVoxMG5MU2dqcjUyZm5iSEo0Uzh1cnVYWXc1WklpbDNoWWRTLTZxZE94ZHhaSmRjS0FPZFRLeV94TG5JbERWaURkM3YxWmxTa0ozTWJmVW1kdUhR?oc=5"
+    },
+    {
+     "source": "Ventureburn",
+     "title": "Arondite Raises $30M to Expand AI Defence Platform Across Europe",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUTc4a2RYRHRVOVpBYTdSU0NzOG5XRHc4NFk2T0JuVXZvVkhCMVoxY01TOERTYTJqclc0emhXRmxRSUlCS1R1QVBOcWlObFlKTDZDZ2t2WFllNlNJNXFERlk0TDN6dmh0S0FpNHk1NTN2a2NHUG5pS3JDMENyUzBOOHUtUUbSAYQBQVVfeXFMUFE3OGtkWER0VTlaQWE3UlNDczhuV0R3ODRZNk9CblV2b1ZIQjFaMWNNUzhEU2EyanJXNHpoV0ZsUUlJQktUdUFQTnFpTmxZSkw2Q2drdlhZZTZTSTVxREZZNEwzenZodEtBaTR5NTUzdmtjR1BuaUtyQzBDclMwTjh1LVFG?oc=5"
     },
     {
      "source": "EU-Startups",
@@ -121,33 +119,23 @@
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZVBscm1ManRmMmNoTmhxT2RyM0otaVpTanhjeGozUjlDcVZRZHROdzNzc3JOTjVUdFZTSGxXTXZzXzM0VmtWVjJjRl92UDlUSUJuaEdXa3lIeG1nSDNyaVVXdjByWlV6WUZnemZTZlAyMHJLTUpVbG5INlNPZTViZTJDOE5Ib0VVd2s1eA?oc=5"
     },
     {
-     "source": "Tech Funding News",
-     "title": "UK defence AI startup Arondite raises $30M led by HV after first Sovereign AI defence contract",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb0dOWnNicW0tb0ZGTEV2VVVyZ2E4QmxUcnF0el9fZUJQMHZYQkVtQkJLWlNfR1c5bUphaldFNUFhLUQ1OGFRS3ZSN2w1M05RbmRndDdDUm5TaXZFRGdDendqeHp4SzQxd2NaZExudmI1WV9hWEF6UDB2MFM4c0FqZVpiZ3daVGpJdmVESUY0UFp0R3VTdEphNDByaVZWWE9PeV9EZjJDcUFoNmlQZzh5WXJndUQ3SkwzeVVSNWJYbw?oc=5"
-    },
-    {
      "source": "The Next Web",
      "title": "UK defence AI startup Arondite raises $30M Series A led by HV",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzdTlBNzRMZnVSSUFNZDV3cVlZcUdKMU9TWDNwcFVxNnd0ZzZlY01QRDluOXVPZ0kzOWJmU0JzaG9QVk9lZFVpMXBEcGcyN0ljV2lBUF9TVTRpLS1Qc0hpM1BFQ3M5TUZTelZtSEx0c2k?oc=5"
     },
     {
      "source": "Dealroom",
-     "title": "Estonian SIGINT startup Sky Spy raises $6.7M seed for drone sensors",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRDB0cjAzUDI4alN5UGRqM2tXVjFFUHNLMFhzWU1iUkc1SXhER1pXNlhvOVdjNjhvUzVJSTNINnBlLWE4TVdKVEpMLUpvRTRabWZtTXFSM1c3cVhvdjBXNjRGSUpyd196OXcwY0tOOERrYjFfbTFBcFVKV1VZLVpNZVhkMWNDZWh3b3dNTHpqaWZ4YS1faXZMQVc0b3RqWXpuMHc?oc=5"
-    },
-    {
-     "source": "The Recursive",
-     "title": "American-Estonian Sky Spy Raises €5.8M Seed to Scale Signals Intelligence Systems Tested in Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPek5KTDVadmtST2VNYWI2UnFzc1Q3Q2VyWlBCcWg2TVNHa1dvQzdfWVJkT1BzZXZFbFVReWcyaHFkbVowaEZrLTVhYWduRlNXSGc3UkdaS042aXJ1UDhHQlNncGxoS29xUlJSb2NtSDBXVk51MFh5dnVEMjVGaG83TTZVWC11ZGtmeGYxU2lWYkFkb0s2dDNCeElWbVdTVlhIdVgzVFllbjRPeVBOQll1dnNPQTF6c3VUMW5KU3ZvV0xaTUw2cFJPUUNTaw?oc=5"
+     "title": "UK's Arondite raises $30M Series A after first Sovereign AI defence contract",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUndPOURfQjZNQzhhUllMTk1TWnJKcUdOakhVLWlOYmtjMGRlcGNSeWF6amVVY0VJdjR1SmxOeFA5aVBJTUhIU2U3MHNPakIzM0JuQ0ppM1VBRlpWVUdycmI2SS02bDJWU1Q2YXFJanhTZ2lTbEpBYnpSSFN1b19OLThDZjBoLWRzODhBRFhHRWJLRHR3bEc2b1ZJQm82dFdTZWhnc0tvSWphdVhJdEE?oc=5"
     }
    ],
-   "date": "2026-12-07T06:31:39.000Z",
+   "date": "2026-12-07T09:22:21.000Z",
    "categories": [
     "Funding",
     "AI",
     "Policy & ecosystem"
    ],
-   "score": 24.9
+   "score": 24.6
   },
   {
    "id": "ai-startup-viktor-raises-100m-series-b-at-2bn-valuation",
@@ -207,7 +195,7 @@
     "AI",
     "Policy & ecosystem"
    ],
-   "score": 22
+   "score": 21.7
   },
   {
    "id": "lightyear-lets-customers-plug-ai-agents-into-their-investment-accounts",
@@ -311,11 +299,11 @@
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOGd0RV9SX0FCZU93QnlYUkR6bk5TTE80RmlTSDM2RHpmME5MMjBVUG02elN1MkZtdk1JSXlyUWhaTzAtVVh1c25XMERTbFgzRWlEV3JBYzlUSlR4a3RYZERpejAyTXFTc0QzTlhnUTZuMmg2VEw5eDFwOFNKWFI4ajB1ckJwamdLX1BKSXk3LXlZT1A0UElzRDJ4MEdMU0c0Ni05WEYyUkJZdw?oc=5"
     }
    ],
-   "date": "2026-12-08T13:49:18.000Z",
+   "date": "2026-12-08T13:52:18.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 15.6
+   "score": 15.4
   },
   {
    "id": "unbound-readies-200m-fund-iii-from-abu-dhabi-after-leaving-london",
@@ -337,7 +325,35 @@
     "Funding",
     "Policy & ecosystem"
    ],
-   "score": 15.2
+   "score": 15
+  },
+  {
+   "id": "founda-health-acquires-firely-to-advance-global-healthcare-interoperability",
+   "title": "Founda Health acquires Firely to advance global healthcare interoperability",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUXpWbFhRUDRuUVdVM0ZwakFHVXE4VHlKTGpHaFBjbEo2WWZveUViUkg2QlhYUHY2QlB0RU9qMUdBQUd5T0NUV25MN3JQS1FEcGpDRUJWdUVwUF9ieWxMYk94NlZ6RTkwYjd6S3dhRG5uVmRWOFdSM2RERUY5ZTRmU01mRTZTY0NYOXpjLS16dlNZbjNEQ0VyYXVudE11RUhoWG1VQkZR?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu",
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Founda Health acquires Firely to advance global healthcare interoperability",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUXpWbFhRUDRuUVdVM0ZwakFHVXE4VHlKTGpHaFBjbEo2WWZveUViUkg2QlhYUHY2QlB0RU9qMUdBQUd5T0NUV25MN3JQS1FEcGpDRUJWdUVwUF9ieWxMYk94NlZ6RTkwYjd6S3dhRG5uVmRWOFdSM2RERUY5ZTRmU01mRTZTY0NYOXpjLS16dlNZbjNEQ0VyYXVudE11RUhoWG1VQkZR?oc=5"
+    },
+    {
+     "source": "EU-Startups",
+     "title": "Amsterdam’s Founda Health secures majority investment from EMH Partners and acquires FHIR specialist Firely",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQajNCd2lBRVFrcmVTczJuSE9IdHJNbVVUbThqT3hKLVFqbHVqRTl6Y1Z0UlpPN2ttTDIteG5uSjVTVlhWTHIxb1llNVJZLWJ6MVEzZEd6UkhDUWJCOHc0WTBCMFZuZnZ5VGZMT1VQdmtRNXR0akJPNVJvTzdXRFdpNkhZaWdDb1JkQUh0MUpzam1ZV0VENkFybU9ONkdFMEl3bTZzblpTN2YyQTRjM1ZBVXBtV0lscFVCUXYyNlFkWmtNbUs5aVV6UWluck16Q09MOW5YalRaaHU4TTQ?oc=5"
+    }
+   ],
+   "date": "2026-12-07T12:35:54.000Z",
+   "categories": [
+    "Funding",
+    "M&A & IPOs"
+   ],
+   "score": 14
   },
   {
    "id": "hiccup-raises-42m-to-help-retail-brands-scale-internationally-with-ai",
@@ -359,7 +375,7 @@
     "Funding",
     "AI"
    ],
-   "score": 12.3
+   "score": 12
   },
   {
    "id": "iqm-builds-on-nasdaq-debut-with-82-5m-capital-raise",
@@ -380,7 +396,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 12.2
+   "score": 11.9
   },
   {
    "id": "bill-ackman-s-hedge-fund-invests-20m-in-legora-as-multi-billionaire-hits-out-at-",
@@ -419,12 +435,34 @@
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX3BXZUJiOG80WllNeWFjdU9SYmlTamJ1b1RnOUhhS0JEbHVhSXBqU0RRY2NUQWdSNTRWWXNVXzFBMVUyaWRVcVJYYVU3WEU5NU40enpyZHJ4SkpuZHdtNkJ3QkVUZkpiYWxCTkxib2h6UjV5M3lDb2N1Y0ZhZDFHWVhpQnRLU1k?oc=5"
     }
    ],
-   "date": "2026-12-08T15:16:21.000Z",
+   "date": "2026-12-08T15:17:13.000Z",
    "categories": [
     "Funding",
     "AI"
    ],
-   "score": 10.8
+   "score": 10.5
+  },
+  {
+   "id": "potenix-raises-3m-to-bring-ai-driven-innovation-to-renewable-gas-production",
+   "title": "Potenix raises £3M to bring AI-driven innovation to renewable gas production",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTnFDVTU5SkN6ZDBBRzZ0QzlIcXl4emMzRllJY1I0d3lmSk9JM3dVSXlSTmRhV1B0aW5nbEJ3MHRfbWh6Z3BPOFRZbjRaVmlwYnV0dS1NSC00ZjlDNWNHSnBIYk1WY3FiX04zLVRlVGxtbl9rOUFsTVJxLXdUUzZ4NDN3MkYwOHBXQkR4TEJRVVpkdVh2OVd0bTNzU1Z5MUlhNk9NTVNrNTY?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Potenix raises £3M to bring AI-driven innovation to renewable gas production",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTnFDVTU5SkN6ZDBBRzZ0QzlIcXl4emMzRllJY1I0d3lmSk9JM3dVSXlSTmRhV1B0aW5nbEJ3MHRfbWh6Z3BPOFRZbjRaVmlwYnV0dS1NSC00ZjlDNWNHSnBIYk1WY3FiX04zLVRlVGxtbl9rOUFsTVJxLXdUUzZ4NDN3MkYwOHBXQkR4TEJRVVpkdVh2OVd0bTNzU1Z5MUlhNk9NTVNrNTY?oc=5"
+    }
+   ],
+   "date": "2026-12-08T08:01:01.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 9.9
   },
   {
    "id": "cellbricks-therapeutics-secures-additional-7m-to-advance-regenerative-medicine",
@@ -446,7 +484,7 @@
     "Funding",
     "AI"
    ],
-   "score": 10.2
+   "score": 9.9
   },
   {
    "id": "donna-secures-12m-series-a-to-expand-its-ai-powered-field-sales-platform-globall",
@@ -468,57 +506,7 @@
     "Funding",
     "AI"
    ],
-   "score": 10.1
-  },
-  {
-   "id": "potenix-raises-3m-to-bring-ai-driven-innovation-to-renewable-gas-production",
-   "title": "Potenix raises £3M to bring AI-driven innovation to renewable gas production",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTnFDVTU5SkN6ZDBBRzZ0QzlIcXl4emMzRllJY1I0d3lmSk9JM3dVSXlSTmRhV1B0aW5nbEJ3MHRfbWh6Z3BPOFRZbjRaVmlwYnV0dS1NSC00ZjlDNWNHSnBIYk1WY3FiX04zLVRlVGxtbl9rOUFsTVJxLXdUUzZ4NDN3MkYwOHBXQkR4TEJRVVpkdVh2OVd0bTNzU1Z5MUlhNk9NTVNrNTY?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Potenix raises £3M to bring AI-driven innovation to renewable gas production",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTnFDVTU5SkN6ZDBBRzZ0QzlIcXl4emMzRllJY1I0d3lmSk9JM3dVSXlSTmRhV1B0aW5nbEJ3MHRfbWh6Z3BPOFRZbjRaVmlwYnV0dS1NSC00ZjlDNWNHSnBIYk1WY3FiX04zLVRlVGxtbl9rOUFsTVJxLXdUUzZ4NDN3MkYwOHBXQkR4TEJRVVpkdVh2OVd0bTNzU1Z5MUlhNk9NTVNrNTY?oc=5"
-    }
-   ],
-   "date": "2026-12-08T08:01:00.000Z",
-   "categories": [
-    "Funding",
-    "AI"
-   ],
-   "score": 10.1
-  },
-  {
-   "id": "eu-overhauls-merger-rules-raising-hope-for-european-champion-deals",
-   "title": "EU overhauls merger rules, raising hope for European champion deals",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOUVISGFJcWNUMmdPN1BWY1JtWWVmMUdIN3plOGEyWXBxdGZVYTJqdFBXNEdFNnE0ZXM5SnptXzlpbEtRQlN0MWxJU2pOdWFRYmsxVVpuS2lXQlo1emJUUHJsa0NQNmVFdjdSU05IMTNrQWtpYThjQ0oxVUZCSTVEa2swSjFEM3RkektEdmI1clZ3UTAzUXJtMHJBOWdRUkZwLWpONm1veWNhRW5mT1dTcWlIM3o2Zw?oc=5",
-   "summary": "",
-   "sources": [
-    "Reuters",
-    "The Edge Malaysia"
-   ],
-   "articles": [
-    {
-     "source": "Reuters",
-     "title": "EU overhauls merger rules, raising hope for European champion deals",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOUVISGFJcWNUMmdPN1BWY1JtWWVmMUdIN3plOGEyWXBxdGZVYTJqdFBXNEdFNnE0ZXM5SnptXzlpbEtRQlN0MWxJU2pOdWFRYmsxVVpuS2lXQlo1emJUUHJsa0NQNmVFdjdSU05IMTNrQWtpYThjQ0oxVUZCSTVEa2swSjFEM3RkektEdmI1clZ3UTAzUXJtMHJBOWdRUkZwLWpONm1veWNhRW5mT1dTcWlIM3o2Zw?oc=5"
-    },
-    {
-     "source": "The Edge Malaysia",
-     "title": "EU overhauls merger rules, raising hope for European champion deals",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kU0o3cDZqbTBoQVFKQWpManZPT2ViOXAxeWxzLWtQZ3RqNUJOcVpiX1dkcWRxX3d2V1FUY1R5LXYwWHN5cnBqcHN4TW1OeUFy?oc=5"
-    }
-   ],
-   "date": "2026-12-07T09:14:36.000Z",
-   "categories": [
-    "M&A & IPOs",
-    "Policy & ecosystem"
-   ],
-   "score": 10
+   "score": 9.8
   },
   {
    "id": "exclusive-uk-startup-hellobill-emerges-from-stealth-with-4-1-million-to-put-ai-i",
@@ -540,7 +528,50 @@
     "Funding",
     "AI"
    ],
-   "score": 9.1
+   "score": 8.9
+  },
+  {
+   "id": "eu-overhauls-merger-rules-raising-hope-for-european-champion-deals",
+   "title": "EU overhauls merger rules, raising hope for European champion deals",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOUVISGFJcWNUMmdPN1BWY1JtWWVmMUdIN3plOGEyWXBxdGZVYTJqdFBXNEdFNnE0ZXM5SnptXzlpbEtRQlN0MWxJU2pOdWFRYmsxVVpuS2lXQlo1emJUUHJsa0NQNmVFdjdSU05IMTNrQWtpYThjQ0oxVUZCSTVEa2swSjFEM3RkektEdmI1clZ3UTAzUXJtMHJBOWdRUkZwLWpONm1veWNhRW5mT1dTcWlIM3o2Zw?oc=5",
+   "summary": "",
+   "sources": [
+    "Reuters"
+   ],
+   "articles": [
+    {
+     "source": "Reuters",
+     "title": "EU overhauls merger rules, raising hope for European champion deals",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOUVISGFJcWNUMmdPN1BWY1JtWWVmMUdIN3plOGEyWXBxdGZVYTJqdFBXNEdFNnE0ZXM5SnptXzlpbEtRQlN0MWxJU2pOdWFRYmsxVVpuS2lXQlo1emJUUHJsa0NQNmVFdjdSU05IMTNrQWtpYThjQ0oxVUZCSTVEa2swSjFEM3RkektEdmI1clZ3UTAzUXJtMHJBOWdRUkZwLWpONm1veWNhRW5mT1dTcWlIM3o2Zw?oc=5"
+    }
+   ],
+   "date": "2026-12-07T17:48:59.000Z",
+   "categories": [
+    "M&A & IPOs",
+    "Policy & ecosystem"
+   ],
+   "score": 8
+  },
+  {
+   "id": "swiss-femtech-rayne-care-raises-426k-to-push-into-europe",
+   "title": "Swiss femtech rayne care raises $426K to push into Europe",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNm5hZ05kdnFUNFU2S3lPSk1YZWRIZ3Y1RGFZeXdOcG5vS1FGLWV0V09USHhLNzZnb0FkNHpxcElJVzNPaTdSV0ZHQUlFNXZOMmRUQ2ZoS0JfTk03QWlMbWFYc0JhYUE0dGhCSk1PNG9FUTM2TENPaHUxdG40OWdnSXJUT0FZandNb3dCYjVVTG9TWXk0?oc=5",
+   "summary": "",
+   "sources": [
+    "Dealroom"
+   ],
+   "articles": [
+    {
+     "source": "Dealroom",
+     "title": "Swiss femtech rayne care raises $426K to push into Europe",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNm5hZ05kdnFUNFU2S3lPSk1YZWRIZ3Y1RGFZeXdOcG5vS1FGLWV0V09USHhLNzZnb0FkNHpxcElJVzNPaTdSV0ZHQUlFNXZOMmRUQ2ZoS0JfTk03QWlMbWFYc0JhYUE0dGhCSk1PNG9FUTM2TENPaHUxdG40OWdnSXJUT0FZandNb3dCYjVVTG9TWXk0?oc=5"
+    }
+   ],
+   "date": "2026-12-08T18:21:58.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 7.8
   },
   {
    "id": "earlybird-appoints-ewa-kompowska-as-principal-eyeing-ai-infrastructure-and-untap",
@@ -562,28 +593,7 @@
     "AI",
     "People"
    ],
-   "score": 7.4
-  },
-  {
-   "id": "founda-health-acquires-firely-to-advance-global-healthcare-interoperability",
-   "title": "Founda Health acquires Firely to advance global healthcare interoperability",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUXpWbFhRUDRuUVdVM0ZwakFHVXE4VHlKTGpHaFBjbEo2WWZveUViUkg2QlhYUHY2QlB0RU9qMUdBQUd5T0NUV25MN3JQS1FEcGpDRUJWdUVwUF9ieWxMYk94NlZ6RTkwYjd6S3dhRG5uVmRWOFdSM2RERUY5ZTRmU01mRTZTY0NYOXpjLS16dlNZbjNEQ0VyYXVudE11RUhoWG1VQkZR?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Founda Health acquires Firely to advance global healthcare interoperability",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUXpWbFhRUDRuUVdVM0ZwakFHVXE4VHlKTGpHaFBjbEo2WWZveUViUkg2QlhYUHY2QlB0RU9qMUdBQUd5T0NUV25MN3JQS1FEcGpDRUJWdUVwUF9ieWxMYk94NlZ6RTkwYjd6S3dhRG5uVmRWOFdSM2RERUY5ZTRmU01mRTZTY0NYOXpjLS16dlNZbjNEQ0VyYXVudE11RUhoWG1VQkZR?oc=5"
-    }
-   ],
-   "date": "2026-12-07T15:27:14.000Z",
-   "categories": [
-    "M&A & IPOs"
-   ],
-   "score": 7
+   "score": 7.1
   },
   {
    "id": "billion-dollar-seed-rounds-are-masking-the-uk-s-early-stage-funding-crisis",
@@ -625,7 +635,7 @@
    "categories": [
     "AI"
    ],
-   "score": 6.9
+   "score": 6.6
   },
   {
    "id": "neural-concept-brings-ai-native-engineering-to-japan-s-industrial-heartland",
@@ -642,11 +652,11 @@
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNURoMFN0M3BWNnZnTWtqTXhESzE5VTNjc2hIbGpjczV5UGNKWU92QXduYlowV3pkWnZ4MkdPMGlSSHRISkVPcDBlMFFKb0tuaXNreThvc3R5RGI4N3lrb0UzZk1heHdpNUFrVkMtcXNkdndrQjN4emNPZjdDS0l6MkJzalFOMzlXRzYxYWZQbFVqOFJqUGQ1cFN3ZklWVDN1UkFkMg?oc=5"
     }
    ],
-   "date": "2026-12-08T14:56:34.000Z",
+   "date": "2026-12-08T14:57:34.000Z",
    "categories": [
     "AI"
    ],
-   "score": 6.7
+   "score": 6.5
   },
   {
    "id": "the-risk-is-whether-the-company-reaches-the-next-round-at-all-fintech-s-new-fund",
@@ -667,7 +677,7 @@
    "categories": [
     "Policy & ecosystem"
    ],
-   "score": 6.4
+   "score": 6.1
   },
   {
    "id": "how-lumen-turned-an-assistive-technology-challenge-into-a-physical-ai-opportunit",
@@ -688,7 +698,28 @@
    "categories": [
     "AI"
    ],
-   "score": 6.4
+   "score": 6.1
+  },
+  {
+   "id": "american-estonian-sky-spy-raises-5-8m-seed-to-scale-signals-intelligence-systems",
+   "title": "American-Estonian Sky Spy Raises €5.8M Seed to Scale Signals Intelligence Systems Tested in Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPek5KTDVadmtST2VNYWI2UnFzc1Q3Q2VyWlBCcWg2TVNHa1dvQzdfWVJkT1BzZXZFbFVReWcyaHFkbVowaEZrLTVhYWduRlNXSGc3UkdaS042aXJ1UDhHQlNncGxoS29xUlJSb2NtSDBXVk51MFh5dnVEMjVGaG83TTZVWC11ZGtmeGYxU2lWYkFkb0s2dDNCeElWbVdTVlhIdVgzVFllbjRPeVBOQll1dnNPQTF6c3VUMW5KU3ZvV0xaTUw2cFJPUUNTaw?oc=5",
+   "summary": "",
+   "sources": [
+    "The Recursive"
+   ],
+   "articles": [
+    {
+     "source": "The Recursive",
+     "title": "American-Estonian Sky Spy Raises €5.8M Seed to Scale Signals Intelligence Systems Tested in Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPek5KTDVadmtST2VNYWI2UnFzc1Q3Q2VyWlBCcWg2TVNHa1dvQzdfWVJkT1BzZXZFbFVReWcyaHFkbVowaEZrLTVhYWduRlNXSGc3UkdaS042aXJ1UDhHQlNncGxoS29xUlJSb2NtSDBXVk51MFh5dnVEMjVGaG83TTZVWC11ZGtmeGYxU2lWYkFkb0s2dDNCeElWbVdTVlhIdVgzVFllbjRPeVBOQll1dnNPQTF6c3VUMW5KU3ZvV0xaTUw2cFJPUUNTaw?oc=5"
+    }
+   ],
+   "date": "2026-12-07T10:12:10.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 6
   },
   {
    "id": "goldman-sachs-alumni-outnumber-ex-googlers-five-to-one-in-uk-vc",
@@ -709,7 +740,7 @@
    "categories": [
     "Policy & ecosystem"
    ],
-   "score": 5.5
+   "score": 5.2
   },
   {
    "id": "the-sifted-future-50-europe-istanbul-based-grand-games-leads-ranking-of-fastest-",
@@ -728,7 +759,7 @@
    ],
    "date": "2026-12-08T05:00:34.000Z",
    "categories": [],
-   "score": 4.9
+   "score": 4.6
   },
   {
    "id": "the-2026-eit-awards-winners-taking-innovation-out-of-the-lab-and-into-clinics-fa",
@@ -747,7 +778,7 @@
    ],
    "date": "2026-12-08T09:43:45.000Z",
    "categories": [],
-   "score": 4.3
+   "score": 4
   },
   {
    "id": "november-2026-s-top-10-european-tech-deals-you-need-to-know-about",
@@ -765,25 +796,6 @@
     }
    ],
    "date": "2026-12-07T12:02:31.000Z",
-   "categories": [],
-   "score": 4
-  },
-  {
-   "id": "european-tech-weekly-recap-1-7b-in-deals-and-november-s-highlights",
-   "title": "European tech weekly recap: €1.7B in deals and November's highlights",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSWhrbVB4R3pHXzdkOHl6THdBZ1dXbWpqUVVFTHlFZUp2T2RNTEhJM2RuejAzNGVwUHZlQUZwVF9xVEY0RHlZZndnYlRXTnliMUl3WmYxWWkwUDh1b25qb0NBa05lWnZSYnBpdkRDemtqd2dfdE9ieV9kQjF4TDFKTVZmZjU1ajdVS3FkVzJrekdmVndndUFMV0RwWQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "European tech weekly recap: €1.7B in deals and November's highlights",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSWhrbVB4R3pHXzdkOHl6THdBZ1dXbWpqUVVFTHlFZUp2T2RNTEhJM2RuejAzNGVwUHZlQUZwVF9xVEY0RHlZZndnYlRXTnliMUl3WmYxWWkwUDh1b25qb0NBa05lWnZSYnBpdkRDemtqd2dfdE9ieV9kQjF4TDFKTVZmZjU1ajdVS3FkVzJrekdmVndndUFMV0RwWQ?oc=5"
-    }
-   ],
-   "date": "2026-12-07T08:32:03.000Z",
    "categories": [],
    "score": 4
   },
