@@ -1,11 +1,11 @@
 {
  "date": "2026-12-08",
- "generatedAt": "2026-12-08T09:42:58.109Z",
+ "generatedAt": "2026-12-08T13:47:52.843Z",
  "windowHours": 36,
  "counts": {
-  "articles": 27,
-  "raw": 70,
-  "media": 17
+  "articles": 32,
+  "raw": 74,
+  "media": 16
  },
  "scope": "eu",
  "lang": "en",
@@ -13,7 +13,7 @@
   {
    "source": "City AM",
    "ok": true,
-   "items": 7
+   "items": 8
   },
   {
    "source": "EU-Startups",
@@ -38,12 +38,12 @@
   {
    "source": "Google News · European unicorn valuation",
    "ok": true,
-   "items": 4
+   "items": 5
   },
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 65
+   "items": 64
   },
   {
    "source": "Sifted",
@@ -58,7 +58,7 @@
   {
    "source": "Tech.eu (via Google News)",
    "ok": true,
-   "items": 14
+   "items": 20
   },
   {
    "source": "TechCrunch Europe",
@@ -73,62 +73,20 @@
  ],
  "items": [
   {
-   "id": "ai-startup-viktor-raises-100m-series-b-at-2bn-valuation",
-   "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
-   "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round/",
-   "summary": "",
-   "sources": [
-    "Sifted",
-    "Tech.eu",
-    "The Recursive",
-    "Forbes"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
-     "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round/"
-    },
-    {
-     "source": "Tech.eu",
-     "title": "Polish AI startup Viktor raises $100M at $2BN valuation",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSGF0UTQ4TElqeG54UmR4REcwdkFETW9XTDVFTlJCSXl5N19mczVrblZzVWN0MGpzRzdYWENDQzFoTVRCdjlDLWFJOXl1dDBHb2U3MFNTb0J1WC01TGQ0dmhQUGg5enFYQTNPcmVBRmVJd1lySmwtblpua0REdlF4dTlKbDFTMGJm?oc=5"
-    },
-    {
-     "source": "The Recursive",
-     "title": "Warsaw-Based Viktor Raises $100M Series B at a $2B Valuation Ten Months After Launch",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX1lBcTJwbEQ2dFkwV19aT0J4Ykh2UGRzRi1fOENKU2xHTEFueWJkWVpJWTI1OVlpQnpRY21kWlktNHpZbW5qd3FNcWwxUUpqdk9WU0tTZnpXTS1BUld3Nmo3blQtRVFVQW1sN1daMnRyT1NuYWUtYnVLbmRrUWFtRjFscktNcXJNc05FenJEc3JpSVB0b0VacG9NaHE1NVRSSk9RbnUtRzMwT0lrUmNySjln?oc=5"
-    },
-    {
-     "source": "Forbes",
-     "title": "Poland’s New AI Unicorn Viktor Lands $100 Million Round Led By DST",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV2NRd1dzX3NVanFDNVJ1ak1Pc2x4VFpLUTlfTXF6RGpGSGticjFOZ0NuTUk2c2Juc0hGZmZtZHpjSDFjRGhhMU44VVhyazgzSmlBOFlSRjV1NklRN3Jsa3JxX3ZRSzNabkVHSXhMQWJjR2doQno2VXZ4RDhaZkh6TTRfSW1GVWowNlNjc3BhbkttWUFaQUd1MTByMmw4Nmc1bHBMbUliMmVRWmdjOHB0ZA?oc=5"
-    }
-   ],
-   "date": "2026-12-07T14:26:47.000Z",
-   "categories": [
-    "Funding",
-    "Unicorns & scale-ups",
-    "AI"
-   ],
-   "score": 26.6
-  },
-  {
    "id": "defence-startup-arondite-raises-30m-led-by-hv-after-securing-uk-military-contrac",
    "title": "Defence startup Arondite raises $30m led by HV after securing UK military contracts",
    "url": "https://sifted.eu/articles/defence-startup-arondite-fundraise-uk-military-contracts/",
    "summary": "",
-   "image": "https://images.sifted.eu/cdn-cgi/image/width=2000,quality=75,fit=cover,format=auto/wp-content/uploads/2025/02/06165749/Will-Blyth-scaled-e1738861121677.jpeg",
    "sources": [
     "Sifted",
     "Tech.eu",
+    "Tech Funding News",
     "Ventureburn",
+    "The Next Web",
     "AI Insider",
     "EU-Startups",
     "Unite.AI",
-    "The Next Web",
     "Dealroom",
-    "Tech Funding News",
     "The Recursive"
    ],
    "articles": [
@@ -143,9 +101,19 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcXZhbWZsNENfWVo0QVBicGJMd3A2YzNtZzVGQjFCQkFmS1dsSmdkeEtPQV9Fck0xUTdkTUgzVzVmendiSkZUQ3I3REJlanlja3FUSUhxT0RlSEd1R2NNbDQzc0dTc2FheTNTTmgzcDBMeERieXJxVmdfU1hMRmhka2Z6U1VXNUJZcW9fbVRrQU16dw?oc=5"
     },
     {
+     "source": "Tech Funding News",
+     "title": "UK defence AI startup Arondite raises $30M led by HV after first Sovereign AI defence contract",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb0dOWnNicW0tb0ZGTEV2VVVyZ2E4QmxUcnF0el9fZUJQMHZYQkVtQkJLWlNfR1c5bUphaldFNUFhLUQ1OGFRS3ZSN2w1M05RbmRndDdDUm5TaXZFRGdDendqeHp4SzQxd2NaZExudmI1WV9hWEF6UDB2MFM4c0FqZVpiZ3daVGpJdmVESUY0UFp0R3VTdEphNDByaVZWWE9PeV9EZjJDcUFoNmlQZzh5WXJndUQ3SkwzeVVSNWJYbw?oc=5"
+    },
+    {
      "source": "Ventureburn",
      "title": "Arondite Raises $30M to Expand AI Defence Platform Across Europe",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUTc4a2RYRHRVOVpBYTdSU0NzOG5XRHc4NFk2T0JuVXZvVkhCMVoxY01TOERTYTJqclc0emhXRmxRSUlCS1R1QVBOcWlObFlKTDZDZ2t2WFllNlNJNXFERlk0TDN6dmh0S0FpNHk1NTN2a2NHUG5pS3JDMENyUzBOOHUtUUbSAYQBQVVfeXFMUFE3OGtkWER0VTlaQWE3UlNDczhuV0R3ODRZNk9CblV2b1ZIQjFaMWNNUzhEU2EyanJXNHpoV0ZsUUlJQktUdUFQTnFpTmxZSkw2Q2drdlhZZTZTSTVxREZZNEwzenZodEtBaTR5NTUzdmtjR1BuaUtyQzBDclMwTjh1LVFG?oc=5"
+    },
+    {
+     "source": "The Next Web",
+     "title": "UK defence AI startup Arondite raises $30M Series A led by HV",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzdTlBNzRMZnVSSUFNZDV3cVlZcUdKMU9TWDNwcFVxNnd0ZzZlY01QRDluOXVPZ0kzOWJmU0JzaG9QVk9lZFVpMXBEcGcyN0ljV2lBUF9TVTRpLS1Qc0hpM1BFQ3M5TUZTelZtSEx0c2k?oc=5"
     },
     {
      "source": "AI Insider",
@@ -163,19 +131,9 @@
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZVBscm1ManRmMmNoTmhxT2RyM0otaVpTanhjeGozUjlDcVZRZHROdzNzc3JOTjVUdFZTSGxXTXZzXzM0VmtWVjJjRl92UDlUSUJuaEdXa3lIeG1nSDNyaVVXdjByWlV6WUZnemZTZlAyMHJLTUpVbG5INlNPZTViZTJDOE5Ib0VVd2s1eA?oc=5"
     },
     {
-     "source": "The Next Web",
-     "title": "UK defence AI startup Arondite raises $30M Series A led by HV",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzdTlBNzRMZnVSSUFNZDV3cVlZcUdKMU9TWDNwcFVxNnd0ZzZlY01QRDluOXVPZ0kzOWJmU0JzaG9QVk9lZFVpMXBEcGcyN0ljV2lBUF9TVTRpLS1Qc0hpM1BFQ3M5TUZTelZtSEx0c2k?oc=5"
-    },
-    {
      "source": "Dealroom",
-     "title": "Estonian SIGINT startup Sky Spy raises $6.7M seed for drone sensors",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRDB0cjAzUDI4alN5UGRqM2tXVjFFUHNLMFhzWU1iUkc1SXhER1pXNlhvOVdjNjhvUzVJSTNINnBlLWE4TVdKVEpMLUpvRTRabWZtTXFSM1c3cVhvdjBXNjRGSUpyd196OXcwY0tOOERrYjFfbTFBcFVKV1VZLVpNZVhkMWNDZWh3b3dNTHpqaWZ4YS1faXZMQVc0b3RqWXpuMHc?oc=5"
-    },
-    {
-     "source": "Tech Funding News",
-     "title": "UK defence AI startup Arondite raises $30M led by HV after first Sovereign AI defence contract",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb0dOWnNicW0tb0ZGTEV2VVVyZ2E4QmxUcnF0el9fZUJQMHZYQkVtQkJLWlNfR1c5bUphaldFNUFhLUQ1OGFRS3ZSN2w1M05RbmRndDdDUm5TaXZFRGdDendqeHp4SzQxd2NaZExudmI1WV9hWEF6UDB2MFM4c0FqZVpiZ3daVGpJdmVESUY0UFp0R3VTdEphNDByaVZWWE9PeV9EZjJDcUFoNmlQZzh5WXJndUQ3SkwzeVVSNWJYbw?oc=5"
+     "title": "UK's Arondite raises $30M Series A after first Sovereign AI defence contract",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUndPOURfQjZNQzhhUllMTk1TWnJKcUdOakhVLWlOYmtjMGRlcGNSeWF6amVVY0VJdjR1SmxOeFA5aVBJTUhIU2U3MHNPakIzM0JuQ0ppM1VBRlpWVUdycmI2SS02bDJWU1Q2YXFJanhTZ2lTbEpBYnpSSFN1b19OLThDZjBoLWRzODhBRFhHRWJLRHR3bEc2b1ZJQm82dFdTZWhnc0tvSWphdVhJdEE?oc=5"
     },
     {
      "source": "The Recursive",
@@ -189,7 +147,43 @@
     "AI",
     "Policy & ecosystem"
    ],
-   "score": 25.6
+   "score": 25.2
+  },
+  {
+   "id": "ai-startup-viktor-raises-100m-series-b-at-2bn-valuation",
+   "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
+   "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round/",
+   "summary": "Warsaw-based startup was on the brink of running out of money just a year ago.",
+   "image": "https://images.sifted.eu/cdn-cgi/image/width=2022,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/07165522/viktor-ai-founders.png",
+   "sources": [
+    "Sifted",
+    "Tech.eu",
+    "The Recursive"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
+     "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round/"
+    },
+    {
+     "source": "Tech.eu",
+     "title": "Polish AI startup Viktor raises $100M at $2BN valuation",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSGF0UTQ4TElqeG54UmR4REcwdkFETW9XTDVFTlJCSXl5N19mczVrblZzVWN0MGpzRzdYWENDQzFoTVRCdjlDLWFJOXl1dDBHb2U3MFNTb0J1WC01TGQ0dmhQUGg5enFYQTNPcmVBRmVJd1lySmwtblpua0REdlF4dTlKbDFTMGJm?oc=5"
+    },
+    {
+     "source": "The Recursive",
+     "title": "Warsaw-Based Viktor Raises $100M Series B at a $2B Valuation Ten Months After Launch",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX1lBcTJwbEQ2dFkwV19aT0J4Ykh2UGRzRi1fOENKU2xHTEFueWJkWVpJWTI1OVlpQnpRY21kWlktNHpZbW5qd3FNcWwxUUpqdk9WU0tTZnpXTS1BUld3Nmo3blQtRVFVQW1sN1daMnRyT1NuYWUtYnVLbmRrUWFtRjFscktNcXJNc05FenJEc3JpSVB0b0VacG9NaHE1NVRSSk9RbnUtRzMwT0lrUmNySjln?oc=5"
+    }
+   ],
+   "date": "2026-12-07T16:55:35.000Z",
+   "categories": [
+    "Funding",
+    "Unicorns & scale-ups",
+    "AI"
+   ],
+   "score": 24.3
   },
   {
    "id": "uk-government-buys-146-8-million-of-ai-chips-from-three-homegrown-startups",
@@ -213,7 +207,7 @@
     "AI",
     "Policy & ecosystem"
    ],
-   "score": 22.7
+   "score": 22.3
   },
   {
    "id": "lightyear-lets-customers-plug-ai-agents-into-their-investment-accounts",
@@ -255,7 +249,7 @@
     "Funding",
     "AI"
    ],
-   "score": 20.5
+   "score": 20.1
   },
   {
    "id": "uk-commits-286-8m-to-quantum-computing-and-ai-hardware-in-push-to-reindustrialis",
@@ -280,6 +274,29 @@
    "score": 19
   },
   {
+   "id": "white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai",
+   "title": "White Circle raises $60M at a $500M valuation to build a control layer for AI",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT3ktNTFFUzN2bWxUTHpmTlh5XzJQdTJJQXRWbnhpUW55QVJFR0hWM202d09aRndwRHJkVFhFbGZIb2o2U2hadThwSnRUSnBYNjRpejdqczBtcG42NWdmZzBUSGx4Y05TYVhvd2xTaW0ySm5sTm5Ud2xILVZ6bl9TZnBXbjJBd0RtMmxrSjJWQzBMNVJxVVB5SkRtNWdXNTZBdmlxbUpB?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "White Circle raises $60M at a $500M valuation to build a control layer for AI",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT3ktNTFFUzN2bWxUTHpmTlh5XzJQdTJJQXRWbnhpUW55QVJFR0hWM202d09aRndwRHJkVFhFbGZIb2o2U2hadThwSnRUSnBYNjRpejdqczBtcG42NWdmZzBUSGx4Y05TYVhvd2xTaW0ySm5sTm5Ud2xILVZ6bl9TZnBXbjJBd0RtMmxrSjJWQzBMNVJxVVB5SkRtNWdXNTZBdmlxbUpB?oc=5"
+    }
+   ],
+   "date": "2026-12-08T10:43:03.000Z",
+   "categories": [
+    "Funding",
+    "Unicorns & scale-ups",
+    "AI"
+   ],
+   "score": 17.7
+  },
+  {
    "id": "britain-backs-next-generation-ai-hardware-startups-with-175-5-million-in-governm",
    "title": "Britain backs next-generation AI hardware startups with €175.5 million in government contracts",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcndtdE5nVFBsX3RQX0JlVlhpQ09PeC14VW1FVklvUUI4MDZpVGp0XzRDdGp6Slp1dFRXby1pNWI1enViYkFmb1hBbjRablJreVFfbU5wdWlVcm43aWtsRXA3MEVPVTJFaDRaOXFubkp2anJTU1pzdnZqUWlRQjYzUkdIYTU3MFZaOGFIRkY1SUxva3RORmFiTXBvdnhzU0p3clFLaVc5dWZvd29aNE15Z09fTy1MYVF5Qk52Q182ZHoxNUpJaURBUUVOcw?oc=5",
@@ -300,7 +317,7 @@
     "AI",
     "Policy & ecosystem"
    ],
-   "score": 17.2
+   "score": 17
   },
   {
    "id": "unbound-readies-200m-fund-iii-from-abu-dhabi-after-leaving-london",
@@ -322,7 +339,7 @@
     "Funding",
     "Policy & ecosystem"
    ],
-   "score": 15.9
+   "score": 15.5
   },
   {
    "id": "founda-health-acquires-firely-to-advance-global-healthcare-interoperability",
@@ -350,7 +367,28 @@
     "Funding",
     "M&A & IPOs"
    ],
-   "score": 14.5
+   "score": 14.1
+  },
+  {
+   "id": "iqm-builds-on-nasdaq-debut-with-82-5m-capital-raise",
+   "title": "IQM builds on Nasdaq debut with €82.5M capital raise",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTEdEYmtzX1BSaTNNbjluMjZXUko5ZU5hZjNrTUdIZ0FZdTgtVGotQ29DZnlWSVYxNWNIeWJpVnVia3NyZXVTTXRKWXJNeHlvUHZaNjVxRGl2TWNqc0prNVliaFZzRUlzYk1rM0JiQVBENmI3ZXNVZXQ2d014QXo1ZkdXNTV2OXdl?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "IQM builds on Nasdaq debut with €82.5M capital raise",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTEdEYmtzX1BSaTNNbjluMjZXUko5ZU5hZjNrTUdIZ0FZdTgtVGotQ29DZnlWSVYxNWNIeWJpVnVia3NyZXVTTXRKWXJNeHlvUHZaNjVxRGl2TWNqc0prNVliaFZzRUlzYk1rM0JiQVBENmI3ZXNVZXQ2d014QXo1ZkdXNTV2OXdl?oc=5"
+    }
+   ],
+   "date": "2026-12-08T08:39:13.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 12.6
   },
   {
    "id": "hiccup-raises-42m-to-help-retail-brands-scale-internationally-with-ai",
@@ -372,28 +410,7 @@
     "Funding",
     "AI"
    ],
-   "score": 13
-  },
-  {
-   "id": "iqm-builds-on-nasdaq-debut-with-82-5m-capital-raise",
-   "title": "IQM builds on Nasdaq debut with €82.5M capital raise",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTEdEYmtzX1BSaTNNbjluMjZXUko5ZU5hZjNrTUdIZ0FZdTgtVGotQ29DZnlWSVYxNWNIeWJpVnVia3NyZXVTTXRKWXJNeHlvUHZaNjVxRGl2TWNqc0prNVliaFZzRUlzYk1rM0JiQVBENmI3ZXNVZXQ2d014QXo1ZkdXNTV2OXdl?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "IQM builds on Nasdaq debut with €82.5M capital raise",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTEdEYmtzX1BSaTNNbjluMjZXUko5ZU5hZjNrTUdIZ0FZdTgtVGotQ29DZnlWSVYxNWNIeWJpVnVia3NyZXVTTXRKWXJNeHlvUHZaNjVxRGl2TWNqc0prNVliaFZzRUlzYk1rM0JiQVBENmI3ZXNVZXQ2d014QXo1ZkdXNTV2OXdl?oc=5"
-    }
-   ],
-   "date": "2026-12-08T08:39:13.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 12.9
+   "score": 12.6
   },
   {
    "id": "bill-ackman-s-hedge-fund-invests-20m-in-legora-as-multi-billionaire-hits-out-at-",
@@ -415,7 +432,7 @@
     "Funding",
     "Policy & ecosystem"
    ],
-   "score": 11.2
+   "score": 11
   },
   {
    "id": "potenix-raises-3m-to-bring-ai-driven-innovation-to-renewable-gas-production",
@@ -437,7 +454,7 @@
     "Funding",
     "AI"
    ],
-   "score": 10.9
+   "score": 10.5
   },
   {
    "id": "cellbricks-therapeutics-secures-additional-7m-to-advance-regenerative-medicine",
@@ -459,7 +476,7 @@
     "Funding",
     "AI"
    ],
-   "score": 10.9
+   "score": 10.5
   },
   {
    "id": "donna-secures-12m-series-a-to-expand-its-ai-powered-field-sales-platform-globall",
@@ -476,12 +493,12 @@
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWm5zNjFvTDBCYnZEUTVpVXNLMFpST3JuNkJ6WHJzTFdnc2dYdHFmaVJtZnJlT2dZa2ZFckdrMDQ0TkstX05hblVFVWN0WnU4eFVZMEZDbnhBOVRPa3QtUlMtTUJfRTVTX2x2LUFxbTdhUlQyaWtSckVrOUtTVnBMNjlHc1I0Q1hNNmNLSXhSXzFJWjhVMy1JT1pGYlBYRlF1Xzg4Z1JOWVZsZ1Ixd0E?oc=5"
     }
    ],
-   "date": "2026-12-08T07:05:14.000Z",
+   "date": "2026-12-08T07:07:50.000Z",
    "categories": [
     "Funding",
     "AI"
    ],
-   "score": 10.8
+   "score": 10.4
   },
   {
    "id": "eu-overhauls-merger-rules-raising-hope-for-european-champion-deals",
@@ -509,7 +526,7 @@
     "M&A & IPOs",
     "Policy & ecosystem"
    ],
-   "score": 10.7
+   "score": 10.3
   },
   {
    "id": "exclusive-uk-startup-hellobill-emerges-from-stealth-with-4-1-million-to-put-ai-i",
@@ -531,11 +548,33 @@
     "Funding",
     "AI"
    ],
-   "score": 9.9
+   "score": 9.5
   },
   {
-   "id": "uk-early-stage-funding-crisis-masked-by-mega-rounds",
-   "title": "UK early-stage funding crisis masked by mega-rounds",
+   "id": "earlybird-appoints-ewa-kompowska-as-principal-eyeing-ai-infrastructure-and-untap",
+   "title": "Earlybird appoints Ewa Kompowska as Principal, eyeing AI infrastructure and untapped founder talent in CEE",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWmxNTU1BamFDZ0hkTlBkMm9DWUtwUEE5XzQtZEFWR3VSZ3ZQd3c4YlVIUmNSdFpqT29oTnRJQ20tSHZnZlZfdThhWVplaEJsUjdFUTNaYkNpc3hjdGhHM2FuZ2tKeXliR3UtNXJjVU02RTFoRGVnUFllZVU5Qng3cTY5WEdPSzhtZEFTT200bHdOVjZZWWtvYUtDSDhwS2ZSQnlZMGhid3c2d183YnBzNDdCVDQ5VkpMYzFZempZQTdlUGhyNUpmWUswOTRfdw?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Earlybird appoints Ewa Kompowska as Principal, eyeing AI infrastructure and untapped founder talent in CEE",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWmxNTU1BamFDZ0hkTlBkMm9DWUtwUEE5XzQtZEFWR3VSZ3ZQd3c4YlVIUmNSdFpqT29oTnRJQ20tSHZnZlZfdThhWVplaEJsUjdFUTNaYkNpc3hjdGhHM2FuZ2tKeXliR3UtNXJjVU02RTFoRGVnUFllZVU5Qng3cTY5WEdPSzhtZEFTT200bHdOVjZZWWtvYUtDSDhwS2ZSQnlZMGhid3c2d183YnBzNDdCVDQ5VkpMYzFZempZQTdlUGhyNUpmWUswOTRfdw?oc=5"
+    }
+   ],
+   "date": "2026-12-08T10:27:04.000Z",
+   "categories": [
+    "AI",
+    "People"
+   ],
+   "score": 7.7
+  },
+  {
+   "id": "billion-dollar-seed-rounds-are-masking-the-uk-s-early-stage-funding-crisis",
+   "title": "Billion-dollar seed rounds are masking the UK’s early-stage funding crisis",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdGFKQVFhYXY0OHpXZXM4dGEzZl9yazhrckpfdE1aOTNQWnF4UVlCNmRnWVd5emdYTjNtTUNqOHhJYm1rVHhreEFjYnViQnpHUnFnWm1TcU9Sd2VtOTVvVUxJVkNyb2tWVzlJNVJBTjRPQmd3YXc3NUR0aW9DdmwyRXFrUW10dmhhdUdveER0OFVhZw?oc=5",
    "summary": "",
    "sources": [
@@ -544,36 +583,57 @@
    "articles": [
     {
      "source": "City AM",
-     "title": "UK early-stage funding crisis masked by mega-rounds",
+     "title": "Billion-dollar seed rounds are masking the UK’s early-stage funding crisis",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdGFKQVFhYXY0OHpXZXM4dGEzZl9yazhrckpfdE1aOTNQWnF4UVlCNmRnWVd5emdYTjNtTUNqOHhJYm1rVHhreEFjYnViQnpHUnFnWm1TcU9Sd2VtOTVvVUxJVkNyb2tWVzlJNVJBTjRPQmd3YXc3NUR0aW9DdmwyRXFrUW10dmhhdUdveER0OFVhZw?oc=5"
     }
    ],
-   "date": "2026-12-08T05:35:00.000Z",
+   "date": "2026-12-07T15:57:52.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 8.7
+   "score": 7.2
   },
   {
-   "id": "goldman-sachs-alumni-outnumber-ex-googlers-five-to-one-in-uk-vc",
-   "title": "Goldman Sachs alumni outnumber ex-Googlers five to one in UK VC",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZDNSN2pLVFhONW1jYVNFM21zZHpOZ1ZNbTNvamtTc1d5d3NIZGZ4blVMZDItdEJVZ1FFcUQxZmwxNUVDSVZXOWRmUU5ycHNKbDdFUVdDWVBqRmktcTNCRW4wMFhCdWRyUUpjWTZwSTdTUFRmTjNhMTY4Rll0Mkw0RkF5TzF3NnNyM1RfaDNGRVc?oc=5",
+   "id": "the-risk-is-whether-the-company-reaches-the-next-round-at-all-fintech-s-new-fund",
+   "title": "‘The risk is whether the company reaches the next round at all’: Fintech’s new fundraising fear",
+   "url": "https://sifted.eu/articles/fintechs-new-fundraising-fear/",
    "summary": "",
    "sources": [
-    "City AM"
+    "Sifted"
    ],
    "articles": [
     {
-     "source": "City AM",
-     "title": "Goldman Sachs alumni outnumber ex-Googlers five to one in UK VC",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZDNSN2pLVFhONW1jYVNFM21zZHpOZ1ZNbTNvamtTc1d5d3NIZGZ4blVMZDItdEJVZ1FFcUQxZmwxNUVDSVZXOWRmUU5ycHNKbDdFUVdDWVBqRmktcTNCRW4wMFhCdWRyUUpjWTZwSTdTUFRmTjNhMTY4Rll0Mkw0RkF5TzF3NnNyM1RfaDNGRVc?oc=5"
+     "source": "Sifted",
+     "title": "‘The risk is whether the company reaches the next round at all’: Fintech’s new fundraising fear",
+     "url": "https://sifted.eu/articles/fintechs-new-fundraising-fear/"
     }
    ],
-   "date": "2026-12-08T00:01:00.000Z",
+   "date": "2026-12-08T11:00:00.000Z",
    "categories": [
     "Policy & ecosystem"
    ],
-   "score": 6.2
+   "score": 6.8
+  },
+  {
+   "id": "how-lumen-turned-an-assistive-technology-challenge-into-a-physical-ai-opportunit",
+   "title": "How .lumen turned an assistive technology challenge into a physical AI opportunity",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXlWTXRRUzdqcElBVk9CQlFacU12VzZGc1EteW9YOXJhS0NyRzJyYnFQZU9LOEt3Z1FiNTNJRkR4Z1ZZZkdBaWdFM3AzTWNwRnNSYjJ2V1J3amplbzlfQjFkeHVGMTVjcVpJai15TERMX0tBV1lJY2JYb0xNelRYclhJTUZnSHpkX255T0tZcXpNaWlJMXVyVGNnT2J5UElZLXlZcXJjZFFISGpsaGc?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "How .lumen turned an assistive technology challenge into a physical AI opportunity",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXlWTXRRUzdqcElBVk9CQlFacU12VzZGc1EteW9YOXJhS0NyRzJyYnFQZU9LOEt3Z1FiNTNJRkR4Z1ZZZkdBaWdFM3AzTWNwRnNSYjJ2V1J3amplbzlfQjFkeHVGMTVjcVpJai15TERMX0tBV1lJY2JYb0xNelRYclhJTUZnSHpkX255T0tZcXpNaWlJMXVyVGNnT2J5UElZLXlZcXJjZFFISGpsaGc?oc=5"
+    }
+   ],
+   "date": "2026-12-08T11:00:04.000Z",
+   "categories": [
+    "AI"
+   ],
+   "score": 6.8
   },
   {
    "id": "europe-s-eu-inc-fiasco-is-proving-its-american-critics-rights",
@@ -618,8 +678,29 @@
    "score": 6
   },
   {
-   "id": "the-sifted-future-50-istanbul-based-grand-games-leads-ranking-of-europe-s-fastes",
-   "title": "The Sifted Future 50: Istanbul-based Grand Games leads ranking of Europe's fastest-growing young startups",
+   "id": "goldman-sachs-alumni-outnumber-ex-googlers-five-to-one-in-uk-vc",
+   "title": "Goldman Sachs alumni outnumber ex-Googlers five to one in UK VC",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZDNSN2pLVFhONW1jYVNFM21zZHpOZ1ZNbTNvamtTc1d5d3NIZGZ4blVMZDItdEJVZ1FFcUQxZmwxNUVDSVZXOWRmUU5ycHNKbDdFUVdDWVBqRmktcTNCRW4wMFhCdWRyUUpjWTZwSTdTUFRmTjNhMTY4Rll0Mkw0RkF5TzF3NnNyM1RfaDNGRVc?oc=5",
+   "summary": "",
+   "sources": [
+    "City AM"
+   ],
+   "articles": [
+    {
+     "source": "City AM",
+     "title": "Goldman Sachs alumni outnumber ex-Googlers five to one in UK VC",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZDNSN2pLVFhONW1jYVNFM21zZHpOZ1ZNbTNvamtTc1d5d3NIZGZ4blVMZDItdEJVZ1FFcUQxZmwxNUVDSVZXOWRmUU5ycHNKbDdFUVdDWVBqRmktcTNCRW4wMFhCdWRyUUpjWTZwSTdTUFRmTjNhMTY4Rll0Mkw0RkF5TzF3NnNyM1RfaDNGRVc?oc=5"
+    }
+   ],
+   "date": "2026-12-08T00:01:00.000Z",
+   "categories": [
+    "Policy & ecosystem"
+   ],
+   "score": 5.9
+  },
+  {
+   "id": "the-sifted-future-50-europe-istanbul-based-grand-games-leads-ranking-of-fastest-",
+   "title": "The Sifted Future 50 Europe: Istanbul-based Grand Games leads ranking of fastest-growing young startups",
    "url": "https://sifted.eu/articles/the-sifted-future-50-2026/",
    "summary": "",
    "sources": [
@@ -628,13 +709,32 @@
    "articles": [
     {
      "source": "Sifted",
-     "title": "The Sifted Future 50: Istanbul-based Grand Games leads ranking of Europe's fastest-growing young startups",
+     "title": "The Sifted Future 50 Europe: Istanbul-based Grand Games leads ranking of fastest-growing young startups",
      "url": "https://sifted.eu/articles/the-sifted-future-50-2026/"
     }
    ],
    "date": "2026-12-07T05:00:59.000Z",
    "categories": [],
-   "score": 5.6
+   "score": 5.3
+  },
+  {
+   "id": "the-2026-eit-awards-winners-taking-innovation-out-of-the-lab-and-into-clinics-fa",
+   "title": "The 2026 EIT Awards winners taking innovation out of the lab and into clinics, factories and city halls",
+   "url": "https://sifted.eu/articles/eit-awards-2026-winners-brnd/",
+   "summary": "",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "The 2026 EIT Awards winners taking innovation out of the lab and into clinics, factories and city halls",
+     "url": "https://sifted.eu/articles/eit-awards-2026-winners-brnd/"
+    }
+   ],
+   "date": "2026-12-08T09:43:45.000Z",
+   "categories": [],
+   "score": 4.7
   },
   {
    "id": "november-2026-s-top-10-european-tech-deals-you-need-to-know-about",
@@ -653,7 +753,7 @@
    ],
    "date": "2026-12-07T12:02:31.000Z",
    "categories": [],
-   "score": 4.2
+   "score": 4
   },
   {
    "id": "european-tech-weekly-recap-1-7b-in-deals-and-november-s-highlights",
@@ -675,6 +775,25 @@
    "score": 4
   },
   {
+   "id": "revealed-fractile-and-wayve-among-britain-s-100-fastest-growing-startups",
+   "title": "Revealed: Fractile and Wayve among Britain’s 100 fastest-growing startups",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaHFYSzBKQUJnMWJsNjFsUGtLUGljVUs2TXVUV1IzTnBudlQxY1ZQNERTcHcyU0swNXBWNXEzbGhtUk9rUE10ZTE3SU15N0dueU0teXlkQnplYnc3djRwYkN1bzNDZzM1bXZDaDBQZW5udV9XWW9ISmVCME1XdmotRS12cXgwM09WcE80b1BLRG5Zam5zM21uN1ZaYw?oc=5",
+   "summary": "",
+   "sources": [
+    "City AM"
+   ],
+   "articles": [
+    {
+     "source": "City AM",
+     "title": "Revealed: Fractile and Wayve among Britain’s 100 fastest-growing startups",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaHFYSzBKQUJnMWJsNjFsUGtLUGljVUs2TXVUV1IzTnBudlQxY1ZQNERTcHcyU0swNXBWNXEzbGhtUk9rUE10ZTE3SU15N0dueU0teXlkQnplYnc3djRwYkN1bzNDZzM1bXZDaDBQZW5udV9XWW9ISmVCME1XdmotRS12cXgwM09WcE80b1BLRG5Zam5zM21uN1ZaYw?oc=5"
+    }
+   ],
+   "date": "2026-12-07T17:19:43.000Z",
+   "categories": [],
+   "score": 3.3
+  },
+  {
    "id": "revolut-denies-pushing-out-staff-for-raising-money-laundering-concerns",
    "title": "Revolut denies pushing out staff for raising money laundering concerns",
    "url": "https://sifted.eu/articles/revolut-money-laundering-report-denies/",
@@ -691,26 +810,26 @@
    ],
    "date": "2026-12-07T16:17:38.000Z",
    "categories": [],
-   "score": 3.5
+   "score": 3.2
   },
   {
-   "id": "revealed-fractile-and-wayve-among-britain-s-100-fastest-growing-startups",
-   "title": "Revealed: Fractile and Wayve among Britain’s 100 fastest-growing startups",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaHFYSzBKQUJnMWJsNjFsUGtLUGljVUs2TXVUV1IzTnBudlQxY1ZQNERTcHcyU0swNXBWNXEzbGhtUk9rUE10ZTE3SU15N0dueU0teXlkQnplYnc3djRwYkN1bzNDZzM1bXZDaDBQZW5udV9XWW9ISmVCME1XdmotRS12cXgwM09WcE80b1BLRG5Zam5zM21uN1ZaYw?oc=5",
+   "id": "cybersecurity-phishes-and-loads-of-money",
+   "title": "Cybersecurity: phishes and loads (of money)",
+   "url": "https://sifted.eu/articles/cybersecurity-phishes-and-loads-of-money/",
    "summary": "",
    "sources": [
-    "City AM"
+    "Sifted"
    ],
    "articles": [
     {
-     "source": "City AM",
-     "title": "Revealed: Fractile and Wayve among Britain’s 100 fastest-growing startups",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaHFYSzBKQUJnMWJsNjFsUGtLUGljVUs2TXVUV1IzTnBudlQxY1ZQNERTcHcyU0swNXBWNXEzbGhtUk9rUE10ZTE3SU15N0dueU0teXlkQnplYnc3djRwYkN1bzNDZzM1bXZDaDBQZW5udV9XWW9ISmVCME1XdmotRS12cXgwM09WcE80b1BLRG5Zam5zM21uN1ZaYw?oc=5"
+     "source": "Sifted",
+     "title": "Cybersecurity: phishes and loads (of money)",
+     "url": "https://sifted.eu/articles/cybersecurity-phishes-and-loads-of-money/"
     }
    ],
-   "date": "2026-12-07T15:09:11.000Z",
+   "date": "2026-12-07T05:00:26.000Z",
    "categories": [],
-   "score": 3.5
+   "score": 3
   },
   {
    "id": "behind-the-deal-inside-lava-advisory-partners-work-on-svl-s-sale-to-fournet",
@@ -738,25 +857,6 @@
     "facts": []
    },
    "date": "2026-12-07T13:06:26.000Z",
-   "categories": [],
-   "score": 3.3
-  },
-  {
-   "id": "cybersecurity-phishes-and-loads-of-money",
-   "title": "Cybersecurity: phishes and loads (of money)",
-   "url": "https://sifted.eu/articles/cybersecurity-phishes-and-loads-of-money/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "Cybersecurity: phishes and loads (of money)",
-     "url": "https://sifted.eu/articles/cybersecurity-phishes-and-loads-of-money/"
-    }
-   ],
-   "date": "2026-12-07T05:00:26.000Z",
    "categories": [],
    "score": 3
   }
