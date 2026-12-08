@@ -1,11 +1,11 @@
 {
  "date": "2026-12-08",
- "generatedAt": "2026-12-08T13:47:47.215Z",
+ "generatedAt": "2026-12-08T18:14:55.364Z",
  "windowHours": 36,
  "counts": {
-  "articles": 48,
-  "raw": 83,
-  "media": 30
+  "articles": 49,
+  "raw": 88,
+  "media": 33
  },
  "scope": "fr",
  "lang": "fr",
@@ -33,22 +33,22 @@
   {
    "source": "Google News · Bpifrance startup",
    "ok": true,
-   "items": 1
+   "items": 2
   },
   {
    "source": "Google News · licorne française",
    "ok": true,
-   "items": 4
+   "items": 5
   },
   {
    "source": "Google News · Mistral AI",
    "ok": true,
-   "items": 35
+   "items": 33
   },
   {
    "source": "Google News · startup française levée de fonds",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "source": "Google News · Station F",
@@ -92,6 +92,54 @@
   }
  ],
  "items": [
+  {
+   "id": "data-centers-apres-amazon-et-microsoft-meta-renonce-a-imposer-le-secret-aux-elus",
+   "title": "Data centers : après AMAZON et MICROSOFT, META renonce à imposer le secret aux élus",
+   "url": "https://www.frenchweb.fr/breaking-news/data-centers-apres-amazon-et-microsoft-meta-renonce-a-imposer-le-secret-aux-elus/3685fbb6-b50e-42c1-93b2-e2f01b6c1336?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "summary": "Data centers : après AMAZON et MICROSOFT, META renonce à imposer le secret aux élus",
+   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
+   "sources": [
+    "FrenchWeb",
+    "BFM Tech",
+    "Politique Matin",
+    "Clubic.com"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "Data centers : après AMAZON et MICROSOFT, META renonce à imposer le secret aux élus",
+     "url": "https://www.frenchweb.fr/breaking-news/data-centers-apres-amazon-et-microsoft-meta-renonce-a-imposer-le-secret-aux-elus/3685fbb6-b50e-42c1-93b2-e2f01b6c1336?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
+    },
+    {
+     "source": "BFM Tech",
+     "title": "Après Dots d'OpenAI, Muse arrive en France: Meta lance ses agents autonomes dans la bataille de l'assistance IA au quotidien",
+     "url": "https://www.bfmtv.com/tech/intelligence-artificielle/apres-dots-d-open-ai-muse-arrive-en-france-meta-lance-ses-agents-autonomes-dans-la-bataille-de-l-assistance-ia-au-quotidien_AV-202612080122.html"
+    },
+    {
+     "source": "Politique Matin",
+     "title": "Régulation de l’IA : Microsoft presse le Congrès américain",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83RGRIcVlvYi0waUZSR2tqZlhUbGxMSW1kdmIybWZpQ1ZyUDV0aFJURFFWbGlDSWFXMkp3RDMxQkZfT0xyZ1ZHNWFhaWtHRlJKUDlDSkhBQ19DYk9vdE9LeW1vRFFRdXZvX2ZvYTVHaVNjR1JMeXBYOTZEQzB5Zw?oc=5"
+    },
+    {
+     "source": "Clubic.com",
+     "title": "Nvidia, Microsoft et OpenAI s’allient pour connecter la nouvelle génération d’agents IA",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV2VpcGVfaE9abUZjTkpseWx1aWx6dFJIeHRseDRVWkVyTzZ1b2dLbVZFdmRnV3I1TTNuanFvSGlQLThoNTJUMURkS2NjMzl2OXhicHhfT18td0hoMmMyQ0FuZ205MzJTWlF4MmxBRUs0N2Q5UXVjNHlkWnQxUnlQMXhVWWxxRWk0WHViWnV1UU8zTFFaRTlhNlRMQ0cxb2hjRWZGdG96OHExV3RTVk9UV29nRTNEdDNWdi11QVoyMVotNkg5Z1BjMDZyYw?oc=5"
+    }
+   ],
+   "brief": {
+    "essentiel": "Après une phase de rodage aux Etats-Unis, Muse, l'agent IA de Meta qui agit pour ses utilisateurs est désormais disponible en France, sur iOS et Android.",
+    "points": [
+     "Data centers : après AMAZON et MICROSOFT, META renonce à imposer le secret aux élus",
+     "Une semaine après le lancement de Dots, ses homologues chez OpenAI, Muse veut vous épauler au quotidien en se muant en véritable assistant pour gérer seul les tâches à votre place."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-08T05:31:37.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 16.8
+  },
   {
    "id": "dotfile-leve-10-2-millions-d-euros-pour-accelerer-aux-etats-unis",
    "title": "DOTFILE lève 10,2 millions d’euros pour accélérer aux États-Unis",
@@ -182,7 +230,35 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 16.6
+   "score": 16.2
+  },
+  {
+   "id": "white-circle-fondee-par-un-ancien-chercheur-en-securite-d-anthropic-leve-60-mill",
+   "title": "White Circle, fondée par un ancien chercheur en sécurité d'Anthropic, lève 60 millions de dollars",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdy1IdUpNdnhmTEFnTW9icW9SNGRYcGZuZDV0VHRiT1YxZGQyZ1FDNkppQUNDMzBPRVFmZVU2MFdhVVk1TTR4SXZueVBUTTdnYWNxcHdpQXBTd28xMGtabHhLVDRYMV9rRG01MnBnbU5pRmlmT1VnSzNESjdkbzF4SENwODAwcEhLZWxXa1lwdFYySXlyUGQyLWZmTUstQ0YwdTlqYVJycVRNSFRRQk1pRFF5UTZxQlh5Ulg3V0l4Nnhkd3R0N0ZRekxCclAwMnc?oc=5",
+   "summary": "",
+   "sources": [
+    "lefilia.fr",
+    "Brief IA"
+   ],
+   "articles": [
+    {
+     "source": "lefilia.fr",
+     "title": "White Circle, fondée par un ancien chercheur en sécurité d'Anthropic, lève 60 millions de dollars",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdy1IdUpNdnhmTEFnTW9icW9SNGRYcGZuZDV0VHRiT1YxZGQyZ1FDNkppQUNDMzBPRVFmZVU2MFdhVVk1TTR4SXZueVBUTTdnYWNxcHdpQXBTd28xMGtabHhLVDRYMV9rRG01MnBnbU5pRmlmT1VnSzNESjdkbzF4SENwODAwcEhLZWxXa1lwdFYySXlyUGQyLWZmTUstQ0YwdTlqYVJycVRNSFRRQk1pRFF5UTZxQlh5Ulg3V0l4Nnhkd3R0N0ZRekxCclAwMnc?oc=5"
+    },
+    {
+     "source": "Brief IA",
+     "title": "White Circle obtient 60 millions pour contrôler les agents IA",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdklteHpwa2dsd1h0Y09LRWJfa3VINWNPUEk2Y0tIS0VCYXdySkZZc3BvRHpCaXdjS3lGQmlvOFZRQlNDaXpQd0dEaWlVbnlRSm1JNm1vWUY5NUlzUEdqVExlWmEyR0lockVHZ0puM3IwV3hmQVFkS08wNmEwaTA2SEh5U3AzaEVqMTBYdS1Gd1dYZ2RITE1F?oc=5"
+    }
+   ],
+   "date": "2026-12-08T11:07:10.000Z",
+   "categories": [
+    "Levées de fonds",
+    "IA"
+   ],
+   "score": 11.4
   },
   {
    "id": "3-jours-au-grand-palais-et-une-edition-americaine-adopt-ai-veut-s-elargir-en-202",
@@ -211,7 +287,7 @@
     "IA",
     "Talents & nominations"
    ],
-   "score": 10.5
+   "score": 10.2
   },
   {
    "id": "serveur-ia-souverain-la-livraison-precede-les-preuves",
@@ -237,39 +313,83 @@
    "score": 10
   },
   {
-   "id": "apres-dots-d-openai-muse-arrive-en-france-meta-lance-ses-agents-autonomes-dans-l",
-   "title": "Après Dots d'OpenAI, Muse arrive en France: Meta lance ses agents autonomes dans la bataille de l'assistance IA au quotidien",
-   "url": "https://www.bfmtv.com/tech/intelligence-artificielle/apres-dots-d-open-ai-muse-arrive-en-france-meta-lance-ses-agents-autonomes-dans-la-bataille-de-l-assistance-ia-au-quotidien_AV-202612080122.html",
-   "summary": "Après une phase de rodage aux Etats-Unis, Muse, l'agent IA de Meta qui agit pour ses utilisateurs est désormais disponible en France, sur iOS et Android. Une semaine après le lancement de Dots, ses homologues chez OpenAI, Muse veut vous épauler au quotidien en se muant en véritable assistant pour gérer seul les tâches à votre place.",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/1MxynMapB7HwtxBDhC1Aw3d4t7g=/0x175:640x535/800x0/images/Meta-Muse-France-2397532.jpg",
+   "id": "bpifrance-entre-au-capital-du-groupe-data-major-dans-le-cadre-d-une-primo-ouvert",
+   "title": "Bpifrance entre au capital du groupe data-major, dans le cadre d'une primo ouverture menée de gré à gré, afin d'accompagner le groupe dans son développement et sa structuration",
+   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQb1YyQnNCQlVkeU5FRlkxbmxVV0hpaVN2UTl6RDR1dUY3RWY1a2NQQ0NzcG1ob3NVUTBFalRiM2NBcGRaS05NSXVReWNVcEUta3A5UHRuclJVMzdmMl9XUzdiMlI5aUU2RTFkV2ZPZnM1SEF6a1FMYWY5WEFYdGYwd2ZSa1BRVWhmcFpyNnY2UEZ2WVZ4c25lVmRnN3BDQUVKUVZocG83cXdjT2NJQk42QUtMMl96eEJzR2ZIVUxtbFR2SEhVZV8xOHJvOUVETWdDOFNLc2lyQVBTTFAtblBudy1HdzhYS2pENGhYTWFVZVY0YnRoU2ZTcnFEcHJWQXBlYUxZNEp1ek9WOXF4UDBkZnVEMk9zbGVaNHRCSHpyYlJxMlV1aXBybg?oc=5",
+   "summary": "",
    "sources": [
-    "BFM Tech",
-    "Clubic.com"
+    "Bpifrance | Presse"
    ],
    "articles": [
     {
-     "source": "BFM Tech",
-     "title": "Après Dots d'OpenAI, Muse arrive en France: Meta lance ses agents autonomes dans la bataille de l'assistance IA au quotidien",
-     "url": "https://www.bfmtv.com/tech/intelligence-artificielle/apres-dots-d-open-ai-muse-arrive-en-france-meta-lance-ses-agents-autonomes-dans-la-bataille-de-l-assistance-ia-au-quotidien_AV-202612080122.html"
+     "source": "Bpifrance | Presse",
+     "title": "Bpifrance entre au capital du groupe data-major, dans le cadre d'une primo ouverture menée de gré à gré, afin d'accompagner le groupe dans son développement et sa structuration",
+     "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQb1YyQnNCQlVkeU5FRlkxbmxVV0hpaVN2UTl6RDR1dUY3RWY1a2NQQ0NzcG1ob3NVUTBFalRiM2NBcGRaS05NSXVReWNVcEUta3A5UHRuclJVMzdmMl9XUzdiMlI5aUU2RTFkV2ZPZnM1SEF6a1FMYWY5WEFYdGYwd2ZSa1BRVWhmcFpyNnY2UEZ2WVZ4c25lVmRnN3BDQUVKUVZocG83cXdjT2NJQk42QUtMMl96eEJzR2ZIVUxtbFR2SEhVZV8xOHJvOUVETWdDOFNLc2lyQVBTTFAtblBudy1HdzhYS2pENGhYTWFVZVY0YnRoU2ZTcnFEcHJWQXBlYUxZNEp1ek9WOXF4UDBkZnVEMk9zbGVaNHRCSHpyYlJxMlV1aXBybg?oc=5"
+    }
+   ],
+   "date": "2026-12-07T17:05:58.000Z",
+   "categories": [
+    "Levées de fonds",
+    "Politique & écosystème"
+   ],
+   "score": 9
+  },
+  {
+   "id": "soutenu-par-xavier-niel-le-moteur-de-recherche-francais-ibou-part-a-l-assaut-de-",
+   "title": "Soutenu par Xavier Niel, le moteur de recherche français Ibou part à l’assaut de Google",
+   "url": "https://siecledigital.fr/2026/12/08/soutenu-par-xavier-niel-le-moteur-de-recherche-francais-ibou-part-a-lassaut-de-google/",
+   "summary": "Disponible depuis le lundi 7 décembre, le nouveau moteur de recherche français Ibou compte bien faire concurrence à Google. Soutenu par Xavier Niel, il dispose de son propre index. Un nouveau moteur de recherche 100 % français Les internautes à la recherche d’alternatives à Google, qui prépare pour 2027 un moteur de recherche qui vous […]",
+   "image": "https://siecledigital.fr/wp-content/uploads/2026/12/3456197365-600x350.jpg",
+   "sources": [
+    "Siècle Digital",
+    "La Revue du Digital"
+   ],
+   "articles": [
+    {
+     "source": "Siècle Digital",
+     "title": "Soutenu par Xavier Niel, le moteur de recherche français Ibou part à l’assaut de Google",
+     "url": "https://siecledigital.fr/2026/12/08/soutenu-par-xavier-niel-le-moteur-de-recherche-francais-ibou-part-a-lassaut-de-google/"
     },
     {
-     "source": "Clubic.com",
-     "title": "Nvidia, Microsoft et OpenAI s’allient pour connecter la nouvelle génération d’agents IA",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV2VpcGVfaE9abUZjTkpseWx1aWx6dFJIeHRseDRVWkVyTzZ1b2dLbVZFdmRnV3I1TTNuanFvSGlQLThoNTJUMURkS2NjMzl2OXhicHhfT18td0hoMmMyQ0FuZ205MzJTWlF4MmxBRUs0N2Q5UXVjNHlkWnQxUnlQMXhVWWxxRWk0WHViWnV1UU8zTFFaRTlhNlRMQ0cxb2hjRWZGdG96OHExV3RTVk9UV29nRTNEdDNWdi11QVoyMVotNkg5Z1BjMDZyYw?oc=5"
+     "source": "La Revue du Digital",
+     "title": "Arlequin AI choisit Scaleway : la startup IA cofinancée et hébergée par Xavier Niel",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeUphN3NPWDdqZk41dFM3UUNBU3Q2aUw1T2VMWFdZT0l6ZDFLZ2JSU1gyZ2ZjNVlGaVFrbTRwVTFzY0pVTGpnUUY1YlBfWWtLUHc3ZDUzWGZBeXkyRHE5eXZDREdJaEVONDlCeGh5bWh1MDdyLWpXcmZ1XzduS1RDNTBFTlV5ZzFPQTJxQU5jY3YzT2FqUFlZeUhuWktoZXhwV3VoelFNcFJXRWctdzJNVW14QUxnZw?oc=5"
     }
    ],
    "brief": {
-    "essentiel": "Après une phase de rodage aux Etats-Unis, Muse, l'agent IA de Meta qui agit pour ses utilisateurs est désormais disponible en France, sur iOS et Android.",
+    "essentiel": "Disponible depuis le lundi 7 décembre, le nouveau moteur de recherche français Ibou compte bien faire concurrence à Google.",
     "points": [
-     "Une semaine après le lancement de Dots, ses homologues chez OpenAI, Muse veut vous épauler au quotidien en se muant en véritable assistant pour gérer seul les tâches à votre place."
+     "Soutenu par Xavier Niel, il dispose de son propre index.",
+     "Un nouveau moteur de recherche 100 % français Les internautes à la recherche d’alternatives à Google, qui prépare pour 2027 un moteur de recherche qui vous […]"
     ],
     "facts": []
    },
-   "date": "2026-12-08T06:32:59.000Z",
+   "date": "2026-12-07T15:16:56.000Z",
    "categories": [
     "IA"
    ],
-   "score": 8.6
+   "score": 8.8
+  },
+  {
+   "id": "face-a-la-multiplication-des-attaques-le-plan-de-la-filiere-cyber-francaise-pour",
+   "title": "Face à la multiplication des attaques, le plan de la filière cyber française pour peser sur la présidentielle",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObzRtZkpQUnkzc19aelQ1N2UtTTNDZ1ZDSXJDVmdzRmhiZWVoLVF3X3dZbXdoQjJCUkpSbXNXbTVhRlA5TmtIaFpNVlRVOXhyVWtpWXBocnQtaHo5bExYUlRILWpad2JXTnRVdlVxRTBHNnRVZlZna0wxcTQyVmtLVWlfS200RDNTRHRydkI0MHgyT2N5bGRLQmVZcE84M0EyNHhzU04yeEFyOFhMN0p1WHU4V0phREZFNWFQb2pqNHYyaFB4NUlBS0hPZThDNkZzbDZZUzkzOEs3dlVQTTg2VHZTME5obDgtSERaVGJZbkFwcUk?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Face à la multiplication des attaques, le plan de la filière cyber française pour peser sur la présidentielle",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObzRtZkpQUnkzc19aelQ1N2UtTTNDZ1ZDSXJDVmdzRmhiZWVoLVF3X3dZbXdoQjJCUkpSbXNXbTVhRlA5TmtIaFpNVlRVOXhyVWtpWXBocnQtaHo5bExYUlRILWpad2JXTnRVdlVxRTBHNnRVZlZna0wxcTQyVmtLVWlfS200RDNTRHRydkI0MHgyT2N5bGRLQmVZcE84M0EyNHhzU04yeEFyOFhMN0p1WHU4V0phREZFNWFQb2pqNHYyaFB4NUlBS0hPZThDNkZzbDZZUzkzOEs3dlVQTTg2VHZTME5obDgtSERaVGJZbkFwcUk?oc=5"
+    }
+   ],
+   "date": "2026-12-08T15:00:46.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 8.7
   },
   {
    "id": "quantique-quobly-porte-sa-serie-a-a-140-millions-d-euros-pour-industrialiser-son",
@@ -291,7 +411,57 @@
    "categories": [
     "Levées de fonds"
    ],
-   "score": 8.4
+   "score": 8.1
+  },
+  {
+   "id": "hugo-mercier-co-fondateur-de-l-agent-ia-twin-engage-dans-un-bras-de-fer-avec-met",
+   "title": "Hugo Mercier, co-fondateur de l’agent IA Twin, engagé dans un bras de fer avec Meta : «On va gagner»",
+   "url": "https://www.maddyness.com/2026/12/08/hugo-mercier-co-fondateur-de-lagent-ia-twin-engage-dans-un-bras-de-fer-avec-meta-on-va-gagner/",
+   "summary": "Hugo Mercier a eu la mauvaise surprise de recevoir un mail de Meta lui demandant de fermer l'assistant personnel Twin sur WhatsApp.",
+   "image": "https://www.maddyness.com/app/uploads/2026/12/Twin-scaled.jpg",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "Hugo Mercier, co-fondateur de l’agent IA Twin, engagé dans un bras de fer avec Meta : «On va gagner»",
+     "url": "https://www.maddyness.com/2026/12/08/hugo-mercier-co-fondateur-de-lagent-ia-twin-engage-dans-un-bras-de-fer-avec-meta-on-va-gagner/"
+    }
+   ],
+   "date": "2026-12-08T15:05:09.000Z",
+   "categories": [
+    "IA",
+    "Talents & nominations"
+   ],
+   "score": 7.7
+  },
+  {
+   "id": "mistral-crash-dynamics-crashtral-modele-de-base-physique",
+   "title": "Mistral Crash Dynamics (Crashtral) : modèle de base physique",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTEE2Qmdsa0VBd29kMWFQdUF3eE9FUmhBOVpSaWdsQXFrMi1mN2cycGJwc3pSeHdNNS1qMGxOek9FNW5TcU9VYnRrdlkwd0Jnd2NlQ2ZSUzB2cXBSVWJv?oc=5",
+   "summary": "",
+   "sources": [
+    "mistral.ai",
+    "Stéphane Larue News"
+   ],
+   "articles": [
+    {
+     "source": "mistral.ai",
+     "title": "Mistral Crash Dynamics (Crashtral) : modèle de base physique",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTEE2Qmdsa0VBd29kMWFQdUF3eE9FUmhBOVpSaWdsQXFrMi1mN2cycGJwc3pSeHdNNS1qMGxOek9FNW5TcU9VYnRrdlkwd0Jnd2NlQ2ZSUzB2cXBSVWJv?oc=5"
+    },
+    {
+     "source": "Stéphane Larue News",
+     "title": "Crashtral : l’IA de Mistral calcule un crash frontal en secondes, Stellantis la teste",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUzRXZ21tUFBvQ3VKUVkzS0lnMldzdnFwZm5XQkFSMnI2NkdnTmZiZTRQWmN2YWY4TXFKOGxxSVd3RWNMajFpZzNkWXE2dGJqYzVWeWFSN2M2eGZRWEpfX29meWpwOGtXR0dybWVXMjZvdFdrSmxXTkFKdm9JVm5OUFlDV3J1ZXUwZHRWRmotUUlhdW9ZaFlxbUUtVjF4YmpjWmQyWF8yekd2MXh1?oc=5"
+    }
+   ],
+   "date": "2026-12-07T07:18:45.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 7.7
   },
   {
    "id": "le-maroc-veut-attirer-sur-son-sol-l-un-des-plus-puissants-groupes-d-armement-bri",
@@ -318,7 +488,7 @@
    "categories": [
     "IA"
    ],
-   "score": 7.8
+   "score": 7.4
   },
   {
    "id": "visibilite-dans-les-ia-en-francais-les-moteurs-nomment-plus-de-marques-francaise",
@@ -348,78 +518,7 @@
     "IA",
     "Talents & nominations"
    ],
-   "score": 7.6
-  },
-  {
-   "id": "mistral-crash-dynamics-crashtral-modele-de-base-physique",
-   "title": "Mistral Crash Dynamics (Crashtral) : modèle de base physique",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTEE2Qmdsa0VBd29kMWFQdUF3eE9FUmhBOVpSaWdsQXFrMi1mN2cycGJwc3pSeHdNNS1qMGxOek9FNW5TcU9VYnRrdlkwd0Jnd2NlQ2ZSUzB2cXBSVWJv?oc=5",
-   "summary": "",
-   "sources": [
-    "mistral.ai",
-    "Stéphane Larue News"
-   ],
-   "articles": [
-    {
-     "source": "mistral.ai",
-     "title": "Mistral Crash Dynamics (Crashtral) : modèle de base physique",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTEE2Qmdsa0VBd29kMWFQdUF3eE9FUmhBOVpSaWdsQXFrMi1mN2cycGJwc3pSeHdNNS1qMGxOek9FNW5TcU9VYnRrdlkwd0Jnd2NlQ2ZSUzB2cXBSVWJv?oc=5"
-    },
-    {
-     "source": "Stéphane Larue News",
-     "title": "Crashtral : l’IA de Mistral calcule un crash frontal en secondes, Stellantis la teste",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUzRXZ21tUFBvQ3VKUVkzS0lnMldzdnFwZm5XQkFSMnI2NkdnTmZiZTRQWmN2YWY4TXFKOGxxSVd3RWNMajFpZzNkWXE2dGJqYzVWeWFSN2M2eGZRWEpfX29meWpwOGtXR0dybWVXMjZvdFdrSmxXTkFKdm9JVm5OUFlDV3J1ZXUwZHRWRmotUUlhdW9ZaFlxbUUtVjF4YmpjWmQyWF8yekd2MXh1?oc=5"
-    }
-   ],
-   "date": "2026-12-07T07:18:45.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 7.1
-  },
-  {
-   "id": "enquete-harmattan-ai-revelations-sur-la-maison-mere-cachee-dans-le-delaware-de-l",
-   "title": "Enquête Harmattan AI : révélations sur la maison mère cachée dans le Delaware de la licorne française",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNVVpXeENhWmJBNDRrVDVsVTkyU0ZRQkF0bUhRbUR4OVZoZmZraU5uNXBsbzU3NkNpSjN5Sy1Qck9nVDZzZDR4WWRTdWVZN3gzZWZTOEFBRlRBX1VzY0ZzTlh5dm9wR0FWa0twX25NUlNKanExdjl0a3BTbm02LU82dVExSWZqUVN2ZUZtZUFvMDB2R2JhUU9QMWJhSkRGbFFuQUFyUjBtM1MxYWlnV3pkdE9DREhSNDR4YXZxRFZZVVl6RXV4MzJ0WnBSYkxUMTJzOFBSYzVlZ2p6bGRuVV9pS2U1M1VPR1F3RGFLeXU1TGpURlh6OXd2SXBKMFIwYXNZOTNvNGZZUHZxZDBO?oc=5",
-   "summary": "",
-   "sources": [
-    "La Lettre"
-   ],
-   "articles": [
-    {
-     "source": "La Lettre",
-     "title": "Enquête Harmattan AI : révélations sur la maison mère cachée dans le Delaware de la licorne française",
-     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNVVpXeENhWmJBNDRrVDVsVTkyU0ZRQkF0bUhRbUR4OVZoZmZraU5uNXBsbzU3NkNpSjN5Sy1Qck9nVDZzZDR4WWRTdWVZN3gzZWZTOEFBRlRBX1VzY0ZzTlh5dm9wR0FWa0twX25NUlNKanExdjl0a3BTbm02LU82dVExSWZqUVN2ZUZtZUFvMDB2R2JhUU9QMWJhSkRGbFFuQUFyUjBtM1MxYWlnV3pkdE9DREhSNDR4YXZxRFZZVVl6RXV4MzJ0WnBSYkxUMTJzOFBSYzVlZ2p6bGRuVV9pS2U1M1VPR1F3RGFLeXU1TGpURlh6OXd2SXBKMFIwYXNZOTNvNGZZUHZxZDBO?oc=5"
-    }
-   ],
-   "date": "2026-12-07T05:20:00.000Z",
-   "categories": [
-    "Licornes & scale-ups",
-    "IA"
-   ],
-   "score": 7
-  },
-  {
-   "id": "france-s-prized-defence-unicorn-harmattan-ai-is-american-at-heart",
-   "title": "France's prized defence unicorn Harmattan AI is American at heart",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVThQNEdwdkx0LVhoRkNLd2MybHAzN3pYdVlHbTlUX1hLLUY2RUlPSnNGMHlKa0dHU2NHMGotYUlDZW1KdmN3MUdDWW42MV9MaVgxaF9fS3RfOEREdGxQd2hVNU9TSnB6Vlhjc3FGR0JrM3BCZ2MwTnhwQTFNVHc2VklpVlBGQ2tuY2dCbGtGTG1SOVdUeXVqbWhfckpoT3R1QUFILW1PYVhsNXZHR2VlajZNLURzMXkyTHFBR2ozNzdfaVlNVks1VnZsMkY?oc=5",
-   "summary": "",
-   "sources": [
-    "La Lettre"
-   ],
-   "articles": [
-    {
-     "source": "La Lettre",
-     "title": "France's prized defence unicorn Harmattan AI is American at heart",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVThQNEdwdkx0LVhoRkNLd2MybHAzN3pYdVlHbTlUX1hLLUY2RUlPSnNGMHlKa0dHU2NHMGotYUlDZW1KdmN3MUdDWW42MV9MaVgxaF9fS3RfOEREdGxQd2hVNU9TSnB6Vlhjc3FGR0JrM3BCZ2MwTnhwQTFNVHc2VklpVlBGQ2tuY2dCbGtGTG1SOVdUeXVqbWhfckpoT3R1QUFILW1PYVhsNXZHR2VlajZNLURzMXkyTHFBR2ozNzdfaVlNVks1VnZsMkY?oc=5"
-    }
-   ],
-   "date": "2026-12-07T05:20:00.000Z",
-   "categories": [
-    "Licornes & scale-ups",
-    "IA"
-   ],
-   "score": 7
+   "score": 7.2
   },
   {
    "id": "french-tech-a-droite-l-ia-est-un-levier-pour-economiser-des-postes-07-12",
@@ -514,6 +613,27 @@
    "score": 7
   },
   {
+   "id": "powerpoint-95-des-decideurs-utilisent-l-ia-mais-s-en-contentent-rarement-quand-l",
+   "title": "PowerPoint : 95 % des décideurs utilisent l’IA, mais s’en contentent rarement quand l’enjeu monte",
+   "url": "https://www.maddyness.com/2026/12/08/ia-presentations-professionnelles-decideurs/",
+   "summary": "",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "PowerPoint : 95 % des décideurs utilisent l’IA, mais s’en contentent rarement quand l’enjeu monte",
+     "url": "https://www.maddyness.com/2026/12/08/ia-presentations-professionnelles-decideurs/"
+    }
+   ],
+   "date": "2026-12-08T14:30:56.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 6.7
+  },
+  {
    "id": "le-french-tech-day-veut-mettre-toute-l-innovation-en-lumiere",
    "title": "Le French Tech Day veut mettre toute l’innovation en lumière",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUkU4cmFyeG83VWxEYW9PTFRTc1pYLVZVZmxMNVRQVFdyVHJkdjZzOEpZZS1lZ0Vvbl9ET2hjMGh6YXYyQkI1QTZiUld6UFVBTWZCRUVUbHFabWU2Tm1fdmp1TWVnUjd6SnE3aFlsTUZOQzZYa2dpN3lFVFJaanhfWjZtdGxGdXpQcVBmdElsalZHYVdubXVpNVNJWTVETzlCSXFiaUxnbVZUdlBvRk5zWTQwWF9Qdw?oc=5",
@@ -532,28 +652,28 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6.7
+   "score": 6.3
   },
   {
    "id": "french-tech-fundora-democratise-l-investissement-dans-le-non-cote-08-12",
    "title": "French Tech : Fundora démocratise l'investissement dans le non coté - 08/12",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTWJDbEQ4a0lFMHpyTkNxTi1hQkJSemJWU1ZmSnlqVUxWQUROYzI2ZHphaEluaHBMdzlDdFRLVF96OVZYWXhNNF9meEZIcUJFMzk1bi11dlVGUHVOWkhicjhkbUNlczNTV1Rxb25fZUo4ZENDNExKbDhUZWpJVUg4ajZQNUFUZ3ltQWVDVzRheXNMMWVCSzg0MzZlLW9Pc3BJQ1NEWUVJanp6TGV3a1dpWEQ4dlAzQ1l5OS1hM1pBMk5xdDhneFd5V19n?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNTR0NHVYWnhhNmo1cUtLTHdjQzdXQk8tVHVjTFhhSDB1QmVsTVRUODBBMzl3MWJyT3FEbmhwT3o0Y05qaHl5bklBWFZGS3FKQ2tFMmVfY0Q5VnhJRTVFOEdSLW9hb1VaM1Jrcm56eEs5aHgxeE05eFNPd29TUXRYOS01YkdwS0VESlJUWVYtYy1Mc291cWtOZmZhMDBHaTlzUlZzRGk5UlJZamJTZmJQY3ltOXNwazZ4bVV5S2ZhMmEzbXlOaHhua3R3VzI5bWZGTnNkdUxXSVFtZmJTZkhvcjFVdG5jQVV6TjU3MHlNRQ?oc=5",
    "summary": "",
    "sources": [
-    "Orange Actualités"
+    "BFM"
    ],
    "articles": [
     {
-     "source": "Orange Actualités",
+     "source": "BFM",
      "title": "French Tech : Fundora démocratise l'investissement dans le non coté - 08/12",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTWJDbEQ4a0lFMHpyTkNxTi1hQkJSemJWU1ZmSnlqVUxWQUROYzI2ZHphaEluaHBMdzlDdFRLVF96OVZYWXhNNF9meEZIcUJFMzk1bi11dlVGUHVOWkhicjhkbUNlczNTV1Rxb25fZUo4ZENDNExKbDhUZWpJVUg4ajZQNUFUZ3ltQWVDVzRheXNMMWVCSzg0MzZlLW9Pc3BJQ1NEWUVJanp6TGV3a1dpWEQ4dlAzQ1l5OS1hM1pBMk5xdDhneFd5V19n?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNTR0NHVYWnhhNmo1cUtLTHdjQzdXQk8tVHVjTFhhSDB1QmVsTVRUODBBMzl3MWJyT3FEbmhwT3o0Y05qaHl5bklBWFZGS3FKQ2tFMmVfY0Q5VnhJRTVFOEdSLW9hb1VaM1Jrcm56eEs5aHgxeE05eFNPd29TUXRYOS01YkdwS0VESlJUWVYtYy1Mc291cWtOZmZhMDBHaTlzUlZzRGk5UlJZamJTZmJQY3ltOXNwazZ4bVV5S2ZhMmEzbXlOaHhua3R3VzI5bWZGTnNkdUxXSVFtZmJTZkhvcjFVdG5jQVV6TjU3MHlNRQ?oc=5"
     }
    ],
-   "date": "2026-12-08T07:36:04.000Z",
+   "date": "2026-12-08T07:35:24.000Z",
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6.5
+   "score": 6.1
   },
   {
    "id": "saas-les-multiples-de-valorisation-des-entreprises-sans-ia-s-effondrent",
@@ -574,7 +694,7 @@
    "categories": [
     "IA"
    ],
-   "score": 6.4
+   "score": 6
   },
   {
    "id": "france-digitale-doit-changer-d-echelle",
@@ -601,7 +721,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6.1
+   "score": 6
   },
   {
    "id": "les-demarches-administratives-barometre-le-plus-honnete-de-la-vie-reelle-des-fra",
@@ -667,6 +787,48 @@
    "score": 6
   },
   {
+   "id": "il-fallait-jusqu-a-24-heures-pour-simuler-un-accident-de-voiture-une-intelligenc",
+   "title": "Il fallait jusqu'à 24 heures pour simuler un accident de voiture, une intelligence artificielle française promet de le faire en quelques secondes",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOajdMZXFraFJacnp5ZnlvV0ZqWnhDdnVvRHBTU2l5R1ZRZWNaR01jUzVucU1rVGpXLUx3bU9oVFZ2Ny03ZE1QZnlGVGpTd1ctZUMyS1ByTkVUbERqNGhLcVctcGF6QktOTVlEX3IwQlQ1OThfN2NFc0xxR0pZTzJDdU8teEFUQ1RySzRkeDM1UWpraFdyZ3dhNVZEWHRqUGRyZG1oNEFhaDliYWF4clZOazVrOURHNS1xcUlUWXY2elpEZWFJMU56bGotcjlqcGJzcnZBcTJ0U0s2YnVxb1RBV0FBY2xtbFdtYkVNbzRBY2FGMTB1QU9LYkxhb0Z1Y2V6VWM3ZDVSbnA2YjFKV0dxT0ZCSS1CRVJmQkE?oc=5",
+   "summary": "",
+   "sources": [
+    "Auto Plus"
+   ],
+   "articles": [
+    {
+     "source": "Auto Plus",
+     "title": "Il fallait jusqu'à 24 heures pour simuler un accident de voiture, une intelligence artificielle française promet de le faire en quelques secondes",
+     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOajdMZXFraFJacnp5ZnlvV0ZqWnhDdnVvRHBTU2l5R1ZRZWNaR01jUzVucU1rVGpXLUx3bU9oVFZ2Ny03ZE1QZnlGVGpTd1ctZUMyS1ByTkVUbERqNGhLcVctcGF6QktOTVlEX3IwQlQ1OThfN2NFc0xxR0pZTzJDdU8teEFUQ1RySzRkeDM1UWpraFdyZ3dhNVZEWHRqUGRyZG1oNEFhaDliYWF4clZOazVrOURHNS1xcUlUWXY2elpEZWFJMU56bGotcjlqcGJzcnZBcTJ0U0s2YnVxb1RBV0FBY2xtbFdtYkVNbzRBY2FGMTB1QU9LYkxhb0Z1Y2V6VWM3ZDVSbnA2YjFKV0dxT0ZCSS1CRVJmQkE?oc=5"
+    }
+   ],
+   "date": "2026-12-08T17:45:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 6
+  },
+  {
+   "id": "saint-lo-la-licorne-d-alma-part-en-campagne-pour-ouvrir-sa-premiere-boutique",
+   "title": "Saint-Lô. La Licorne d'Alma part en campagne pour ouvrir sa première boutique",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUFNSellJRHVxU2NOYjBxUVIyTF9PdkdhdGRxUTh4MDJuT2Y4c0Zha2Fyb3FLVnlscm14RWxDV0xydXVDX3lFMXlDQjdqNTE5UDR0UG1HYUZCOVpXeEt3VWUwZjNJbFBJd1l4aTdObnUtYWN5SUhqUDhfQjdRUUJ2ejVPWDhfRzhtMldzN2dtN3BKdDFIWWtLYXNpYWNwQWdic0ZyMWtDTTQ2NV9yT21pQnlfUGNSTVFPaVBuSXVKWGk?oc=5",
+   "summary": "",
+   "sources": [
+    "lamanchelibre.fr"
+   ],
+   "articles": [
+    {
+     "source": "lamanchelibre.fr",
+     "title": "Saint-Lô. La Licorne d'Alma part en campagne pour ouvrir sa première boutique",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUFNSellJRHVxU2NOYjBxUVIyTF9PdkdhdGRxUTh4MDJuT2Y4c0Zha2Fyb3FLVnlscm14RWxDV0xydXVDX3lFMXlDQjdqNTE5UDR0UG1HYUZCOVpXeEt3VWUwZjNJbFBJd1l4aTdObnUtYWN5SUhqUDhfQjdRUUJ2ejVPWDhfRzhtMldzN2dtN3BKdDFIWWtLYXNpYWNwQWdic0ZyMWtDTTQ2NV9yT21pQnlfUGNSTVFPaVBuSXVKWGk?oc=5"
+    }
+   ],
+   "date": "2026-12-08T11:17:00.000Z",
+   "categories": [
+    "Licornes & scale-ups"
+   ],
+   "score": 5.4
+  },
+  {
    "id": "presidentielle-2027-startupeurs-reveillez-vous",
    "title": "Présidentielle 2027 : « Startupeurs, réveillez-vous ! »",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb25aajBGV3UzOGJaZERsaVBXNmtUMTZmbnFLazNsWnN2TnhXcDB2QVdsbU9zckpnN09veVQ0M25rR0dMQ0hhYjhZaVZhNmw1NGMyZGswbEtGTDhMRFhxa3BhenRqTDk1MWdZa3ZZeFltTnJFR2Rrc1dfbDF6MHJMUzFveGExRVMwZzY5TFlWN013QWFRbmV0cEh5aWlXMHM?oc=5",
@@ -685,48 +847,28 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 5.6
+   "score": 5.2
   },
   {
-   "id": "consultants-et-freelances-organiser-son-activite-a-lyon",
-   "title": "Consultants et freelances : organiser son activité à Lyon",
-   "url": "https://www.frenchweb.fr/consultants-et-freelances-organiser-son-activite-a-lyon/900000099?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "id": "france-2030-cinq-ans-apres-les-premiers-chiffres-d-impact-donnent-du-poids-a-la-",
+   "title": "France 2030 : cinq ans après, les premiers chiffres d’impact donnent du poids à la promesse industrielle",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORXhnUTdXVHBDWjlqTG9aUzczVFlhdWVsXzM3b2JSNlFGMEx4R1I5TjRQSW5mWnB0SUJvWEs5V2stX3R5VGduazNPRDAzcnRLdFVTNy1oOV9mQzZsVWZHNzVsbnBOYXNRbUFXdFUyREJCWm5xWkRUejRLLXZZS3NneVhTQVFyQkdFWFc0VXZSSVpEdmtoV1FuNEhZeFd1UHYzTlctME9HU183X2tXWEZPenB5OWpWYmZROC1fbTNKd1VfVndnNDYzalBZeWk4Szd0VWloTmVWdw?oc=5",
    "summary": "",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/85edde287a9222319673081eb02dc916f1e810051941b264b4e199c9eca67e17.png",
    "sources": [
-    "FrenchWeb"
+    "Bpifrance"
    ],
    "articles": [
     {
-     "source": "FrenchWeb",
-     "title": "Consultants et freelances : organiser son activité à Lyon",
-     "url": "https://www.frenchweb.fr/consultants-et-freelances-organiser-son-activite-a-lyon/900000099?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+     "source": "Bpifrance",
+     "title": "France 2030 : cinq ans après, les premiers chiffres d’impact donnent du poids à la promesse industrielle",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORXhnUTdXVHBDWjlqTG9aUzczVFlhdWVsXzM3b2JSNlFGMEx4R1I5TjRQSW5mWnB0SUJvWEs5V2stX3R5VGduazNPRDAzcnRLdFVTNy1oOV9mQzZsVWZHNzVsbnBOYXNRbUFXdFUyREJCWm5xWkRUejRLLXZZS3NneVhTQVFyQkdFWFc0VXZSSVpEdmtoV1FuNEhZeFd1UHYzTlctME9HU183X2tXWEZPenB5OWpWYmZROC1fbTNKd1VfVndnNDYzalBZeWk4Szd0VWloTmVWdw?oc=5"
     }
    ],
-   "date": "2026-12-08T06:21:10.000Z",
-   "categories": [],
-   "score": 5.4
-  },
-  {
-   "id": "herault-tassadit-quivy-french-tech-mediterranee-passe-au-shaker-a-id",
-   "title": "Hérault - Tassadit Quivy (French Tech Méditerranée) passe au Shaker à ID",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUJEdU9nbHRYTmhlX2thUzhCRTV5UTczTjl2SEVSUU1yWlZVOW5CajRiR1hmQTdWWUFWdVg5RDV5QmZMdGtSb3FhU0JqV0t3YUhMN1pmSUd5UVFTYnc1WUI3V1A1TDB6aHdfLU9FUHNUdi1JTTZya09GSjU3aWw3Z2ZEQ2xiWjFkakp2MGZrV2dSVTZ5RXV6Nldn?oc=5",
-   "summary": "",
-   "sources": [
-    "La Lettre M"
-   ],
-   "articles": [
-    {
-     "source": "La Lettre M",
-     "title": "Hérault - Tassadit Quivy (French Tech Méditerranée) passe au Shaker à ID",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUJEdU9nbHRYTmhlX2thUzhCRTV5UTczTjl2SEVSUU1yWlZVOW5CajRiR1hmQTdWWUFWdVg5RDV5QmZMdGtSb3FhU0JqV0t3YUhMN1pmSUd5UVFTYnc1WUI3V1A1TDB6aHdfLU9FUHNUdi1JTTZya09GSjU3aWw3Z2ZEQ2xiWjFkakp2MGZrV2dSVTZ5RXV6Nldn?oc=5"
-    }
-   ],
-   "date": "2026-12-07T16:18:47.000Z",
+   "date": "2026-12-07T08:47:29.000Z",
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 5.2
+   "score": 5
   },
   {
    "id": "ai-overviews-ce-que-les-francais-nous-disent-vraiment",
@@ -758,42 +900,21 @@
    "score": 5
   },
   {
-   "id": "nucleaire-stellaria-renforce-sa-direction-avant-une-nouvelle-levee-de-fonds",
-   "title": "Nucléaire : Stellaria renforce sa direction avant une nouvelle levée de fonds",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT2ViWUx3X3ZXQno5VmlZX2E0MEhtcGJUNjBlTTdjMXl2SUFDZmVNRmNReHozaklGSmhwX2pNTldJMGtPdTgxQVRBMTBFLTM4Tk1kWThJeDJZT0JjR3BBazhFSkdIMlNqN3lNQUt1TkZBaGFUbzZpQ25pWDBoOElwd21QNHRjSkNIVGNTZFlnYkx5Q2VLZWxEcXpKcjFQd3c1UHNpcHNiVFhhbGo2YTZUX01LX3VfajA0NUNiZzFGSzEwMGY2N0E?oc=5",
+   "id": "herault-tassadit-quivy-french-tech-mediterranee-passe-au-shaker-a-id",
+   "title": "Hérault - Tassadit Quivy (French Tech Méditerranée) passe au Shaker à ID",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUJEdU9nbHRYTmhlX2thUzhCRTV5UTczTjl2SEVSUU1yWlZVOW5CajRiR1hmQTdWWUFWdVg5RDV5QmZMdGtSb3FhU0JqV0t3YUhMN1pmSUd5UVFTYnc1WUI3V1A1TDB6aHdfLU9FUHNUdi1JTTZya09GSjU3aWw3Z2ZEQ2xiWjFkakp2MGZrV2dSVTZ5RXV6Nldn?oc=5",
    "summary": "",
    "sources": [
-    "Lyon Entreprises [LE]"
+    "La Lettre M"
    ],
    "articles": [
     {
-     "source": "Lyon Entreprises [LE]",
-     "title": "Nucléaire : Stellaria renforce sa direction avant une nouvelle levée de fonds",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT2ViWUx3X3ZXQno5VmlZX2E0MEhtcGJUNjBlTTdjMXl2SUFDZmVNRmNReHozaklGSmhwX2pNTldJMGtPdTgxQVRBMTBFLTM4Tk1kWThJeDJZT0JjR3BBazhFSkdIMlNqN3lNQUt1TkZBaGFUbzZpQ25pWDBoOElwd21QNHRjSkNIVGNTZFlnYkx5Q2VLZWxEcXpKcjFQd3c1UHNpcHNiVFhhbGo2YTZUX01LX3VfajA0NUNiZzFGSzEwMGY2N0E?oc=5"
+     "source": "La Lettre M",
+     "title": "Hérault - Tassadit Quivy (French Tech Méditerranée) passe au Shaker à ID",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUJEdU9nbHRYTmhlX2thUzhCRTV5UTczTjl2SEVSUU1yWlZVOW5CajRiR1hmQTdWWUFWdVg5RDV5QmZMdGtSb3FhU0JqV0t3YUhMN1pmSUd5UVFTYnc1WUI3V1A1TDB6aHdfLU9FUHNUdi1JTTZya09GSjU3aWw3Z2ZEQ2xiWjFkakp2MGZrV2dSVTZ5RXV6Nldn?oc=5"
     }
    ],
-   "date": "2026-12-07T11:15:30.000Z",
-   "categories": [
-    "Levées de fonds"
-   ],
-   "score": 5
-  },
-  {
-   "id": "nimes-la-french-tech-mediterranee-donne-rendez-vous-aux-entrepreneurs-ce-jeudi",
-   "title": "NÎMES La French Tech Méditerranée donne rendez-vous aux entrepreneurs ce jeudi",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORUxmTldDVXNSMlk0Y0Q2U3pnbFhyMnhWczl6eEJOcGJrR2NTcFUwTkxOQnBGbHJJbTRnRjRfVk1CazRvWmNEVEsyZ0l1UFFaenZRekNETDlHMHBQZVBhOHRtZDVTbTJFek1GblhtNVM1N2p2UExweThTcDAxMmZhZUJTLVVrX2tLeWEyV1FxdjRYRFVtYVZNLU56WGZNVXM4ODFJTFRGck84MFZOVHFIdHZsUGxqQ21WTXNUZUxHT1FUQzg?oc=5",
-   "summary": "",
-   "sources": [
-    "www.objectifsud.fr"
-   ],
-   "articles": [
-    {
-     "source": "www.objectifsud.fr",
-     "title": "NÎMES La French Tech Méditerranée donne rendez-vous aux entrepreneurs ce jeudi",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORUxmTldDVXNSMlk0Y0Q2U3pnbFhyMnhWczl6eEJOcGJrR2NTcFUwTkxOQnBGbHJJbTRnRjRfVk1CazRvWmNEVEsyZ0l1UFFaenZRekNETDlHMHBQZVBhOHRtZDVTbTJFek1GblhtNVM1N2p2UExweThTcDAxMmZhZUJTLVVrX2tLeWEyV1FxdjRYRFVtYVZNLU56WGZNVXM4ODFJTFRGck84MFZOVHFIdHZsUGxqQ21WTXNUZUxHT1FUQzg?oc=5"
-    }
-   ],
-   "date": "2026-12-07T09:51:32.000Z",
+   "date": "2026-12-07T16:59:41.000Z",
    "categories": [
     "Politique & écosystème"
    ],
@@ -818,6 +939,26 @@
    "categories": [
     "Politique & écosystème"
    ],
+   "score": 5
+  },
+  {
+   "id": "consultants-et-freelances-organiser-son-activite-a-lyon",
+   "title": "Consultants et freelances : organiser son activité à Lyon",
+   "url": "https://www.frenchweb.fr/consultants-et-freelances-organiser-son-activite-a-lyon/900000099?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "summary": "",
+   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/85edde287a9222319673081eb02dc916f1e810051941b264b4e199c9eca67e17.png",
+   "sources": [
+    "FrenchWeb"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "Consultants et freelances : organiser son activité à Lyon",
+     "url": "https://www.frenchweb.fr/consultants-et-freelances-organiser-son-activite-a-lyon/900000099?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+    }
+   ],
+   "date": "2026-12-08T06:21:10.000Z",
+   "categories": [],
    "score": 5
   },
   {
@@ -850,6 +991,25 @@
    "score": 5
   },
   {
+   "id": "livraison-en-deux-heures-comment-shopopop-defie-les-geants-mondiaux-de-la-logist",
+   "title": "Livraison en deux heures : comment Shopopop défie les géants mondiaux de la logistique",
+   "url": "https://www.maddyness.com/2026/12/08/livraison-en-deux-heures-comment-shopopop-defie-les-geants-mondiaux-de-la-logistique/",
+   "summary": "",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "Livraison en deux heures : comment Shopopop défie les géants mondiaux de la logistique",
+     "url": "https://www.maddyness.com/2026/12/08/livraison-en-deux-heures-comment-shopopop-defie-les-geants-mondiaux-de-la-logistique/"
+    }
+   ],
+   "date": "2026-12-08T16:00:56.000Z",
+   "categories": [],
+   "score": 4.8
+  },
+  {
    "id": "copilot-gratuit-ou-business-a-18-4-ia-comparees",
    "title": "Copilot gratuit ou Business à 18 $ : 4 IA comparées",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT0s0M3F3eHFuazBmdUtfUy1seExaeDhPaWJhOFBkamZqNHk2V2FHdEFZYXUwd2ZiNmt3ZHJKZVdyUV9BYzVLZE52TlRyVzJXQk9ubmZHUVBzczlhVS0xZUZGOG9TMi10U183WjRBRUswSXJpT1M1aF9lNEhJS2ZoV19FZE1HR1BYSzRWMkFQYXdjVjhRcl9ic2ppLUNVOFBNRDRfS1Vn?oc=5",
@@ -868,7 +1028,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.9
+   "score": 4.6
   },
   {
    "id": "micron-se-retire-du-stockage-des-smartphones-apres-avoir-multiplie-par-10-ses-ve",
@@ -889,49 +1049,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.8
-  },
-  {
-   "id": "dans-une-simulation-des-robots-de-livraison-armes-ont-tire-sur-un-humain-gpt-5-6",
-   "title": "Dans une simulation, des robots de livraison armés ont tiré sur un humain : GPT-5.6 et Gemini 4 Neon ouvrent le feu, trois autres IA s'abstiennent",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPYWJTQWJjb1c1dy1QQWlPdk5TZ3FtTU1UU09CWG00WjUyRVFTaG9zcnJWWl9tX3dyeWVWenRnX3cxUEFqUDBmQ0loZlZBT3VCemVqeHh5Q1F5SFNXY3d1SWdzVTY3c19PRkFCd1ExT1dPUmQ1OE5MUlRNeTlkV2pxSFhVT1J6dHp6NEdnRE45Yk9yTFduQUNhdlMyekRXaG5kdWcyaHc0dVI2VGlyUmJ3OFEwREJ1b2pTTWpfUnZyV21MSWVTbjMzSGUwRlVTb1pmVGFacTh1UVM5R3pJeG9RbE00MDJJdUxYdzVUYk5WdWNNUDd4eXc4NzEyeEFtQUMtZElpcWU2NkpmTmFKQngzMkFIdW9NZw?oc=5",
-   "summary": "",
-   "sources": [
-    "Clubic.com"
-   ],
-   "articles": [
-    {
-     "source": "Clubic.com",
-     "title": "Dans une simulation, des robots de livraison armés ont tiré sur un humain : GPT-5.6 et Gemini 4 Neon ouvrent le feu, trois autres IA s'abstiennent",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPYWJTQWJjb1c1dy1QQWlPdk5TZ3FtTU1UU09CWG00WjUyRVFTaG9zcnJWWl9tX3dyeWVWenRnX3cxUEFqUDBmQ0loZlZBT3VCemVqeHh5Q1F5SFNXY3d1SWdzVTY3c19PRkFCd1ExT1dPUmQ1OE5MUlRNeTlkV2pxSFhVT1J6dHp6NEdnRE45Yk9yTFduQUNhdlMyekRXaG5kdWcyaHc0dVI2VGlyUmJ3OFEwREJ1b2pTTWpfUnZyV21MSWVTbjMzSGUwRlVTb1pmVGFacTh1UVM5R3pJeG9RbE00MDJJdUxYdzVUYk5WdWNNUDd4eXc4NzEyeEFtQUMtZElpcWU2NkpmTmFKQngzMkFIdW9NZw?oc=5"
-    }
-   ],
-   "date": "2026-12-08T11:45:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.8
-  },
-  {
-   "id": "les-deux-seuls-pays-au-monde-dans-l-ia-derriere-les-etats-unis-et-la-chine-pourq",
-   "title": "« Les deux seuls pays au monde » dans l’IA derrière les États-Unis et la Chine : pourquoi Macron se trompe",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWGtDV2doSkpXdHBYcVlsVU5JbkZFS3pKZDhDeC1fOFlGUDFPRjZGRVVSaDdvUGllNGpjOWxtNmVkWW81UERyWGNmMlBfSWFiTXdZOXBJMHcxXzNYZUxNWDE0LWJuaWtJSXl2TXNqazJHc2l0X2dXVFdPOWMtbEFSZTZ4bTU5QTZxdHhwNUhITUhUdVNhNHIxR0FUeTljREtqRU9GRWZCYmRuRHkzalROTHJCa3dkS0VvdmlENmhvdTF3R0x6NUFTTEh1ak9XeEZRMjVOaGxQaXhzMm8tR2VjQU9IYlR1VERPdkgxaHJrZzlwcDBWUE1IYTNNb2tETlNmclE?oc=5",
-   "summary": "",
-   "sources": [
-    "Frandroid"
-   ],
-   "articles": [
-    {
-     "source": "Frandroid",
-     "title": "« Les deux seuls pays au monde » dans l’IA derrière les États-Unis et la Chine : pourquoi Macron se trompe",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWGtDV2doSkpXdHBYcVlsVU5JbkZFS3pKZDhDeC1fOFlGUDFPRjZGRVVSaDdvUGllNGpjOWxtNmVkWW81UERyWGNmMlBfSWFiTXdZOXBJMHcxXzNYZUxNWDE0LWJuaWtJSXl2TXNqazJHc2l0X2dXVFdPOWMtbEFSZTZ4bTU5QTZxdHhwNUhITUhUdVNhNHIxR0FUeTljREtqRU9GRWZCYmRuRHkzalROTHJCa3dkS0VvdmlENmhvdTF3R0x6NUFTTEh1ak9XeEZRMjVOaGxQaXhzMm8tR2VjQU9IYlR1VERPdkgxaHJrZzlwcDBWUE1IYTNNb2tETlNmclE?oc=5"
-    }
-   ],
-   "date": "2026-12-08T10:26:27.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.7
+   "score": 4.4
   },
   {
    "id": "retail-tech-la-solution-face-au-blues-des-editeurs-saas",
@@ -950,7 +1068,7 @@
    ],
    "date": "2026-12-08T08:00:52.000Z",
    "categories": [],
-   "score": 4.5
+   "score": 4.1
   },
   {
    "id": "la-france-avance-ses-pions-dans-la-securite-de-l-ia",
@@ -971,59 +1089,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.5
-  },
-  {
-   "id": "assurance-en-ligne-ce-que-les-comparateurs-et-le-courtage-digital-changent-pour-",
-   "title": "Assurance en ligne : ce que les comparateurs et le courtage digital changent pour les consommateurs",
-   "url": "https://www.frenchweb.fr/assurance-en-ligne-ce-que-les-comparateurs-et-le-courtage-digital-changent-pour-les-consommateurs/900000098?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Comparer les contrats d'assurance depuis votre domicile est un avantage dont ont déjà profité bien des consommateurs. Entre les comparateurs en ligne et les courtiers digitaux, découvrez les outils à votre disposition pour trouver une couverture adaptée à votre profil.",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/842418ad09b86c4048a142c73de6701e7e50ed8a0efd1c4383cee4ec458527f5.png",
-   "sources": [
-    "FrenchWeb"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "Assurance en ligne : ce que les comparateurs et le courtage digital changent pour les consommateurs",
-     "url": "https://www.frenchweb.fr/assurance-en-ligne-ce-que-les-comparateurs-et-le-courtage-digital-changent-pour-les-consommateurs/900000098?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-    }
-   ],
-   "brief": {
-    "essentiel": "Comparer les contrats d'assurance depuis votre domicile est un avantage dont ont déjà profité bien des consommateurs.",
-    "points": [
-     "Entre les comparateurs en ligne et les courtiers digitaux, découvrez les outils à votre disposition pour trouver une couverture adaptée à votre profil."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-08T06:00:55.000Z",
-   "categories": [],
-   "score": 4.4
-  },
-  {
-   "id": "data-centers-apres-amazon-et-microsoft-meta-renonce-a-imposer-le-secret-aux-elus",
-   "title": "Data centers : après AMAZON et MICROSOFT, META renonce à imposer le secret aux élus",
-   "url": "https://www.frenchweb.fr/breaking-news/data-centers-apres-amazon-et-microsoft-meta-renonce-a-imposer-le-secret-aux-elus/3685fbb6-b50e-42c1-93b2-e2f01b6c1336?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "summary": "Data centers : après AMAZON et MICROSOFT, META renonce à imposer le secret aux élus",
-   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
-   "sources": [
-    "FrenchWeb"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "Data centers : après AMAZON et MICROSOFT, META renonce à imposer le secret aux élus",
-     "url": "https://www.frenchweb.fr/breaking-news/data-centers-apres-amazon-et-microsoft-meta-renonce-a-imposer-le-secret-aux-elus/3685fbb6-b50e-42c1-93b2-e2f01b6c1336?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
-    }
-   ],
-   "brief": {
-    "essentiel": "Data centers : après AMAZON et MICROSOFT, META renonce à imposer le secret aux élus",
-    "points": [],
-    "facts": []
-   },
-   "date": "2026-12-08T05:31:37.000Z",
-   "categories": [],
-   "score": 4.3
+   "score": 4.1
   },
   {
    "id": "en-sante-l-intelligence-artificielle-doit-rester-un-outil-jamais-un-arbitre",
@@ -1097,45 +1163,31 @@
    "score": 4
   },
   {
-   "id": "whop-vyro-agences-americaines-quelles-alternatives-francaises-pour-vos-campagnes",
-   "title": "Whop, Vyro, agences américaines : quelles alternatives françaises pour vos campagnes de clipping en 2027 ?",
-   "url": "https://www.frenchweb.fr/whop-vyro-agences-americaines-quelles-alternatives-francaises-pour-vos-campagnes-de-clipping-en-2027/900000094?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/abcfd2dfa19a96608f5becd847da3eb8a1488a6f7d84bb917bb392404e92ff31.png",
+   "id": "assurance-en-ligne-ce-que-les-comparateurs-et-le-courtage-digital-changent-pour-",
+   "title": "Assurance en ligne : ce que les comparateurs et le courtage digital changent pour les consommateurs",
+   "url": "https://www.frenchweb.fr/assurance-en-ligne-ce-que-les-comparateurs-et-le-courtage-digital-changent-pour-les-consommateurs/900000098?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "summary": "Comparer les contrats d'assurance depuis votre domicile est un avantage dont ont déjà profité bien des consommateurs. Entre les comparateurs en ligne et les courtiers digitaux, découvrez les outils à votre disposition pour trouver une couverture adaptée à votre profil.",
+   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/842418ad09b86c4048a142c73de6701e7e50ed8a0efd1c4383cee4ec458527f5.png",
    "sources": [
     "FrenchWeb"
    ],
    "articles": [
     {
      "source": "FrenchWeb",
-     "title": "Whop, Vyro, agences américaines : quelles alternatives françaises pour vos campagnes de clipping en 2027 ?",
-     "url": "https://www.frenchweb.fr/whop-vyro-agences-americaines-quelles-alternatives-francaises-pour-vos-campagnes-de-clipping-en-2027/900000094?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+     "title": "Assurance en ligne : ce que les comparateurs et le courtage digital changent pour les consommateurs",
+     "url": "https://www.frenchweb.fr/assurance-en-ligne-ce-que-les-comparateurs-et-le-courtage-digital-changent-pour-les-consommateurs/900000098?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
     }
    ],
-   "date": "2026-12-07T05:44:46.000Z",
+   "brief": {
+    "essentiel": "Comparer les contrats d'assurance depuis votre domicile est un avantage dont ont déjà profité bien des consommateurs.",
+    "points": [
+     "Entre les comparateurs en ligne et les courtiers digitaux, découvrez les outils à votre disposition pour trouver une couverture adaptée à votre profil."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-08T06:00:55.000Z",
    "categories": [],
    "score": 4
-  },
-  {
-   "id": "airbus-anticipe-une-facture-d-ia-multipliee-par-5-et-impose-un-plan-b-humain-a-l",
-   "title": "Airbus anticipe une facture d'IA multipliée par 5 et impose un plan B humain à la création de chaque agent",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdXJvVjZKNWswS0k4dFZOcW5Cd0FCUjN2SGd5ZDRjaFhVbzU5M0FVNjZ6d01UYm1sdGt1NElVSlJ3cHB4alVGeThCR1hVdWVHenQtVllIejhZX1hDU01WbWJUbk5fbkJXdF9rRGo2NlVJYUNlSnZCdk03d1ZoVDcwekN3V1Bpd053VXlmb3Q5Z180SldsV1gwT3BXMEpKakp4VjVhZGwwb3BqWkRIRFdCNzBPUzdyUkdUQnVvNjNmNVlRTmlMLTNnRzg4RV9FOGdNdDRaOVFlc1dKNEdoQTlNNkRzU2Qydw?oc=5",
-   "summary": "",
-   "sources": [
-    "Clubic.com"
-   ],
-   "articles": [
-    {
-     "source": "Clubic.com",
-     "title": "Airbus anticipe une facture d'IA multipliée par 5 et impose un plan B humain à la création de chaque agent",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdXJvVjZKNWswS0k4dFZOcW5Cd0FCUjN2SGd5ZDRjaFhVbzU5M0FVNjZ6d01UYm1sdGt1NElVSlJ3cHB4alVGeThCR1hVdWVHenQtVllIejhZX1hDU01WbWJUbk5fbkJXdF9rRGo2NlVJYUNlSnZCdk03d1ZoVDcwekN3V1Bpd053VXlmb3Q5Z180SldsV1gwT3BXMEpKakp4VjVhZGwwb3BqWkRIRFdCNzBPUzdyUkdUQnVvNjNmNVlRTmlMLTNnRzg4RV9FOGdNdDRaOVFlc1dKNEdoQTlNNkRzU2Qydw?oc=5"
-    }
-   ],
-   "date": "2026-12-07T16:27:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.2
   },
   {
    "id": "de-y-combinator-a-baseten-l-ascension-express-de-blaxel-soutenue-par-blast",
@@ -1154,28 +1206,7 @@
    ],
    "date": "2026-12-07T15:00:14.000Z",
    "categories": [],
-   "score": 3.1
-  },
-  {
-   "id": "arlequin-ai-choisit-scaleway-la-startup-ia-cofinancee-et-hebergee-par-xavier-nie",
-   "title": "Arlequin AI choisit Scaleway : la startup IA cofinancée et hébergée par Xavier Niel",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeUphN3NPWDdqZk41dFM3UUNBU3Q2aUw1T2VMWFdZT0l6ZDFLZ2JSU1gyZ2ZjNVlGaVFrbTRwVTFzY0pVTGpnUUY1YlBfWWtLUHc3ZDUzWGZBeXkyRHE5eXZDREdJaEVONDlCeGh5bWh1MDdyLWpXcmZ1XzduS1RDNTBFTlV5ZzFPQTJxQU5jY3YzT2FqUFlZeUhuWktoZXhwV3VoelFNcFJXRWctdzJNVW14QUxnZw?oc=5",
-   "summary": "",
-   "sources": [
-    "La Revue du Digital"
-   ],
-   "articles": [
-    {
-     "source": "La Revue du Digital",
-     "title": "Arlequin AI choisit Scaleway : la startup IA cofinancée et hébergée par Xavier Niel",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeUphN3NPWDdqZk41dFM3UUNBU3Q2aUw1T2VMWFdZT0l6ZDFLZ2JSU1gyZ2ZjNVlGaVFrbTRwVTFzY0pVTGpnUUY1YlBfWWtLUHc3ZDUzWGZBeXkyRHE5eXZDREdJaEVONDlCeGh5bWh1MDdyLWpXcmZ1XzduS1RDNTBFTlV5ZzFPQTJxQU5jY3YzT2FqUFlZeUhuWktoZXhwV3VoelFNcFJXRWctdzJNVW14QUxnZw?oc=5"
-    }
-   ],
-   "date": "2026-12-07T15:16:56.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.1
+   "score": 3
   },
   {
    "id": "se-lancer-dans-la-publicite-tiktok-avec-un-petit-budget-par-ou-commencer-quoi-te",
@@ -1197,21 +1228,21 @@
    "score": 3
   },
   {
-   "id": "deutsche-telekom-entre-chez-mistral-par-la-porte-de-service",
-   "title": "Deutsche Telekom entre chez Mistral par la porte de service",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc29tczBtWmdBalZpc3VnOWd3ZEF3bTE1elVvcmM5Sm0wMEprSW1TcURqNFdJLTRUU0ZKZmxpM05Nc0VsWHpoLUE0YjdBa2JubGYzcmtScTFOWGZVN2xneGhrTXp1SExNaFVRNVp3WTlveHRNYjJUQkI0eE5udHZyaVVFb1ZSRzVtTERDOGlvRkNLTXFydElJR2RNcUQwR3lmZHdsNi1Yc2wtQVczTUpn?oc=5",
+   "id": "les-deux-seuls-pays-au-monde-dans-l-ia-derriere-les-etats-unis-et-la-chine-pourq",
+   "title": "« Les deux seuls pays au monde » dans l’IA derrière les États-Unis et la Chine : pourquoi Macron se trompe",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWGtDV2doSkpXdHBYcVlsVU5JbkZFS3pKZDhDeC1fOFlGUDFPRjZGRVVSaDdvUGllNGpjOWxtNmVkWW81UERyWGNmMlBfSWFiTXdZOXBJMHcxXzNYZUxNWDE0LWJuaWtJSXl2TXNqazJHc2l0X2dXVFdPOWMtbEFSZTZ4bTU5QTZxdHhwNUhITUhUdVNhNHIxR0FUeTljREtqRU9GRWZCYmRuRHkzalROTHJCa3dkS0VvdmlENmhvdTF3R0x6NUFTTEh1ak9XeEZRMjVOaGxQaXhzMm8tR2VjQU9IYlR1VERPdkgxaHJrZzlwcDBWUE1IYTNNb2tETlNmclE?oc=5",
    "summary": "",
    "sources": [
-    "La Lettre de l'Expansion"
+    "Frandroid"
    ],
    "articles": [
     {
-     "source": "La Lettre de l'Expansion",
-     "title": "Deutsche Telekom entre chez Mistral par la porte de service",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc29tczBtWmdBalZpc3VnOWd3ZEF3bTE1elVvcmM5Sm0wMEprSW1TcURqNFdJLTRUU0ZKZmxpM05Nc0VsWHpoLUE0YjdBa2JubGYzcmtScTFOWGZVN2xneGhrTXp1SExNaFVRNVp3WTlveHRNYjJUQkI0eE5udHZyaVVFb1ZSRzVtTERDOGlvRkNLTXFydElJR2RNcUQwR3lmZHdsNi1Yc2wtQVczTUpn?oc=5"
+     "source": "Frandroid",
+     "title": "« Les deux seuls pays au monde » dans l’IA derrière les États-Unis et la Chine : pourquoi Macron se trompe",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWGtDV2doSkpXdHBYcVlsVU5JbkZFS3pKZDhDeC1fOFlGUDFPRjZGRVVSaDdvUGllNGpjOWxtNmVkWW81UERyWGNmMlBfSWFiTXdZOXBJMHcxXzNYZUxNWDE0LWJuaWtJSXl2TXNqazJHc2l0X2dXVFdPOWMtbEFSZTZ4bTU5QTZxdHhwNUhITUhUdVNhNHIxR0FUeTljREtqRU9GRWZCYmRuRHkzalROTHJCa3dkS0VvdmlENmhvdTF3R0x6NUFTTEh1ak9XeEZRMjVOaGxQaXhzMm8tR2VjQU9IYlR1VERPdkgxaHJrZzlwcDBWUE1IYTNNb2tETlNmclE?oc=5"
     }
    ],
-   "date": "2026-12-07T04:55:00.000Z",
+   "date": "2026-12-07T09:15:28.000Z",
    "categories": [
     "IA"
    ],
@@ -1220,7 +1251,7 @@
   {
    "id": "cern-de-l-ia-nous-devons-mettre-des-efforts-et-de-l-argent-dans-le-developpement",
    "title": "Cern de l'IA : \"Nous devons mettre des efforts et de l'argent dans le développement de nos propres capacités\" (Anne Bouverot, CIANum)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jemZzTk5iOUEyWGRKQzFOZE51NlIwMmJudEw4OFpRdkpOOC1VWFViR3UwUG5uRE00dXIxMFFSSWFwZm9fVlBSMnM3aTladw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONkpOOExiY25PN095NlpyclRiM0xZSE5JNjZCZXJaZE9RVzZFVjA5T0hadGxhQVFhLUFIWXpIcWhHTU5aVTNnem14Y2R2Z05LdzduSXpUN2VMaDkzUTUtbHpFaG5Mb2hOV2xFU1M1T294cW1TMWVZZXI0S25hamxnZ3VxaG9iZGFZOWVfZ0Mxc2ZwN3NQcWdLT2lrbzA4NFladXB5SnkyNU1PVFFXc3J2cmE4T05FNFhtS05lNmg2bzczOU9RMkFmTTFlN2szanFENmRvSU9jWWJhMkVyRUxIRmFjTWRYbDhrWHRLVDBUNUpvYjhS?oc=5",
    "summary": "",
    "sources": [
     "AEF info"
@@ -1229,10 +1260,31 @@
     {
      "source": "AEF info",
      "title": "Cern de l'IA : \"Nous devons mettre des efforts et de l'argent dans le développement de nos propres capacités\" (Anne Bouverot, CIANum)",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jemZzTk5iOUEyWGRKQzFOZE51NlIwMmJudEw4OFpRdkpOOC1VWFViR3UwUG5uRE00dXIxMFFSSWFwZm9fVlBSMnM3aTladw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONkpOOExiY25PN095NlpyclRiM0xZSE5JNjZCZXJaZE9RVzZFVjA5T0hadGxhQVFhLUFIWXpIcWhHTU5aVTNnem14Y2R2Z05LdzduSXpUN2VMaDkzUTUtbHpFaG5Mb2hOV2xFU1M1T294cW1TMWVZZXI0S25hamxnZ3VxaG9iZGFZOWVfZ0Mxc2ZwN3NQcWdLT2lrbzA4NFladXB5SnkyNU1PVFFXc3J2cmE4T05FNFhtS05lNmg2bzczOU9RMkFmTTFlN2szanFENmRvSU9jWWJhMkVyRUxIRmFjTWRYbDhrWHRLVDBUNUpvYjhS?oc=5"
     }
    ],
    "date": "2026-12-07T07:00:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
+   "id": "airbus-anticipe-une-facture-d-ia-multipliee-par-5-et-impose-un-plan-b-humain-a-l",
+   "title": "Airbus anticipe une facture d'IA multipliée par 5 et impose un plan B humain à la création de chaque agent",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdXJvVjZKNWswS0k4dFZOcW5Cd0FCUjN2SGd5ZDRjaFhVbzU5M0FVNjZ6d01UYm1sdGt1NElVSlJ3cHB4alVGeThCR1hVdWVHenQtVllIejhZX1hDU01WbWJUbk5fbkJXdF9rRGo2NlVJYUNlSnZCdk03d1ZoVDcwekN3V1Bpd053VXlmb3Q5Z180SldsV1gwT3BXMEpKakp4VjVhZGwwb3BqWkRIRFdCNzBPUzdyUkdUQnVvNjNmNVlRTmlMLTNnRzg4RV9FOGdNdDRaOVFlc1dKNEdoQTlNNkRzU2Qydw?oc=5",
+   "summary": "",
+   "sources": [
+    "Clubic.com"
+   ],
+   "articles": [
+    {
+     "source": "Clubic.com",
+     "title": "Airbus anticipe une facture d'IA multipliée par 5 et impose un plan B humain à la création de chaque agent",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdXJvVjZKNWswS0k4dFZOcW5Cd0FCUjN2SGd5ZDRjaFhVbzU5M0FVNjZ6d01UYm1sdGt1NElVSlJ3cHB4alVGeThCR1hVdWVHenQtVllIejhZX1hDU01WbWJUbk5fbkJXdF9rRGo2NlVJYUNlSnZCdk03d1ZoVDcwekN3V1Bpd053VXlmb3Q5Z180SldsV1gwT3BXMEpKakp4VjVhZGwwb3BqWkRIRFdCNzBPUzdyUkdUQnVvNjNmNVlRTmlMLTNnRzg4RV9FOGdNdDRaOVFlc1dKNEdoQTlNNkRzU2Qydw?oc=5"
+    }
+   ],
+   "date": "2026-12-07T16:27:00.000Z",
    "categories": [
     "IA"
    ],
