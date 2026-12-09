@@ -1,10 +1,10 @@
 {
  "date": "2026-12-09",
- "generatedAt": "2026-12-09T18:38:36.858Z",
+ "generatedAt": "2026-12-09T21:37:17.640Z",
  "windowHours": 36,
  "counts": {
-  "articles": 39,
-  "raw": 61,
+  "articles": 35,
+  "raw": 67,
   "media": 13
  },
  "scope": "eu",
@@ -13,7 +13,7 @@
   {
    "source": "City AM",
    "ok": true,
-   "items": 14
+   "items": 12
   },
   {
    "source": "EU-Startups",
@@ -38,12 +38,12 @@
   {
    "source": "Google News · European unicorn valuation",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 62
+   "items": 60
   },
   {
    "source": "Sifted",
@@ -52,8 +52,8 @@
   },
   {
    "source": "Tech.eu",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 20
   },
   {
    "source": "Tech.eu (via Google News)",
@@ -77,7 +77,7 @@
    "title": "Rivan Industries raises $100m Series B to scale synthetic gas production",
    "url": "https://www.uktech.news/climate-tech/rivan-industries-raises-100m-series-b-to-scale-synthetic-gas-production-20261209",
    "summary": "London-based synthetic fuels startup Rivan Industries has raised $100m in a Series B funding round led by Ribbit Capital. Hummingbird also joined the round, alongside existing investors Plural and IQ Capital. It takes the company’s total funding to $147m and comes eight months after its $34m Series A in April. Founded in 2024, Rivan builds […]",
-   "image": "https://www.uktech.news/wp-content/uploads/2026/12/rivan-founder-ceo-harvey-hodd-1.webp",
+   "image": "https://cdn.tech.eu/uploads/2026/12/smart-2-46.jpg",
    "sources": [
     "UKTN",
     "Tech.eu",
@@ -93,7 +93,7 @@
     {
      "source": "Tech.eu",
      "title": "Rivan Industries raises $100M",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JTk93YnZlTVkxbGd1dWFfNDI4bHZybndkSHA4U3o0dHBjOFJ0SWJyUWsyMHVNcGhldW42MlhUOEg3SGZ0RnJ6N3JVZER1N242TE1rTGhLak5fdTZ2cmd6MGszNTJINGs?oc=5"
+     "url": "https://tech.eu/2026/12/09/rivan-industries-raises-100m/"
     },
     {
      "source": "EU-Startups",
@@ -109,10 +109,10 @@
    "brief": {
     "essentiel": "London-based synthetic fuels startup Rivan Industries has raised $100m in a Series B funding round led by Ribbit Capital.",
     "points": [
+     "A UK startup which builds solar-powered plants to make synthetic natural gas today said it has raised $100m in a funding round.",
      "It takes the company’s total funding to $147m and comes eight months after its $34m Series A in April.",
-     "Hummingbird also joined the round, alongside existing investors Plural and IQ Capital.",
-     "Founded in 2024, Rivan builds modular systems that produce synthetic natural gas (SNG) using off-grid solar power.",
-     "The company says SNG works as a drop-in replacement for fossil gas, with no changes needed to existing infrastructure."
+     "This new funding round comes just months after Rivan closed its $34 million Series A in April this year, led by IQ Capital with support from Plural.",
+     "It brings Rivan’s total raised to date to $147 million."
     ],
     "facts": [
      {
@@ -133,7 +133,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 22.7
+   "score": 22.5
   },
   {
    "id": "5bn-european-scale-up-fund-takes-centre-stage-in-dublin",
@@ -177,7 +177,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 19
+   "score": 18.7
   },
   {
    "id": "uk-defence-tech-funding-hits-us-2-1-billion-in-2026-up-from-us-461-7-million",
@@ -198,30 +198,58 @@
    "categories": [
     "Funding"
    ],
-   "score": 18.4
+   "score": 18.2
   },
   {
-   "id": "ai-safety-startup-white-circle-raises-60m-at-500m-valuation",
-   "title": "AI safety startup White Circle raises $60m at $500m valuation",
-   "url": "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/",
-   "summary": "",
+   "id": "white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai",
+   "title": "White Circle raises $60M at a $500M valuation to build a control layer for AI",
+   "url": "https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai/",
+   "summary": "AI safety research lab and controlplatform White Circle has raised $60 million in a Series A funding round led byDST Global Partners, valuing the company at $500 million. The round also sawparticipati...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/whitecircle-featured-331.png",
    "sources": [
-    "Sifted",
-    "Tech.eu"
+    "Tech.eu",
+    "Sifted"
    ],
    "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "White Circle raises $60M at a $500M valuation to build a control layer for AI",
+     "url": "https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai/"
+    },
     {
      "source": "Sifted",
      "title": "AI safety startup White Circle raises $60m at $500m valuation",
      "url": "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/"
-    },
-    {
-     "source": "Tech.eu",
-     "title": "White Circle raises $60M at a $500M valuation to build a control layer for AI",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT3ktNTFFUzN2bWxUTHpmTlh5XzJQdTJJQXRWbnhpUW55QVJFR0hWM202d09aRndwRHJkVFhFbGZIb2o2U2hadThwSnRUSnBYNjRpejdqczBtcG42NWdmZzBUSGx4Y05TYVhvd2xTaW0ySm5sTm5Ud2xILVZ6bl9TZnBXbjJBd0RtMmxrSjJWQzBMNVJxVVB5SkRtNWdXNTZBdmlxbUpB?oc=5"
     }
    ],
-   "date": "2026-12-08T10:47:25.000Z",
+   "brief": {
+    "essentiel": "AI safety research lab and control platform White Circle has raised $60 million in a Series A funding round led by DST Global Partners , valuing the company at $500 million.",
+    "points": [
+     "The announcement comes less than seven months after White Circle announced its seed round.",
+     "The round also saw participation from BOND and QuantumLight, alongside returning investors Abstract, Saga VC, SV Angel and BoxGroup, among others.",
+     "Co-founded by Denis Shilov and Elena Iumagulova , White Circle helps enterprises test, align and supervise AI systems by combining in-house AI safety research, proprietary models and an enterprise control platform.",
+     "As AI systems evolve from generating content to performing autonomous tasks, enterprises face new challenges in monitoring and controlling their behaviour, particularly when these systems have access to sensitive data, critical infrastructure and external tools."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "$60M"
+     },
+     {
+      "key": "round",
+      "value": "Series A"
+     },
+     {
+      "key": "valuation",
+      "value": "$500 m"
+     },
+     {
+      "key": "investors",
+      "value": "DST Global Partners"
+     }
+    ]
+   },
+   "date": "2026-12-08T10:42:51.000Z",
    "categories": [
     "Funding",
     "Unicorns & scale-ups",
@@ -277,11 +305,11 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcTNPX3luOUZMdm4wRG5Tc29oNUVWcW85M2cyaGFwYUstSXZmWTFiX0I2eVpMLU05Zi1rcFpnTXZ5Vl8wR2Y0dWtaaFBuLVBHQ0luVkY2SGhTWU5QOTFoVXBnVk5DM3otV2tXY3AyYjFuOU5GeE00alF4QklzckUxTl9LUGw4WVVlMHdGMXlIcnlOcmgxNU5QaUk4UkZCQmZ6U2hBbHh2czhZLWhQX3NPYWJJUVc?oc=5",
    "summary": "",
    "sources": [
-    "Bloomberg.com"
+    "Bloomberg"
    ],
    "articles": [
     {
-     "source": "Bloomberg.com",
+     "source": "Bloomberg",
      "title": "Synthetic Gas Startup Raises $100 Million to Tackle Europe’s Energy Crisis",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcTNPX3luOUZMdm4wRG5Tc29oNUVWcW85M2cyaGFwYUstSXZmWTFiX0I2eVpMLU05Zi1rcFpnTXZ5Vl8wR2Y0dWtaaFBuLVBHQ0luVkY2SGhTWU5QOTFoVXBnVk5DM3otV2tXY3AyYjFuOU5GeE00alF4QklzckUxTl9LUGw4WVVlMHdGMXlIcnlOcmgxNU5QaUk4UkZCQmZ6U2hBbHh2czhZLWhQX3NPYWJJUVc?oc=5"
     }
@@ -290,13 +318,14 @@
    "categories": [
     "Funding"
    ],
-   "score": 13.9
+   "score": 13.7
   },
   {
    "id": "ai-data-infrastructure-startup-burger-index-secures-4m-in-seed-funding",
    "title": "AI data infrastructure startup Burger Index secures $4M in seed funding",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS01aR0gtZVR2b0JZNXBBbFRKOF9WNkJyeHRQZWMxTlpzdTRrYTg1TTNNdkdoaFc5Y0o4NFJVYzhrZm1BQU13ZWVnRjlZaXQzYmxTbzY4OTVTUG8xN1E2MjBYNVY1NFFfNDVCcENkRFpzRnJoUlpMT3Fyb0ZFUVpnWHExSzNuRlNKMk1UOVZLaEh4YlVzR2hNUS1NWVZmeE0?oc=5",
-   "summary": "",
+   "url": "https://tech.eu/2026/12/09/ai-data-infrastructure-startup-burger-index-secures-4m-in-seed-funding/",
+   "summary": "Burger Index, an AIdata infrastructure startup, has raised $4 million in a seed funding round ledby Vision Ventures, with participation from Sparking Capital and Optiscape.Founded by Wassim Berro and ...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/burgerindex-featured-145.png",
    "sources": [
     "Tech.eu",
     "EU-Startups"
@@ -305,7 +334,7 @@
     {
      "source": "Tech.eu",
      "title": "AI data infrastructure startup Burger Index secures $4M in seed funding",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS01aR0gtZVR2b0JZNXBBbFRKOF9WNkJyeHRQZWMxTlpzdTRrYTg1TTNNdkdoaFc5Y0o4NFJVYzhrZm1BQU13ZWVnRjlZaXQzYmxTbzY4OTVTUG8xN1E2MjBYNVY1NFFfNDVCcENkRFpzRnJoUlpMT3Fyb0ZFUVpnWHExSzNuRlNKMk1UOVZLaEh4YlVzR2hNUS1NWVZmeE0?oc=5"
+     "url": "https://tech.eu/2026/12/09/ai-data-infrastructure-startup-burger-index-secures-4m-in-seed-funding/"
     },
     {
      "source": "EU-Startups",
@@ -313,12 +342,35 @@
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOakVZdlVWTEs0SUpVYmxqdUw1ZFdSNVgwOFdNb3ZrTlkzZHhBR2V5Q2tleDBNMXh0cGR5eVI2V0xhTnp4MzdQSTJUYzNkYU5KbXhPdVBwRFhNWGNmcWw2M2s4b1FRcVBDM3p6bkc0cUVrOWxObEEyTHVUNm1CZ2FCQWNILUVjQURLcThUVExOUHJFOUN0VHZfTndYdFp1VVpYTGozdk5ObjRIa2ZDaGwwb1U0c3NzeUVPTHB0NGd1a2NoLWF5?oc=5"
     }
    ],
-   "date": "2026-12-09T07:03:00.000Z",
+   "brief": {
+    "essentiel": "Burger Index , an AI data infrastructure startup, has raised $4 million in a seed funding round led by Vision Ventures , with participation from Sparking Capital and Optiscape.",
+    "points": [
+     "Founded by Wassim Berro and Maurice Karam , Burger Index is developing a platform that enables businesses to access and query live and historical online food and grocery data through a single database.",
+     "As businesses increasingly use AI agents to access and analyse information, the availability of structured, reliable and continuously updated data becomes more important.",
+     "While online data provides businesses with insights into market trends, pricing and product availability, it remains fragmented across millions of websites and applications.",
+     "The new funding will support Burger Index’s expansion to 53 countries, further investment in its AI technology and global customer acquisition, with the US and UK identified as priority markets for growth."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "$4M"
+     },
+     {
+      "key": "round",
+      "value": "Seed"
+     },
+     {
+      "key": "investors",
+      "value": "Vision Ventures"
+     }
+    ]
+   },
+   "date": "2026-12-09T07:00:00.000Z",
    "categories": [
     "Funding",
     "AI"
    ],
-   "score": 13.2
+   "score": 13
   },
   {
    "id": "dutch-startup-latentworlds-raises-28-million-for-the-global-deployment-of-physic",
@@ -340,56 +392,14 @@
     "Funding",
     "AI"
    ],
-   "score": 11.7
-  },
-  {
-   "id": "hiccup-raises-42m-to-help-retail-brands-scale-internationally-with-ai",
-   "title": "HiCCUP raises $42M to help retail brands scale internationally with AI",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV2ZFYzVoY2JJS1Jfa3VtRG9nMDZSOHoxaEFEWmdGLVVid01nY1p4SFVRMEtoMktEa2dtSU9GRUM4VFRUZ3pJUktvN2R3ZEszUVlldUxISHU1SnJRWlcta2ZkRkV3TlR4Wi1LS1ZPOWltLVpseG0zQjZaM2g2TE8xQ0IzRmhHTVdpV1pycDIwU3VYVUV3bTZoU01qdlExQQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "HiCCUP raises $42M to help retail brands scale internationally with AI",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV2ZFYzVoY2JJS1Jfa3VtRG9nMDZSOHoxaEFEWmdGLVVid01nY1p4SFVRMEtoMktEa2dtSU9GRUM4VFRUZ3pJUktvN2R3ZEszUVlldUxISHU1SnJRWlcta2ZkRkV3TlR4Wi1LS1ZPOWltLVpseG0zQjZaM2g2TE8xQ0IzRmhHTVdpV1pycDIwU3VYVUV3bTZoU01qdlExQQ?oc=5"
-    }
-   ],
-   "date": "2026-12-08T09:17:41.000Z",
-   "categories": [
-    "Funding",
-    "AI"
-   ],
-   "score": 11
-  },
-  {
-   "id": "iqm-builds-on-nasdaq-debut-with-82-5m-capital-raise",
-   "title": "IQM builds on Nasdaq debut with €82.5M capital raise",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTEdEYmtzX1BSaTNNbjluMjZXUko5ZU5hZjNrTUdIZ0FZdTgtVGotQ29DZnlWSVYxNWNIeWJpVnVia3NyZXVTTXRKWXJNeHlvUHZaNjVxRGl2TWNqc0prNVliaFZzRUlzYk1rM0JiQVBENmI3ZXNVZXQ2d014QXo1ZkdXNTV2OXdl?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "IQM builds on Nasdaq debut with €82.5M capital raise",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTEdEYmtzX1BSaTNNbjluMjZXUko5ZU5hZjNrTUdIZ0FZdTgtVGotQ29DZnlWSVYxNWNIeWJpVnVia3NyZXVTTXRKWXJNeHlvUHZaNjVxRGl2TWNqc0prNVliaFZzRUlzYk1rM0JiQVBENmI3ZXNVZXQ2d014QXo1ZkdXNTV2OXdl?oc=5"
-    }
-   ],
-   "date": "2026-12-08T08:42:32.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 11
+   "score": 11.4
   },
   {
    "id": "amadeus-protocol-raises-8m-to-build-blockchain-infrastructure-for-agentic-financ",
    "title": "Amadeus Protocol raises $8M to build blockchain infrastructure for agentic finance",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWUd3MzlNUEdEazI3Rlo3MXJtTG12X0VONGl2aThGZ3kyODhvX0tSQlVibFFiOUo5WjBqeUVjNkhnX0VsYndjWEFMUmdBWW1TOExOaHRlaUN0SVRtSE0wMTFaRzlObW05NzlaaVlKNDh5VlhFWUlDLU5nRnVQVnkzcnJXTm9Ea29FQ3pGZHlCbGU0M2hPb01yRXBHb2oycmZlVThBZGZiM3VaYWJJVXc?oc=5",
-   "summary": "",
+   "url": "https://tech.eu/2026/12/09/amadeus-protocol-raises-8m-to-build-blockchain-infrastructure-for-agentic-finance/",
+   "summary": "Amadeus Protocol has raised $8 million in pre-seed and seed funding. The company is building blockchain infrastructure designed for autonomous AI agents, initially focused on agentic finance. Its tech...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-58-431.png",
    "sources": [
     "Tech.eu"
    ],
@@ -397,65 +407,167 @@
     {
      "source": "Tech.eu",
      "title": "Amadeus Protocol raises $8M to build blockchain infrastructure for agentic finance",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWUd3MzlNUEdEazI3Rlo3MXJtTG12X0VONGl2aThGZ3kyODhvX0tSQlVibFFiOUo5WjBqeUVjNkhnX0VsYndjWEFMUmdBWW1TOExOaHRlaUN0SVRtSE0wMTFaRzlObW05NzlaaVlKNDh5VlhFWUlDLU5nRnVQVnkzcnJXTm9Ea29FQ3pGZHlCbGU0M2hPb01yRXBHb2oycmZlVThBZGZiM3VaYWJJVXc?oc=5"
+     "url": "https://tech.eu/2026/12/09/amadeus-protocol-raises-8m-to-build-blockchain-infrastructure-for-agentic-finance/"
     }
    ],
-   "date": "2026-12-09T14:00:09.000Z",
+   "brief": {
+    "essentiel": "Amadeus Protocol has raised $8 million in pre-seed and seed funding.",
+    "points": [
+     "The company is building blockchain infrastructure designed for autonomous AI agents, initially focused on agentic finance.",
+     "The financing combines equity and tokens, with the current private round raised at a $40 million fully diluted valuation (FDV).",
+     "Its technology enables agents to independently, execute financial transactions, manage digital assets, interact with decentralised finance (DeFi) and operate across multiple blockchain networks while protecting sensitive information.",
+     "Founded in October 2024 by Dutch founders Leslie Kivit and Ivan Svirid, Amadeus has been live on mainnet since March 2025."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "$8M"
+     },
+     {
+      "key": "round",
+      "value": "Pre-seed"
+     }
+    ]
+   },
+   "date": "2026-12-09T14:00:00.000Z",
    "categories": [
     "Funding",
     "AI"
    ],
-   "score": 10.6
+   "score": 10.4
   },
   {
-   "id": "trame-labs-vision-for-ai-driven-finance-teams-attracts-4m-in-funding",
-   "title": "Trame Labs' vision for AI-driven finance teams attracts $4M in funding",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN2F4SjFqLTNTMk1Kamo5VnJnRWlXQ3ZHYThWMjZuVlNLT294azlBYlVPYVVYTERzS1RkRmMyQldoX2JOcmNLNW4xTWt1dHBQSjM1OElwTGlFOThta19hWWZWblNaQ3FueldsSjU3Y3UzcF9hM25XRUpGU3V0QlpwZzBjZkpSNTdEWWNVMHg4UTRpM2tUemtfNTdfZW8?oc=5",
-   "summary": "",
+   "id": "bigged-raises-1m-to-bring-quantitative-trading-techniques-to-social-media-advert",
+   "title": "Bigged raises $1M to bring quantitative trading techniques to social media advertising",
+   "url": "https://tech.eu/2026/12/09/bigged-raises-1m-to-bring-quantitative-trading-techniques-to-social-media-advertising/",
+   "summary": "Bigged, an AI startup developing advertisingtechnology for e-commerce brands, has raised $1 million in a pre-seed fundinground led by super{set}.Bigged applies quantitative modellingtechniques used in...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/bigged-featured-375.png",
    "sources": [
     "Tech.eu"
    ],
    "articles": [
     {
      "source": "Tech.eu",
-     "title": "Trame Labs' vision for AI-driven finance teams attracts $4M in funding",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN2F4SjFqLTNTMk1Kamo5VnJnRWlXQ3ZHYThWMjZuVlNLT294azlBYlVPYVVYTERzS1RkRmMyQldoX2JOcmNLNW4xTWt1dHBQSjM1OElwTGlFOThta19hWWZWblNaQ3FueldsSjU3Y3UzcF9hM25XRUpGU3V0QlpwZzBjZkpSNTdEWWNVMHg4UTRpM2tUemtfNTdfZW8?oc=5"
+     "title": "Bigged raises $1M to bring quantitative trading techniques to social media advertising",
+     "url": "https://tech.eu/2026/12/09/bigged-raises-1m-to-bring-quantitative-trading-techniques-to-social-media-advertising/"
     }
    ],
-   "date": "2026-12-08T08:01:01.000Z",
+   "brief": {
+    "essentiel": "Bigged , an AI startup developing advertising technology for e-commerce brands, has raised $1 million in a pre-seed funding round led by super{set} .",
+    "points": [
+     "Bigged has developed a proprietary video and image processing architecture trained on more than $230 million in annual e-commerce advertising spend on Meta and fine-tuned using each brand's account data.",
+     "Bigged currently works with e-commerce brands spending between $1 million and $10 million annually on Meta advertising.",
+     "As advertising costs rise and AI makes it easier to produce content at scale, identifying which ads are likely to perform well remains a challenge.",
+     "Bigged applies quantitative modelling techniques used in financial trading to social media advertising, helping e-commerce brands predict the performance of advertising content before launching campaigns on Meta."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "$1M"
+     },
+     {
+      "key": "round",
+      "value": "Pre-seed"
+     }
+    ]
+   },
+   "date": "2026-12-09T14:00:00.000Z",
    "categories": [
     "Funding",
     "AI"
    ],
-   "score": 10.5
+   "score": 10.4
   },
   {
-   "id": "donna-secures-12m-series-a-to-expand-its-ai-powered-field-sales-platform-globall",
-   "title": "Donna secures $12M Series A to expand its AI-powered field sales platform globally",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWm5zNjFvTDBCYnZEUTVpVXNLMFpST3JuNkJ6WHJzTFdnc2dYdHFmaVJtZnJlT2dZa2ZFckdrMDQ0TkstX05hblVFVWN0WnU4eFVZMEZDbnhBOVRPa3QtUlMtTUJfRTVTX2x2LUFxbTdhUlQyaWtSckVrOUtTVnBMNjlHc1I0Q1hNNmNLSXhSXzFJWjhVMy1JT1pGYlBYRlF1Xzg4Z1JOWVZsZ1Ixd0E?oc=5",
-   "summary": "",
+   "id": "dig-ventures-backs-encore-s-6m-round-to-advance-ai-driven-software-development",
+   "title": "DIG Ventures backs Encore's €6M round to advance AI-driven software development",
+   "url": "https://tech.eu/2026/12/09/dig-ventures-backs-encores-eur6m-round-to-advance-ai-driven-software-development/",
+   "summary": "Encore, a software developmentinfrastructure company, has raised an additional €6 million in a funding roundled by DIG Ventures, with participation from existing investors. The investmentbrings the co...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/encore-featured-363.png",
    "sources": [
     "Tech.eu"
    ],
    "articles": [
     {
      "source": "Tech.eu",
-     "title": "Donna secures $12M Series A to expand its AI-powered field sales platform globally",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWm5zNjFvTDBCYnZEUTVpVXNLMFpST3JuNkJ6WHJzTFdnc2dYdHFmaVJtZnJlT2dZa2ZFckdrMDQ0TkstX05hblVFVWN0WnU4eFVZMEZDbnhBOVRPa3QtUlMtTUJfRTVTX2x2LUFxbTdhUlQyaWtSckVrOUtTVnBMNjlHc1I0Q1hNNmNLSXhSXzFJWjhVMy1JT1pGYlBYRlF1Xzg4Z1JOWVZsZ1Ixd0E?oc=5"
+     "title": "DIG Ventures backs Encore's €6M round to advance AI-driven software development",
+     "url": "https://tech.eu/2026/12/09/dig-ventures-backs-encores-eur6m-round-to-advance-ai-driven-software-development/"
     }
    ],
-   "date": "2026-12-08T07:07:50.000Z",
+   "brief": {
+    "essentiel": "Encore , a software development infrastructure company, has raised an additional €6 million in a funding round led by DIG Ventures , with participation from existing investors.",
+    "points": [
+     "Trame Labs , a startup developing AI-powered infrastructure for finance teams, has raised $4 million in a funding round led by SISTAFUND , with participation from Passion Capital and Arāya Ventures .",
+     "The investment brings the company's total funding to €10 million and coincides with the launch of its new open-source Cloud SDK, designed to support agentic software development within organisations' own cloud environments.",
+     "While AI enables organisations to generate code faster, much of the time saved is often spent validating the output.",
+     "While AI has made it possible for finance teams to develop customised budgeting models, reporting tools and forecasting systems in hours rather than months, ensuring the accuracy and reliability of financial data remains a challenge."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "€6M"
+     },
+     {
+      "key": "investors",
+      "value": "DIG Ventures"
+     }
+    ]
+   },
+   "date": "2026-12-09T08:00:00.000Z",
    "categories": [
     "Funding",
     "AI"
    ],
-   "score": 9
+   "score": 10.3
+  },
+  {
+   "id": "danish-online-fraud-stopper-fraxis-raises-1m",
+   "title": "Danish online fraud stopper FRAXIS raises €1M",
+   "url": "https://tech.eu/2026/12/09/danish-online-fraud-stopper-fraxis-raises-1m/",
+   "summary": "A Danish startup which aims to detect online fraud proactively has raised €1m in funding, it said today.FRAXIS has raised the pre-seed funding from Danish early-stage VC PSV Tech, Denmark’s Technical ...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/smart-1-248.jpg",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Danish online fraud stopper FRAXIS raises €1M",
+     "url": "https://tech.eu/2026/12/09/danish-online-fraud-stopper-fraxis-raises-1m/"
+    }
+   ],
+   "brief": {
+    "essentiel": "A Danish startup which aims to detect online fraud proactively has raised €1m in funding, it said today.",
+    "points": [
+     "FRAXIS has raised the pre-seed funding from Danish early-stage VC PSV Tech, Denmark’s Technical University scaling hub DTU SkyFactory, and the Export and Investment Fund of Denmark.",
+     "FRAXIS has developed technology that warns consumers about fraud, such as fake online shops and phishing, and gives financial institutions information they can use to block payments to fraudsters.",
+     "FRAXIS says its technology, which works by leveraging AI to judge scam operators, can detect fraud in real-time.",
+     "It works by collecting real-time data from external sources, including its own anti-fraud app, to identify suspicious websites and the payment infrastructure used by fraudsters."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "€1M"
+     },
+     {
+      "key": "round",
+      "value": "Pre-seed"
+     }
+    ]
+   },
+   "date": "2026-12-09T09:16:00.000Z",
+   "categories": [
+    "Funding",
+    "Policy & ecosystem"
+   ],
+   "score": 10
   },
   {
    "id": "lynxight-raises-15m-to-help-prevent-drowning-with-ai",
    "title": "Lynxight raises $15M to help prevent drowning with AI",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX3BXZUJiOG80WllNeWFjdU9SYmlTamJ1b1RnOUhhS0JEbHVhSXBqU0RRY2NUQWdSNTRWWXNVXzFBMVUyaWRVcVJYYVU3WEU5NU40enpyZHJ4SkpuZHdtNkJ3QkVUZkpiYWxCTkxib2h6UjV5M3lDb2N1Y0ZhZDFHWVhpQnRLU1k?oc=5",
-   "summary": "",
+   "url": "https://tech.eu/2026/12/08/lynxight-raises-15m-to-help-prevent-drowning-with-ai/",
+   "summary": "Aquatic safety and operations company Lynxight has completed a $15 million investment led by US-based Egis Capital Partners, bringing its total funding raised in 2026 to nearly $20 million and its tot...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-55-261.png",
    "sources": [
     "Tech.eu"
    ],
@@ -463,32 +575,29 @@
     {
      "source": "Tech.eu",
      "title": "Lynxight raises $15M to help prevent drowning with AI",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX3BXZUJiOG80WllNeWFjdU9SYmlTamJ1b1RnOUhhS0JEbHVhSXBqU0RRY2NUQWdSNTRWWXNVXzFBMVUyaWRVcVJYYVU3WEU5NU40enpyZHJ4SkpuZHdtNkJ3QkVUZkpiYWxCTkxib2h6UjV5M3lDb2N1Y0ZhZDFHWVhpQnRLU1k?oc=5"
+     "url": "https://tech.eu/2026/12/08/lynxight-raises-15m-to-help-prevent-drowning-with-ai/"
     }
    ],
-   "date": "2026-12-08T15:17:13.000Z",
-   "categories": [
-    "Funding",
-    "AI"
-   ],
-   "score": 9
-  },
-  {
-   "id": "cellbricks-therapeutics-secures-additional-7m-to-advance-regenerative-medicine",
-   "title": "Cellbricks Therapeutics secures additional €7M to advance regenerative medicine",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTjVFcVZHRnJhNVdHMFBfNUJSak9paE9UczNCX3BWaDc4aUNXOE1fQ2M1R2JCV2R0NzBRbmk1TEtsVzA5eHpReGZnMkRkYnNZdzZVcVVrU0dOdEVLeEg2eDdLcF9zT1RLdHJhV3pIalBhcU1heS1KM3Uxb0ZlS0FZUVRlUFZlT0VlVVRiNDBoZlZzZzlGdnFfM2pxNFJlcjgzRzVoVDItRE5YRUZYaGc?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Cellbricks Therapeutics secures additional €7M to advance regenerative medicine",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTjVFcVZHRnJhNVdHMFBfNUJSak9paE9UczNCX3BWaDc4aUNXOE1fQ2M1R2JCV2R0NzBRbmk1TEtsVzA5eHpReGZnMkRkYnNZdzZVcVVrU0dOdEVLeEg2eDdLcF9zT1RLdHJhV3pIalBhcU1heS1KM3Uxb0ZlS0FZUVRlUFZlT0VlVVRiNDBoZlZzZzlGdnFfM2pxNFJlcjgzRzVoVDItRE5YRUZYaGc?oc=5"
-    }
-   ],
-   "date": "2026-12-08T08:22:25.000Z",
+   "brief": {
+    "essentiel": "Aquatic safety and operations company Lynxight has completed a $15 million investment led by US-based Egis Capital Partners, bringing its total funding raised in 2026 to nearly $20 million and its total funding to over $40 million.",
+    "points": [
+     "The latest round saw continued participation from existing investors including Champel Capital, Aristagora VC and Fluidra Ventures, the venture capital arm of global pool equipment leader Fluidra.",
+     "Designed for lifeguarded and non-lifeguarded commercial aquatic environments, Lynxight's technology analyses swimmer behaviour in real time, detecting potentially dangerous situations and alerting pool staff so they can respond quickly.",
+     "The system also provides operators with live data on pool activity, including swimmer counts, density and usage patterns, helping them optimise staffing and manage their facilities more efficiently.",
+     "\"We're proud to welcome Egis Capital Partners as our new lead investor, alongside the continued support of our existing investors,\" said David Kahani, CEO of Lynxight."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "$15M"
+     },
+     {
+      "key": "investors",
+      "value": "US-based Egis Capital Partners"
+     }
+    ]
+   },
+   "date": "2026-12-08T15:15:48.000Z",
    "categories": [
     "Funding",
     "AI"
@@ -515,55 +624,14 @@
     "Unicorns & scale-ups",
     "Policy & ecosystem"
    ],
-   "score": 8.8
-  },
-  {
-   "id": "bigged-raises-1m-to-bring-quantitative-trading-techniques-to-social-media-advert",
-   "title": "Bigged raises $1M to bring quantitative trading techniques to social media advertising",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVTFfNUpTRmRIVGU4ZFI4blprY1NOMW1qTnZxam5RbVAwc1d3R0UyN1I2R05MMFlQNEdJTmk2SEpTOGFjYUo1MjRaajJyd2hTa01QN21pRGpiU1Ixbndzd01XWU5DT0VDZDdXLU5mRFd5Q3NQRXZqSkJINjNSSnBfSEZHMXcxcTYyTUVGclJkU1lQV2dsVWZmc3ZtS2pfLXpEUzZBOTBELVcyOEtYZFFwU2lxQQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Bigged raises $1M to bring quantitative trading techniques to social media advertising",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVTFfNUpTRmRIVGU4ZFI4blprY1NOMW1qTnZxam5RbVAwc1d3R0UyN1I2R05MMFlQNEdJTmk2SEpTOGFjYUo1MjRaajJyd2hTa01QN21pRGpiU1Ixbndzd01XWU5DT0VDZDdXLU5mRFd5Q3NQRXZqSkJINjNSSnBfSEZHMXcxcTYyTUVGclJkU1lQV2dsVWZmc3ZtS2pfLXpEUzZBOTBELVcyOEtYZFFwU2lxQQ?oc=5"
-    }
-   ],
-   "date": "2026-12-09T14:00:36.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 8.6
-  },
-  {
-   "id": "danish-online-fraud-stopper-fraxis-raises-1m",
-   "title": "Danish online fraud stopper FRAXIS raises €1M",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83eDVQYUlRU1B6MHY0eDljRk1qYVpjOUg2LU8ybUtlSjlheUZzN2tEVF9KUHp3U3k1dndyXzRQbmNwS2pxaWhtcG5tNmR5dlI1YUJMQWMtMlQwNEQ1dXEyNWZ5MEVuRmJSTWVpOFRXME9uVzBsQ2VDV2wyeVk?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Danish online fraud stopper FRAXIS raises €1M",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83eDVQYUlRU1B6MHY0eDljRk1qYVpjOUg2LU8ybUtlSjlheUZzN2tEVF9KUHp3U3k1dndyXzRQbmNwS2pxaWhtcG5tNmR5dlI1YUJMQWMtMlQwNEQ1dXEyNWZ5MEVuRmJSTWVpOFRXME9uVzBsQ2VDV2wyeVk?oc=5"
-    }
-   ],
-   "date": "2026-12-09T09:17:36.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 8.2
+   "score": 8.5
   },
   {
    "id": "venture-kick-backs-fusionality-with-160k-to-advance-integrated-control-systems-f",
    "title": "Venture Kick backs Fusionality with €160K to advance integrated control systems for nuclear fusion",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTjNucVFSOUNaWkJXNExqZkV2TC1IMkhOakU0LXlSaDRSWE9DMjVFTy1TRDVaMU9yYThETEpUQmpVUUJWZWxfbXhFa19ZdmMtQ2xVcXFRQjhZZlZaVlFWODhjMjRMX2U1bTQwZ3VGVnN1Y1NwREZjRUFETlQ3cnlHQ0k1LWswdmY5Uko5X0MwWHROVGRXX0xOV3lGb0EzbDBIaWZydlBPemhjZHpvbFJ1cTdZd0VZWWVDVXp3SlpHZzItSGo5X1RZ?oc=5",
-   "summary": "",
+   "url": "https://tech.eu/2026/12/09/venture-kick-backs-fusionality-with-eur160k-to-advance-integrated-control-systems-for-nuclear-fusion/",
+   "summary": "Fusionality, an EPFL spin-off developing measurement, control and datasystems for nuclear fusion, has secured €160,000 (CHF 150,000) from Venture Kick. The additional funding follows the company's €3....",
+   "image": "https://cdn.tech.eu/uploads/2026/12/fusionality-featured1-236.png",
    "sources": [
     "Tech.eu"
    ],
@@ -571,34 +639,31 @@
     {
      "source": "Tech.eu",
      "title": "Venture Kick backs Fusionality with €160K to advance integrated control systems for nuclear fusion",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTjNucVFSOUNaWkJXNExqZkV2TC1IMkhOakU0LXlSaDRSWE9DMjVFTy1TRDVaMU9yYThETEpUQmpVUUJWZWxfbXhFa19ZdmMtQ2xVcXFRQjhZZlZaVlFWODhjMjRMX2U1bTQwZ3VGVnN1Y1NwREZjRUFETlQ3cnlHQ0k1LWswdmY5Uko5X0MwWHROVGRXX0xOV3lGb0EzbDBIaWZydlBPemhjZHpvbFJ1cTdZd0VZWWVDVXp3SlpHZzItSGo5X1RZ?oc=5"
+     "url": "https://tech.eu/2026/12/09/venture-kick-backs-fusionality-with-eur160k-to-advance-integrated-control-systems-for-nuclear-fusion/"
     }
    ],
-   "date": "2026-12-09T09:17:37.000Z",
+   "brief": {
+    "essentiel": "Fusionality , an EPFL spin-off developing measurement, control and data systems for nuclear fusion, has secured €160,000 (CHF 150,000) from Venture Kick .",
+    "points": [
+     "The additional funding follows the company's €3.2 million pre-seed round and will support its efforts to strengthen its presence in the emerging fusion supply chain.",
+     "The company was co-founded by Federico Felici (CEO) and Jonas Buchli (CTO), both former Google DeepMind researchers with academic backgrounds at EPFL and ETH Zurich.",
+     "As the fusion industry advances towards the development of working reactor prototypes, companies and research organisations require sophisticated systems to monitor plasma behaviour, analyse large volumes of data and maintain stable operating conditions in real time.",
+     "However, the limited availability of specialists and the engineering expertise required make developing these capabilities in-house challenging."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "€3.2 million"
+     },
+     {
+      "key": "round",
+      "value": "Pre-seed"
+     }
+    ]
+   },
+   "date": "2026-12-09T09:16:25.000Z",
    "categories": [
     "Funding"
-   ],
-   "score": 8.2
-  },
-  {
-   "id": "exclusive-uk-startup-hellobill-emerges-from-stealth-with-4-1-million-to-put-ai-i",
-   "title": "EXCLUSIVE: UK startup helloBill emerges from stealth with €4.1 million to put AI in charge of household bills",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRThHbTUtOW9CbWZhNmtwdldpYkk4VmNnTElZQUUwMHZMWTQyUUN3MU5QSnFWY25SMzBpQWtSTGw3S0RMbUJyaW42TW1ta0RmajIxdTJHaWZzV29TQmhRd0g4aF9CY0RlZGlJc0docElpVWxkOGt6Y3JNQkJoWG5tY0lGTTM2Y3J1azVLUkMzTzAwcHRjdFBJNDljcThZdDAxRHExQ2dKa1c0d0pGVmsybUthRjBOSXZ6TG05c3JhZW5FZjhUc2MyZlc4MEpXZVpzcnRmb3hCYkNjZlFsckE?oc=5",
-   "summary": "",
-   "sources": [
-    "EU-Startups"
-   ],
-   "articles": [
-    {
-     "source": "EU-Startups",
-     "title": "EXCLUSIVE: UK startup helloBill emerges from stealth with €4.1 million to put AI in charge of household bills",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRThHbTUtOW9CbWZhNmtwdldpYkk4VmNnTElZQUUwMHZMWTQyUUN3MU5QSnFWY25SMzBpQWtSTGw3S0RMbUJyaW42TW1ta0RmajIxdTJHaWZzV29TQmhRd0g4aF9CY0RlZGlJc0docElpVWxkOGt6Y3JNQkJoWG5tY0lGTTM2Y3J1azVLUkMzTzAwcHRjdFBJNDljcThZdDAxRHExQ2dKa1c0d0pGVmsybUthRjBOSXZ6TG05c3JhZW5FZjhUc2MyZlc4MEpXZVpzcnRmb3hCYkNjZlFsckE?oc=5"
-    }
-   ],
-   "date": "2026-12-08T08:00:33.000Z",
-   "categories": [
-    "Funding",
-    "AI"
    ],
    "score": 8
   },
@@ -632,7 +697,7 @@
     "AI",
     "People"
    ],
-   "score": 7.4
+   "score": 7.1
   },
   {
    "id": "uk-s-electrogenos-raises-7-3-million-in-seed-round-to-launch-abu-dhabi-plant",
@@ -653,7 +718,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 7.4
+   "score": 7.1
   },
   {
    "id": "everything-is-about-ai-except-ai-ai-is-about-power",
@@ -674,55 +739,14 @@
    "categories": [
     "AI"
    ],
-   "score": 6.3
-  },
-  {
-   "id": "the-local-invests-in-copenhagen-s-belong-europe",
-   "title": "The Local Invests in Copenhagen's Belong Europe",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWdDTnBTYmc0VUQ1TTNDWWNCTXJ4MENHVU93OGU5ZE1DT0FpRC1UN2FwZjUycmFtcDFCckZpZEtYYS1sWFNyZnBuak9zX19yUVJMbmgwb21RU190QWxhZEhiTWpJMEgyQjdkWmRVajFLbHprV1U4aVVlN0RjWkxCX01wWjFkcG54?oc=5",
-   "summary": "",
-   "sources": [
-    "Wisevoter"
-   ],
-   "articles": [
-    {
-     "source": "Wisevoter",
-     "title": "The Local Invests in Copenhagen's Belong Europe",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWdDTnBTYmc0VUQ1TTNDWWNCTXJ4MENHVU93OGU5ZE1DT0FpRC1UN2FwZjUycmFtcDFCckZpZEtYYS1sWFNyZnBuak9zX19yUVJMbmgwb21RU190QWxhZEhiTWpJMEgyQjdkWmRVajFLbHprV1U4aVVlN0RjWkxCX01wWjFkcG54?oc=5"
-    }
-   ],
-   "date": "2026-12-08T20:29:00.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 6.2
-  },
-  {
-   "id": "british-businesses-pare-back-investment-after-tax-bills-soar",
-   "title": "British businesses pare back investment after tax bills soar",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNVI4cXVyZFNxNTQ0ZjZhbnkyRUR6YTY5N2prUThCcEE1YkxBbmtNLWNHSmlDcGFaNjN4OUtrUXdwU09VXzdjbklqemRQVnd1cWV2VjAteG5DejU1eVQ5YV9hY3FRbVcxdmFCQ0VBcThGOHZXRkN0MGJGcUN0aXk5eUtkajBDb2NKd3dPZw?oc=5",
-   "summary": "",
-   "sources": [
-    "City AM"
-   ],
-   "articles": [
-    {
-     "source": "City AM",
-     "title": "British businesses pare back investment after tax bills soar",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNVI4cXVyZFNxNTQ0ZjZhbnkyRUR6YTY5N2prUThCcEE1YkxBbmtNLWNHSmlDcGFaNjN4OUtrUXdwU09VXzdjbklqemRQVnd1cWV2VjAteG5DejU1eVQ5YV9hY3FRbVcxdmFCQ0VBcThGOHZXRkN0MGJGcUN0aXk5eUtkajBDb2NKd3dPZw?oc=5"
-    }
-   ],
-   "date": "2026-12-09T07:29:42.000Z",
-   "categories": [
-    "Policy & ecosystem"
-   ],
-   "score": 6.1
+   "score": 6
   },
   {
    "id": "earlybird-appoints-ewa-kompowska-as-principal-eyeing-ai-infrastructure-and-untap",
    "title": "Earlybird appoints Ewa Kompowska as Principal, eyeing AI infrastructure and untapped founder talent in CEE",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWmxNTU1BamFDZ0hkTlBkMm9DWUtwUEE5XzQtZEFWR3VSZ3ZQd3c4YlVIUmNSdFpqT29oTnRJQ20tSHZnZlZfdThhWVplaEJsUjdFUTNaYkNpc3hjdGhHM2FuZ2tKeXliR3UtNXJjVU02RTFoRGVnUFllZVU5Qng3cTY5WEdPSzhtZEFTT200bHdOVjZZWWtvYUtDSDhwS2ZSQnlZMGhid3c2d183YnBzNDdCVDQ5VkpMYzFZempZQTdlUGhyNUpmWUswOTRfdw?oc=5",
-   "summary": "",
+   "url": "https://tech.eu/2026/12/08/earlybird-appoints-ewa-kompowska-as-principal-eyeing-ai-infrastructure-and-untapped-founder-talent-in-cee/",
+   "summary": "European venture capital firm Earlybird has appointed Ewa Kompowska as Principal in its London-based investment team. Having lived across six countries and three continents, Kompowska brings an intern...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-52-371.png",
    "sources": [
     "Tech.eu"
    ],
@@ -730,10 +754,20 @@
     {
      "source": "Tech.eu",
      "title": "Earlybird appoints Ewa Kompowska as Principal, eyeing AI infrastructure and untapped founder talent in CEE",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWmxNTU1BamFDZ0hkTlBkMm9DWUtwUEE5XzQtZEFWR3VSZ3ZQd3c4YlVIUmNSdFpqT29oTnRJQ20tSHZnZlZfdThhWVplaEJsUjdFUTNaYkNpc3hjdGhHM2FuZ2tKeXliR3UtNXJjVU02RTFoRGVnUFllZVU5Qng3cTY5WEdPSzhtZEFTT200bHdOVjZZWWtvYUtDSDhwS2ZSQnlZMGhid3c2d183YnBzNDdCVDQ5VkpMYzFZempZQTdlUGhyNUpmWUswOTRfdw?oc=5"
+     "url": "https://tech.eu/2026/12/08/earlybird-appoints-ewa-kompowska-as-principal-eyeing-ai-infrastructure-and-untapped-founder-talent-in-cee/"
     }
    ],
-   "date": "2026-12-08T10:27:24.000Z",
+   "brief": {
+    "essentiel": "European venture capital firm Earlybird has appointed Ewa Kompowska as Principal in its London-based investment team.",
+    "points": [
+     "Prior to joining Earlybird, Ewa was a VP on RTP Global ’s investment team, where she invested across AI/ML, B2B SaaS and fintech.",
+     "Having lived across six countries and three continents, Kompowska brings an international perspective to early-stage investing, with experience supporting startups expanding across Europe and into the US.",
+     "She worked closely with European and immigrant founders building businesses in the US, as well as European companies expanding internationally.",
+     "Before VC, Ewa was a Corporate Development Manager at Farfetch, where she focused on M&A and capital raises to support the company’s long-term growth strategy, while working closely with the innovation team on tech partnerships to enhance customer experience and conversion."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-08T10:26:40.000Z",
    "categories": [
     "AI",
     "People"
@@ -783,6 +817,48 @@
    "score": 6
   },
   {
+   "id": "the-local-invests-in-copenhagen-s-belong-europe",
+   "title": "The Local Invests in Copenhagen's Belong Europe",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWdDTnBTYmc0VUQ1TTNDWWNCTXJ4MENHVU93OGU5ZE1DT0FpRC1UN2FwZjUycmFtcDFCckZpZEtYYS1sWFNyZnBuak9zX19yUVJMbmgwb21RU190QWxhZEhiTWpJMEgyQjdkWmRVajFLbHprV1U4aVVlN0RjWkxCX01wWjFkcG54?oc=5",
+   "summary": "",
+   "sources": [
+    "Wisevoter"
+   ],
+   "articles": [
+    {
+     "source": "Wisevoter",
+     "title": "The Local Invests in Copenhagen's Belong Europe",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWdDTnBTYmc0VUQ1TTNDWWNCTXJ4MENHVU93OGU5ZE1DT0FpRC1UN2FwZjUycmFtcDFCckZpZEtYYS1sWFNyZnBuak9zX19yUVJMbmgwb21RU190QWxhZEhiTWpJMEgyQjdkWmRVajFLbHprV1U4aVVlN0RjWkxCX01wWjFkcG54?oc=5"
+    }
+   ],
+   "date": "2026-12-08T20:29:00.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 6
+  },
+  {
+   "id": "british-businesses-pare-back-investment-after-tax-bills-soar",
+   "title": "British businesses pare back investment after tax bills soar",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNVI4cXVyZFNxNTQ0ZjZhbnkyRUR6YTY5N2prUThCcEE1YkxBbmtNLWNHSmlDcGFaNjN4OUtrUXdwU09VXzdjbklqemRQVnd1cWV2VjAteG5DejU1eVQ5YV9hY3FRbVcxdmFCQ0VBcThGOHZXRkN0MGJGcUN0aXk5eUtkajBDb2NKd3dPZw?oc=5",
+   "summary": "",
+   "sources": [
+    "City AM"
+   ],
+   "articles": [
+    {
+     "source": "City AM",
+     "title": "British businesses pare back investment after tax bills soar",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNVI4cXVyZFNxNTQ0ZjZhbnkyRUR6YTY5N2prUThCcEE1YkxBbmtNLWNHSmlDcGFaNjN4OUtrUXdwU09VXzdjbklqemRQVnd1cWV2VjAteG5DejU1eVQ5YV9hY3FRbVcxdmFCQ0VBcThGOHZXRkN0MGJGcUN0aXk5eUtkajBDb2NKd3dPZw?oc=5"
+    }
+   ],
+   "date": "2026-12-09T07:29:42.000Z",
+   "categories": [
+    "Policy & ecosystem"
+   ],
+   "score": 5.8
+  },
+  {
    "id": "cofounder-conflict-spirals-fast-here-s-what-it-costs",
    "title": "Cofounder conflict spirals fast. Here's what it costs",
    "url": "https://sifted.eu/articles/cofounder-conflict-spirals-cost/",
@@ -801,7 +877,7 @@
    "categories": [
     "People"
    ],
-   "score": 5.3
+   "score": 5.1
   },
   {
    "id": "the-risk-is-whether-the-company-reaches-the-next-round-at-all-fintech-s-new-fund",
@@ -827,8 +903,9 @@
   {
    "id": "neural-concept-brings-ai-native-engineering-to-japan-s-industrial-heartland",
    "title": "Neural Concept brings AI-native engineering to Japan’s industrial heartland",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNURoMFN0M3BWNnZnTWtqTXhESzE5VTNjc2hIbGpjczV5UGNKWU92QXduYlowV3pkWnZ4MkdPMGlSSHRISkVPcDBlMFFKb0tuaXNreThvc3R5RGI4N3lrb0UzZk1heHdpNUFrVkMtcXNkdndrQjN4emNPZjdDS0l6MkJzalFOMzlXRzYxYWZQbFVqOFJqUGQ1cFN3ZklWVDN1UkFkMg?oc=5",
-   "summary": "",
+   "url": "https://tech.eu/2026/12/08/neural-concept-brings-ai-native-engineering-to-japans-industrial-heartland/",
+   "summary": "Swiss AI-native engineering company Neural Concept has opened an office in Japan, the world’s fourth-largest automotive market, with a new office and growing team based in Tokyo. Following the compan...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-54-377.png",
    "sources": [
     "Tech.eu"
    ],
@@ -836,10 +913,20 @@
     {
      "source": "Tech.eu",
      "title": "Neural Concept brings AI-native engineering to Japan’s industrial heartland",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNURoMFN0M3BWNnZnTWtqTXhESzE5VTNjc2hIbGpjczV5UGNKWU92QXduYlowV3pkWnZ4MkdPMGlSSHRISkVPcDBlMFFKb0tuaXNreThvc3R5RGI4N3lrb0UzZk1heHdpNUFrVkMtcXNkdndrQjN4emNPZjdDS0l6MkJzalFOMzlXRzYxYWZQbFVqOFJqUGQ1cFN3ZklWVDN1UkFkMg?oc=5"
+     "url": "https://tech.eu/2026/12/08/neural-concept-brings-ai-native-engineering-to-japans-industrial-heartland/"
     }
    ],
-   "date": "2026-12-08T14:57:34.000Z",
+   "brief": {
+    "essentiel": "Swiss AI-native engineering company Neural Concept has opened an office in Japan, the world’s fourth-largest automotive market, with a new office and growing team based in Tokyo.",
+    "points": [
+     "Following the company’s expansion in South Korea and India, the Japan launch extends Neural Concept’s local footprint in Asia-Pacific, a region that now accounts for 20 per cent of its global workforce, and builds on established commercial activity in the country.",
+     "Check out our earlier interview with Pierre Baqué, CEO and co-founder at Neural Concept.",
+     "Neural Concept already supports around 30 Japanese companies, most of them in the automotive industry, in adopting Engineering AI to address these challenges.",
+     "Japan is home to one of the world's most sophisticated engineering and manufacturing ecosystems."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-08T14:55:35.000Z",
    "categories": [
     "AI"
    ],
@@ -848,8 +935,9 @@
   {
    "id": "how-lumen-turned-an-assistive-technology-challenge-into-a-physical-ai-opportunit",
    "title": "How .lumen turned an assistive technology challenge into a physical AI opportunity",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXlWTXRRUzdqcElBVk9CQlFacU12VzZGc1EteW9YOXJhS0NyRzJyYnFQZU9LOEt3Z1FiNTNJRkR4Z1ZZZkdBaWdFM3AzTWNwRnNSYjJ2V1J3amplbzlfQjFkeHVGMTVjcVpJai15TERMX0tBV1lJY2JYb0xNelRYclhJTUZnSHpkX255T0tZcXpNaWlJMXVyVGNnT2J5UElZLXlZcXJjZFFISGpsaGc?oc=5",
-   "summary": "",
+   "url": "https://tech.eu/2026/12/08/how-lumen-turned-an-assistive-technology-challenge-into-a-physical-ai-opportunity/",
+   "summary": "It's not every day I get to speak to a founder whose efforts to solve a longstanding challenge in assistive technology have opened up commercial opportunities in an entirely different industry. Cornel...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-51-60.png",
    "sources": [
     "Tech.eu"
    ],
@@ -857,10 +945,20 @@
     {
      "source": "Tech.eu",
      "title": "How .lumen turned an assistive technology challenge into a physical AI opportunity",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXlWTXRRUzdqcElBVk9CQlFacU12VzZGc1EteW9YOXJhS0NyRzJyYnFQZU9LOEt3Z1FiNTNJRkR4Z1ZZZkdBaWdFM3AzTWNwRnNSYjJ2V1J3amplbzlfQjFkeHVGMTVjcVpJai15TERMX0tBV1lJY2JYb0xNelRYclhJTUZnSHpkX255T0tZcXpNaWlJMXVyVGNnT2J5UElZLXlZcXJjZFFISGpsaGc?oc=5"
+     "url": "https://tech.eu/2026/12/08/how-lumen-turned-an-assistive-technology-challenge-into-a-physical-ai-opportunity/"
     }
    ],
-   "date": "2026-12-08T11:01:15.000Z",
+   "brief": {
+    "essentiel": "It's not every day I get to speak to a founder whose efforts to solve a longstanding challenge in assistive technology have opened up commercial opportunities in an entirely different industry.",
+    "points": [
+     "Cornel Amariei is the CEO and co-founder of Romanian deeptech company .lumen , which brings autonomous driving capabilities to pedestrian mobility for blind and visually impaired people.",
+     "Its flagship glasses combine computer vision, 3D environmental mapping, autonomous path planning and patented haptic feedback to replicate key functions of a guide dog.",
+     "But in solving one of the most complex challenges in assistive technology, .lumen inadvertently developed something with much broader commercial applications: a physical AI platform capable of navigating both humans and robots through unstructured environments.",
+     "Rather than simply identifying obstacles or describing surroundings, the technology actively guides users along safe walking paths through directional vibrations on the forehead."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-08T11:00:00.000Z",
    "categories": [
     "AI"
    ],
@@ -904,7 +1002,37 @@
    ],
    "date": "2026-12-09T05:00:23.000Z",
    "categories": [],
-   "score": 4.7
+   "score": 4.4
+  },
+  {
+   "id": "nato-diana-brings-six-spacetech-companies-together-for-first-in-orbit-demonstrat",
+   "title": "NATO DIANA brings six spacetech companies together for first in-orbit demonstration mission",
+   "url": "https://tech.eu/2026/12/09/nato-diana-brings-six-spacetech-companies-together-for-first-in-orbit-demonstration-mission/",
+   "summary": "Today it was revealed that six companies from NATO DIANA’s 2026 Resilient Space Operations cohort will test their technologies in space. Testing new hardware in orbit is expensive and difficult for a...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-61-991.png",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "NATO DIANA brings six spacetech companies together for first in-orbit demonstration mission",
+     "url": "https://tech.eu/2026/12/09/nato-diana-brings-six-spacetech-companies-together-for-first-in-orbit-demonstration-mission/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Today it was revealed that six companies from NATO DIANA ’s 2026 Resilient Space Operations cohort will test their technologies in space.",
+    "points": [
+     "Testing new hardware in orbit is expensive and difficult for any small or medium company to arrange alone.",
+     "At the same time, in-orbit-demonstration is frequently a prerequisite for the technology to be adopted for real-world applications.",
+     "Silver Arrow I solves this by bringing companies from five NATO countries, all alumni of DIANA’s 2026 Resilient Space Operation cohort, onto one shared mission.",
+     "Supported by NATO DIANA’s Test, Evaluation, Verification and Validation (TEVV) programme and coordinated by Prof."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-09T14:00:23.000Z",
+   "categories": [],
+   "score": 4.4
   },
   {
    "id": "how-optimised-cash-management-can-switch-our-perception-of-cfos",
@@ -923,7 +1051,7 @@
    ],
    "date": "2026-12-09T13:17:22.000Z",
    "categories": [],
-   "score": 4.6
+   "score": 4.3
   },
   {
    "id": "12-days-of-siftmas-looking-back-on-sifted-s-2026-track-record",
@@ -942,7 +1070,7 @@
    ],
    "date": "2026-12-09T05:00:43.000Z",
    "categories": [],
-   "score": 3.9
+   "score": 3.6
   },
   {
    "id": "the-2026-eit-awards-winners-taking-innovation-out-of-the-lab-and-into-clinics-fa",
