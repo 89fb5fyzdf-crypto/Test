@@ -1,11 +1,11 @@
 {
  "date": "2026-12-09",
- "generatedAt": "2026-12-09T10:18:21.554Z",
+ "generatedAt": "2026-12-09T14:20:31.079Z",
  "windowHours": 36,
  "counts": {
-  "articles": 47,
-  "raw": 89,
-  "media": 30
+  "articles": 55,
+  "raw": 100,
+  "media": 34
  },
  "scope": "fr",
  "lang": "fr",
@@ -28,22 +28,22 @@
   {
    "source": "Google News · \"French Tech\"",
    "ok": true,
-   "items": 14
+   "items": 12
   },
   {
    "source": "Google News · Bpifrance startup",
    "ok": true,
-   "items": 1
+   "items": 0
   },
   {
    "source": "Google News · licorne française",
    "ok": true,
-   "items": 1
+   "items": 3
   },
   {
    "source": "Google News · Mistral AI",
    "ok": true,
-   "items": 41
+   "items": 42
   },
   {
    "source": "Google News · startup française levée de fonds",
@@ -53,7 +53,7 @@
   {
    "source": "Google News · Station F",
    "ok": true,
-   "items": 5
+   "items": 6
   },
   {
    "source": "Journal du Net",
@@ -93,6 +93,49 @@
  ],
  "items": [
   {
+   "id": "odoo-premiere-decacorne-belge-vaut-10-milliards-d-euros-et-garde-son-centre-de-d",
+   "title": "ODOO, première décacorne belge, vaut 10 milliards d’euros et garde son centre de décision en Wallonie.",
+   "url": "https://www.frenchweb.fr/odoo-premiere-decacorne-belge-vaut-10-milliards-d-euros-et-garde-son-centre-de-decision-en-wallonie/900000108?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "summary": "GENERAL ATLANTIC et SUMMIT PARTNERS vont racheter pour 300 millions d’euros d’actions existantes d’ODOO. L’accord valorise l’éditeur à 10 milliards d’euros et laisse son fondateur, Fabien Pinckaers, majoritaire. La Belgique représente 9 % de son chiffre d’affaires et accueille près d’un quart de ses salariés, ainsi que son siège, sa direction financière et sa R&D.",
+   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/55e41f2da447abd5a42057ab8218870b16ad81a6261a8962129f1f135f6b1ced.webp",
+   "sources": [
+    "FrenchWeb",
+    "L'Echo",
+    "Trends-Tendances"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "ODOO, première décacorne belge, vaut 10 milliards d’euros et garde son centre de décision en Wallonie.",
+     "url": "https://www.frenchweb.fr/odoo-premiere-decacorne-belge-vaut-10-milliards-d-euros-et-garde-son-centre-de-decision-en-wallonie/900000108?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+    },
+    {
+     "source": "L'Echo",
+     "title": "Odoo, désormais valorisée à 10 milliards d’euros, devient la première décacorne belge",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSFlRRHZobmRCTFpYYW9BNGlFdmJWelVLc0VVdFB5WklWNkFyTWplQWw4WVJ4WFZFejc4N3VQdmRqbDFOcHJYeVZqQVVPN1V4cVVtdkZPQ2k1ZGczUnhORjFmd0xCUTlsQTJSUFNpWXNzMVc5MkpoU2xKR25EdVRhT1l0UXNMMmJHX18zdDUzdkZHUkZZXzVTTEFZeVVyRTVLWHF3MWVLcEdKWWthRFM5ZU4zUlE3YkR4UkZoUVpkMkFXVE9JSnFGNDc5dTVBNEc3b29PQkVYbENIQ0E?oc=5"
+    },
+    {
+     "source": "Trends-Tendances",
+     "title": "Odoo devient la première décacorne belge, valorisée à dix milliards",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeGYtTjFjenZ3OE1xSlRnM2ljRUw3czgzenMxRHc2ZG1FQXNaRUZCbmZIT2UyQmdnREItMU1jc0NLYmJwc0NTbExlWklxcmt1ZU5tcFRtUlFwZThrNkdyQ0ttOExkWHBQcm56Q1hWaFVua09qS3VKNlV5dU1NdUVHa1UyRE1COEVVMzRmNWxZWVZjQzU5M3FQdlVpQU4tbGFRNFNlQ05R?oc=5"
+    }
+   ],
+   "brief": {
+    "essentiel": "GENERAL ATLANTIC et SUMMIT PARTNERS vont racheter pour 300 millions d’euros d’actions existantes d’ODOO.",
+    "points": [
+     "L’accord valorise l’éditeur à 10 milliards d’euros et laisse son fondateur, Fabien Pinckaers, majoritaire.",
+     "La Belgique représente 9 % de son chiffre d’affaires et accueille près d’un quart de ses salariés, ainsi que son siège, sa direction financière et sa R&D."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-09T08:23:54.000Z",
+   "categories": [
+    "Rachats & IPO",
+    "Licornes & scale-ups"
+   ],
+   "score": 17.8
+  },
+  {
    "id": "accor-carrefour-leboncoin-quand-l-agent-ia-de-meta-s-invite-dans-le-choix-du-cli",
    "title": "ACCOR, CARREFOUR, LEBONCOIN… Quand l’agent IA de META s’invite dans le choix du client",
    "url": "https://www.frenchweb.fr/accor-carrefour-leboncoin-quand-l-agent-ia-de-meta-s-invite-dans-le-choix-du-client/900000100?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
@@ -128,7 +171,62 @@
     "Politique & écosystème",
     "Talents & nominations"
    ],
-   "score": 16.4
+   "score": 16.1
+  },
+  {
+   "id": "dotfile-leve-10-2-millions-d-euros-pour-accelerer-aux-etats-unis",
+   "title": "DOTFILE lève 10,2 millions d’euros pour accélérer aux États-Unis",
+   "url": "https://www.frenchweb.fr/dotfile-leve-10-2-millions-d-euros-pour-accelerer-aux-etats-unis/900000101?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "summary": "La regtech parisienne réalise déjà plus d’un tiers de son chiffre d’affaires aux États-Unis, où elle prévoit d’ouvrir un bureau à New York début 2027. Sa série A, menée par PROOFPOINT CAPITAL et COMPANYON VENTURES, finance cette expansion et le développement d’agents IA capables de prendre en charge une partie des contrôles de conformité des banques et des fintechs.",
+   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/fbb6cdfde5e0f607870eafd344afba86388e63f296e0798bf602d9e8fece8bd6.png",
+   "sources": [
+    "FrenchWeb",
+    "Maddyness",
+    "FrenchWeb.fr"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "DOTFILE lève 10,2 millions d’euros pour accélérer aux États-Unis",
+     "url": "https://www.frenchweb.fr/dotfile-leve-10-2-millions-d-euros-pour-accelerer-aux-etats-unis/900000101?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+    },
+    {
+     "source": "Maddyness",
+     "title": "Dotfile lève 12 millions de dollars pour automatiser la conformité grâce à l’IA",
+     "url": "https://www.maddyness.com/2026/12/08/dotfile-leve-12-millions-de-dollars-pour-automatiser-la-conformite-grace-a-lia/"
+    },
+    {
+     "source": "FrenchWeb.fr",
+     "title": "DOTFILE lève 10,2 millions d’euros pour accélérer aux États-Unis",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbVh4VDRNUGN4bzN0T28zbDFjTFFqVFoza0JmaS1LZlVMOXJOdElnaFU3NWJWaFBodFJCTU8tWVFMeWtmenJaQTJEZzJucEFzMFdiU2NBWXBFblF6RGh6YUE3Q2VlbnZBOUhNQkc3M1hMcWhFcGNQU0xqTzhMMWt0MWNwcDZKb2N0eURqNFBTRHg0TnAyV2dDTVEtZ0phYjlH?oc=5"
+    }
+   ],
+   "brief": {
+    "essentiel": "La regtech parisienne réalise déjà plus d’un tiers de son chiffre d’affaires aux États-Unis, où elle prévoit d’ouvrir un bureau à New York début 2027.",
+    "points": [
+     "Sa série A, menée par PROOFPOINT CAPITAL et COMPANYON VENTURES, finance cette expansion et le développement d’agents IA capables de prendre en charge une partie des contrôles de conformité des banques et des fintechs."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "10,2 millions d’euros"
+     },
+     {
+      "key": "round",
+      "value": "Série A"
+     },
+     {
+      "key": "investors",
+      "value": "PROOFPOINT CAPITAL et COMPANYON VENTURES, finance"
+     }
+    ]
+   },
+   "date": "2026-12-08T08:00:21.000Z",
+   "categories": [
+    "Levées de fonds",
+    "IA"
+   ],
+   "score": 15
   },
   {
    "id": "trame-labs-leve-3-4-millions-d-euros-pour-que-les-directions-financieres-puissen",
@@ -169,56 +267,7 @@
     "Levées de fonds",
     "IA"
    ],
-   "score": 14
-  },
-  {
-   "id": "dotfile-leve-10-2-millions-d-euros-pour-accelerer-aux-etats-unis",
-   "title": "DOTFILE lève 10,2 millions d’euros pour accélérer aux États-Unis",
-   "url": "https://www.frenchweb.fr/dotfile-leve-10-2-millions-d-euros-pour-accelerer-aux-etats-unis/900000101?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "La regtech parisienne réalise déjà plus d’un tiers de son chiffre d’affaires aux États-Unis, où elle prévoit d’ouvrir un bureau à New York début 2027. Sa série A, menée par PROOFPOINT CAPITAL et COMPANYON VENTURES, finance cette expansion et le développement d’agents IA capables de prendre en charge une partie des contrôles de conformité des banques et des fintechs.",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/fbb6cdfde5e0f607870eafd344afba86388e63f296e0798bf602d9e8fece8bd6.png",
-   "sources": [
-    "FrenchWeb",
-    "Maddyness"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "DOTFILE lève 10,2 millions d’euros pour accélérer aux États-Unis",
-     "url": "https://www.frenchweb.fr/dotfile-leve-10-2-millions-d-euros-pour-accelerer-aux-etats-unis/900000101?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-    },
-    {
-     "source": "Maddyness",
-     "title": "Dotfile lève 12 millions de dollars pour automatiser la conformité grâce à l’IA",
-     "url": "https://www.maddyness.com/2026/12/08/dotfile-leve-12-millions-de-dollars-pour-automatiser-la-conformite-grace-a-lia/"
-    }
-   ],
-   "brief": {
-    "essentiel": "La regtech parisienne réalise déjà plus d’un tiers de son chiffre d’affaires aux États-Unis, où elle prévoit d’ouvrir un bureau à New York début 2027.",
-    "points": [
-     "Sa série A, menée par PROOFPOINT CAPITAL et COMPANYON VENTURES, finance cette expansion et le développement d’agents IA capables de prendre en charge une partie des contrôles de conformité des banques et des fintechs."
-    ],
-    "facts": [
-     {
-      "key": "amount",
-      "value": "10,2 millions d’euros"
-     },
-     {
-      "key": "round",
-      "value": "Série A"
-     },
-     {
-      "key": "investors",
-      "value": "PROOFPOINT CAPITAL et COMPANYON VENTURES, finance"
-     }
-    ]
-   },
-   "date": "2026-12-08T08:00:21.000Z",
-   "categories": [
-    "Levées de fonds",
-    "IA"
-   ],
-   "score": 12.2
+   "score": 13.6
   },
   {
    "id": "d-expliseat-a-bonna-sabla-le-pari-de-benjamin-saada-sur-le-carbone-recycle",
@@ -254,7 +303,7 @@
    "categories": [
     "Rachats & IPO"
    ],
-   "score": 11.7
+   "score": 11.3
   },
   {
    "id": "data-centers-apres-amazon-et-microsoft-meta-renonce-a-imposer-le-secret-aux-elus",
@@ -293,7 +342,7 @@
    "categories": [
     "IA"
    ],
-   "score": 11.4
+   "score": 11.1
   },
   {
    "id": "bfm-awards-mistral-ai-appelle-a-plus-de-souverainete-europeenne",
@@ -321,7 +370,7 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 10.7
+   "score": 10.4
   },
   {
    "id": "french-tech-wheere-a-concu-une-solution-de-geolocalisation-inedite-09-12",
@@ -348,7 +397,54 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 9.8
+   "score": 9.4
+  },
+  {
+   "id": "dire-que-la-france-n-a-jamais-joue-un-role-cle-dans-la-tech-c-est-avoir-vraiment",
+   "title": "« Dire que la France n'a jamais joué un rôle clé dans la tech, c'est avoir vraiment une définition extrêmement étroite de la tech », estime la patronne de Station F",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOMzMzYWdYR3hnWElLTnZuOWNMSkJva1hCRnc3cHJSNXZSb05yZlM0cnNuM3hGdTBHVFl3RTM0WDMyRkZYVDZrYWNuNUFnRXZDNmpyVzM0Q1NGdjM1N3ZONHJoYjQ0WVRXME9aSk0wOHlxS1RXTE4yejNtVzd0dTNVeFFZc1VZLXk2NVhQVGxJZkZ4MlNkQWxIbTBraEMwOUdZVWJPRWVFOWZMamxpbGRBVENLb2VJT2hBS18zdTV5dGVsYUtnS19zMGxIaEZ2c1ptWmdSRUpxajdrbHczYi1FdmNaUVRIOFdjUlRNTmJuazVCc0drdmRONE83MVJ5NjlXSzhrOGJoY3hWdDJtd3RUZ3hFdU04NHJuak1OSDV2bGJQbVlIeGkwOEJHMGgxV0drMXc?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "« Dire que la France n'a jamais joué un rôle clé dans la tech, c'est avoir vraiment une définition extrêmement étroite de la tech », estime la patronne de Station F",
+     "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOMzMzYWdYR3hnWElLTnZuOWNMSkJva1hCRnc3cHJSNXZSb05yZlM0cnNuM3hGdTBHVFl3RTM0WDMyRkZYVDZrYWNuNUFnRXZDNmpyVzM0Q1NGdjM1N3ZONHJoYjQ0WVRXME9aSk0wOHlxS1RXTE4yejNtVzd0dTNVeFFZc1VZLXk2NVhQVGxJZkZ4MlNkQWxIbTBraEMwOUdZVWJPRWVFOWZMamxpbGRBVENLb2VJT2hBS18zdTV5dGVsYUtnS19zMGxIaEZ2c1ptWmdSRUpxajdrbHczYi1FdmNaUVRIOFdjUlRNTmJuazVCc0drdmRONE83MVJ5NjlXSzhrOGJoY3hWdDJtd3RUZ3hFdU04NHJuak1OSDV2bGJQbVlIeGkwOEJHMGgxV0drMXc?oc=5"
+    }
+   ],
+   "date": "2026-12-09T13:47:33.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 9
+  },
+  {
+   "id": "le-nouveau-patron-d-apple-en-visite-a-paris",
+   "title": "Le nouveau patron d’Apple, en visite à Paris",
+   "url": "https://www.maddyness.com/2026/12/09/le-nouveau-patron-dapple-en-visite-a-paris/",
+   "summary": "John Ternus, nouveau patron d’Apple, fait étape à Paris pour sa première tournée européenne et met en avant les activités de recherche du groupe en France.",
+   "image": "https://www.maddyness.com/app/uploads/2026/09/John-Ternus-Tim-Cook-Apple-1024x574.png",
+   "sources": [
+    "Maddyness",
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "Le nouveau patron d’Apple, en visite à Paris",
+     "url": "https://www.maddyness.com/2026/12/09/le-nouveau-patron-dapple-en-visite-a-paris/"
+    },
+    {
+     "source": "Les Echos",
+     "title": "« Nous sommes au coeur de la Silicon Valley française » : dans les coulisses du laboratoire secret d'Apple à Grenoble",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZ0pyU2tpSnlkZ0pZa3RKdGlYQ0hXaGE5QndoZG5QdTBwTy1PUEhvOGVFTVFSZjdCM0htQnMxZnBfZm82TmhSa1RhdUdRanZyN0lSUjUweFdrVE50R2diR1pxa1NITXZ4M1VhRUduYkhHTVczTWwtdllQcnVZeFlRUmF3QzI4TnowdTZZVkx5LUw2bFZGV3Z2cnhOU0dXTkJydWVfV0ZqdzZhWlBDM2ZOZUgyVDlJTllKQ1JQd2dMN1VROEhqNVF1OXdRa2F1OWR6MnU1LXdmMEM3SjlUV2JuMlVOVXZiSXR1VHp0bmp5dWI3MURBVjlKLUJOajVDUQ?oc=5"
+    }
+   ],
+   "date": "2026-12-09T09:00:00.000Z",
+   "categories": [],
+   "score": 8.8
   },
   {
    "id": "fairmat-specialiste-du-recyclage-des-composites-de-carbone-boucle-sa-premiere-ac",
@@ -366,11 +462,11 @@
      "url": "https://www.maddyness.com/2026/12/09/fairmat-specialiste-du-recyclage-des-composites-de-carbone-boucle-sa-premiere-acquisition/"
     }
    ],
-   "date": "2026-12-09T06:15:50.000Z",
+   "date": "2026-12-09T05:45:50.000Z",
    "categories": [
     "Rachats & IPO"
    ],
-   "score": 8.7
+   "score": 8.3
   },
   {
    "id": "soutenu-par-xavier-niel-le-moteur-de-recherche-francais-ibou-part-a-l-assaut-de-",
@@ -406,7 +502,29 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 8.5
+   "score": 8.2
+  },
+  {
+   "id": "aux-cotes-de-revolut-et-mistral-odoo-entre-dans-le-cercle-ferme-des-decacornes-e",
+   "title": "Aux côtés de Revolut et Mistral, Odoo entre dans le cercle fermé des décacornes européennes",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORVdMczFOQmcxR1FqRWtvQzhVaEdaS2VzRkFxV2hwcnNYaW1PaHVWRWZJWlhTVXY3RERDS3pXenhSQXhnbDJhakxCakVaRmtLZ1pGZWRXN21KbW14VEtTSFNPM0s1WWxoNFlBR191cnR0UGtPQU8xQ1dIZ1VDbWRScFY3ZC1VRHI5MXh6ajYtSG13dGJ6Vnloc1NrQV92cEwzS0RFV01wSVRyVDZneEg0VlpoNFJrX0R3RXBBemxnUkJUWlprMHVNMUF4M3UybjZQdWN5Unp6UUhpUzdzSWtRcHFOTGU?oc=5",
+   "summary": "",
+   "sources": [
+    "L'Echo"
+   ],
+   "articles": [
+    {
+     "source": "L'Echo",
+     "title": "Aux côtés de Revolut et Mistral, Odoo entre dans le cercle fermé des décacornes européennes",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORVdMczFOQmcxR1FqRWtvQzhVaEdaS2VzRkFxV2hwcnNYaW1PaHVWRWZJWlhTVXY3RERDS3pXenhSQXhnbDJhakxCakVaRmtLZ1pGZWRXN21KbW14VEtTSFNPM0s1WWxoNFlBR191cnR0UGtPQU8xQ1dIZ1VDbWRScFY3ZC1VRHI5MXh6ajYtSG13dGJ6Vnloc1NrQV92cEwzS0RFV01wSVRyVDZneEg0VlpoNFJrX0R3RXBBemxnUkJUWlprMHVNMUF4M3UybjZQdWN5Unp6UUhpUzdzSWtRcHFOTGU?oc=5"
+    }
+   ],
+   "date": "2026-12-09T14:13:09.000Z",
+   "categories": [
+    "Licornes & scale-ups",
+    "IA"
+   ],
+   "score": 8
   },
   {
    "id": "mistral-crash-dynamics-crashtral-modele-de-base-physique",
@@ -433,7 +551,7 @@
    "categories": [
     "IA"
    ],
-   "score": 7.9
+   "score": 7.6
   },
   {
    "id": "reperer-des-plants-de-tomates-malades-sur-75-photos-mistral-lance-clipstral-son-",
@@ -460,7 +578,7 @@
    "categories": [
     "IA"
    ],
-   "score": 7.7
+   "score": 7.3
   },
   {
    "id": "amd-acquiert-robotec-ai-pour-renforcer-ses-capacites-de-simulation-robotique",
@@ -482,7 +600,7 @@
     "Rachats & IPO",
     "IA"
    ],
-   "score": 7.5
+   "score": 7.1
   },
   {
    "id": "face-a-la-multiplication-des-attaques-le-plan-de-la-filiere-cyber-francaise-pour",
@@ -503,14 +621,13 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 7.4
+   "score": 7.1
   },
   {
    "id": "quantique-quobly-porte-sa-serie-a-a-140-millions-d-euros-pour-industrialiser-son",
    "title": "Quantique : Quobly porte sa série A à 140 millions d’euros pour industrialiser son pari du silicium",
    "url": "https://www.maddyness.com/2026/12/08/quantique-quobly-porte-sa-serie-a-a-140-millions-deuros-pour-industrialiser-son-pari-du-silicium/",
-   "summary": "Six mois après avoir levé 115 millions d’euros, Quobly porte sa série A à 140 millions d’euros pour développer son ordinateur quantique.",
-   "image": "https://www.maddyness.com/app/uploads/2026/06/QUOBLY_Leadership-team-June-2026_Credit-Quobly-E.-NGUYEN-scaled.jpg",
+   "summary": "",
    "sources": [
     "Maddyness"
    ],
@@ -526,27 +643,6 @@
     "Levées de fonds"
    ],
    "score": 7
-  },
-  {
-   "id": "samsung-prevoit-le-rachat-de-modexus-pour-14-5-milliards",
-   "title": "Samsung prévoit le rachat de Modexus pour 14,5 milliards",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY1BwR2p0Tkp5OXFHck1BZVNZZmo4NVN2c1JpbF93dUlwRVhRaWNVZm5HQV9lU0U1Uk5pY2RiVGp4V0xrUnhMQ1FmbU9KT3dLTkh5aUFLSUU3bHVNZXhGUkdHT21ZQU5zSkh3a2RXRlp3eFNvZEZGNkZTbmpSTUI1YjJ4bUl5N19Id3FWLWljTmE?oc=5",
-   "summary": "",
-   "sources": [
-    "Brief IA"
-   ],
-   "articles": [
-    {
-     "source": "Brief IA",
-     "title": "Samsung prévoit le rachat de Modexus pour 14,5 milliards",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY1BwR2p0Tkp5OXFHck1BZVNZZmo4NVN2c1JpbF93dUlwRVhRaWNVZm5HQV9lU0U1Uk5pY2RiVGp4V0xrUnhMQ1FmbU9KT3dLTkh5aUFLSUU3bHVNZXhGUkdHT21ZQU5zSkh3a2RXRlp3eFNvZEZGNkZTbmpSTUI1YjJ4bUl5N19Id3FWLWljTmE?oc=5"
-    }
-   ],
-   "date": "2026-12-09T00:06:52.000Z",
-   "categories": [
-    "Rachats & IPO"
-   ],
-   "score": 6.2
   },
   {
    "id": "visibilite-dans-les-ia-en-francais-les-moteurs-nomment-plus-de-marques-francaise",
@@ -579,6 +675,49 @@
    "score": 6
   },
   {
+   "id": "samsung-prevoit-le-rachat-de-modexus-pour-14-5-milliards",
+   "title": "Samsung prévoit le rachat de Modexus pour 14,5 milliards",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY1BwR2p0Tkp5OXFHck1BZVNZZmo4NVN2c1JpbF93dUlwRVhRaWNVZm5HQV9lU0U1Uk5pY2RiVGp4V0xrUnhMQ1FmbU9KT3dLTkh5aUFLSUU3bHVNZXhGUkdHT21ZQU5zSkh3a2RXRlp3eFNvZEZGNkZTbmpSTUI1YjJ4bUl5N19Id3FWLWljTmE?oc=5",
+   "summary": "",
+   "sources": [
+    "Brief IA"
+   ],
+   "articles": [
+    {
+     "source": "Brief IA",
+     "title": "Samsung prévoit le rachat de Modexus pour 14,5 milliards",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY1BwR2p0Tkp5OXFHck1BZVNZZmo4NVN2c1JpbF93dUlwRVhRaWNVZm5HQV9lU0U1Uk5pY2RiVGp4V0xrUnhMQ1FmbU9KT3dLTkh5aUFLSUU3bHVNZXhGUkdHT21ZQU5zSkh3a2RXRlp3eFNvZEZGNkZTbmpSTUI1YjJ4bUl5N19Id3FWLWljTmE?oc=5"
+    }
+   ],
+   "date": "2026-12-09T00:06:52.000Z",
+   "categories": [
+    "Rachats & IPO"
+   ],
+   "score": 5.8
+  },
+  {
+   "id": "ia-au-travail-a-qui-profite-le-temps-gagne",
+   "title": "IA au travail : à qui profite le temps gagné ?",
+   "url": "https://www.journaldunet.com/intelligence-artificielle/1560031-ia-au-travail-a-qui-profite-le-temps-gagne/",
+   "summary": "L'IA générative s'est installée dans la plupart des entreprises françaises.",
+   "image": "https://img-0.journaldunet.com/lmbc6w505a0LzY34TGOAJCnlDXQ=/1280x/smart/d33384cdc80349bdac689d0404ba4833/user-jdn/39522701-frank-weishaupt.jpg",
+   "sources": [
+    "Journal du Net"
+   ],
+   "articles": [
+    {
+     "source": "Journal du Net",
+     "title": "IA au travail : à qui profite le temps gagné ?",
+     "url": "https://www.journaldunet.com/intelligence-artificielle/1560031-ia-au-travail-a-qui-profite-le-temps-gagne/"
+    }
+   ],
+   "date": "2026-12-09T10:36:07.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 5.7
+  },
+  {
    "id": "on-en-a-trop-on-n-en-veut-plus-de-l-irlande-a-la-france-la-fronde-des-riverains-",
    "title": "\"On en a trop. On n'en veut plus\": de l'Irlande à la France, la fronde des riverains contre les data centers géants prend de l'ampleur",
    "url": "https://www.bfmtv.com/tech/intelligence-artificielle/on-en-a-trop-on-n-en-veut-plus-de-l-irlande-a-la-france-la-fronde-des-riverains-contre-les-data-centers-geants-prend-de-l-ampleur_AD-202612090338.html",
@@ -605,7 +744,7 @@
    "categories": [
     "IA"
    ],
-   "score": 5.9
+   "score": 5.6
   },
   {
    "id": "la-french-tech-fete-ses-dix-ans-a-clermont-ferrand",
@@ -626,70 +765,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 5.9
-  },
-  {
-   "id": "saas-les-multiples-de-valorisation-des-entreprises-sans-ia-s-effondrent",
-   "title": "SaaS : les multiples de valorisation des entreprises sans IA s'effondrent",
-   "url": "https://www.maddyness.com/2026/12/08/saas-les-multiples-de-valorisation-des-entreprises-sans-ia-seffondrent/",
-   "summary": "",
-   "sources": [
-    "Maddyness"
-   ],
-   "articles": [
-    {
-     "source": "Maddyness",
-     "title": "SaaS : les multiples de valorisation des entreprises sans IA s'effondrent",
-     "url": "https://www.maddyness.com/2026/12/08/saas-les-multiples-de-valorisation-des-entreprises-sans-ia-seffondrent/"
-    }
-   ],
-   "date": "2026-12-08T06:00:03.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 5.8
-  },
-  {
-   "id": "odoo-devient-la-premiere-decacorne-belge-valorisee-a-dix-milliards",
-   "title": "Odoo devient la première décacorne belge, valorisée à dix milliards",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeGYtTjFjenZ3OE1xSlRnM2ljRUw3czgzenMxRHc2ZG1FQXNaRUZCbmZIT2UyQmdnREItMU1jc0NLYmJwc0NTbExlWklxcmt1ZU5tcFRtUlFwZThrNkdyQ0ttOExkWHBQcm56Q1hWaFVua09qS3VKNlV5dU1NdUVHa1UyRE1COEVVMzRmNWxZWVZjQzU5M3FQdlVpQU4tbGFRNFNlQ05R?oc=5",
-   "summary": "",
-   "sources": [
-    "Trends-Tendances"
-   ],
-   "articles": [
-    {
-     "source": "Trends-Tendances",
-     "title": "Odoo devient la première décacorne belge, valorisée à dix milliards",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeGYtTjFjenZ3OE1xSlRnM2ljRUw3czgzenMxRHc2ZG1FQXNaRUZCbmZIT2UyQmdnREItMU1jc0NLYmJwc0NTbExlWklxcmt1ZU5tcFRtUlFwZThrNkdyQ0ttOExkWHBQcm56Q1hWaFVua09qS3VKNlV5dU1NdUVHa1UyRE1COEVVMzRmNWxZWVZjQzU5M3FQdlVpQU4tbGFRNFNlQ05R?oc=5"
-    }
-   ],
-   "date": "2026-12-09T08:23:54.000Z",
-   "categories": [
-    "Licornes & scale-ups"
-   ],
-   "score": 5.8
-  },
-  {
-   "id": "powerpoint-95-des-decideurs-utilisent-l-ia-mais-s-en-contentent-rarement-quand-l",
-   "title": "PowerPoint : 95 % des décideurs utilisent l’IA, mais s’en contentent rarement quand l’enjeu monte",
-   "url": "https://www.maddyness.com/2026/12/08/ia-presentations-professionnelles-decideurs/",
-   "summary": "",
-   "sources": [
-    "Maddyness"
-   ],
-   "articles": [
-    {
-     "source": "Maddyness",
-     "title": "PowerPoint : 95 % des décideurs utilisent l’IA, mais s’en contentent rarement quand l’enjeu monte",
-     "url": "https://www.maddyness.com/2026/12/08/ia-presentations-professionnelles-decideurs/"
-    }
-   ],
-   "date": "2026-12-08T14:30:56.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 5.4
+   "score": 5.6
   },
   {
    "id": "opmed-boucle-une-serie-b-de-30-millions-de-dollars",
@@ -710,7 +786,28 @@
    "categories": [
     "Levées de fonds"
    ],
-   "score": 5.4
+   "score": 5.1
+  },
+  {
+   "id": "powerpoint-95-des-decideurs-utilisent-l-ia-mais-s-en-contentent-rarement-quand-l",
+   "title": "PowerPoint : 95 % des décideurs utilisent l’IA, mais s’en contentent rarement quand l’enjeu monte",
+   "url": "https://www.maddyness.com/2026/12/08/ia-presentations-professionnelles-decideurs/",
+   "summary": "",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "PowerPoint : 95 % des décideurs utilisent l’IA, mais s’en contentent rarement quand l’enjeu monte",
+     "url": "https://www.maddyness.com/2026/12/08/ia-presentations-professionnelles-decideurs/"
+    }
+   ],
+   "date": "2026-12-08T14:30:56.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 5
   },
   {
    "id": "le-french-tech-day-veut-mettre-toute-l-innovation-en-lumiere",
@@ -776,6 +873,54 @@
    "score": 5
   },
   {
+   "id": "l-annonce-de-l-arrivee-de-mistral-ai-sur-l-ancien-site-d-ynsect-est-imminente-a-",
+   "title": "L’annonce de l’arrivée de Mistral AI sur l’ancien site d’Ynsect est imminente à Poulainville",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbFBRQlk3QnRWSXdSYXlDVDRJQzlTLVRUWGlqZzQtNWJMSGtjdXY3WDBRQUswUEVCU2tRRWxGWlNMa0VqQlJTcUJtT18wUVphdjZiSE1EaHpQazZWbmlSX0lDQVQ0aEQzbC1RdmtWbk10cUlFeU9jVnFFMUx0aWNUS0JKU0ZHZWkwREwxQ3RtU2V3b3lWSjFPOTF1UmN1S1FnVkY0Njc1UWZLeGo4MERGRmJ3OTQzQmF5X0FjSjJpSUxUaDk5UklxTkFSejU?oc=5",
+   "summary": "",
+   "sources": [
+    "Courrier picard"
+   ],
+   "articles": [
+    {
+     "source": "Courrier picard",
+     "title": "L’annonce de l’arrivée de Mistral AI sur l’ancien site d’Ynsect est imminente à Poulainville",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbFBRQlk3QnRWSXdSYXlDVDRJQzlTLVRUWGlqZzQtNWJMSGtjdXY3WDBRQUswUEVCU2tRRWxGWlNMa0VqQlJTcUJtT18wUVphdjZiSE1EaHpQazZWbmlSX0lDQVQ0aEQzbC1RdmtWbk10cUlFeU9jVnFFMUx0aWNUS0JKU0ZHZWkwREwxQ3RtU2V3b3lWSjFPOTF1UmN1S1FnVkY0Njc1UWZLeGo4MERGRmJ3OTQzQmF5X0FjSjJpSUxUaDk5UklxTkFSejU?oc=5"
+    }
+   ],
+   "date": "2026-12-09T10:55:14.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.7
+  },
+  {
+   "id": "vevo-l-histoire-de-l-alternative-a-mtv-que-les-maisons-de-disques-ont-voulu-bati",
+   "title": "VEVO, l’histoire de l'alternative à MTV que les maisons de disques ont voulu bâtir",
+   "url": "https://www.frenchweb.fr/vevo-l-histoire-de-l-alternative-a-mtv-que-les-maisons-de-disques-ont-voulu-batir/900000107?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "summary": "Accès réservé — consultez les conditions sur FrenchWeb Tout commence par un dîner à Paris, où Bono suggère au patron d’UNIVERSAL MUSIC de rencontrer celui de GOOGLE. Dix-sept ans plus tard, l’homme qui tenait les comptes de VEVO à ses débuts annonce sa fermeture.",
+   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/d5ae52e695eb3b92a3c83c2b3d65c23534f8839fcd0c02268ec385446156490e.webp",
+   "sources": [
+    "FrenchWeb"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "VEVO, l’histoire de l'alternative à MTV que les maisons de disques ont voulu bâtir",
+     "url": "https://www.frenchweb.fr/vevo-l-histoire-de-l-alternative-a-mtv-que-les-maisons-de-disques-ont-voulu-batir/900000107?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+    }
+   ],
+   "brief": {
+    "essentiel": "Accès réservé — consultez les conditions sur FrenchWeb Tout commence par un dîner à Paris, où Bono suggère au patron d’UNIVERSAL MUSIC de rencontrer celui de GOOGLE.",
+    "points": [
+     "Dix-sept ans plus tard, l’homme qui tenait les comptes de VEVO à ses débuts annonce sa fermeture."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-09T10:52:22.000Z",
+   "categories": [],
+   "score": 4.7
+  },
+  {
    "id": "investir-dans-les-startups-quels-avantages-fiscaux-et-comment-en-beneficier",
    "title": "Investir dans les startups : quels avantages fiscaux et comment en bénéficier ?",
    "url": "https://www.maddyness.com/2026/12/09/investir-startups-avantages-fiscaux-blast-club/",
@@ -792,28 +937,7 @@
    ],
    "date": "2026-12-09T09:00:29.000Z",
    "categories": [],
-   "score": 4.9
-  },
-  {
-   "id": "villers-saint-paul-la-ville-autorise-l-ia-et-pose-des-jalons",
-   "title": "Villers-Saint-Paul. La ville autorise l’IA et pose des jalons",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjZsOHVHS25NRkNEZE1na0ZJa1hKT3FPV2FvQkIyMXI3ZWdJSGFGeXBxcDJjejJxZElrNVE4RnRkbXpHRVdJZHd6aU81dl9JNFZzN1ItOHlvOThZSmZIdHpQWkJTS0J1R3RoaEg1MlctX2E1VW1zMmRtQUM1akFuOS1lZjhRM1B6ZmhMWkRQbjhFS19NY19FUWJYemk?oc=5",
-   "summary": "",
-   "sources": [
-    "Oise Hebdo"
-   ],
-   "articles": [
-    {
-     "source": "Oise Hebdo",
-     "title": "Villers-Saint-Paul. La ville autorise l’IA et pose des jalons",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjZsOHVHS25NRkNEZE1na0ZJa1hKT3FPV2FvQkIyMXI3ZWdJSGFGeXBxcDJjejJxZElrNVE4RnRkbXpHRVdJZHd6aU81dl9JNFZzN1ItOHlvOThZSmZIdHpQWkJTS0J1R3RoaEg1MlctX2E1VW1zMmRtQUM1akFuOS1lZjhRM1B6ZmhMWkRQbjhFS19NY19FUWJYemk?oc=5"
-    }
-   ],
-   "date": "2026-12-09T08:37:22.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.9
+   "score": 4.6
   },
   {
    "id": "huit-geants-europeens-s-allient-pour-stimuler-l-ia-et-reduire-la-dependance-exte",
@@ -834,28 +958,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.9
-  },
-  {
-   "id": "pour-genci-la-bataille-de-l-ia-ce-n-est-pas-seulement-avoir-le-plus-grand-nombre",
-   "title": "Pour GENCI, « La bataille de l’IA, ce n’est pas seulement avoir le plus grand nombre de GPU »",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcjNTbHpRVGMwMmhnLWpuMDhlbzBRT21MdXhNTWNHWWJUcDNwRjN5VF9aMXBHN2gyclRYdlRSLTMxMkVwcDBHVUJQSUlZUFhRQ0lMT3ZzTnZzNDBPMlQ1SGJqdDVoSS03Vkd5QWx2bzdPT0NKZFFwVkpnRElHSUFVMlVBdEM4Z2JYZ0VrNWlxQTZSYVRGa0xEV19nWmtlU0xBUG9fblpLOVo4M3F2Zkt3elA0Q2hycDZ6Mk10TGFYOUJJUFh4U2VzeElGNUxCY1kydi1vMkw4Zk9Rdw?oc=5",
-   "summary": "",
-   "sources": [
-    "Alliancy"
-   ],
-   "articles": [
-    {
-     "source": "Alliancy",
-     "title": "Pour GENCI, « La bataille de l’IA, ce n’est pas seulement avoir le plus grand nombre de GPU »",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcjNTbHpRVGMwMmhnLWpuMDhlbzBRT21MdXhNTWNHWWJUcDNwRjN5VF9aMXBHN2gyclRYdlRSLTMxMkVwcDBHVUJQSUlZUFhRQ0lMT3ZzTnZzNDBPMlQ1SGJqdDVoSS03Vkd5QWx2bzdPT0NKZFFwVkpnRElHSUFVMlVBdEM4Z2JYZ0VrNWlxQTZSYVRGa0xEV19nWmtlU0xBUG9fblpLOVo4M3F2Zkt3elA0Q2hycDZ6Mk10TGFYOUJJUFh4U2VzeElGNUxCY1kydi1vMkw4Zk9Rdw?oc=5"
-    }
-   ],
-   "date": "2026-12-09T08:54:03.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.9
+   "score": 4.6
   },
   {
    "id": "spotify-supprime-400-postes-apres-avoir-releve-ses-tarifs-et-accru-son-benefice-",
@@ -880,7 +983,49 @@
    },
    "date": "2026-12-09T08:58:56.000Z",
    "categories": [],
-   "score": 4.9
+   "score": 4.6
+  },
+  {
+   "id": "villers-saint-paul-la-ville-autorise-l-ia-et-pose-des-jalons",
+   "title": "Villers-Saint-Paul. La ville autorise l’IA et pose des jalons",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjZsOHVHS25NRkNEZE1na0ZJa1hKT3FPV2FvQkIyMXI3ZWdJSGFGeXBxcDJjejJxZElrNVE4RnRkbXpHRVdJZHd6aU81dl9JNFZzN1ItOHlvOThZSmZIdHpQWkJTS0J1R3RoaEg1MlctX2E1VW1zMmRtQUM1akFuOS1lZjhRM1B6ZmhMWkRQbjhFS19NY19FUWJYemk?oc=5",
+   "summary": "",
+   "sources": [
+    "Oise Hebdo"
+   ],
+   "articles": [
+    {
+     "source": "Oise Hebdo",
+     "title": "Villers-Saint-Paul. La ville autorise l’IA et pose des jalons",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjZsOHVHS25NRkNEZE1na0ZJa1hKT3FPV2FvQkIyMXI3ZWdJSGFGeXBxcDJjejJxZElrNVE4RnRkbXpHRVdJZHd6aU81dl9JNFZzN1ItOHlvOThZSmZIdHpQWkJTS0J1R3RoaEg1MlctX2E1VW1zMmRtQUM1akFuOS1lZjhRM1B6ZmhMWkRQbjhFS19NY19FUWJYemk?oc=5"
+    }
+   ],
+   "date": "2026-12-09T08:37:22.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.5
+  },
+  {
+   "id": "pour-genci-la-bataille-de-l-ia-ce-n-est-pas-seulement-avoir-le-plus-grand-nombre",
+   "title": "Pour GENCI, « La bataille de l’IA, ce n’est pas seulement avoir le plus grand nombre de GPU »",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcjNTbHpRVGMwMmhnLWpuMDhlbzBRT21MdXhNTWNHWWJUcDNwRjN5VF9aMXBHN2gyclRYdlRSLTMxMkVwcDBHVUJQSUlZUFhRQ0lMT3ZzTnZzNDBPMlQ1SGJqdDVoSS03Vkd5QWx2bzdPT0NKZFFwVkpnRElHSUFVMlVBdEM4Z2JYZ0VrNWlxQTZSYVRGa0xEV19nWmtlU0xBUG9fblpLOVo4M3F2Zkt3elA0Q2hycDZ6Mk10TGFYOUJJUFh4U2VzeElGNUxCY1kydi1vMkw4Zk9Rdw?oc=5",
+   "summary": "",
+   "sources": [
+    "Alliancy"
+   ],
+   "articles": [
+    {
+     "source": "Alliancy",
+     "title": "Pour GENCI, « La bataille de l’IA, ce n’est pas seulement avoir le plus grand nombre de GPU »",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcjNTbHpRVGMwMmhnLWpuMDhlbzBRT21MdXhNTWNHWWJUcDNwRjN5VF9aMXBHN2gyclRYdlRSLTMxMkVwcDBHVUJQSUlZUFhRQ0lMT3ZzTnZzNDBPMlQ1SGJqdDVoSS03Vkd5QWx2bzdPT0NKZFFwVkpnRElHSUFVMlVBdEM4Z2JYZ0VrNWlxQTZSYVRGa0xEV19nWmtlU0xBUG9fblpLOVo4M3F2Zkt3elA0Q2hycDZ6Mk10TGFYOUJJUFh4U2VzeElGNUxCY1kydi1vMkw4Zk9Rdw?oc=5"
+    }
+   ],
+   "date": "2026-12-09T08:54:03.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.5
   },
   {
    "id": "binance-deplace-12-8-milliards-d-euros-en-bitcoins-comment-les-plateformes-de-cr",
@@ -908,7 +1053,7 @@
    },
    "date": "2026-12-09T08:24:55.000Z",
    "categories": [],
-   "score": 4.8
+   "score": 4.5
   },
   {
    "id": "mountain-une-avancee-majeure-dans-l-ia-embarquee",
@@ -929,7 +1074,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.7
+   "score": 4.4
   },
   {
    "id": "lighton-branche-son-ia-sur-les-serveurs-de-fichiers-et-la-messagerie-internes-de",
@@ -950,7 +1095,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.7
+   "score": 4.4
   },
   {
    "id": "deux-anciennes-de-qonto-et-de-sumup-levent-4-millions-de-dollars-pour-simplifier",
@@ -969,7 +1114,7 @@
    ],
    "date": "2026-12-09T06:00:33.000Z",
    "categories": [],
-   "score": 4.6
+   "score": 4.3
   },
   {
    "id": "il-fallait-jusqu-a-24-heures-pour-simuler-un-accident-de-voiture-une-intelligenc",
@@ -990,7 +1135,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.6
+   "score": 4.3
   },
   {
    "id": "venture-capital-les-etapes-pour-investir-quand-on-n-est-pas-un-fonds",
@@ -1010,7 +1155,7 @@
    ],
    "date": "2026-12-09T05:44:26.000Z",
    "categories": [],
-   "score": 4.6
+   "score": 4.3
   },
   {
    "id": "presidentielle-2027-startupeurs-reveillez-vous",
@@ -1097,6 +1242,27 @@
    "score": 4
   },
   {
+   "id": "crashstral-mistral-ai-tient-son-premier-modele-ia-de-simulation-physique",
+   "title": "Crashstral : Mistral AI tient son premier modèle IA de simulation physique",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcTI0RWtBWERuQjR6aWU3TWx6ZmNOOXYtNFZycVZ0WWJVN3BDZDlGcFo5d25BNnNtM1dmeXVhY1FqQndGQjI4dmhHMUNZRHhsSlotVWJ2VHBBeWNZcWxETTJNWXdtVXlnLUZSWHVObW1YdnoxZ0pTRnJ3c0pGYzBncXhXVlgxdHRLVjJES3BFMFVtTThCeXd3LXFndFdhMVRHMGhoRGRIWFN0YUJ6bEFacHQ3S0NFU1k?oc=5",
+   "summary": "",
+   "sources": [
+    "LeMagIT"
+   ],
+   "articles": [
+    {
+     "source": "LeMagIT",
+     "title": "Crashstral : Mistral AI tient son premier modèle IA de simulation physique",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcTI0RWtBWERuQjR6aWU3TWx6ZmNOOXYtNFZycVZ0WWJVN3BDZDlGcFo5d25BNnNtM1dmeXVhY1FqQndGQjI4dmhHMUNZRHhsSlotVWJ2VHBBeWNZcWxETTJNWXdtVXlnLUZSWHVObW1YdnoxZ0pTRnJ3c0pGYzBncXhXVlgxdHRLVjJES3BFMFVtTThCeXd3LXFndFdhMVRHMGhoRGRIWFN0YUJ6bEFacHQ3S0NFU1k?oc=5"
+    }
+   ],
+   "date": "2026-12-09T00:00:31.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.8
+  },
+  {
    "id": "cern-de-l-ia-nous-devons-mettre-des-efforts-et-de-l-argent-dans-le-developpement",
    "title": "Cern de l'IA : \"Nous devons mettre des efforts et de l'argent dans le développement de nos propres capacités\" (Anne Bouverot, CIANum)",
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONkpOOExiY25PN095NlpyclRiM0xZSE5JNjZCZXJaZE9RVzZFVjA5T0hadGxhQVFhLUFIWXpIcWhHTU5aVTNnem14Y2R2Z05LdzduSXpUN2VMaDkzUTUtbHpFaG5Mb2hOV2xFU1M1T294cW1TMWVZZXI0S25hamxnZ3VxaG9iZGFZOWVfZ0Mxc2ZwN3NQcWdLT2lrbzA4NFladXB5SnkyNU1PVFFXc3J2cmE4T05FNFhtS05lNmg2bzczOU9RMkFmTTFlN2szanFENmRvSU9jWWJhMkVyRUxIRmFjTWRYbDhrWHRLVDBUNUpvYjhS?oc=5",
@@ -1115,7 +1281,28 @@
    "categories": [
     "IA"
    ],
-   "score": 3.9
+   "score": 3.5
+  },
+  {
+   "id": "saas-les-multiples-de-valorisation-des-entreprises-sans-ia-s-effondrent",
+   "title": "SaaS : les multiples de valorisation des entreprises sans IA s'effondrent",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcnRhUElwZTdQaVBLX0JYSXVMSWZDNlFqUWtCRjhDZWhHbGFvQUlHc2VkLXNWYXhHX0Z0bW8xTFpYSzNvX0dxcmNsRWlpQlNEQVRQb0dtdlh4NnBCYzRxNXdBcUtIVWF3SjFGX0otRDNwVTJpTG9lQUtSclo5SnRmdXBCVDF4S3BHcEZTSzVQV3FPal9Od3FROG02OUlBSFhKV3ZiR1lwRi12U0Q4?oc=5",
+   "summary": "",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "SaaS : les multiples de valorisation des entreprises sans IA s'effondrent",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcnRhUElwZTdQaVBLX0JYSXVMSWZDNlFqUWtCRjhDZWhHbGFvQUlHc2VkLXNWYXhHX0Z0bW8xTFpYSzNvX0dxcmNsRWlpQlNEQVRQb0dtdlh4NnBCYzRxNXdBcUtIVWF3SjFGX0otRDNwVTJpTG9lQUtSclo5SnRmdXBCVDF4S3BHcEZTSzVQV3FPal9Od3FROG02OUlBSFhKV3ZiR1lwRi12U0Q4?oc=5"
+    }
+   ],
+   "date": "2026-12-08T20:04:24.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.5
   },
   {
    "id": "livraison-en-deux-heures-comment-shopopop-defie-les-geants-mondiaux-de-la-logist",
@@ -1134,28 +1321,26 @@
    ],
    "date": "2026-12-08T16:00:56.000Z",
    "categories": [],
-   "score": 3.5
+   "score": 3.1
   },
   {
-   "id": "tech-creators-une-coalition-de-huit-industriels-europeens-pour-relever-les-defis",
-   "title": "Tech Creators : une coalition de huit industriels européens pour relever les défis de l’IA",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPY1ZUUVVnZjQxZmo0b25UeWpLb1VibDBFdmdONWpZYXVoZGJia3lia0g5MHQ3ZDdncmVUUlJvZG1UT3o5WjUxMXIteUVUXzdXT0xlSFBJbW5lUWMwNkZSdncwOTR4ODJsdGNjYUFVc25NcEI0WUZ2Z01VR3A2QUNJS0h4Z0cwLTN1WmY5VnZxTVlSNjBRTVQtc2FTek9VblBucUpDSE45SFVBdjBoZTYxOEpSTmdscjVmNG54d2l6aldZcmV2V21mTllhVEJ4QmFjMEVQMEx4OHp5SDh3U1ZwMFJmSnA4T1E?oc=5",
+   "id": "retail-tech-la-solution-face-au-blues-des-editeurs-saas",
+   "title": "Retail tech : la solution face au blues des éditeurs SaaS",
+   "url": "https://www.maddyness.com/2026/12/08/saas-retail-roi-solutions-ia-contrats/",
    "summary": "",
    "sources": [
-    "Décideurs Magazine"
+    "Maddyness"
    ],
    "articles": [
     {
-     "source": "Décideurs Magazine",
-     "title": "Tech Creators : une coalition de huit industriels européens pour relever les défis de l’IA",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPY1ZUUVVnZjQxZmo0b25UeWpLb1VibDBFdmdONWpZYXVoZGJia3lia0g5MHQ3ZDdncmVUUlJvZG1UT3o5WjUxMXIteUVUXzdXT0xlSFBJbW5lUWMwNkZSdncwOTR4ODJsdGNjYUFVc25NcEI0WUZ2Z01VR3A2QUNJS0h4Z0cwLTN1WmY5VnZxTVlSNjBRTVQtc2FTek9VblBucUpDSE45SFVBdjBoZTYxOEpSTmdscjVmNG54d2l6aldZcmV2V21mTllhVEJ4QmFjMEVQMEx4OHp5SDh3U1ZwMFJmSnA4T1E?oc=5"
+     "source": "Maddyness",
+     "title": "Retail tech : la solution face au blues des éditeurs SaaS",
+     "url": "https://www.maddyness.com/2026/12/08/saas-retail-roi-solutions-ia-contrats/"
     }
    ],
-   "date": "2026-12-08T14:34:36.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.4
+   "date": "2026-12-08T08:00:52.000Z",
+   "categories": [],
+   "score": 3
   },
   {
    "id": "copilot-gratuit-ou-business-a-18-4-ia-comparees",
@@ -1176,7 +1361,28 @@
    "categories": [
     "IA"
    ],
-   "score": 3.2
+   "score": 3
+  },
+  {
+   "id": "tech-creators-une-coalition-de-huit-industriels-europeens-pour-relever-les-defis",
+   "title": "Tech Creators : une coalition de huit industriels européens pour relever les défis de l’IA",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPY1ZUUVVnZjQxZmo0b25UeWpLb1VibDBFdmdONWpZYXVoZGJia3lia0g5MHQ3ZDdncmVUUlJvZG1UT3o5WjUxMXIteUVUXzdXT0xlSFBJbW5lUWMwNkZSdncwOTR4ODJsdGNjYUFVc25NcEI0WUZ2Z01VR3A2QUNJS0h4Z0cwLTN1WmY5VnZxTVlSNjBRTVQtc2FTek9VblBucUpDSE45SFVBdjBoZTYxOEpSTmdscjVmNG54d2l6aldZcmV2V21mTllhVEJ4QmFjMEVQMEx4OHp5SDh3U1ZwMFJmSnA4T1E?oc=5",
+   "summary": "",
+   "sources": [
+    "Décideurs Magazine"
+   ],
+   "articles": [
+    {
+     "source": "Décideurs Magazine",
+     "title": "Tech Creators : une coalition de huit industriels européens pour relever les défis de l’IA",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPY1ZUUVVnZjQxZmo0b25UeWpLb1VibDBFdmdONWpZYXVoZGJia3lia0g5MHQ3ZDdncmVUUlJvZG1UT3o5WjUxMXIteUVUXzdXT0xlSFBJbW5lUWMwNkZSdncwOTR4ODJsdGNjYUFVc25NcEI0WUZ2Z01VR3A2QUNJS0h4Z0cwLTN1WmY5VnZxTVlSNjBRTVQtc2FTek9VblBucUpDSE45SFVBdjBoZTYxOEpSTmdscjVmNG54d2l6aldZcmV2V21mTllhVEJ4QmFjMEVQMEx4OHp5SDh3U1ZwMFJmSnA4T1E?oc=5"
+    }
+   ],
+   "date": "2026-12-08T14:34:36.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
   },
   {
    "id": "micron-se-retire-du-stockage-des-smartphones-apres-avoir-multiplie-par-10-ses-ve",
@@ -1197,25 +1403,27 @@
    "categories": [
     "IA"
    ],
-   "score": 3.1
+   "score": 3
   },
   {
-   "id": "retail-tech-la-solution-face-au-blues-des-editeurs-saas",
-   "title": "Retail tech : la solution face au blues des éditeurs SaaS",
-   "url": "https://www.maddyness.com/2026/12/08/saas-retail-roi-solutions-ia-contrats/",
+   "id": "macron-annonce-8-reacteurs-nucleaires-de-plus-pour-l-ia-pourquoi-ils-arriveront-",
+   "title": "Macron annonce 8 réacteurs nucléaires de plus pour l’IA : pourquoi ils arriveront un peu tard",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWEkwTXpGdGhuQlpOOFdOR0pvTXl1M2VreVNhVWxHNHo1U05qb1ZRTjRlcTdsZ2plcFoybE9odmRuNml3SHh2MFl6SmVpN1kycmR0bG1IX3hzZEVvZjZ0U0c1eVhSNDBGTGRhUzJBcU10bEpOXzF6c1FFRGVyNjd0THk1aXRMSFNUamx4SkYtQ2VBcmJkYWp4SkRJVWhkbHNWVEVORXVwTnQtVkVEZ1NnVVU1eGthSlVyai1nQVhjUmo1anNhYnNnYzRmSHBGdw?oc=5",
    "summary": "",
    "sources": [
-    "Maddyness"
+    "Frandroid"
    ],
    "articles": [
     {
-     "source": "Maddyness",
-     "title": "Retail tech : la solution face au blues des éditeurs SaaS",
-     "url": "https://www.maddyness.com/2026/12/08/saas-retail-roi-solutions-ia-contrats/"
+     "source": "Frandroid",
+     "title": "Macron annonce 8 réacteurs nucléaires de plus pour l’IA : pourquoi ils arriveront un peu tard",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWEkwTXpGdGhuQlpOOFdOR0pvTXl1M2VreVNhVWxHNHo1U05qb1ZRTjRlcTdsZ2plcFoybE9odmRuNml3SHh2MFl6SmVpN1kycmR0bG1IX3hzZEVvZjZ0U0c1eVhSNDBGTGRhUzJBcU10bEpOXzF6c1FFRGVyNjd0THk1aXRMSFNUamx4SkYtQ2VBcmJkYWp4SkRJVWhkbHNWVEVORXVwTnQtVkVEZ1NnVVU1eGthSlVyai1nQVhjUmo1anNhYnNnYzRmSHBGdw?oc=5"
     }
    ],
-   "date": "2026-12-08T08:00:52.000Z",
-   "categories": [],
+   "date": "2026-12-08T11:09:41.000Z",
+   "categories": [
+    "IA"
+   ],
    "score": 3
   },
   {
