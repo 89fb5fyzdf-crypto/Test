@@ -1,11 +1,11 @@
 {
  "date": "2026-12-10",
- "generatedAt": "2026-12-10T10:24:45.320Z",
+ "generatedAt": "2026-12-10T14:25:57.555Z",
  "windowHours": 36,
  "counts": {
-  "articles": 35,
-  "raw": 64,
-  "media": 14
+  "articles": 43,
+  "raw": 75,
+  "media": 18
  },
  "scope": "eu",
  "lang": "en",
@@ -13,7 +13,7 @@
   {
    "source": "City AM",
    "ok": true,
-   "items": 35
+   "items": 29
   },
   {
    "source": "EU-Startups",
@@ -23,7 +23,7 @@
   {
    "source": "Financial Times",
    "ok": true,
-   "items": 5
+   "items": 6
   },
   {
    "source": "Google News · Europe scaleup mega round billion",
@@ -33,7 +33,7 @@
   {
    "source": "Google News · European startup raises Series",
    "ok": true,
-   "items": 56
+   "items": 58
   },
   {
    "source": "Google News · European unicorn valuation",
@@ -43,7 +43,7 @@
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 62
+   "items": 60
   },
   {
    "source": "Sifted",
@@ -58,7 +58,7 @@
   {
    "source": "Tech.eu (via Google News)",
    "ok": true,
-   "items": 24
+   "items": 25
   },
   {
    "source": "TechCrunch Europe",
@@ -82,8 +82,8 @@
     "UKTN",
     "Tech.eu",
     "Bloomberg.com",
-    "Chemical Industry Digest",
     "EU-Startups",
+    "Chemical Industry Digest",
     "Wisevoter"
    ],
    "articles": [
@@ -103,14 +103,14 @@
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcTNPX3luOUZMdm4wRG5Tc29oNUVWcW85M2cyaGFwYUstSXZmWTFiX0I2eVpMLU05Zi1rcFpnTXZ5Vl8wR2Y0dWtaaFBuLVBHQ0luVkY2SGhTWU5QOTFoVXBnVk5DM3otV2tXY3AyYjFuOU5GeE00alF4QklzckUxTl9LUGw4WVVlMHdGMXlIcnlOcmgxNU5QaUk4UkZCQmZ6U2hBbHh2czhZLWhQX3NPYWJJUVc?oc=5"
     },
     {
-     "source": "Chemical Industry Digest",
-     "title": "Rivan Industries Raises US$100 Million to Scale Up Synthetic Natural Gas Production in Europe",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLUd2aGdabVJaQ2twZWFtYThmVFphaTJGRVcwUzNiNnZZelZDdkhhaGNaWTA0YUhyNHdJbmMxZ0I2OFR0RGx2WXlqWHFwUU9aTG5oUFNYRWtfS0xXbUs4d2U4dzhnM3RYenotT2JkbWVSQTM2YUthYkNGeWZscEFsM2dxbUhlUEVwLWdIYU9HbHRKaEdYdkJ6S2U1QXdDNjRNVzVkeHFKN3FreXBZZ29LcWcwZFFMTVRHSHc?oc=5"
-    },
-    {
      "source": "EU-Startups",
      "title": "Europe’s energy ambitions get a €92 million boost as Rivan Industries scales synthetic fuel production",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOG5mM3drY3lacG5IVjN3SzNsNG5JWVBzR2FvaHpmQjNKa2Q5VG9CNHI1MUZ5S1V4YlNucHZPMmJIdHpsZmlFRnBqendoYUtLMTJzaTBEVXFVTFFxR1ZPVXFubjlsWi1JUTdYZ2VUZHlFMU1QZy1lZFl4NDJTdWRobW9HX3Y0Z2hYeUpfQjE4Z2k5ei1LY2tHRC0tNmNjZHFLZ0ZQa2VFUmlmRmxEb01JZ2tNQy1IUnNOSVlqQWVVSGRsb1N6SmVZQUhKRjhneFoyQm9LdQ?oc=5"
+    },
+    {
+     "source": "Chemical Industry Digest",
+     "title": "Rivan Industries Raises US$100 Million to Scale Up Synthetic Natural Gas Production in Europe",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLUd2aGdabVJaQ2twZWFtYThmVFphaTJGRVcwUzNiNnZZelZDdkhhaGNaWTA0YUhyNHdJbmMxZ0I2OFR0RGx2WXlqWHFwUU9aTG5oUFNYRWtfS0xXbUs4d2U4dzhnM3RYenotT2JkbWVSQTM2YUthYkNGeWZscEFsM2dxbUhlUEVwLWdIYU9HbHRKaEdYdkJ6S2U1QXdDNjRNVzVkeHFKN3FreXBZZ29LcWcwZFFMTVRHSHc?oc=5"
     },
     {
      "source": "Wisevoter",
@@ -145,7 +145,114 @@
    "categories": [
     "Funding"
    ],
-   "score": 26.7
+   "score": 26.4
+  },
+  {
+   "id": "revolut-backer-bullhound-capital-closes-320m-for-new-fund-here-s-what-it-s-after",
+   "title": "Revolut-backer Bullhound Capital closes €320m for new fund – here’s what it’s after",
+   "url": "https://sifted.eu/articles/bullhound-capital-e320m-fund/",
+   "summary": "",
+   "sources": [
+    "Sifted",
+    "Tech.eu",
+    "Wisevoter"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "Revolut-backer Bullhound Capital closes €320m for new fund – here’s what it’s after",
+     "url": "https://sifted.eu/articles/bullhound-capital-e320m-fund/"
+    },
+    {
+     "source": "Tech.eu",
+     "title": "Bullhound Capital raises €320M for new fund",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94RDlkeF9jclZKX0UtUkxfTFNGang0Sm11SjJmdGNWUjczaUJiQkNvLUx0cVQ3OHJZMGRnV2trY1dJb21xWURwd3JtV2dTUERtYkJUSU9tUUR6anBfdXZSSjZFZGpvOVdUSFRfbVBvRDdqZDNPZ2dIXzFR?oc=5"
+    },
+    {
+     "source": "Wisevoter",
+     "title": "Bullhound Capital Closes €320 Million Seventh Fund as European VC Fundraising Rises 27%",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWExCWWw2NVBpRHowdmVZS0xBeXY2d2ZFUDlFNWJlVFZuaUdqR2xBV091bkpEX01oYWloV1I2NFFpSzJBZi05VDE2T3BtS0JTamx2NXI2WnhsZlFaSlYzWFFKVnFlRXlEdURVVjB0d1hYby04X3YwY2RnS3FEbTJTanNaU1liTGpv?oc=5"
+    }
+   ],
+   "date": "2026-12-10T05:00:11.000Z",
+   "categories": [
+    "Funding",
+    "Policy & ecosystem"
+   ],
+   "score": 24.9
+  },
+  {
+   "id": "nscale-pauses-anthropic-data-centre-build-drops-1-65bn-acquisition",
+   "title": "Nscale pauses Anthropic data centre build, drops $1.65bn acquisition",
+   "url": "https://sifted.eu/articles/nscale-pauses-anthropic-data-centre-build-drops-1-65bn-acquisition/",
+   "summary": "Nscale is pausing construction of its flagship data centre in West Virginia.",
+   "image": "https://content.sifted.eu/wp-content/uploads/2025/11/04154251/nscale-pic-3-1024x336.png",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "Nscale pauses Anthropic data centre build, drops $1.65bn acquisition",
+     "url": "https://sifted.eu/articles/nscale-pauses-anthropic-data-centre-build-drops-1-65bn-acquisition/"
+    }
+   ],
+   "date": "2026-12-10T10:22:17.000Z",
+   "categories": [
+    "Funding",
+    "M&A & IPOs"
+   ],
+   "score": 23.7
+  },
+  {
+   "id": "conduct-raises-100m-at-1-35bn-valuation-to-accelerate-enterprise-it-transformati",
+   "title": "Conduct raises $100M at $1.35BN valuation to accelerate enterprise IT transformation",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWVrNDdEcFQ3eVJkSVRudUcyZUIwdUZ0MWw1RTI2X1pSM0R2RFJ2UTktYzZIdEQ2dmZjOFpKVV9hVTZWMER3TzIyQnlmMWd4ejRuMXdvbmxrU3lkTFp1Yzh6eDA5SHJydEdTSURjQ1ZuS0F3aVlmWkcyZ01fVklqZklsbUhjOUFHUmtUNVdkLU11elByVWdKVHFVeDFqRWNYMVpnVVhxTkR5a0hNTkE?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu",
+    "Wisevoter"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Conduct raises $100M at $1.35BN valuation to accelerate enterprise IT transformation",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWVrNDdEcFQ3eVJkSVRudUcyZUIwdUZ0MWw1RTI2X1pSM0R2RFJ2UTktYzZIdEQ2dmZjOFpKVV9hVTZWMER3TzIyQnlmMWd4ejRuMXdvbmxrU3lkTFp1Yzh6eDA5SHJydEdTSURjQ1ZuS0F3aVlmWkcyZ01fVklqZklsbUhjOUFHUmtUNVdkLU11elByVWdKVHFVeDFqRWNYMVpnVVhxTkR5a0hNTkE?oc=5"
+    },
+    {
+     "source": "Wisevoter",
+     "title": "London Startup Conduct Raises $100 Million at $1.35 Billion Valuation",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd21PS0plYzV5YlFpVFJXelROUU51SzRMZ3dFVktueWx1cFFsS0lfY0QtMTVDRVRyZW54Zzl1WGZXdzhKLTkzU1ZWeHNoZUkya1U2U3Y0TEN5UDZmbzRYYllZTHZkcWlnQm52a0VRa0NGMS1VOWhSdG5OWUhpYXBOSGkwaEw?oc=5"
+    }
+   ],
+   "date": "2026-12-10T13:49:00.000Z",
+   "categories": [
+    "Funding",
+    "Unicorns & scale-ups"
+   ],
+   "score": 22
+  },
+  {
+   "id": "deep-tech-investment-surges-as-uk-startups-attract-33-2bn-in-vc-funding-in-2026",
+   "title": "Deep Tech Investment Surges As UK Startups Attract $33.2BN in VC Funding in 2026",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWURNZGFWRzh6YVViNGVGYko5UDFYdEpkUTFzd3ZSbWF3SG10STROamdoUXJXYWZDN2RPUEw3NjZqY3p6N3p6MFVULXlFd1AweXdPdXhWM0lRVXpUcjN5OWw1UDNwdG9Jb0JvSFlacmRuU3hLTjFQQTdTd3ZtSEYwbG9xRUVwWTVGUUdGaTBLRzBGcjJ6NVlXOEhhSzZXV3pqRUd5TQ?oc=5",
+   "summary": "",
+   "sources": [
+    "DIGIT.FYI"
+   ],
+   "articles": [
+    {
+     "source": "DIGIT.FYI",
+     "title": "Deep Tech Investment Surges As UK Startups Attract $33.2BN in VC Funding in 2026",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWURNZGFWRzh6YVViNGVGYko5UDFYdEpkUTFzd3ZSbWF3SG10STROamdoUXJXYWZDN2RPUEw3NjZqY3p6N3p6MFVULXlFd1AweXdPdXhWM0lRVXpUcjN5OWw1UDNwdG9Jb0JvSFlacmRuU3hLTjFQQTdTd3ZtSEYwbG9xRUVwWTVGUUdGaTBLRzBGcjJ6NVlXOEhhSzZXV3pqRUd5TQ?oc=5"
+    }
+   ],
+   "date": "2026-12-10T11:07:34.000Z",
+   "categories": [
+    "Funding",
+    "Policy & ecosystem"
+   ],
+   "score": 20.7
   },
   {
    "id": "ai-mega-rounds-fuel-33bn-boost-for-british-start-ups",
@@ -167,29 +274,28 @@
     "Funding",
     "AI"
    ],
-   "score": 20.1
+   "score": 19.8
   },
   {
-   "id": "revolut-backer-bullhound-capital-closes-320m-for-new-fund-here-s-what-it-s-after",
-   "title": "Revolut-backer Bullhound Capital closes €320m for new fund – here’s what it’s after",
-   "url": "https://sifted.eu/articles/bullhound-capital-e320m-fund/",
+   "id": "finom-extends-general-catalyst-financing-facility-to-300m",
+   "title": "Finom extends General Catalyst financing facility to $300M",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1lqUUY1WDE3LXFZSUxGczNoWHlJSnBkS2h5SmliMkhpOG1JVGJ6ZEg5c3JqNklQWFJQU3dzcUdCblZkc21COTlwZW4zMGkwczNUMzRKMVlhZUtTZFcwcWttYWE1WWVtNDFpOFBGMzE4S2xZazdQaUplWHVJYkhWSFItMXpZYm1hSEdEVmp3?oc=5",
    "summary": "",
    "sources": [
-    "Sifted"
+    "Tech.eu"
    ],
    "articles": [
     {
-     "source": "Sifted",
-     "title": "Revolut-backer Bullhound Capital closes €320m for new fund – here’s what it’s after",
-     "url": "https://sifted.eu/articles/bullhound-capital-e320m-fund/"
+     "source": "Tech.eu",
+     "title": "Finom extends General Catalyst financing facility to $300M",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1lqUUY1WDE3LXFZSUxGczNoWHlJSnBkS2h5SmliMkhpOG1JVGJ6ZEg5c3JqNklQWFJQU3dzcUdCblZkc21COTlwZW4zMGkwczNUMzRKMVlhZUtTZFcwcWttYWE1WWVtNDFpOFBGMzE4S2xZazdQaUplWHVJYkhWSFItMXpZYm1hSEdEVmp3?oc=5"
     }
    ],
-   "date": "2026-12-10T05:00:11.000Z",
+   "date": "2026-12-10T12:13:02.000Z",
    "categories": [
-    "Funding",
-    "Policy & ecosystem"
+    "Funding"
    ],
-   "score": 19.5
+   "score": 17.8
   },
   {
    "id": "minml-lands-9m-to-turn-overlooked-geological-data-into-mineral-discoveries",
@@ -218,7 +324,7 @@
     "M&A & IPOs",
     "AI"
    ],
-   "score": 17.9
+   "score": 17.6
   },
   {
    "id": "private-capital-300-billion-in-funds-raised-in-europe-in-2027",
@@ -239,7 +345,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 17.7
+   "score": 17.3
   },
   {
    "id": "uk-defence-tech-funding-hits-us-2-1-billion-in-2026-up-from-us-461-7-million",
@@ -260,7 +366,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 17.1
+   "score": 17
   },
   {
    "id": "aikido-security-secures-370m-becoming-europe-s-most-valuable-cybersecurity-start",
@@ -281,7 +387,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 16.9
+   "score": 16.6
   },
   {
    "id": "auterion-raises-150m-series-c-to-tackle-vendor-lock-in-in-autonomous-defence-sys",
@@ -298,11 +404,32 @@
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTDk1SHVzb2h6SHltN01PYlZ1cktSUC1kY3dIZDBCUDdiOXZ1YlhmUHJERHBFMlVDSEhmQVZlOFRsMVdKeENHMlFrSDJzdU9QVkJITk0wQjM0R05BblJ6aDN3Yzd3cUg5OWhBUlFUTUM3YVlVYThLVUFOc1lBM0FieW1Eb1VvOWFaT1dxV1hpc3FlWUVQRG9uMEhtNU5OeGN3UXROSWs5MzlrMmV5bXJUMWlR?oc=5"
     }
    ],
-   "date": "2026-12-10T08:18:21.000Z",
+   "date": "2026-12-10T08:23:21.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 15.8
+   "score": 15.5
+  },
+  {
+   "id": "austin-fintech-startup-setpoint-lands-330m-for-european-expansion",
+   "title": "Austin fintech startup Setpoint lands $330M for European expansion",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdVk4U0Q2cWNXYTNYZHA0eENPTV9sdXV1TkhlblFISS1lT2NJcjBnLUpGR3NxNURJX0pBMkRKb3F1Uy1oRXVSODNLNXk2RF9MYUNzcENTbnE2Zl9hUjZrZUZ5Q2J5Nmx0Zml2LW9DQlZNTUl1c3BDTm9CaVhneDJZelNqZmY1OU01VkpOZ0xjU2Mxd0lxcVYtNEdDMXpLZTI1UGdxQw?oc=5",
+   "summary": "",
+   "sources": [
+    "The Business Journals"
+   ],
+   "articles": [
+    {
+     "source": "The Business Journals",
+     "title": "Austin fintech startup Setpoint lands $330M for European expansion",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdVk4U0Q2cWNXYTNYZHA0eENPTV9sdXV1TkhlblFISS1lT2NJcjBnLUpGR3NxNURJX0pBMkRKb3F1Uy1oRXVSODNLNXk2RF9MYUNzcENTbnE2Zl9hUjZrZUZ5Q2J5Nmx0Zml2LW9DQlZNTUl1c3BDTm9CaVhneDJZelNqZmY1OU01VkpOZ0xjU2Mxd0lxcVYtNEdDMXpLZTI1UGdxQw?oc=5"
+    }
+   ],
+   "date": "2026-12-09T20:18:00.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 15.5
   },
   {
    "id": "boost-for-uk-deep-tech-as-british-business-bank-commits-50m-to-vc-fund",
@@ -324,7 +451,28 @@
     "Funding",
     "Policy & ecosystem"
    ],
-   "score": 14.4
+   "score": 14.1
+  },
+  {
+   "id": "uk-announces-121-million-for-clean-maritime-technology-through-seventh-demonstra",
+   "title": "UK Announces £121 Million for Clean Maritime Technology Through Seventh Demonstration Competition Round",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHphTG05WE9KOW5weUdfUU1pay1qVEZGVHdTTnpuUGIyZ0lkRlJlSEprV243WUdzb3E1UG9HTmY1eTZoRFI4TWlXVFlrclp6c3NoVFBIZ2t6WTR0NnUxVzJBSUQtSnR3LUhlRWcyNG5EdGNOM1F2ZDJpaFo1Y21fRFJ5UDFBcnk4MVl6amxDZFdSZw?oc=5",
+   "summary": "",
+   "sources": [
+    "Wisevoter"
+   ],
+   "articles": [
+    {
+     "source": "Wisevoter",
+     "title": "UK Announces £121 Million for Clean Maritime Technology Through Seventh Demonstration Competition Round",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHphTG05WE9KOW5weUdfUU1pay1qVEZGVHdTTnpuUGIyZ0lkRlJlSEprV243WUdzb3E1UG9HTmY1eTZoRFI4TWlXVFlrclp6c3NoVFBIZ2t6WTR0NnUxVzJBSUQtSnR3LUhlRWcyNG5EdGNOM1F2ZDJpaFo1Y21fRFJ5UDFBcnk4MVl6amxDZFdSZw?oc=5"
+    }
+   ],
+   "date": "2026-12-10T03:53:00.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 14.1
   },
   {
    "id": "black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai",
@@ -353,7 +501,7 @@
     "M&A & IPOs",
     "AI"
    ],
-   "score": 13
+   "score": 12.7
   },
   {
    "id": "ai-data-infrastructure-startup-burger-index-secures-4m-in-seed-funding",
@@ -398,34 +546,12 @@
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRzRqZkxHT3FfWXhmSzQ5dmttU25HZ1EyYjFqb3NJbGE0ejZzNWQ4MUVqbEh2R1NzQzRSX2owX0JVcm9mcWFnMjVCRWh3V2JDalI2SEc1cllRV01hbzV5T0VyWFVBbHE5aE5xa29JMmNHVHhNWW16d3NIRzUyakxpTlVJT25ydmIzUzMxNmY4TG1qZjJGV0VPNTM5cjJiVTRpUFYtWFNJSVl5Y2N2WVpSX2JQZnptUTFQY0E?oc=5"
     }
    ],
-   "date": "2026-12-10T08:00:12.000Z",
+   "date": "2026-12-10T08:03:12.000Z",
    "categories": [
     "Funding",
     "AI"
    ],
-   "score": 10.8
-  },
-  {
-   "id": "scialytics-lands-5m-to-advance-ai-assisted-surgery",
-   "title": "Scialytics lands €5M to advance AI-assisted surgery",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnYxYmZVSHhkVDFIQXFBU0VLUjhpcGZQblJvcU94WGVUQ2RUNElVY1pFVHNmZmtMc01VMVpib3ZaNUp2akhKU0JjQjNxN0RCZm44MnkzYklaTEVEb1lqRjZNNktFcGtoSi0tcEoxU0tiRkFMSUFMTmM2bE9POUJSbk0yWEszMWk5?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Scialytics lands €5M to advance AI-assisted surgery",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnYxYmZVSHhkVDFIQXFBU0VLUjhpcGZQblJvcU94WGVUQ2RUNElVY1pFVHNmZmtMc01VMVpib3ZaNUp2akhKU0JjQjNxN0RCZm44MnkzYklaTEVEb1lqRjZNNktFcGtoSi0tcEoxU0tiRkFMSUFMTmM2bE9POUJSbk0yWEszMWk5?oc=5"
-    }
-   ],
-   "date": "2026-12-10T06:30:39.000Z",
-   "categories": [
-    "Funding",
-    "AI"
-   ],
-   "score": 10.7
+   "score": 10.5
   },
   {
    "id": "left-lane-capital-leads-beebop-s-20m-series-a-to-unlock-distributed-energy-flexi",
@@ -442,11 +568,33 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaXV4QzY2MzdYbkxMZzBMNkJPZ1l6UFhTNWQ2R3JvOFhCWDUzc1BfN24yX3JrbzJBSWVyVDlKSkoxLU85QjZKS3ZqeVpkTlVieU94S21jUGF2dS1xR0YxazZOejgwcFhOVHlRT09PeU44LWVIb3Q0cHl3S2kzRGhhWHJ0anJoU1AzWnppTHpHYWtmM0g0TlRQYzJDdS1OeHBNaGJTMHVNTmM0ZmZsLXR4QWRXWQ?oc=5"
     }
    ],
-   "date": "2026-12-10T06:00:09.000Z",
+   "date": "2026-12-10T06:03:09.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 10.6
+   "score": 10.3
+  },
+  {
+   "id": "scialytics-lands-5m-to-advance-ai-assisted-surgery",
+   "title": "Scialytics lands €5M to advance AI-assisted surgery",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnYxYmZVSHhkVDFIQXFBU0VLUjhpcGZQblJvcU94WGVUQ2RUNElVY1pFVHNmZmtMc01VMVpib3ZaNUp2akhKU0JjQjNxN0RCZm44MnkzYklaTEVEb1lqRjZNNktFcGtoSi0tcEoxU0tiRkFMSUFMTmM2bE9POUJSbk0yWEszMWk5?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Scialytics lands €5M to advance AI-assisted surgery",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnYxYmZVSHhkVDFIQXFBU0VLUjhpcGZQblJvcU94WGVUQ2RUNElVY1pFVHNmZmtMc01VMVpib3ZaNUp2akhKU0JjQjNxN0RCZm44MnkzYklaTEVEb1lqRjZNNktFcGtoSi0tcEoxU0tiRkFMSUFMTmM2bE9POUJSbk0yWEszMWk5?oc=5"
+    }
+   ],
+   "date": "2026-12-10T06:33:39.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 10.3
   },
   {
    "id": "dutch-startup-latentworlds-raises-28-million-for-the-global-deployment-of-physic",
@@ -468,7 +616,50 @@
     "Funding",
     "AI"
    ],
-   "score": 10.3
+   "score": 10
+  },
+  {
+   "id": "ex-tesla-supercharger-team-s-hubber-raises-20m-for-london-charging-hubs",
+   "title": "Ex-Tesla Supercharger team's Hubber raises $20M for London charging hubs",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeE5iSHBwRExzV0F3dFU0aFRtMnNqcGJPNWQxUzhlWEgzY0hJSnBlTWo0MVpFa0hwOE5hUm05U1J6OUFkUjU5VXJ3S0ZCdWxaVDhhV01YN2YtR3pVRFplQWtnYi1tMEpXUDVLLXZxOUVIS0tzMWJvNTJvT1VoZ1p1Ymhxd253WjdQdFNnUGh6amthV2I1eVE?oc=5",
+   "summary": "",
+   "sources": [
+    "MLQ.ai"
+   ],
+   "articles": [
+    {
+     "source": "MLQ.ai",
+     "title": "Ex-Tesla Supercharger team's Hubber raises $20M for London charging hubs",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeE5iSHBwRExzV0F3dFU0aFRtMnNqcGJPNWQxUzhlWEgzY0hJSnBlTWo0MVpFa0hwOE5hUm05U1J6OUFkUjU5VXJ3S0ZCdWxaVDhhV01YN2YtR3pVRFplQWtnYi1tMEpXUDVLLXZxOUVIS0tzMWJvNTJvT1VoZ1p1Ymhxd253WjdQdFNnUGh6amthV2I1eVE?oc=5"
+    }
+   ],
+   "date": "2026-12-10T14:22:45.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 10
+  },
+  {
+   "id": "nato-fund-makes-first-eastern-european-bet-radar-startup-rxtx-raises-3-2-million",
+   "title": "NATO Fund Makes First Eastern European Bet: Radar Startup RXTX Raises €3.2 Million",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVDdRRGdLTXlUUDVIS05LNU1UOFhrdWRZZkpyQnFSQURDWjIyWUFFWEZBOENrV09IS3Yxam9jRl82ZlNBcm5FaERrS0ZFUFFkZ05oRWo3RUlqcExFOGF0SURqTXZIVWdBeGRRTWVKQmFLRHdVNmZlRXY4SlNEUXF6OHA3bjRLU2lLTmphOHhHQ3BfZU1lNUdrREZQZkNKNE5MUWV5WjBXVXdYN2pBT0JIQThn?oc=5",
+   "summary": "",
+   "sources": [
+    "www.trendingtopics.eu"
+   ],
+   "articles": [
+    {
+     "source": "www.trendingtopics.eu",
+     "title": "NATO Fund Makes First Eastern European Bet: Radar Startup RXTX Raises €3.2 Million",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVDdRRGdLTXlUUDVIS05LNU1UOFhrdWRZZkpyQnFSQURDWjIyWUFFWEZBOENrV09IS3Yxam9jRl82ZlNBcm5FaERrS0ZFUFFkZ05oRWo3RUlqcExFOGF0SURqTXZIVWdBeGRRTWVKQmFLRHdVNmZlRXY4SlNEUXF6OHA3bjRLU2lLTmphOHhHQ3BfZU1lNUdrREZQZkNKNE5MUWV5WjBXVXdYN2pBT0JIQThn?oc=5"
+    }
+   ],
+   "date": "2026-12-10T12:39:03.000Z",
+   "categories": [
+    "Funding",
+    "Policy & ecosystem"
+   ],
+   "score": 9.9
   },
   {
    "id": "poland-s-nava-secures-over-35-million-to-invest-in-local-property-managers-acros",
@@ -488,28 +679,6 @@
    "date": "2026-12-10T06:08:18.000Z",
    "categories": [
     "Funding"
-   ],
-   "score": 9.6
-  },
-  {
-   "id": "amadeus-protocol-raises-8m-to-build-blockchain-infrastructure-for-agentic-financ",
-   "title": "Amadeus Protocol raises $8M to build blockchain infrastructure for agentic finance",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWUd3MzlNUEdEazI3Rlo3MXJtTG12X0VONGl2aThGZ3kyODhvX0tSQlVibFFiOUo5WjBqeUVjNkhnX0VsYndjWEFMUmdBWW1TOExOaHRlaUN0SVRtSE0wMTFaRzlObW05NzlaaVlKNDh5VlhFWUlDLU5nRnVQVnkzcnJXTm9Ea29FQ3pGZHlCbGU0M2hPb01yRXBHb2oycmZlVThBZGZiM3VaYWJJVXc?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Amadeus Protocol raises $8M to build blockchain infrastructure for agentic finance",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWUd3MzlNUEdEazI3Rlo3MXJtTG12X0VONGl2aThGZ3kyODhvX0tSQlVibFFiOUo5WjBqeUVjNkhnX0VsYndjWEFMUmdBWW1TOExOaHRlaUN0SVRtSE0wMTFaRzlObW05NzlaaVlKNDh5VlhFWUlDLU5nRnVQVnkzcnJXTm9Ea29FQ3pGZHlCbGU0M2hPb01yRXBHb2oycmZlVThBZGZiM3VaYWJJVXc?oc=5"
-    }
-   ],
-   "date": "2026-12-09T14:03:10.000Z",
-   "categories": [
-    "Funding",
-    "AI"
    ],
    "score": 9.3
   },
@@ -533,7 +702,29 @@
     "Funding",
     "AI"
    ],
-   "score": 9.2
+   "score": 9
+  },
+  {
+   "id": "amadeus-protocol-raises-8m-to-build-blockchain-infrastructure-for-agentic-financ",
+   "title": "Amadeus Protocol raises $8M to build blockchain infrastructure for agentic finance",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWUd3MzlNUEdEazI3Rlo3MXJtTG12X0VONGl2aThGZ3kyODhvX0tSQlVibFFiOUo5WjBqeUVjNkhnX0VsYndjWEFMUmdBWW1TOExOaHRlaUN0SVRtSE0wMTFaRzlObW05NzlaaVlKNDh5VlhFWUlDLU5nRnVQVnkzcnJXTm9Ea29FQ3pGZHlCbGU0M2hPb01yRXBHb2oycmZlVThBZGZiM3VaYWJJVXc?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Amadeus Protocol raises $8M to build blockchain infrastructure for agentic finance",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWUd3MzlNUEdEazI3Rlo3MXJtTG12X0VONGl2aThGZ3kyODhvX0tSQlVibFFiOUo5WjBqeUVjNkhnX0VsYndjWEFMUmdBWW1TOExOaHRlaUN0SVRtSE0wMTFaRzlObW05NzlaaVlKNDh5VlhFWUlDLU5nRnVQVnkzcnJXTm9Ea29FQ3pGZHlCbGU0M2hPb01yRXBHb2oycmZlVThBZGZiM3VaYWJJVXc?oc=5"
+    }
+   ],
+   "date": "2026-12-09T14:03:10.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 9
   },
   {
    "id": "belgium-gets-its-first-decacorn-ninth-in-eu",
@@ -555,28 +746,7 @@
     "Unicorns & scale-ups",
     "Policy & ecosystem"
    ],
-   "score": 7.5
-  },
-  {
-   "id": "bigged-raises-1m-to-bring-quantitative-trading-techniques-to-social-media-advert",
-   "title": "Bigged raises $1M to bring quantitative trading techniques to social media advertising",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVTFfNUpTRmRIVGU4ZFI4blprY1NOMW1qTnZxam5RbVAwc1d3R0UyN1I2R05MMFlQNEdJTmk2SEpTOGFjYUo1MjRaajJyd2hTa01QN21pRGpiU1Ixbndzd01XWU5DT0VDZDdXLU5mRFd5Q3NQRXZqSkJINjNSSnBfSEZHMXcxcTYyTUVGclJkU1lQV2dsVWZmc3ZtS2pfLXpEUzZBOTBELVcyOEtYZFFwU2lxQQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Bigged raises $1M to bring quantitative trading techniques to social media advertising",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVTFfNUpTRmRIVGU4ZFI4blprY1NOMW1qTnZxam5RbVAwc1d3R0UyN1I2R05MMFlQNEdJTmk2SEpTOGFjYUo1MjRaajJyd2hTa01QN21pRGpiU1Ixbndzd01XWU5DT0VDZDdXLU5mRFd5Q3NQRXZqSkJINjNSSnBfSEZHMXcxcTYyTUVGclJkU1lQV2dsVWZmc3ZtS2pfLXpEUzZBOTBELVcyOEtYZFFwU2lxQQ?oc=5"
-    }
-   ],
-   "date": "2026-12-09T14:03:15.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 7.3
+   "score": 7.1
   },
   {
    "id": "danish-online-fraud-stopper-fraxis-raises-1m",
@@ -594,6 +764,27 @@
     }
    ],
    "date": "2026-12-09T09:17:36.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 7
+  },
+  {
+   "id": "bigged-raises-1m-to-bring-quantitative-trading-techniques-to-social-media-advert",
+   "title": "Bigged raises $1M to bring quantitative trading techniques to social media advertising",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVTFfNUpTRmRIVGU4ZFI4blprY1NOMW1qTnZxam5RbVAwc1d3R0UyN1I2R05MMFlQNEdJTmk2SEpTOGFjYUo1MjRaajJyd2hTa01QN21pRGpiU1Ixbndzd01XWU5DT0VDZDdXLU5mRFd5Q3NQRXZqSkJINjNSSnBfSEZHMXcxcTYyTUVGclJkU1lQV2dsVWZmc3ZtS2pfLXpEUzZBOTBELVcyOEtYZFFwU2lxQQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Bigged raises $1M to bring quantitative trading techniques to social media advertising",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVTFfNUpTRmRIVGU4ZFI4blprY1NOMW1qTnZxam5RbVAwc1d3R0UyN1I2R05MMFlQNEdJTmk2SEpTOGFjYUo1MjRaajJyd2hTa01QN21pRGpiU1Ixbndzd01XWU5DT0VDZDdXLU5mRFd5Q3NQRXZqSkJINjNSSnBfSEZHMXcxcTYyTUVGclJkU1lQV2dsVWZmc3ZtS2pfLXpEUzZBOTBELVcyOEtYZFFwU2lxQQ?oc=5"
+    }
+   ],
+   "date": "2026-12-09T14:03:15.000Z",
    "categories": [
     "Funding"
    ],
@@ -639,27 +830,6 @@
    "categories": [
     "Funding"
    ],
-   "score": 6.5
-  },
-  {
-   "id": "uk-s-electrogenos-raises-7-3-million-in-seed-round-to-launch-abu-dhabi-plant",
-   "title": "UK's Electrogenos raises $7.3 million in seed round to launch Abu Dhabi plant",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9PSjVwNGNQalp0aXRIb3dReFlzMmRVNy1KU3BJaERyRmZKZUh4WktZVTJxU3hUWm1Cd2kxU1NLZw?oc=5",
-   "summary": "",
-   "sources": [
-    "jawlah.co"
-   ],
-   "articles": [
-    {
-     "source": "jawlah.co",
-     "title": "UK's Electrogenos raises $7.3 million in seed round to launch Abu Dhabi plant",
-     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9PSjVwNGNQalp0aXRIb3dReFlzMmRVNy1KU3BJaERyRmZKZUh4WktZVTJxU3hUWm1Cd2kxU1NLZw?oc=5"
-    }
-   ],
-   "date": "2026-12-09T11:15:33.000Z",
-   "categories": [
-    "Funding"
-   ],
    "score": 6.1
   },
   {
@@ -695,6 +865,27 @@
    "score": 6
   },
   {
+   "id": "uk-s-electrogenos-raises-7-3-million-in-seed-round-to-launch-abu-dhabi-plant",
+   "title": "UK's Electrogenos raises $7.3 million in seed round to launch Abu Dhabi plant",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9PSjVwNGNQalp0aXRIb3dReFlzMmRVNy1KU3BJaERyRmZKZUh4WktZVTJxU3hUWm1Cd2kxU1NLZw?oc=5",
+   "summary": "",
+   "sources": [
+    "jawlah.co"
+   ],
+   "articles": [
+    {
+     "source": "jawlah.co",
+     "title": "UK's Electrogenos raises $7.3 million in seed round to launch Abu Dhabi plant",
+     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9PSjVwNGNQalp0aXRIb3dReFlzMmRVNy1KU3BJaERyRmZKZUh4WktZVTJxU3hUWm1Cd2kxU1NLZw?oc=5"
+    }
+   ],
+   "date": "2026-12-09T11:15:33.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 6
+  },
+  {
    "id": "factorial-adds-kenjo-to-its-european-expansion-and-takes-the-leap-into-ai-agents",
    "title": "Factorial adds Kenjo to its European expansion and takes the leap into AI agents",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWdyNTd2OHJJd1ZCbkRMRVUtaWlMTXpwakgtMnFFVVlIOXQ2NTAtdGhUeG54RHJOU0VHNDdZVUZiemNMcHRzNllTNEp1WVBGcHBVeHpiQ2pKQTVGNm4zWi1fWXRBMlQ1dms0UU14WUNQOW1jb1VFWUZiblJZblVzMFFHcF9RQ3ZqOUxzWlBWSnVFVjhJNXIyNQ?oc=5",
@@ -713,7 +904,7 @@
    "categories": [
     "AI"
    ],
-   "score": 5.7
+   "score": 5.4
   },
   {
    "id": "state-of-us-investing-in-europe-2026",
@@ -732,7 +923,7 @@
    ],
    "date": "2026-12-10T05:00:24.000Z",
    "categories": [],
-   "score": 5.5
+   "score": 5.2
   },
   {
    "id": "forget-the-us-european-founders-should-scale-in-brazil",
@@ -751,28 +942,7 @@
    ],
    "date": "2026-12-10T05:00:02.000Z",
    "categories": [],
-   "score": 5.5
-  },
-  {
-   "id": "scraping-the-barrel-uk-fintech-funding-plummets-as-investors-pivot-to-ai",
-   "title": "‘Scraping the barrel’: UK fintech funding plummets as investors pivot to AI",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV3JoaTJhbTA2RHNuZUtoUXVaMm50bDUwa1l0T0k2cmd6Q2ZhR2tsbG5CNGpjMmg4b0ZXTkh1MnNzb29HcmVpOEQyQU1QZ1VtVks3ZmFjMVRrZkRINE84SEZmM29EdWJjRkU1NUZSTy1XOEtwQW45TGRmOWJOSlZ3VlFyU2FOUG1GU3l5WDBPU1plSFNkY3dSZHR4REk?oc=5",
-   "summary": "",
-   "sources": [
-    "City AM"
-   ],
-   "articles": [
-    {
-     "source": "City AM",
-     "title": "‘Scraping the barrel’: UK fintech funding plummets as investors pivot to AI",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV3JoaTJhbTA2RHNuZUtoUXVaMm50bDUwa1l0T0k2cmd6Q2ZhR2tsbG5CNGpjMmg4b0ZXTkh1MnNzb29HcmVpOEQyQU1QZ1VtVks3ZmFjMVRrZkRINE84SEZmM29EdWJjRkU1NUZSTy1XOEtwQW45TGRmOWJOSlZ3VlFyU2FOUG1GU3l5WDBPU1plSFNkY3dSZHR4REk?oc=5"
-    }
-   ],
-   "date": "2026-12-09T14:12:43.000Z",
-   "categories": [
-    "AI"
-   ],
-   "score": 5.3
+   "score": 5.2
   },
   {
    "id": "everything-is-about-ai-except-ai-ai-is-about-power",
@@ -790,6 +960,27 @@
     }
    ],
    "date": "2026-12-09T09:46:06.000Z",
+   "categories": [
+    "AI"
+   ],
+   "score": 5
+  },
+  {
+   "id": "scraping-the-barrel-uk-fintech-funding-plummets-as-investors-pivot-to-ai",
+   "title": "‘Scraping the barrel’: UK fintech funding plummets as investors pivot to AI",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV3JoaTJhbTA2RHNuZUtoUXVaMm50bDUwa1l0T0k2cmd6Q2ZhR2tsbG5CNGpjMmg4b0ZXTkh1MnNzb29HcmVpOEQyQU1QZ1VtVks3ZmFjMVRrZkRINE84SEZmM29EdWJjRkU1NUZSTy1XOEtwQW45TGRmOWJOSlZ3VlFyU2FOUG1GU3l5WDBPU1plSFNkY3dSZHR4REk?oc=5",
+   "summary": "",
+   "sources": [
+    "City AM"
+   ],
+   "articles": [
+    {
+     "source": "City AM",
+     "title": "‘Scraping the barrel’: UK fintech funding plummets as investors pivot to AI",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV3JoaTJhbTA2RHNuZUtoUXVaMm50bDUwa1l0T0k2cmd6Q2ZhR2tsbG5CNGpjMmg4b0ZXTkh1MnNzb29HcmVpOEQyQU1QZ1VtVks3ZmFjMVRrZkRINE84SEZmM29EdWJjRkU1NUZSTy1XOEtwQW45TGRmOWJOSlZ3VlFyU2FOUG1GU3l5WDBPU1plSFNkY3dSZHR4REk?oc=5"
+    }
+   ],
+   "date": "2026-12-09T14:12:43.000Z",
    "categories": [
     "AI"
    ],
@@ -854,7 +1045,7 @@
    ],
    "date": "2026-12-09T05:00:23.000Z",
    "categories": [],
-   "score": 3.4
+   "score": 3
   },
   {
    "id": "how-optimised-cash-management-can-switch-our-perception-of-cfos",
@@ -873,7 +1064,7 @@
    ],
    "date": "2026-12-09T13:17:22.000Z",
    "categories": [],
-   "score": 3.2
+   "score": 3
   },
   {
    "id": "12-days-of-siftmas-looking-back-on-sifted-s-2026-track-record",
