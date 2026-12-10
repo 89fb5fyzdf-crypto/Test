@@ -1,0 +1,898 @@
+{
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T10:24:45.320Z",
+ "windowHours": 36,
+ "counts": {
+  "articles": 35,
+  "raw": 64,
+  "media": 14
+ },
+ "scope": "eu",
+ "lang": "en",
+ "sources": [
+  {
+   "source": "City AM",
+   "ok": true,
+   "items": 35
+  },
+  {
+   "source": "EU-Startups",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "source": "Financial Times",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "source": "Google News · Europe scaleup mega round billion",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "source": "Google News · European startup raises Series",
+   "ok": true,
+   "items": 56
+  },
+  {
+   "source": "Google News · European unicorn valuation",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "source": "Google News · UK startup raises funding round",
+   "ok": true,
+   "items": 62
+  },
+  {
+   "source": "Sifted",
+   "ok": true,
+   "items": 24
+  },
+  {
+   "source": "Tech.eu",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "source": "Tech.eu (via Google News)",
+   "ok": true,
+   "items": 24
+  },
+  {
+   "source": "TechCrunch Europe",
+   "ok": true,
+   "items": 20
+  },
+  {
+   "source": "UKTN",
+   "ok": true,
+   "items": 10
+  }
+ ],
+ "items": [
+  {
+   "id": "rivan-industries-raises-100m-series-b-to-scale-synthetic-gas-production",
+   "title": "Rivan Industries raises $100m Series B to scale synthetic gas production",
+   "url": "https://www.uktech.news/climate-tech/rivan-industries-raises-100m-series-b-to-scale-synthetic-gas-production-20261209",
+   "summary": "London-based synthetic fuels startup Rivan Industries has raised $100m in a Series B funding round led by Ribbit Capital. Hummingbird also joined the round, alongside existing investors Plural and IQ Capital. It takes the company’s total funding to $147m and comes eight months after its $34m Series A in April. Founded in 2024, Rivan builds […]",
+   "image": "https://www.uktech.news/wp-content/uploads/2026/12/rivan-founder-ceo-harvey-hodd-1.webp",
+   "sources": [
+    "UKTN",
+    "Tech.eu",
+    "Bloomberg.com",
+    "Chemical Industry Digest",
+    "EU-Startups",
+    "Wisevoter"
+   ],
+   "articles": [
+    {
+     "source": "UKTN",
+     "title": "Rivan Industries raises $100m Series B to scale synthetic gas production",
+     "url": "https://www.uktech.news/climate-tech/rivan-industries-raises-100m-series-b-to-scale-synthetic-gas-production-20261209"
+    },
+    {
+     "source": "Tech.eu",
+     "title": "Rivan Industries raises $100M",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JTk93YnZlTVkxbGd1dWFfNDI4bHZybndkSHA4U3o0dHBjOFJ0SWJyUWsyMHVNcGhldW42MlhUOEg3SGZ0RnJ6N3JVZER1N242TE1rTGhLak5fdTZ2cmd6MGszNTJINGs?oc=5"
+    },
+    {
+     "source": "Bloomberg.com",
+     "title": "Synthetic Gas Startup Raises $100 Million to Tackle Europe’s Energy Crisis",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcTNPX3luOUZMdm4wRG5Tc29oNUVWcW85M2cyaGFwYUstSXZmWTFiX0I2eVpMLU05Zi1rcFpnTXZ5Vl8wR2Y0dWtaaFBuLVBHQ0luVkY2SGhTWU5QOTFoVXBnVk5DM3otV2tXY3AyYjFuOU5GeE00alF4QklzckUxTl9LUGw4WVVlMHdGMXlIcnlOcmgxNU5QaUk4UkZCQmZ6U2hBbHh2czhZLWhQX3NPYWJJUVc?oc=5"
+    },
+    {
+     "source": "Chemical Industry Digest",
+     "title": "Rivan Industries Raises US$100 Million to Scale Up Synthetic Natural Gas Production in Europe",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLUd2aGdabVJaQ2twZWFtYThmVFphaTJGRVcwUzNiNnZZelZDdkhhaGNaWTA0YUhyNHdJbmMxZ0I2OFR0RGx2WXlqWHFwUU9aTG5oUFNYRWtfS0xXbUs4d2U4dzhnM3RYenotT2JkbWVSQTM2YUthYkNGeWZscEFsM2dxbUhlUEVwLWdIYU9HbHRKaEdYdkJ6S2U1QXdDNjRNVzVkeHFKN3FreXBZZ29LcWcwZFFMTVRHSHc?oc=5"
+    },
+    {
+     "source": "EU-Startups",
+     "title": "Europe’s energy ambitions get a €92 million boost as Rivan Industries scales synthetic fuel production",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOG5mM3drY3lacG5IVjN3SzNsNG5JWVBzR2FvaHpmQjNKa2Q5VG9CNHI1MUZ5S1V4YlNucHZPMmJIdHpsZmlFRnBqendoYUtLMTJzaTBEVXFVTFFxR1ZPVXFubjlsWi1JUTdYZ2VUZHlFMU1QZy1lZFl4NDJTdWRobW9HX3Y0Z2hYeUpfQjE4Z2k5ei1LY2tHRC0tNmNjZHFLZ0ZQa2VFUmlmRmxEb01JZ2tNQy1IUnNOSVlqQWVVSGRsb1N6SmVZQUhKRjhneFoyQm9LdQ?oc=5"
+    },
+    {
+     "source": "Wisevoter",
+     "title": "UK Start-Up Rivan Industries Raises $100m in Series B Led by Ribbit Capital",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTlNJa3Z4Ql9SZlVWWlJ6NmpfNWdUempRbzNVS3VOTWUzSXlySTg2UC1rdHRJRXhRMFNUaUpWcFlwWUp0ODN0djlWaC1qY25TT3hFSGFmeFhaMkpoZWNDdDdJMjlGcXVZTXo2Mm5zdnJNYVVlZE1SbnNkd2l5ZC1OaFpNeHJtUQ?oc=5"
+    }
+   ],
+   "brief": {
+    "essentiel": "London-based synthetic fuels startup Rivan Industries has raised $100m in a Series B funding round led by Ribbit Capital.",
+    "points": [
+     "It takes the company’s total funding to $147m and comes eight months after its $34m Series A in April.",
+     "Hummingbird also joined the round, alongside existing investors Plural and IQ Capital.",
+     "Founded in 2024, Rivan builds modular systems that produce synthetic natural gas (SNG) using off-grid solar power.",
+     "The company says SNG works as a drop-in replacement for fossil gas, with no changes needed to existing infrastructure."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "$100m"
+     },
+     {
+      "key": "round",
+      "value": "Series B"
+     },
+     {
+      "key": "investors",
+      "value": "Ribbit Capital"
+     }
+    ]
+   },
+   "date": "2026-12-09T05:45:00.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 26.7
+  },
+  {
+   "id": "ai-mega-rounds-fuel-33bn-boost-for-british-start-ups",
+   "title": "AI ‘mega-rounds’ fuel $33bn boost for British start-ups",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbURHbWY2akJRQkgxbk1heGxaZjJzdE9sb1VGTmhhMUV1bGdpZUVFYTE0MGtFaHJaSG40Ml9pYTVtQ3h1ZU1CZEZGLVF1X3UzOE5fa0FfM0loNWdXWFZHdzAwWk9lelRSZGVqNGFxX2lEb1ZxWlJPVUszaF95WE5LZDNKdjBnWGdEVHV2N2dCZkVvaGhIa2YyUF9mdTBkeHBKMF9RdkFKVnFkQ2VYdVlB?oc=5",
+   "summary": "",
+   "sources": [
+    "The Times"
+   ],
+   "articles": [
+    {
+     "source": "The Times",
+     "title": "AI ‘mega-rounds’ fuel $33bn boost for British start-ups",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbURHbWY2akJRQkgxbk1heGxaZjJzdE9sb1VGTmhhMUV1bGdpZUVFYTE0MGtFaHJaSG40Ml9pYTVtQ3h1ZU1CZEZGLVF1X3UzOE5fa0FfM0loNWdXWFZHdzAwWk9lelRSZGVqNGFxX2lEb1ZxWlJPVUszaF95WE5LZDNKdjBnWGdEVHV2N2dCZkVvaGhIa2YyUF9mdTBkeHBKMF9RdkFKVnFkQ2VYdVlB?oc=5"
+    }
+   ],
+   "date": "2026-12-10T00:01:00.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 20.1
+  },
+  {
+   "id": "revolut-backer-bullhound-capital-closes-320m-for-new-fund-here-s-what-it-s-after",
+   "title": "Revolut-backer Bullhound Capital closes €320m for new fund – here’s what it’s after",
+   "url": "https://sifted.eu/articles/bullhound-capital-e320m-fund/",
+   "summary": "",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "Revolut-backer Bullhound Capital closes €320m for new fund – here’s what it’s after",
+     "url": "https://sifted.eu/articles/bullhound-capital-e320m-fund/"
+    }
+   ],
+   "date": "2026-12-10T05:00:11.000Z",
+   "categories": [
+    "Funding",
+    "Policy & ecosystem"
+   ],
+   "score": 19.5
+  },
+  {
+   "id": "minml-lands-9m-to-turn-overlooked-geological-data-into-mineral-discoveries",
+   "title": "MINML lands $9M to turn overlooked geological data into mineral discoveries",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeEN6SlNTM1ZjQjI3V1RYMW83MEl5UnU3NnJBYkI0S1lRWTRHT2dKY0swcTVEVnd0OGxabnQwLTlrNks5QU5PSjItQ2JuTzhkbVA3dmZ4SFphQXYwV3YteFB2YnEySjE4eUdRSjNaRk53blkyTVNiVkFsdENFRjk4R1ZUbWIwU2RxcnBObC1ZcExTUTI3OUFwSld4aldZVlYzTGpvdA?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu",
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "MINML lands $9M to turn overlooked geological data into mineral discoveries",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeEN6SlNTM1ZjQjI3V1RYMW83MEl5UnU3NnJBYkI0S1lRWTRHT2dKY0swcTVEVnd0OGxabnQwLTlrNks5QU5PSjItQ2JuTzhkbVA3dmZ4SFphQXYwV3YteFB2YnEySjE4eUdRSjNaRk53blkyTVNiVkFsdENFRjk4R1ZUbWIwU2RxcnBObC1ZcExTUTI3OUFwSld4aldZVlYzTGpvdA?oc=5"
+    },
+    {
+     "source": "EU-Startups",
+     "title": "London-based MINML raises €8.27 million to acquire and develop its own mineral projects using AI",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQkVSVlFwTWRKNTRKcGdqVFVTWlRQblpxQ1liaUVmZUwxMll3YlVURzREcWpWZEh2NzN6RUdHRXl5eUtZT0FweGg5OTR4RzBNWjRzdHpZejVOTXdfbmpqYm5nTk50TU5CT2lFeTJLaWpRYm5WQjhPejYzaWpvLUlIR0V2UU5zdlh5TS0wM3RkWjYzWkxJUzJXVV9TTS1hd1BWazJQcnVzRUlrMGRXT0JRbmxLN2VfQm8ycUdEVGdZZUY4Unl1bTd6dE4wcXJNZw?oc=5"
+    }
+   ],
+   "date": "2026-12-10T07:18:23.000Z",
+   "categories": [
+    "Funding",
+    "M&A & IPOs",
+    "AI"
+   ],
+   "score": 17.9
+  },
+  {
+   "id": "private-capital-300-billion-in-funds-raised-in-europe-in-2027",
+   "title": "Private capital: €300 billion in funds raised in Europe in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOamZWVnJvb1RSRjFuRG82NGxmZ1NfdjhzZUFXS3VwTjJId0dVdzBSZUJUaTZvSVloZER3OWx4eFAyMTBmSFlMMURRTUFzN2xaLUtRaHdKTENwQWRYVTZFV2FqNktnc2lUbG9OX3RQNXU1RXVnSHZHLUpEU2Fzb2VSOFNUZzlidnY2S19XblNSTGZSbENROHBQYlBybm5vd1lTTGxB?oc=5",
+   "summary": "",
+   "sources": [
+    "Il Sole 24 ORE"
+   ],
+   "articles": [
+    {
+     "source": "Il Sole 24 ORE",
+     "title": "Private capital: €300 billion in funds raised in Europe in 2027",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOamZWVnJvb1RSRjFuRG82NGxmZ1NfdjhzZUFXS3VwTjJId0dVdzBSZUJUaTZvSVloZER3OWx4eFAyMTBmSFlMMURRTUFzN2xaLUtRaHdKTENwQWRYVTZFV2FqNktnc2lUbG9OX3RQNXU1RXVnSHZHLUpEU2Fzb2VSOFNUZzlidnY2S19XblNSTGZSbENROHBQYlBybm5vd1lTTGxB?oc=5"
+    }
+   ],
+   "date": "2026-12-09T18:18:17.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 17.7
+  },
+  {
+   "id": "uk-defence-tech-funding-hits-us-2-1-billion-in-2026-up-from-us-461-7-million",
+   "title": "UK Defence Tech Funding Hits US$2.1 Billion in 2026, Up From US$461.7 Million",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54RkNJYjFXMGx4UHFpRTJUUWtvcmMxMXZmby1CZWNGZWU0RUNHM2VWcjgyZEc1Z2hXRlpRSkJKckVtdGpOUVB6WE9oVHdXa2NONjRSaFlnQTU5eTZjUkYxTzBSaDZ5c1cycFNNdTBBdUxuaDF5OHdQMGFB?oc=5",
+   "summary": "",
+   "sources": [
+    "Wisevoter"
+   ],
+   "articles": [
+    {
+     "source": "Wisevoter",
+     "title": "UK Defence Tech Funding Hits US$2.1 Billion in 2026, Up From US$461.7 Million",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54RkNJYjFXMGx4UHFpRTJUUWtvcmMxMXZmby1CZWNGZWU0RUNHM2VWcjgyZEc1Z2hXRlpRSkJKckVtdGpOUVB6WE9oVHdXa2NONjRSaFlnQTU5eTZjUkYxTzBSaDZ5c1cycFNNdTBBdUxuaDF5OHdQMGFB?oc=5"
+    }
+   ],
+   "date": "2026-12-09T11:59:00.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 17.1
+  },
+  {
+   "id": "aikido-security-secures-370m-becoming-europe-s-most-valuable-cybersecurity-start",
+   "title": "Aikido Security Secures $370M, Becoming Europe’s Most Valuable Cybersecurity Startup",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcHBlMkdJT3cxZ1g3NVlVd2NSSkhxN003VU1JU29JWEplN3RTanhQMEt2MlZVSFlkZmx4ZXE1SDZaWU15Rmt4OEJxVXI5eXBGMTc3eTZjRndqQ2VkeEpUR3JNYjE1bjduTzFiRWl2LWlfT1pENEFHQTBzTmVDd012cnUtU0U4dElhZXdMeHRpSDZmTU43cldVeG53UmtUb0lhTk8xdi01V0RQZno3SVhFeVd1QkpHLUpybXdr?oc=5",
+   "summary": "",
+   "sources": [
+    "AI Insider"
+   ],
+   "articles": [
+    {
+     "source": "AI Insider",
+     "title": "Aikido Security Secures $370M, Becoming Europe’s Most Valuable Cybersecurity Startup",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcHBlMkdJT3cxZ1g3NVlVd2NSSkhxN003VU1JU29JWEplN3RTanhQMEt2MlZVSFlkZmx4ZXE1SDZaWU15Rmt4OEJxVXI5eXBGMTc3eTZjRndqQ2VkeEpUR3JNYjE1bjduTzFiRWl2LWlfT1pENEFHQTBzTmVDd012cnUtU0U4dElhZXdMeHRpSDZmTU43cldVeG53UmtUb0lhTk8xdi01V0RQZno3SVhFeVd1QkpHLUpybXdr?oc=5"
+    }
+   ],
+   "date": "2026-12-10T09:32:38.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 16.9
+  },
+  {
+   "id": "auterion-raises-150m-series-c-to-tackle-vendor-lock-in-in-autonomous-defence-sys",
+   "title": "Auterion raises $150M Series C to tackle vendor lock-in in autonomous defence systems",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTDk1SHVzb2h6SHltN01PYlZ1cktSUC1kY3dIZDBCUDdiOXZ1YlhmUHJERHBFMlVDSEhmQVZlOFRsMVdKeENHMlFrSDJzdU9QVkJITk0wQjM0R05BblJ6aDN3Yzd3cUg5OWhBUlFUTUM3YVlVYThLVUFOc1lBM0FieW1Eb1VvOWFaT1dxV1hpc3FlWUVQRG9uMEhtNU5OeGN3UXROSWs5MzlrMmV5bXJUMWlR?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Auterion raises $150M Series C to tackle vendor lock-in in autonomous defence systems",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTDk1SHVzb2h6SHltN01PYlZ1cktSUC1kY3dIZDBCUDdiOXZ1YlhmUHJERHBFMlVDSEhmQVZlOFRsMVdKeENHMlFrSDJzdU9QVkJITk0wQjM0R05BblJ6aDN3Yzd3cUg5OWhBUlFUTUM3YVlVYThLVUFOc1lBM0FieW1Eb1VvOWFaT1dxV1hpc3FlWUVQRG9uMEhtNU5OeGN3UXROSWs5MzlrMmV5bXJUMWlR?oc=5"
+    }
+   ],
+   "date": "2026-12-10T08:18:21.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 15.8
+  },
+  {
+   "id": "boost-for-uk-deep-tech-as-british-business-bank-commits-50m-to-vc-fund",
+   "title": "Boost for UK deep tech as British Business Bank commits £50m to VC fund",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSEhDcXEtZS1tYTZSZTNucmY0dHpkY3czM1ZzX29rODlTbmZHRzVST253RWZ5Z1VuN21qZWN3ckw0a0pRQmthZzdSdml1Qm1uazlVT1VES19PbkNIdzI2Ry1HX1pBTGR6SkJRcE1CVjV3Ql9pZU1YQjBHNGJQR3JKakplRWkyakVmb3hYQXFVRG5fcXpwcFRtSW1B?oc=5",
+   "summary": "",
+   "sources": [
+    "City AM"
+   ],
+   "articles": [
+    {
+     "source": "City AM",
+     "title": "Boost for UK deep tech as British Business Bank commits £50m to VC fund",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSEhDcXEtZS1tYTZSZTNucmY0dHpkY3czM1ZzX29rODlTbmZHRzVST253RWZ5Z1VuN21qZWN3ckw0a0pRQmthZzdSdml1Qm1uazlVT1VES19PbkNIdzI2Ry1HX1pBTGR6SkJRcE1CVjV3Ql9pZU1YQjBHNGJQR3JKakplRWkyakVmb3hYQXFVRG5fcXpwcFRtSW1B?oc=5"
+    }
+   ],
+   "date": "2026-12-10T03:24:00.000Z",
+   "categories": [
+    "Funding",
+    "Policy & ecosystem"
+   ],
+   "score": 14.4
+  },
+  {
+   "id": "black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai",
+   "title": "Black Forest Labs acquires ETH spinout Mimic Robotics to bolster its physical AI bet",
+   "url": "https://sifted.eu/articles/black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai-bet/",
+   "summary": "The nine-figure deal builds on a partnership between Mimic Robots and Black Forest Labs, and aims to make robots for manufacturing work",
+   "image": "https://images.sifted.eu/cdn-cgi/image/width=800,quality=75,fit=cover,format=auto/wp-content/uploads/2025/10/31161635/mimics-Humanoid-Robot-Hands-Learn-from-Human-Action.jpg",
+   "sources": [
+    "Sifted",
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "Black Forest Labs acquires ETH spinout Mimic Robotics to bolster its physical AI bet",
+     "url": "https://sifted.eu/articles/black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai-bet/"
+    },
+    {
+     "source": "Tech.eu",
+     "title": "Black Forest Labs buys Mimic Robotics in a nine-figure deal",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR0RPWVpSc3RLNTA3YTl4OTFaRjUyd1RmWW54RHFBNnBMdGRTUEd6TUNIei14UHJtVVpKd0s3TEZJZXUwT1FEWm9lU3VfMm1jVEFvR0xnRjBHc1dMaDNrOVJyWEhUanZiMkplU3gtSXdHSEZ0bm1OdmhhaHQ3Tjh0UVgwZmZBRjI1WDZNVXllWS0?oc=5"
+    }
+   ],
+   "date": "2026-12-10T08:15:03.000Z",
+   "categories": [
+    "M&A & IPOs",
+    "AI"
+   ],
+   "score": 13
+  },
+  {
+   "id": "ai-data-infrastructure-startup-burger-index-secures-4m-in-seed-funding",
+   "title": "AI data infrastructure startup Burger Index secures $4M in seed funding",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS01aR0gtZVR2b0JZNXBBbFRKOF9WNkJyeHRQZWMxTlpzdTRrYTg1TTNNdkdoaFc5Y0o4NFJVYzhrZm1BQU13ZWVnRjlZaXQzYmxTbzY4OTVTUG8xN1E2MjBYNVY1NFFfNDVCcENkRFpzRnJoUlpMT3Fyb0ZFUVpnWHExSzNuRlNKMk1UOVZLaEh4YlVzR2hNUS1NWVZmeE0?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu",
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "AI data infrastructure startup Burger Index secures $4M in seed funding",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS01aR0gtZVR2b0JZNXBBbFRKOF9WNkJyeHRQZWMxTlpzdTRrYTg1TTNNdkdoaFc5Y0o4NFJVYzhrZm1BQU13ZWVnRjlZaXQzYmxTbzY4OTVTUG8xN1E2MjBYNVY1NFFfNDVCcENkRFpzRnJoUlpMT3Fyb0ZFUVpnWHExSzNuRlNKMk1UOVZLaEh4YlVzR2hNUS1NWVZmeE0?oc=5"
+    },
+    {
+     "source": "EU-Startups",
+     "title": "Spain’s Burger Index secures €3.6 million to unify the world’s online food and grocery data",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOakVZdlVWTEs0SUpVYmxqdUw1ZFdSNVgwOFdNb3ZrTlkzZHhBR2V5Q2tleDBNMXh0cGR5eVI2V0xhTnp4MzdQSTJUYzNkYU5KbXhPdVBwRFhNWGNmcWw2M2s4b1FRcVBDM3p6bkc0cUVrOWxObEEyTHVUNm1CZ2FCQWNILUVjQURLcThUVExOUHJFOUN0VHZfTndYdFp1VVpYTGozdk5ObjRIa2ZDaGwwb1U0c3NzeUVPTHB0NGd1a2NoLWF5?oc=5"
+    }
+   ],
+   "date": "2026-12-09T07:03:00.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 12
+  },
+  {
+   "id": "ai-market-researcher-accurat-secures-1m-to-bring-real-time-market-insights-to-re",
+   "title": "AI market researcher Accurat secures €1M to bring real-time market insights to retailers",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRzRqZkxHT3FfWXhmSzQ5dmttU25HZ1EyYjFqb3NJbGE0ejZzNWQ4MUVqbEh2R1NzQzRSX2owX0JVcm9mcWFnMjVCRWh3V2JDalI2SEc1cllRV01hbzV5T0VyWFVBbHE5aE5xa29JMmNHVHhNWW16d3NIRzUyakxpTlVJT25ydmIzUzMxNmY4TG1qZjJGV0VPNTM5cjJiVTRpUFYtWFNJSVl5Y2N2WVpSX2JQZnptUTFQY0E?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "AI market researcher Accurat secures €1M to bring real-time market insights to retailers",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRzRqZkxHT3FfWXhmSzQ5dmttU25HZ1EyYjFqb3NJbGE0ejZzNWQ4MUVqbEh2R1NzQzRSX2owX0JVcm9mcWFnMjVCRWh3V2JDalI2SEc1cllRV01hbzV5T0VyWFVBbHE5aE5xa29JMmNHVHhNWW16d3NIRzUyakxpTlVJT25ydmIzUzMxNmY4TG1qZjJGV0VPNTM5cjJiVTRpUFYtWFNJSVl5Y2N2WVpSX2JQZnptUTFQY0E?oc=5"
+    }
+   ],
+   "date": "2026-12-10T08:00:12.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 10.8
+  },
+  {
+   "id": "scialytics-lands-5m-to-advance-ai-assisted-surgery",
+   "title": "Scialytics lands €5M to advance AI-assisted surgery",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnYxYmZVSHhkVDFIQXFBU0VLUjhpcGZQblJvcU94WGVUQ2RUNElVY1pFVHNmZmtMc01VMVpib3ZaNUp2akhKU0JjQjNxN0RCZm44MnkzYklaTEVEb1lqRjZNNktFcGtoSi0tcEoxU0tiRkFMSUFMTmM2bE9POUJSbk0yWEszMWk5?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Scialytics lands €5M to advance AI-assisted surgery",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnYxYmZVSHhkVDFIQXFBU0VLUjhpcGZQblJvcU94WGVUQ2RUNElVY1pFVHNmZmtMc01VMVpib3ZaNUp2akhKU0JjQjNxN0RCZm44MnkzYklaTEVEb1lqRjZNNktFcGtoSi0tcEoxU0tiRkFMSUFMTmM2bE9POUJSbk0yWEszMWk5?oc=5"
+    }
+   ],
+   "date": "2026-12-10T06:30:39.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 10.7
+  },
+  {
+   "id": "left-lane-capital-leads-beebop-s-20m-series-a-to-unlock-distributed-energy-flexi",
+   "title": "Left Lane Capital leads Beebop’s $20M Series A to unlock distributed energy flexibility",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaXV4QzY2MzdYbkxMZzBMNkJPZ1l6UFhTNWQ2R3JvOFhCWDUzc1BfN24yX3JrbzJBSWVyVDlKSkoxLU85QjZKS3ZqeVpkTlVieU94S21jUGF2dS1xR0YxazZOejgwcFhOVHlRT09PeU44LWVIb3Q0cHl3S2kzRGhhWHJ0anJoU1AzWnppTHpHYWtmM0g0TlRQYzJDdS1OeHBNaGJTMHVNTmM0ZmZsLXR4QWRXWQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Left Lane Capital leads Beebop’s $20M Series A to unlock distributed energy flexibility",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaXV4QzY2MzdYbkxMZzBMNkJPZ1l6UFhTNWQ2R3JvOFhCWDUzc1BfN24yX3JrbzJBSWVyVDlKSkoxLU85QjZKS3ZqeVpkTlVieU94S21jUGF2dS1xR0YxazZOejgwcFhOVHlRT09PeU44LWVIb3Q0cHl3S2kzRGhhWHJ0anJoU1AzWnppTHpHYWtmM0g0TlRQYzJDdS1OeHBNaGJTMHVNTmM0ZmZsLXR4QWRXWQ?oc=5"
+    }
+   ],
+   "date": "2026-12-10T06:00:09.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 10.6
+  },
+  {
+   "id": "dutch-startup-latentworlds-raises-28-million-for-the-global-deployment-of-physic",
+   "title": "Dutch startup LatentWorlds raises €28 million for the global deployment of physical AI",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcVhkeEpaMzgtRkg0Y3ZfbF9RT3VJOTVKTFJBZU1DYlZxWDdTODY4dkJySkZVQlRPeU1nakNsajJrOHBRdGNidzVHYzdhMjh4NlVTQ0txUWFNX3ZIZXJCV0lrOElpdTY3c2hsTlM4bVJ0WEVxb29pdGRwa3l0NXFwcHhfcnJRR1BDdEdNUWVEajdyajZoX2J5ZTk3YnFETW5PbzdtVkxaU0NiYnM1OTFRVzB6bnVoQ0luSXZvVUpxZ2M?oc=5",
+   "summary": "",
+   "sources": [
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
+     "title": "Dutch startup LatentWorlds raises €28 million for the global deployment of physical AI",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcVhkeEpaMzgtRkg0Y3ZfbF9RT3VJOTVKTFJBZU1DYlZxWDdTODY4dkJySkZVQlRPeU1nakNsajJrOHBRdGNidzVHYzdhMjh4NlVTQ0txUWFNX3ZIZXJCV0lrOElpdTY3c2hsTlM4bVJ0WEVxb29pdGRwa3l0NXFwcHhfcnJRR1BDdEdNUWVEajdyajZoX2J5ZTk3YnFETW5PbzdtVkxaU0NiYnM1OTFRVzB6bnVoQ0luSXZvVUpxZ2M?oc=5"
+    }
+   ],
+   "date": "2026-12-09T14:33:45.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 10.3
+  },
+  {
+   "id": "poland-s-nava-secures-over-35-million-to-invest-in-local-property-managers-acros",
+   "title": "Poland’s Nava secures over €35 million to invest in local property managers across Poland and CEE",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPajgxOFExd21Ea3VQWW8tUnIyZm1TNlgwT3FKcVhKajgybkhBWUgwQTRQanlBLTh5ekRkNGNZYWsxU0VQLUo4Z0dDVU1HRm15SDctcnBsSWN4XzZwUEc1d2hULWdmZkZUbVFOeXRuWjlCSDRWbWg4NGkyQXpDYXVLSk9nMm0zdlZRMlU4M1B0LTVPV3BTYnZlQ3prNEpET1RUSWhjNzZwSWZWeFVoU2VWNmY4RUZOS2pkSk0xSWx3cHVMQlJ6ZGdKU3czQkJQdw?oc=5",
+   "summary": "",
+   "sources": [
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
+     "title": "Poland’s Nava secures over €35 million to invest in local property managers across Poland and CEE",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPajgxOFExd21Ea3VQWW8tUnIyZm1TNlgwT3FKcVhKajgybkhBWUgwQTRQanlBLTh5ekRkNGNZYWsxU0VQLUo4Z0dDVU1HRm15SDctcnBsSWN4XzZwUEc1d2hULWdmZkZUbVFOeXRuWjlCSDRWbWg4NGkyQXpDYXVLSk9nMm0zdlZRMlU4M1B0LTVPV3BTYnZlQ3prNEpET1RUSWhjNzZwSWZWeFVoU2VWNmY4RUZOS2pkSk0xSWx3cHVMQlJ6ZGdKU3czQkJQdw?oc=5"
+    }
+   ],
+   "date": "2026-12-10T06:08:18.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 9.6
+  },
+  {
+   "id": "amadeus-protocol-raises-8m-to-build-blockchain-infrastructure-for-agentic-financ",
+   "title": "Amadeus Protocol raises $8M to build blockchain infrastructure for agentic finance",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWUd3MzlNUEdEazI3Rlo3MXJtTG12X0VONGl2aThGZ3kyODhvX0tSQlVibFFiOUo5WjBqeUVjNkhnX0VsYndjWEFMUmdBWW1TOExOaHRlaUN0SVRtSE0wMTFaRzlObW05NzlaaVlKNDh5VlhFWUlDLU5nRnVQVnkzcnJXTm9Ea29FQ3pGZHlCbGU0M2hPb01yRXBHb2oycmZlVThBZGZiM3VaYWJJVXc?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Amadeus Protocol raises $8M to build blockchain infrastructure for agentic finance",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWUd3MzlNUEdEazI3Rlo3MXJtTG12X0VONGl2aThGZ3kyODhvX0tSQlVibFFiOUo5WjBqeUVjNkhnX0VsYndjWEFMUmdBWW1TOExOaHRlaUN0SVRtSE0wMTFaRzlObW05NzlaaVlKNDh5VlhFWUlDLU5nRnVQVnkzcnJXTm9Ea29FQ3pGZHlCbGU0M2hPb01yRXBHb2oycmZlVThBZGZiM3VaYWJJVXc?oc=5"
+    }
+   ],
+   "date": "2026-12-09T14:03:10.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 9.3
+  },
+  {
+   "id": "trame-labs-vision-for-ai-driven-finance-teams-attracts-4m-in-funding",
+   "title": "Trame Labs' vision for AI-driven finance teams attracts $4M in funding",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN2F4SjFqLTNTMk1Kamo5VnJnRWlXQ3ZHYThWMjZuVlNLT294azlBYlVPYVVYTERzS1RkRmMyQldoX2JOcmNLNW4xTWt1dHBQSjM1OElwTGlFOThta19hWWZWblNaQ3FueldsSjU3Y3UzcF9hM25XRUpGU3V0QlpwZzBjZkpSNTdEWWNVMHg4UTRpM2tUemtfNTdfZW8?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Trame Labs' vision for AI-driven finance teams attracts $4M in funding",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN2F4SjFqLTNTMk1Kamo5VnJnRWlXQ3ZHYThWMjZuVlNLT294azlBYlVPYVVYTERzS1RkRmMyQldoX2JOcmNLNW4xTWt1dHBQSjM1OElwTGlFOThta19hWWZWblNaQ3FueldsSjU3Y3UzcF9hM25XRUpGU3V0QlpwZzBjZkpSNTdEWWNVMHg4UTRpM2tUemtfNTdfZW8?oc=5"
+    }
+   ],
+   "date": "2026-12-09T08:03:12.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 9.2
+  },
+  {
+   "id": "belgium-gets-its-first-decacorn-ninth-in-eu",
+   "title": "Belgium gets its first decacorn, ninth in EU",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVIwbVRxTXBOaG81OHkwU0FMeEtabkZhX2hfWFhzMEpscXNVQ05XZnJWUzlWOVk2bjc4bFhjVmZoWks0X1otbXNvY2FZcUdSbFJVTk5LYUhUOEEwX2VqcVRjSGJtZjI1bklZOWFvcndDaTZ0ckxNd005Tk1IMGptaEZGZVPSAYQBQVVfeXFMTzlSMG1UcU1wTmhvNTh5MFNBTHhLWm5GYV9oX1hYczBKbHFzVUNOV2ZyVlM5VjlZNm43OGxYY1ZmaFpLNF9aLW1zb2NhWXFHUmxSVU5OS2FIVDhBMF9lanFUY0hibWYyNW5JWTlhb3J3Q2k2dHJMTXdNOU5NSDBqbWhGRmVT?oc=5",
+   "summary": "",
+   "sources": [
+    "Qazinform"
+   ],
+   "articles": [
+    {
+     "source": "Qazinform",
+     "title": "Belgium gets its first decacorn, ninth in EU",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVIwbVRxTXBOaG81OHkwU0FMeEtabkZhX2hfWFhzMEpscXNVQ05XZnJWUzlWOVk2bjc4bFhjVmZoWks0X1otbXNvY2FZcUdSbFJVTk5LYUhUOEEwX2VqcVRjSGJtZjI1bklZOWFvcndDaTZ0ckxNd005Tk1IMGptaEZGZVPSAYQBQVVfeXFMTzlSMG1UcU1wTmhvNTh5MFNBTHhLWm5GYV9oX1hYczBKbHFzVUNOV2ZyVlM5VjlZNm43OGxYY1ZmaFpLNF9aLW1zb2NhWXFHUmxSVU5OS2FIVDhBMF9lanFUY0hibWYyNW5JWTlhb3J3Q2k2dHJMTXdNOU5NSDBqbWhGRmVT?oc=5"
+    }
+   ],
+   "date": "2026-12-09T15:52:40.000Z",
+   "categories": [
+    "Unicorns & scale-ups",
+    "Policy & ecosystem"
+   ],
+   "score": 7.5
+  },
+  {
+   "id": "bigged-raises-1m-to-bring-quantitative-trading-techniques-to-social-media-advert",
+   "title": "Bigged raises $1M to bring quantitative trading techniques to social media advertising",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVTFfNUpTRmRIVGU4ZFI4blprY1NOMW1qTnZxam5RbVAwc1d3R0UyN1I2R05MMFlQNEdJTmk2SEpTOGFjYUo1MjRaajJyd2hTa01QN21pRGpiU1Ixbndzd01XWU5DT0VDZDdXLU5mRFd5Q3NQRXZqSkJINjNSSnBfSEZHMXcxcTYyTUVGclJkU1lQV2dsVWZmc3ZtS2pfLXpEUzZBOTBELVcyOEtYZFFwU2lxQQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Bigged raises $1M to bring quantitative trading techniques to social media advertising",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVTFfNUpTRmRIVGU4ZFI4blprY1NOMW1qTnZxam5RbVAwc1d3R0UyN1I2R05MMFlQNEdJTmk2SEpTOGFjYUo1MjRaajJyd2hTa01QN21pRGpiU1Ixbndzd01XWU5DT0VDZDdXLU5mRFd5Q3NQRXZqSkJINjNSSnBfSEZHMXcxcTYyTUVGclJkU1lQV2dsVWZmc3ZtS2pfLXpEUzZBOTBELVcyOEtYZFFwU2lxQQ?oc=5"
+    }
+   ],
+   "date": "2026-12-09T14:03:15.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 7.3
+  },
+  {
+   "id": "danish-online-fraud-stopper-fraxis-raises-1m",
+   "title": "Danish online fraud stopper FRAXIS raises €1M",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83eDVQYUlRU1B6MHY0eDljRk1qYVpjOUg2LU8ybUtlSjlheUZzN2tEVF9KUHp3U3k1dndyXzRQbmNwS2pxaWhtcG5tNmR5dlI1YUJMQWMtMlQwNEQ1dXEyNWZ5MEVuRmJSTWVpOFRXME9uVzBsQ2VDV2wyeVk?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Danish online fraud stopper FRAXIS raises €1M",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83eDVQYUlRU1B6MHY0eDljRk1qYVpjOUg2LU8ybUtlSjlheUZzN2tEVF9KUHp3U3k1dndyXzRQbmNwS2pxaWhtcG5tNmR5dlI1YUJMQWMtMlQwNEQ1dXEyNWZ5MEVuRmJSTWVpOFRXME9uVzBsQ2VDV2wyeVk?oc=5"
+    }
+   ],
+   "date": "2026-12-09T09:17:36.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 7
+  },
+  {
+   "id": "venture-kick-backs-fusionality-with-160k-to-advance-integrated-control-systems-f",
+   "title": "Venture Kick backs Fusionality with €160K to advance integrated control systems for nuclear fusion",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTjNucVFSOUNaWkJXNExqZkV2TC1IMkhOakU0LXlSaDRSWE9DMjVFTy1TRDVaMU9yYThETEpUQmpVUUJWZWxfbXhFa19ZdmMtQ2xVcXFRQjhZZlZaVlFWODhjMjRMX2U1bTQwZ3VGVnN1Y1NwREZjRUFETlQ3cnlHQ0k1LWswdmY5Uko5X0MwWHROVGRXX0xOV3lGb0EzbDBIaWZydlBPemhjZHpvbFJ1cTdZd0VZWWVDVXp3SlpHZzItSGo5X1RZ?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Venture Kick backs Fusionality with €160K to advance integrated control systems for nuclear fusion",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTjNucVFSOUNaWkJXNExqZkV2TC1IMkhOakU0LXlSaDRSWE9DMjVFTy1TRDVaMU9yYThETEpUQmpVUUJWZWxfbXhFa19ZdmMtQ2xVcXFRQjhZZlZaVlFWODhjMjRMX2U1bTQwZ3VGVnN1Y1NwREZjRUFETlQ3cnlHQ0k1LWswdmY5Uko5X0MwWHROVGRXX0xOV3lGb0EzbDBIaWZydlBPemhjZHpvbFJ1cTdZd0VZWWVDVXp3SlpHZzItSGo5X1RZ?oc=5"
+    }
+   ],
+   "date": "2026-12-09T09:17:38.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 7
+  },
+  {
+   "id": "british-olive-oil-brand-citizens-of-soil-raises-3-5-million-to-fuel-uk-and-us-ex",
+   "title": "British olive oil brand Citizens of Soil raises €3.5 million to fuel UK and US expansion",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGJCYTBiZzlNTV9hSF9sUFdoWno2ZE1PUVowX3JnX3BpbzV1eVl0X1FFT1hfWHd5UnVMcWJxWVphcTlpS2hsT1pEUGpkYjZmZTZSeU1VeEl4dURvX2laeFM3QnlhQUVQR2xTeTNSYU0zeFFmY1VxUVhxaHhRUGMzc01rOEhWNEZNMFBmdFgxdnhHMDVvbldHV0h3TUUtZF9kX1Nnb2RBXzFxZnhqbG1nN3lCWG1qOGpwLUxNd3Q3dDRGelE?oc=5",
+   "summary": "",
+   "sources": [
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
+     "title": "British olive oil brand Citizens of Soil raises €3.5 million to fuel UK and US expansion",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGJCYTBiZzlNTV9hSF9sUFdoWno2ZE1PUVowX3JnX3BpbzV1eVl0X1FFT1hfWHd5UnVMcWJxWVphcTlpS2hsT1pEUGpkYjZmZTZSeU1VeEl4dURvX2laeFM3QnlhQUVQR2xTeTNSYU0zeFFmY1VxUVhxaHhRUGMzc01rOEhWNEZNMFBmdFgxdnhHMDVvbldHV0h3TUUtZF9kX1Nnb2RBXzFxZnhqbG1nN3lCWG1qOGpwLUxNd3Q3dDRGelE?oc=5"
+    }
+   ],
+   "date": "2026-12-09T15:54:32.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 6.5
+  },
+  {
+   "id": "uk-s-electrogenos-raises-7-3-million-in-seed-round-to-launch-abu-dhabi-plant",
+   "title": "UK's Electrogenos raises $7.3 million in seed round to launch Abu Dhabi plant",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9PSjVwNGNQalp0aXRIb3dReFlzMmRVNy1KU3BJaERyRmZKZUh4WktZVTJxU3hUWm1Cd2kxU1NLZw?oc=5",
+   "summary": "",
+   "sources": [
+    "jawlah.co"
+   ],
+   "articles": [
+    {
+     "source": "jawlah.co",
+     "title": "UK's Electrogenos raises $7.3 million in seed round to launch Abu Dhabi plant",
+     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9PSjVwNGNQalp0aXRIb3dReFlzMmRVNy1KU3BJaERyRmZKZUh4WktZVTJxU3hUWm1Cd2kxU1NLZw?oc=5"
+    }
+   ],
+   "date": "2026-12-09T11:15:33.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 6.1
+  },
+  {
+   "id": "kyra-law-s-julian-ritter-on-building-an-ai-native-law-firm-for-startups",
+   "title": "Kyra Law’s Julian Ritter on building an AI-native law firm for startups",
+   "url": "https://www.uktech.news/news/founder-interviews/kyra-law-julian-ritter-ai-native-law-firm-20261209",
+   "summary": "Kyra Law co-founder Julian Ritter on why he built a law firm around AI, what it means for startups working to a deadline, and the risks of relying on a chatbot for legal advice.",
+   "sources": [
+    "UKTN"
+   ],
+   "articles": [
+    {
+     "source": "UKTN",
+     "title": "Kyra Law’s Julian Ritter on building an AI-native law firm for startups",
+     "url": "https://www.uktech.news/news/founder-interviews/kyra-law-julian-ritter-ai-native-law-firm-20261209"
+    }
+   ],
+   "brief": {
+    "essentiel": "Kyra Law took on its first clients in April with a simple pitch: fixed-fee legal work for startups, drafted by AI and verified by a qualified solicitor.",
+    "points": [
+     "Just over half a year later, the firm says it has worked with more than 150 companies and passed £1m in annualised revenue.",
+     "UKTN sat down with co-founder Julian Ritter to ask why he built a law firm around AI, what that means for founders working to a deadline, and what can go wrong when they rely on a chatbot for legal advice.",
+     "Why did you set up an AI-native law firm, and what does that mean for how a legal practice works?",
+     "My co-founder Joey Irwin had seen the same thing from the other side."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-09T10:57:08.000Z",
+   "categories": [
+    "AI",
+    "People"
+   ],
+   "score": 6
+  },
+  {
+   "id": "factorial-adds-kenjo-to-its-european-expansion-and-takes-the-leap-into-ai-agents",
+   "title": "Factorial adds Kenjo to its European expansion and takes the leap into AI agents",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWdyNTd2OHJJd1ZCbkRMRVUtaWlMTXpwakgtMnFFVVlIOXQ2NTAtdGhUeG54RHJOU0VHNDdZVUZiemNMcHRzNllTNEp1WVBGcHBVeHpiQ2pKQTVGNm4zWi1fWXRBMlQ1dms0UU14WUNQOW1jb1VFWUZiblJZblVzMFFHcF9RQ3ZqOUxzWlBWSnVFVjhJNXIyNQ?oc=5",
+   "summary": "",
+   "sources": [
+    "The New Barcelona Post"
+   ],
+   "articles": [
+    {
+     "source": "The New Barcelona Post",
+     "title": "Factorial adds Kenjo to its European expansion and takes the leap into AI agents",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWdyNTd2OHJJd1ZCbkRMRVUtaWlMTXpwakgtMnFFVVlIOXQ2NTAtdGhUeG54RHJOU0VHNDdZVUZiemNMcHRzNllTNEp1WVBGcHBVeHpiQ2pKQTVGNm4zWi1fWXRBMlQ1dms0UU14WUNQOW1jb1VFWUZiblJZblVzMFFHcF9RQ3ZqOUxzWlBWSnVFVjhJNXIyNQ?oc=5"
+    }
+   ],
+   "date": "2026-12-10T06:50:26.000Z",
+   "categories": [
+    "AI"
+   ],
+   "score": 5.7
+  },
+  {
+   "id": "state-of-us-investing-in-europe-2026",
+   "title": "State of US investing in Europe 2026",
+   "url": "https://sifted.eu/articles/state-of-us-investing-in-europe-2026/",
+   "summary": "",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "State of US investing in Europe 2026",
+     "url": "https://sifted.eu/articles/state-of-us-investing-in-europe-2026/"
+    }
+   ],
+   "date": "2026-12-10T05:00:24.000Z",
+   "categories": [],
+   "score": 5.5
+  },
+  {
+   "id": "forget-the-us-european-founders-should-scale-in-brazil",
+   "title": "Forget the US. European founders should scale in Brazil",
+   "url": "https://sifted.eu/articles/forget-the-us-scale-in-brazil/",
+   "summary": "",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "Forget the US. European founders should scale in Brazil",
+     "url": "https://sifted.eu/articles/forget-the-us-scale-in-brazil/"
+    }
+   ],
+   "date": "2026-12-10T05:00:02.000Z",
+   "categories": [],
+   "score": 5.5
+  },
+  {
+   "id": "scraping-the-barrel-uk-fintech-funding-plummets-as-investors-pivot-to-ai",
+   "title": "‘Scraping the barrel’: UK fintech funding plummets as investors pivot to AI",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV3JoaTJhbTA2RHNuZUtoUXVaMm50bDUwa1l0T0k2cmd6Q2ZhR2tsbG5CNGpjMmg4b0ZXTkh1MnNzb29HcmVpOEQyQU1QZ1VtVks3ZmFjMVRrZkRINE84SEZmM29EdWJjRkU1NUZSTy1XOEtwQW45TGRmOWJOSlZ3VlFyU2FOUG1GU3l5WDBPU1plSFNkY3dSZHR4REk?oc=5",
+   "summary": "",
+   "sources": [
+    "City AM"
+   ],
+   "articles": [
+    {
+     "source": "City AM",
+     "title": "‘Scraping the barrel’: UK fintech funding plummets as investors pivot to AI",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV3JoaTJhbTA2RHNuZUtoUXVaMm50bDUwa1l0T0k2cmd6Q2ZhR2tsbG5CNGpjMmg4b0ZXTkh1MnNzb29HcmVpOEQyQU1QZ1VtVks3ZmFjMVRrZkRINE84SEZmM29EdWJjRkU1NUZSTy1XOEtwQW45TGRmOWJOSlZ3VlFyU2FOUG1GU3l5WDBPU1plSFNkY3dSZHR4REk?oc=5"
+    }
+   ],
+   "date": "2026-12-09T14:12:43.000Z",
+   "categories": [
+    "AI"
+   ],
+   "score": 5.3
+  },
+  {
+   "id": "everything-is-about-ai-except-ai-ai-is-about-power",
+   "title": "Everything is about AI. Except AI. AI is about power",
+   "url": "https://sifted.eu/articles/ai-is-about-power-brnd/",
+   "summary": "",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "Everything is about AI. Except AI. AI is about power",
+     "url": "https://sifted.eu/articles/ai-is-about-power-brnd/"
+    }
+   ],
+   "date": "2026-12-09T09:46:06.000Z",
+   "categories": [
+    "AI"
+   ],
+   "score": 5
+  },
+  {
+   "id": "british-businesses-pare-back-investment-after-tax-bills-soar",
+   "title": "British businesses pare back investment after tax bills soar",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNVI4cXVyZFNxNTQ0ZjZhbnkyRUR6YTY5N2prUThCcEE1YkxBbmtNLWNHSmlDcGFaNjN4OUtrUXdwU09VXzdjbklqemRQVnd1cWV2VjAteG5DejU1eVQ5YV9hY3FRbVcxdmFCQ0VBcThGOHZXRkN0MGJGcUN0aXk5eUtkajBDb2NKd3dPZw?oc=5",
+   "summary": "",
+   "sources": [
+    "City AM"
+   ],
+   "articles": [
+    {
+     "source": "City AM",
+     "title": "British businesses pare back investment after tax bills soar",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNVI4cXVyZFNxNTQ0ZjZhbnkyRUR6YTY5N2prUThCcEE1YkxBbmtNLWNHSmlDcGFaNjN4OUtrUXdwU09VXzdjbklqemRQVnd1cWV2VjAteG5DejU1eVQ5YV9hY3FRbVcxdmFCQ0VBcThGOHZXRkN0MGJGcUN0aXk5eUtkajBDb2NKd3dPZw?oc=5"
+    }
+   ],
+   "date": "2026-12-09T07:29:42.000Z",
+   "categories": [
+    "Policy & ecosystem"
+   ],
+   "score": 5
+  },
+  {
+   "id": "cofounder-conflict-spirals-fast-here-s-what-it-costs",
+   "title": "Cofounder conflict spirals fast. Here's what it costs",
+   "url": "https://sifted.eu/articles/cofounder-conflict-spirals-cost/",
+   "summary": "",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "Cofounder conflict spirals fast. Here's what it costs",
+     "url": "https://sifted.eu/articles/cofounder-conflict-spirals-cost/"
+    }
+   ],
+   "date": "2026-12-09T10:40:10.000Z",
+   "categories": [
+    "People"
+   ],
+   "score": 4
+  },
+  {
+   "id": "conception-x-founder-riam-kanso-on-how-vcs-can-win-spinout-deals",
+   "title": "Conception X founder Riam Kanso on how VCs can win spinout deals",
+   "url": "https://sifted.eu/articles/riam-kanso-conception-x-podcast/",
+   "summary": "",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "Conception X founder Riam Kanso on how VCs can win spinout deals",
+     "url": "https://sifted.eu/articles/riam-kanso-conception-x-podcast/"
+    }
+   ],
+   "date": "2026-12-09T05:00:23.000Z",
+   "categories": [],
+   "score": 3.4
+  },
+  {
+   "id": "how-optimised-cash-management-can-switch-our-perception-of-cfos",
+   "title": "How optimised cash management can switch our perception of CFOs",
+   "url": "https://sifted.eu/articles/optimised-cash-management-perception-of-cfos-brnd/",
+   "summary": "",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "How optimised cash management can switch our perception of CFOs",
+     "url": "https://sifted.eu/articles/optimised-cash-management-perception-of-cfos-brnd/"
+    }
+   ],
+   "date": "2026-12-09T13:17:22.000Z",
+   "categories": [],
+   "score": 3.2
+  },
+  {
+   "id": "12-days-of-siftmas-looking-back-on-sifted-s-2026-track-record",
+   "title": "12 Days of Siftmas: looking back on Sifted’s 2026 track record",
+   "url": "https://sifted.eu/articles/12-days-of-siftmas-2026/",
+   "summary": "",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "12 Days of Siftmas: looking back on Sifted’s 2026 track record",
+     "url": "https://sifted.eu/articles/12-days-of-siftmas-2026/"
+    }
+   ],
+   "date": "2026-12-09T05:00:43.000Z",
+   "categories": [],
+   "score": 3
+  }
+ ]
+}
