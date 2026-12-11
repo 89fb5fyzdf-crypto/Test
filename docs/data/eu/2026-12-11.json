@@ -1,11 +1,11 @@
 {
  "date": "2026-12-11",
- "generatedAt": "2026-12-11T18:43:50.351Z",
+ "generatedAt": "2026-12-11T21:35:03.452Z",
  "windowHours": 36,
  "counts": {
-  "articles": 38,
+  "articles": 33,
   "raw": 69,
-  "media": 18
+  "media": 13
  },
  "scope": "eu",
  "lang": "en",
@@ -33,7 +33,7 @@
   {
    "source": "Google News · European startup raises Series",
    "ok": true,
-   "items": 63
+   "items": 61
   },
   {
    "source": "Google News · European unicorn valuation",
@@ -43,7 +43,7 @@
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 66
+   "items": 65
   },
   {
    "source": "Sifted",
@@ -52,8 +52,8 @@
   },
   {
    "source": "Tech.eu",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 20
   },
   {
    "source": "Tech.eu (via Google News)",
@@ -99,43 +99,100 @@
     "M&A & IPOs",
     "AI"
    ],
-   "score": 28.3
+   "score": 28
   },
   {
-   "id": "black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai",
-   "title": "Black Forest Labs acquires ETH spinout Mimic Robotics to bolster its physical AI bet",
-   "url": "https://sifted.eu/articles/black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai-bet/",
-   "summary": "The nine-figure deal builds on a partnership between Mimic Robots and Black Forest Labs, and aims to make robots for manufacturing work",
-   "image": "https://images.sifted.eu/cdn-cgi/image/width=800,quality=75,fit=cover,format=auto/wp-content/uploads/2025/10/31161635/mimics-Humanoid-Robot-Hands-Learn-from-Human-Action.jpg",
+   "id": "robotics-europe-s-10-most-funded-companies-in-h1-2026",
+   "title": "Robotics: Europe’s 10 most-funded companies in H1 2026",
+   "url": "https://tech.eu/2026/12/10/robotics-europes-10-most-funded-companies-in-h1-2026/",
+   "summary": "European robotics funding in H1 2026 was characterised bystrong geographical concentration, with Germany leading investment activity,followed by Spain and Norway.Later-stage funding rounds accounted f...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/robotics-featured-436.png",
    "sources": [
-    "Sifted",
     "Tech.eu"
    ],
    "articles": [
     {
-     "source": "Sifted",
-     "title": "Black Forest Labs acquires ETH spinout Mimic Robotics to bolster its physical AI bet",
-     "url": "https://sifted.eu/articles/black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai-bet/"
-    },
-    {
      "source": "Tech.eu",
-     "title": "Black Forest Labs buys Mimic Robotics in a nine-figure deal",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR0RPWVpSc3RLNTA3YTl4OTFaRjUyd1RmWW54RHFBNnBMdGRTUEd6TUNIei14UHJtVVpKd0s3TEZJZXUwT1FEWm9lU3VfMm1jVEFvR0xnRjBHc1dMaDNrOVJyWEhUanZiMkplU3gtSXdHSEZ0bm1OdmhhaHQ3Tjh0UVgwZmZBRjI1WDZNVXllWS0?oc=5"
+     "title": "Robotics: Europe’s 10 most-funded companies in H1 2026",
+     "url": "https://tech.eu/2026/12/10/robotics-europes-10-most-funded-companies-in-h1-2026/"
     }
    ],
-   "date": "2026-12-10T08:15:03.000Z",
+   "brief": {
+    "essentiel": "European robotics funding in H1 2026 was characterised by strong geographical concentration, with Germany leading investment activity, followed by Spain and Norway.",
+    "points": [
+     "This week, we tracked more than 75 tech funding deals worth over €1.6 billion and over 10 exits, M&A transactions, rumours , and related news stories across Europe.",
+     "Black Forest Labs , the German AI startup best known for its image and video AI models, has acquired a Zurich university spinout in a nine-figure deal, as it looks to expand its robotics work into hardware and factory deployments.",
+     "In June 2026, NEURA Robotics announced up to $1.4 billion in Series C funding to accelerate the development of its physical AI platform, scale robot production to millions of units by 2030 and expand its network of real-world robotic training environments globally.",
+     "Amount raised in H1 2026: $110M Stuttgart-based Sereact develops AI software that enables robots to perceive their surroundings and perform a variety of physical tasks autonomously."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "$1.4 billion"
+     },
+     {
+      "key": "round",
+      "value": "Pre-seed"
+     },
+     {
+      "key": "investors",
+      "value": "Commerzbank, Deutsche Bank and KfW"
+     }
+    ]
+   },
+   "date": "2026-12-10T10:15:00.000Z",
    "categories": [
     "Funding",
     "M&A & IPOs",
     "AI"
    ],
-   "score": 23.7
+   "score": 22.5
+  },
+  {
+   "id": "finom-extends-general-catalyst-financing-facility-to-300m",
+   "title": "Finom extends General Catalyst financing facility to $300M",
+   "url": "https://tech.eu/2026/12/10/finom-extends-general-catalyst-financing-facility-to-300m/",
+   "summary": "Dutch SME lender Finom has secured a $195m extension to a General Catalyst financing facility which funds a startup’s customer acquisition costs.General Catalyst has extended its Customer Value Fund (...",
+   "image": "https://cdn.tech.eu/uploads/2024/02/finom-705.png",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Finom extends General Catalyst financing facility to $300M",
+     "url": "https://tech.eu/2026/12/10/finom-extends-general-catalyst-financing-facility-to-300m/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Dutch SME lender Finom has secured a $195m extension to a General Catalyst financing facility which funds a startup’s customer acquisition costs.",
+    "points": [
+     "General Catalyst has extended its Customer Value Fund (CVF) to Finom from $105m in May last year to $300m.",
+     "The CVF, aimed at late stage startups, funds Finom's customer acquisition costs and gets a return from a share of revenue generated by the customers acquired by Finom using the funds.",
+     "The CVF is an alternative type of financing to equity financing which does not dilute the startup’s cap table.",
+     "General Catalyst is also an equity investor in Finom."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "$300M"
+     }
+    ]
+   },
+   "date": "2026-12-10T12:13:02.000Z",
+   "categories": [
+    "Funding",
+    "M&A & IPOs",
+    "Policy & ecosystem"
+   ],
+   "score": 22
   },
   {
    "id": "bullhound-capital-raises-320m-for-new-fund",
    "title": "Bullhound Capital raises €320M for new fund",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94RDlkeF9jclZKX0UtUkxfTFNGang0Sm11SjJmdGNWUjczaUJiQkNvLUx0cVQ3OHJZMGRnV2trY1dJb21xWURwd3JtV2dTUERtYkJUSU9tUUR6anBfdXZSSjZFZGpvOVdUSFRfbVBvRDdqZDNPZ2dIXzFR?oc=5",
-   "summary": "",
+   "url": "https://tech.eu/2026/12/10/bullhound-capital-raises-320m-for-new-fund/",
+   "summary": "Revolut backer Bullhound Capital says it has raised €320 million for a new fund, marking its largest-ever raise. Luxembourg-based Bullhound backs global tech companies that are ready to scale. It is t...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/smart-1-507.jpg",
    "sources": [
     "Tech.eu",
     "Wisevoter"
@@ -144,7 +201,7 @@
     {
      "source": "Tech.eu",
      "title": "Bullhound Capital raises €320M for new fund",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94RDlkeF9jclZKX0UtUkxfTFNGang0Sm11SjJmdGNWUjczaUJiQkNvLUx0cVQ3OHJZMGRnV2trY1dJb21xWURwd3JtV2dTUERtYkJUSU9tUUR6anBfdXZSSjZFZGpvOVdUSFRfbVBvRDdqZDNPZ2dIXzFR?oc=5"
+     "url": "https://tech.eu/2026/12/10/bullhound-capital-raises-320m-for-new-fund/"
     },
     {
      "source": "Wisevoter",
@@ -152,7 +209,22 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWExCWWw2NVBpRHowdmVZS0xBeXY2d2ZFUDlFNWJlVFZuaUdqR2xBV091bkpEX01oYWloV1I2NFFpSzJBZi05VDE2T3BtS0JTamx2NXI2WnhsZlFaSlYzWFFKVnFlRXlEdURVVjB0d1hYby04X3YwY2RnS3FEbTJTanNaU1liTGpv?oc=5"
     }
    ],
-   "date": "2026-12-10T13:28:50.000Z",
+   "brief": {
+    "essentiel": "Revolut backer Bullhound Capital says it has raised €320 million for a new fund, marking its largest-ever raise.",
+    "points": [
+     "It is targeting an overall raise of €400m for the new fund, it said.",
+     "The UK government-backed British Business Bank has committed €60 million to the fund.",
+     "Luxembourg-based Bullhound backs global tech companies that are ready to scale.",
+     "Fund VII will invest in growth-stage startups in quantum computing, AI and robotics, the tech investor said."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "€320M"
+     }
+    ]
+   },
+   "date": "2026-12-10T13:26:00.000Z",
    "categories": [
     "Funding",
     "Policy & ecosystem"
@@ -181,6 +253,53 @@
     "Policy & ecosystem"
    ],
    "score": 20
+  },
+  {
+   "id": "conduct-raises-100m-at-1-35bn-valuation-to-accelerate-enterprise-it-transformati",
+   "title": "Conduct raises $100M at $1.35BN valuation to accelerate enterprise IT transformation",
+   "url": "https://tech.eu/2026/12/10/conduct-raises-100m-at-135bn-valuation-to-accelerate-enterprise-it-transformation/",
+   "summary": "Enterprise IT AI platform Conduct has raised a $100 million Series B at a $1.35 billion post-money valuation, less than six months after its Series A, bringing its funding to over €160 million. ICONIQ...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-32-287.png",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Conduct raises $100M at $1.35BN valuation to accelerate enterprise IT transformation",
+     "url": "https://tech.eu/2026/12/10/conduct-raises-100m-at-135bn-valuation-to-accelerate-enterprise-it-transformation/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Enterprise IT AI platform Conduct has raised a $100 million Series B at a $1.35 billion post-money valuation, less than six months after its Series A, bringing its funding to over €160 million.",
+    "points": [
+     "According to Gartner, a single core-system migration at a large enterprise can cost up to $1 billion and take between three and seven years.",
+     "Several Fortune 500 companies have signed initial multi-year contracts worth more than $1 million annually.",
+     "ICONIQ led the round, with participation from existing investors Index Ventures and Creandum.",
+     "Behind the everyday operations of the world's largest companies are complex enterprise systems, including enterprise resource planning (ERP) and customer relationship management (CRM) software."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "$100M"
+     },
+     {
+      "key": "round",
+      "value": "Series B"
+     },
+     {
+      "key": "investors",
+      "value": "existing investors Index Ventures and Creandum"
+     }
+    ]
+   },
+   "date": "2026-12-10T13:52:41.000Z",
+   "categories": [
+    "Funding",
+    "Unicorns & scale-ups",
+    "AI"
+   ],
+   "score": 19
   },
   {
    "id": "deep-tech-investment-surges-as-uk-startups-attract-33-2bn-in-vc-funding-in-2026",
@@ -223,7 +342,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 18.9
+   "score": 18.7
   },
   {
    "id": "europe-s-300-billion-infrastructure-boom-what-does-it-mean-for-startups-and-inve",
@@ -244,29 +363,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 18.8
-  },
-  {
-   "id": "conduct-raises-100m-at-1-35bn-valuation-to-accelerate-enterprise-it-transformati",
-   "title": "Conduct raises $100M at $1.35BN valuation to accelerate enterprise IT transformation",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWVrNDdEcFQ3eVJkSVRudUcyZUIwdUZ0MWw1RTI2X1pSM0R2RFJ2UTktYzZIdEQ2dmZjOFpKVV9hVTZWMER3TzIyQnlmMWd4ejRuMXdvbmxrU3lkTFp1Yzh6eDA5SHJydEdTSURjQ1ZuS0F3aVlmWkcyZ01fVklqZklsbUhjOUFHUmtUNVdkLU11elByVWdKVHFVeDFqRWNYMVpnVVhxTkR5a0hNTkE?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Conduct raises $100M at $1.35BN valuation to accelerate enterprise IT transformation",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWVrNDdEcFQ3eVJkSVRudUcyZUIwdUZ0MWw1RTI2X1pSM0R2RFJ2UTktYzZIdEQ2dmZjOFpKVV9hVTZWMER3TzIyQnlmMWd4ejRuMXdvbmxrU3lkTFp1Yzh6eDA5SHJydEdTSURjQ1ZuS0F3aVlmWkcyZ01fVklqZklsbUhjOUFHUmtUNVdkLU11elByVWdKVHFVeDFqRWNYMVpnVVhxTkR5a0hNTkE?oc=5"
-    }
-   ],
-   "date": "2026-12-10T13:53:33.000Z",
-   "categories": [
-    "Funding",
-    "Unicorns & scale-ups"
-   ],
-   "score": 17
+   "score": 18.5
   },
   {
    "id": "austrian-post-buys-berlin-shipping-startup-seven-senders-for-100-million",
@@ -291,106 +388,14 @@
    "score": 17
   },
   {
-   "id": "finom-extends-general-catalyst-financing-facility-to-300m",
-   "title": "Finom extends General Catalyst financing facility to $300M",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1lqUUY1WDE3LXFZSUxGczNoWHlJSnBkS2h5SmliMkhpOG1JVGJ6ZEg5c3JqNklQWFJQU3dzcUdCblZkc21COTlwZW4zMGkwczNUMzRKMVlhZUtTZFcwcWttYWE1WWVtNDFpOFBGMzE4S2xZazdQaUplWHVJYkhWSFItMXpZYm1hSEdEVmp3?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Finom extends General Catalyst financing facility to $300M",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1lqUUY1WDE3LXFZSUxGczNoWHlJSnBkS2h5SmliMkhpOG1JVGJ6ZEg5c3JqNklQWFJQU3dzcUdCblZkc21COTlwZW4zMGkwczNUMzRKMVlhZUtTZFcwcWttYWE1WWVtNDFpOFBGMzE4S2xZazdQaUplWHVJYkhWSFItMXpZYm1hSEdEVmp3?oc=5"
-    }
-   ],
-   "date": "2026-12-10T12:13:51.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 16
-  },
-  {
-   "id": "minml-lands-9m-to-turn-overlooked-geological-data-into-mineral-discoveries",
-   "title": "MINML lands $9M to turn overlooked geological data into mineral discoveries",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeEN6SlNTM1ZjQjI3V1RYMW83MEl5UnU3NnJBYkI0S1lRWTRHT2dKY0swcTVEVnd0OGxabnQwLTlrNks5QU5PSjItQ2JuTzhkbVA3dmZ4SFphQXYwV3YteFB2YnEySjE4eUdRSjNaRk53blkyTVNiVkFsdENFRjk4R1ZUbWIwU2RxcnBObC1ZcExTUTI3OUFwSld4aldZVlYzTGpvdA?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu",
-    "EU-Startups"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "MINML lands $9M to turn overlooked geological data into mineral discoveries",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeEN6SlNTM1ZjQjI3V1RYMW83MEl5UnU3NnJBYkI0S1lRWTRHT2dKY0swcTVEVnd0OGxabnQwLTlrNks5QU5PSjItQ2JuTzhkbVA3dmZ4SFphQXYwV3YteFB2YnEySjE4eUdRSjNaRk53blkyTVNiVkFsdENFRjk4R1ZUbWIwU2RxcnBObC1ZcExTUTI3OUFwSld4aldZVlYzTGpvdA?oc=5"
-    },
-    {
-     "source": "EU-Startups",
-     "title": "London-based MINML raises €8.27 million to acquire and develop its own mineral projects using AI",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQkVSVlFwTWRKNTRKcGdqVFVTWlRQblpxQ1liaUVmZUwxMll3YlVURzREcWpWZEh2NzN6RUdHRXl5eUtZT0FweGg5OTR4RzBNWjRzdHpZejVOTXdfbmpqYm5nTk50TU5CT2lFeTJLaWpRYm5WQjhPejYzaWpvLUlIR0V2UU5zdlh5TS0wM3RkWjYzWkxJUzJXVV9TTS1hd1BWazJQcnVzRUlrMGRXT0JRbmxLN2VfQm8ycUdEVGdZZUY4Unl1bTd6dE4wcXJNZw?oc=5"
-    }
-   ],
-   "date": "2026-12-10T07:18:23.000Z",
-   "categories": [
-    "Funding",
-    "M&A & IPOs",
-    "AI"
-   ],
-   "score": 16
-  },
-  {
-   "id": "aikido-security-secures-370m-becoming-europe-s-most-valuable-cybersecurity-start",
-   "title": "Aikido Security Secures $370M, Becoming Europe’s Most Valuable Cybersecurity Startup",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcHBlMkdJT3cxZ1g3NVlVd2NSSkhxN003VU1JU29JWEplN3RTanhQMEt2MlZVSFlkZmx4ZXE1SDZaWU15Rmt4OEJxVXI5eXBGMTc3eTZjRndqQ2VkeEpUR3JNYjE1bjduTzFiRWl2LWlfT1pENEFHQTBzTmVDd012cnUtU0U4dElhZXdMeHRpSDZmTU43cldVeG53UmtUb0lhTk8xdi01V0RQZno3SVhFeVd1QkpHLUpybXdr?oc=5",
-   "summary": "",
-   "sources": [
-    "AI Insider"
-   ],
-   "articles": [
-    {
-     "source": "AI Insider",
-     "title": "Aikido Security Secures $370M, Becoming Europe’s Most Valuable Cybersecurity Startup",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcHBlMkdJT3cxZ1g3NVlVd2NSSkhxN003VU1JU29JWEplN3RTanhQMEt2MlZVSFlkZmx4ZXE1SDZaWU15Rmt4OEJxVXI5eXBGMTc3eTZjRndqQ2VkeEpUR3JNYjE1bjduTzFiRWl2LWlfT1pENEFHQTBzTmVDd012cnUtU0U4dElhZXdMeHRpSDZmTU43cldVeG53UmtUb0lhTk8xdi01V0RQZno3SVhFeVd1QkpHLUpybXdr?oc=5"
-    }
-   ],
-   "date": "2026-12-10T09:32:38.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 15
-  },
-  {
-   "id": "auterion-raises-150m-series-c-to-tackle-vendor-lock-in-in-autonomous-defence-sys",
-   "title": "Auterion raises $150M Series C to tackle vendor lock-in in autonomous defence systems",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTDk1SHVzb2h6SHltN01PYlZ1cktSUC1kY3dIZDBCUDdiOXZ1YlhmUHJERHBFMlVDSEhmQVZlOFRsMVdKeENHMlFrSDJzdU9QVkJITk0wQjM0R05BblJ6aDN3Yzd3cUg5OWhBUlFUTUM3YVlVYThLVUFOc1lBM0FieW1Eb1VvOWFaT1dxV1hpc3FlWUVQRG9uMEhtNU5OeGN3UXROSWs5MzlrMmV5bXJUMWlR?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Auterion raises $150M Series C to tackle vendor lock-in in autonomous defence systems",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTDk1SHVzb2h6SHltN01PYlZ1cktSUC1kY3dIZDBCUDdiOXZ1YlhmUHJERHBFMlVDSEhmQVZlOFRsMVdKeENHMlFrSDJzdU9QVkJITk0wQjM0R05BblJ6aDN3Yzd3cUg5OWhBUlFUTUM3YVlVYThLVUFOc1lBM0FieW1Eb1VvOWFaT1dxV1hpc3FlWUVQRG9uMEhtNU5OeGN3UXROSWs5MzlrMmV5bXJUMWlR?oc=5"
-    }
-   ],
-   "date": "2026-12-10T09:14:37.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 14
-  },
-  {
    "id": "ex-tesla-team-s-uk-startup-hubber-raises-18-54-million-for-its-powered-land-plat",
    "title": "Ex-Tesla team’s UK startup Hubber raises €18.54 million for its powered-land platform for European cities",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbEdIQnNHaDZGN3hUb0Ryb2I5V3NPLWlzLWRRMnVkTjJPT3BwX2pMOTZETElWUWpteDBxNmo2YUttMWRRZS1mdEVPNnVWOWhfT19FOGZ1NnN2T0lvZFVuR2c2RTJ2VWNCMlhua2dhWlZJMVd0Z2c4MjlTMUpYV1dheUVxM2JlcjBxWnVkcmI5UGtLX1ZRdEV1UjQwMk1kc3g4cDI0OWJNMzNZMW1MdDVWSDd6WGxwQVpibnBoSEJYZTdiUWk2Qm1rMW9vNzlxbmxwVXRlYk5vWlM?oc=5",
    "summary": "",
    "sources": [
     "EU-Startups",
-    "MLQ.ai",
-    "Dealroom"
+    "Dealroom",
+    "MLQ.ai"
    ],
    "articles": [
     {
@@ -399,21 +404,21 @@
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbEdIQnNHaDZGN3hUb0Ryb2I5V3NPLWlzLWRRMnVkTjJPT3BwX2pMOTZETElWUWpteDBxNmo2YUttMWRRZS1mdEVPNnVWOWhfT19FOGZ1NnN2T0lvZFVuR2c2RTJ2VWNCMlhua2dhWlZJMVd0Z2c4MjlTMUpYV1dheUVxM2JlcjBxWnVkcmI5UGtLX1ZRdEV1UjQwMk1kc3g4cDI0OWJNMzNZMW1MdDVWSDd6WGxwQVpibnBoSEJYZTdiUWk2Qm1rMW9vNzlxbmxwVXRlYk5vWlM?oc=5"
     },
     {
-     "source": "MLQ.ai",
-     "title": "Ex-Tesla Supercharger team's Hubber raises $20M for London charging hubs",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeE5iSHBwRExzV0F3dFU0aFRtMnNqcGJPNWQxUzhlWEgzY0hJSnBlTWo0MVpFa0hwOE5hUm05U1J6OUFkUjU5VXJ3S0ZCdWxaVDhhV01YN2YtR3pVRFplQWtnYi1tMEpXUDVLLXZxOUVIS0tzMWJvNTJvT1VoZ1p1Ymhxd253WjdQdFNnUGh6amthV2I1eVE?oc=5"
-    },
-    {
      "source": "Dealroom",
      "title": "Tesla Supercharger veterans raise $20M to electrify London fleets",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcG1nOWxHa3ROWEtPMkZiLUhyUmZNV01JdThFaWlpdnI4UW0zUkVxNzNJTHA0c1dPYVh0dmZxbmVaMjdncnltXzc2TUNybjg2UDYzUmR3bUloZmdDWmVTcW11VnpqZzR3VENKMDNSQTQ4WEZRaEVwcFFRb3VXa251ZFU0N0JSVlBBaHhSaENTcDBWQTRYNWkzMnd4VjBpX1U?oc=5"
+    },
+    {
+     "source": "MLQ.ai",
+     "title": "Ex-Tesla Supercharger team's Hubber raises $20M for London charging hubs",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeE5iSHBwRExzV0F3dFU0aFRtMnNqcGJPNWQxUzhlWEgzY0hJSnBlTWo0MVpFa0hwOE5hUm05U1J6OUFkUjU5VXJ3S0ZCdWxaVDhhV01YN2YtR3pVRFplQWtnYi1tMEpXUDVLLXZxOUVIS0tzMWJvNTJvT1VoZ1p1Ymhxd253WjdQdFNnUGh6amthV2I1eVE?oc=5"
     }
    ],
    "date": "2026-12-10T14:27:26.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 13.1
+   "score": 12.8
   },
   {
    "id": "uk-defence-startup-arondite-raises-usd-30-million-series-a-led-by-hv",
@@ -441,28 +446,30 @@
     "Funding",
     "AI"
    ],
-   "score": 13.1
+   "score": 12.8
   },
   {
-   "id": "rivan-industries-raises-us-100-million-to-scale-up-synthetic-natural-gas-product",
-   "title": "Rivan Industries Raises US$100 Million to Scale Up Synthetic Natural Gas Production in Europe",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLUd2aGdabVJaQ2twZWFtYThmVFphaTJGRVcwUzNiNnZZelZDdkhhaGNaWTA0YUhyNHdJbmMxZ0I2OFR0RGx2WXlqWHFwUU9aTG5oUFNYRWtfS0xXbUs4d2U4dzhnM3RYenotT2JkbWVSQTM2YUthYkNGeWZscEFsM2dxbUhlUEVwLWdIYU9HbHRKaEdYdkJ6S2U1QXdDNjRNVzVkeHFKN3FreXBZZ29LcWcwZFFMTVRHSHc?oc=5",
+   "id": "spanish-unicorn-factorial-acquires-kenjo-and-agyn-launching-dedicated-ai-lab",
+   "title": "Spanish unicorn Factorial acquires Kenjo and Agyn – launching dedicated AI Lab",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa3p4WWdTaVZSbmpmQlpMZTBsMUZ6VzN1cXo5VlpxT0xlSlN2TFc5T1N1a3NwSmtOS0gtTFh3WDZCaE5rN1hhb0l4NHUzU2pnUEQ1SWg3RHF2Z3A4NkNaeVBYY2R0bzBXRXBvMHFfSnBNQVVTR09oOTU5cm5LczhwQzhtSjRSODkzWUNUOHhqOG91ZXhEM0hqZ1BCaUsteFFCel83WlpZZjJqRFBMRHhGUFN5cFp1OTA?oc=5",
    "summary": "",
    "sources": [
-    "Chemical Industry Digest"
+    "EU-Startups"
    ],
    "articles": [
     {
-     "source": "Chemical Industry Digest",
-     "title": "Rivan Industries Raises US$100 Million to Scale Up Synthetic Natural Gas Production in Europe",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLUd2aGdabVJaQ2twZWFtYThmVFphaTJGRVcwUzNiNnZZelZDdkhhaGNaWTA0YUhyNHdJbmMxZ0I2OFR0RGx2WXlqWHFwUU9aTG5oUFNYRWtfS0xXbUs4d2U4dzhnM3RYenotT2JkbWVSQTM2YUthYkNGeWZscEFsM2dxbUhlUEVwLWdIYU9HbHRKaEdYdkJ6S2U1QXdDNjRNVzVkeHFKN3FreXBZZ29LcWcwZFFMTVRHSHc?oc=5"
+     "source": "EU-Startups",
+     "title": "Spanish unicorn Factorial acquires Kenjo and Agyn – launching dedicated AI Lab",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa3p4WWdTaVZSbmpmQlpMZTBsMUZ6VzN1cXo5VlpxT0xlSlN2TFc5T1N1a3NwSmtOS0gtTFh3WDZCaE5rN1hhb0l4NHUzU2pnUEQ1SWg3RHF2Z3A4NkNaeVBYY2R0bzBXRXBvMHFfSnBNQVVTR09oOTU5cm5LczhwQzhtSjRSODkzWUNUOHhqOG91ZXhEM0hqZ1BCaUsteFFCel83WlpZZjJqRFBMRHhGUFN5cFp1OTA?oc=5"
     }
    ],
-   "date": "2026-12-10T07:09:34.000Z",
+   "date": "2026-12-10T13:04:18.000Z",
    "categories": [
-    "Funding"
+    "M&A & IPOs",
+    "Unicorns & scale-ups",
+    "AI"
    ],
-   "score": 13
+   "score": 11
   },
   {
    "id": "amsterdam-s-noew-raises-400k-pre-seed-to-turn-wearable-data-into-personalised-su",
@@ -489,13 +496,14 @@
    "categories": [
     "Funding"
    ],
-   "score": 9.5
+   "score": 9.3
   },
   {
    "id": "ai-is-the-biggest-driver-of-rising-cybersecurity-complexity-research-finds",
    "title": "AI is the biggest driver of rising cybersecurity complexity, research finds",
    "url": "https://www.uktech.news/cybersecurity/ai-is-the-biggest-driver-of-rising-cybersecurity-complexity-research-finds-20261210",
    "summary": "Almost nine in 10 businesses say cybersecurity has become more complex over the past three years, with AI named as the biggest cause, according to new research from HLB International. The global advisory and accounting network surveyed 500 senior cybersecurity, IT and technology professionals across the US and Western Europe. It found that 88% have […]",
+   "image": "https://www.uktech.news/wp-content/uploads/2025/11/shutterstock_2649976727.webp",
    "sources": [
     "UKTN"
    ],
@@ -561,76 +569,11 @@
    "score": 9
   },
   {
-   "id": "from-prospecting-to-revenue-y-combinator-backed-gojiberry-raises-4m-for-ai-power",
-   "title": "From prospecting to revenue: Y Combinator-backed Gojiberry raises $4M for AI-powered sales",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUGs3VzROWEFoVy0zSmpmVmtjV2dySk0xSlp3RWROU1A2YnhCb19lNFUwX3hIMWk3WFNaMUVpU3ZmWThJS1VoZldIZ1ZyeFE2cWxiY1ZBSEFaS19IVk5sZ2JWQ3UzQi1zZ0Vybnl3ajFDaldTV2tHNlNrSDE5cmJfWVRrQ1FwVmFHV0MzbTY0Y3NNQWJzT1Y0b2c4Z1VUZ0NTNmp0VWFoZkFTTng3YTB6R2pKMkZmakk?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "From prospecting to revenue: Y Combinator-backed Gojiberry raises $4M for AI-powered sales",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUGs3VzROWEFoVy0zSmpmVmtjV2dySk0xSlp3RWROU1A2YnhCb19lNFUwX3hIMWk3WFNaMUVpU3ZmWThJS1VoZldIZ1ZyeFE2cWxiY1ZBSEFaS19IVk5sZ2JWQ3UzQi1zZ0Vybnl3ajFDaldTV2tHNlNrSDE5cmJfWVRrQ1FwVmFHV0MzbTY0Y3NNQWJzT1Y0b2c4Z1VUZ0NTNmp0VWFoZkFTTng3YTB6R2pKMkZmakk?oc=5"
-    }
-   ],
-   "date": "2026-12-10T09:14:35.000Z",
-   "categories": [
-    "Funding",
-    "AI"
-   ],
-   "score": 9
-  },
-  {
-   "id": "ai-market-researcher-accurat-secures-1m-to-bring-real-time-market-insights-to-re",
-   "title": "AI market researcher Accurat secures €1M to bring real-time market insights to retailers",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRzRqZkxHT3FfWXhmSzQ5dmttU25HZ1EyYjFqb3NJbGE0ejZzNWQ4MUVqbEh2R1NzQzRSX2owX0JVcm9mcWFnMjVCRWh3V2JDalI2SEc1cllRV01hbzV5T0VyWFVBbHE5aE5xa29JMmNHVHhNWW16d3NIRzUyakxpTlVJT25ydmIzUzMxNmY4TG1qZjJGV0VPNTM5cjJiVTRpUFYtWFNJSVl5Y2N2WVpSX2JQZnptUTFQY0E?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "AI market researcher Accurat secures €1M to bring real-time market insights to retailers",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRzRqZkxHT3FfWXhmSzQ5dmttU25HZ1EyYjFqb3NJbGE0ejZzNWQ4MUVqbEh2R1NzQzRSX2owX0JVcm9mcWFnMjVCRWh3V2JDalI2SEc1cllRV01hbzV5T0VyWFVBbHE5aE5xa29JMmNHVHhNWW16d3NIRzUyakxpTlVJT25ydmIzUzMxNmY4TG1qZjJGV0VPNTM5cjJiVTRpUFYtWFNJSVl5Y2N2WVpSX2JQZnptUTFQY0E?oc=5"
-    }
-   ],
-   "date": "2026-12-10T08:14:40.000Z",
-   "categories": [
-    "Funding",
-    "AI"
-   ],
-   "score": 9
-  },
-  {
-   "id": "scialytics-lands-5m-to-advance-ai-assisted-surgery",
-   "title": "Scialytics lands €5M to advance AI-assisted surgery",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnYxYmZVSHhkVDFIQXFBU0VLUjhpcGZQblJvcU94WGVUQ2RUNElVY1pFVHNmZmtMc01VMVpib3ZaNUp2akhKU0JjQjNxN0RCZm44MnkzYklaTEVEb1lqRjZNNktFcGtoSi0tcEoxU0tiRkFMSUFMTmM2bE9POUJSbk0yWEszMWk5?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Scialytics lands €5M to advance AI-assisted surgery",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnYxYmZVSHhkVDFIQXFBU0VLUjhpcGZQblJvcU94WGVUQ2RUNElVY1pFVHNmZmtMc01VMVpib3ZaNUp2akhKU0JjQjNxN0RCZm44MnkzYklaTEVEb1lqRjZNNktFcGtoSi0tcEoxU0tiRkFMSUFMTmM2bE9POUJSbk0yWEszMWk5?oc=5"
-    }
-   ],
-   "date": "2026-12-10T07:14:39.000Z",
-   "categories": [
-    "Funding",
-    "AI"
-   ],
-   "score": 9
-  },
-  {
    "id": "dutch-startup-noew-raises-400k-for-data-driven-supplement-personalisation",
    "title": "Dutch startup noew raises €400K for data-driven supplement personalisation",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRWNTRER1ZG5aeFZqR2V3ek12akdfbndEdVYwdzVfX2trR1RNWmVlX0RyaGxUNmRsN1NSNDdLVUZaTTNzOXdLOHRJd2VweG1qWEtZUUlkbFFfV2poSjQtV1NKeVpuYUhjRDVSaG5Ra3JBT0pxNkczNUlRN2hDalV3dW5TZXEtakVnZnlTcWFCVzI4QXB1STg5VTRhYVJzT2ZISlEyY184QQ?oc=5",
-   "summary": "",
+   "url": "https://tech.eu/2026/12/11/dutch-startup-noew-raises-eur400k-for-data-driven-supplement-personalisation/",
+   "summary": "Amsterdam-based healthtech startup noew, which combineswearable data with personalised nutrition and supplement advice, has raised€400,000 in a pre-seed funding round backed by twelve angel investors....",
+   "image": "https://cdn.tech.eu/uploads/2026/12/noew-featured-79.png",
    "sources": [
     "Tech.eu"
    ],
@@ -638,14 +581,29 @@
     {
      "source": "Tech.eu",
      "title": "Dutch startup noew raises €400K for data-driven supplement personalisation",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRWNTRER1ZG5aeFZqR2V3ek12akdfbndEdVYwdzVfX2trR1RNWmVlX0RyaGxUNmRsN1NSNDdLVUZaTTNzOXdLOHRJd2VweG1qWEtZUUlkbFFfV2poSjQtV1NKeVpuYUhjRDVSaG5Ra3JBT0pxNkczNUlRN2hDalV3dW5TZXEtakVnZnlTcWFCVzI4QXB1STg5VTRhYVJzT2ZISlEyY184QQ?oc=5"
+     "url": "https://tech.eu/2026/12/11/dutch-startup-noew-raises-eur400k-for-data-driven-supplement-personalisation/"
     }
    ],
-   "date": "2026-12-11T07:18:55.000Z",
+   "brief": {
+    "essentiel": "Amsterdam-based healthtech startup noew , which combines wearable data with personalised nutrition and supplement advice, has raised €400,000 in a pre-seed funding round backed by twelve angel investors.",
+    "points": [
+     "Founded in September 2026 by Jesse Jansman , Kasper de Haas and Jaime Foggon , noew aims to help consumers adapt their supplement intake to their daily routines and changing nutritional needs.",
+     "Wearable devices are increasingly used to track sleep, physical activity and recovery.",
+     "However, despite the growing availability of personal health data, supplement consumption remains largely based on standardised products and fixed daily routines rather than individual needs.",
+     "To address this gap, noew has developed an app that combines Apple Watch data on sleep, heart rate variability and physical exertion with users' calendar and location data."
+    ],
+    "facts": [
+     {
+      "key": "round",
+      "value": "Pre-seed"
+     }
+    ]
+   },
+   "date": "2026-12-11T07:15:00.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 9
+   "score": 8.8
   },
   {
    "id": "nato-fund-makes-first-eastern-european-bet-radar-startup-rxtx-raises-3-2-million",
@@ -670,6 +628,27 @@
    "score": 8
   },
   {
+   "id": "weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-th",
+   "title": "Weekly funding round-up! All of the European startup funding rounds we tracked this week (Dec. 07 – Dec. 11)",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd2FmLW9EaXRPX2tOQVlDeVI1SEZPdVRHM19fZzg4cWJvUkJ0dkdyRTVpaVRJQ3FoLURER1l3NTRrWE5KeXBMSEprZnBjTndrTEpZQWJzM2VyUXNXWjhWM0lJSFVpcUI3MmxCZjFGTTBJV2poRG5lRVZKbkhVNUpWQmpxaUxXU0hWemU2dnk0TEhvS1EyQldUOXBSLTZtblJyT25LLUxDT3hJOFB6cnNzMXhqWmliWmxlSVFCV2FqWl9nYlVrVDg4eVd0R25yNlUxU254ZQ?oc=5",
+   "summary": "",
+   "sources": [
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
+     "title": "Weekly funding round-up! All of the European startup funding rounds we tracked this week (Dec. 07 – Dec. 11)",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd2FmLW9EaXRPX2tOQVlDeVI1SEZPdVRHM19fZzg4cWJvUkJ0dkdyRTVpaVRJQ3FoLURER1l3NTRrWE5KeXBMSEprZnBjTndrTEpZQWJzM2VyUXNXWjhWM0lJSFVpcUI3MmxCZjFGTTBJV2poRG5lRVZKbkhVNUpWQmpxaUxXU0hWemU2dnk0TEhvS1EyQldUOXBSLTZtblJyT25LLUxDT3hJOFB6cnNzMXhqWmliWmxlSVFCV2FqWl9nYlVrVDg4eVd0R25yNlUxU254ZQ?oc=5"
+    }
+   ],
+   "date": "2026-12-11T16:31:05.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 7.6
+  },
+  {
    "id": "graphcore-cofounder-seeks-funds-for-new-ai-chip-startup-reports",
    "title": "Graphcore cofounder seeks funds for new AI chip startup — reports",
    "url": "https://sifted.eu/articles/graphcore-nigel-toon-founder-new-startup/",
@@ -689,28 +668,40 @@
     "AI",
     "People"
    ],
-   "score": 7.8
+   "score": 7.5
   },
   {
-   "id": "weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-th",
-   "title": "Weekly funding round-up! All of the European startup funding rounds we tracked this week (Dec. 07 – Dec. 11)",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd2FmLW9EaXRPX2tOQVlDeVI1SEZPdVRHM19fZzg4cWJvUkJ0dkdyRTVpaVRJQ3FoLURER1l3NTRrWE5KeXBMSEprZnBjTndrTEpZQWJzM2VyUXNXWjhWM0lJSFVpcUI3MmxCZjFGTTBJV2poRG5lRVZKbkhVNUpWQmpxaUxXU0hWemU2dnk0TEhvS1EyQldUOXBSLTZtblJyT25LLUxDT3hJOFB6cnNzMXhqWmliWmxlSVFCV2FqWl9nYlVrVDg4eVd0R25yNlUxU254ZQ?oc=5",
-   "summary": "",
+   "id": "from-secrecy-to-open-source-transparency-tropic-square-challenges-the-semiconduc",
+   "title": "From secrecy to open source transparency: Tropic Square challenges the semiconductor security playbook",
+   "url": "https://tech.eu/2026/12/10/from-secrecy-to-open-source-transparency-tropic-square-challenges-the-semiconductor-security-playbook/",
+   "summary": "Hardware security has moved from a nice-to-have to a critical priority due to the rise of AI, quantum computing and increased regulations. Founded in 2020, Czech company Tropic Square designs auditab...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-64-797.png",
    "sources": [
-    "EU-Startups"
+    "Tech.eu"
    ],
    "articles": [
     {
-     "source": "EU-Startups",
-     "title": "Weekly funding round-up! All of the European startup funding rounds we tracked this week (Dec. 07 – Dec. 11)",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd2FmLW9EaXRPX2tOQVlDeVI1SEZPdVRHM19fZzg4cWJvUkJ0dkdyRTVpaVRJQ3FoLURER1l3NTRrWE5KeXBMSEprZnBjTndrTEpZQWJzM2VyUXNXWjhWM0lJSFVpcUI3MmxCZjFGTTBJV2poRG5lRVZKbkhVNUpWQmpxaUxXU0hWemU2dnk0TEhvS1EyQldUOXBSLTZtblJyT25LLUxDT3hJOFB6cnNzMXhqWmliWmxlSVFCV2FqWl9nYlVrVDg4eVd0R25yNlUxU254ZQ?oc=5"
+     "source": "Tech.eu",
+     "title": "From secrecy to open source transparency: Tropic Square challenges the semiconductor security playbook",
+     "url": "https://tech.eu/2026/12/10/from-secrecy-to-open-source-transparency-tropic-square-challenges-the-semiconductor-security-playbook/"
     }
    ],
-   "date": "2026-12-11T16:31:05.000Z",
+   "brief": {
+    "essentiel": "Hardware security has moved from a nice-to-have to a critical priority due to the rise of AI, quantum computing and increased regulations.",
+    "points": [
+     "Founded in 2020, Czech company Tropic Square designs auditable semiconductor security chips that protect some of the most critical assets inside electronic devices: encryption keys, digital identities and device access.",
+     "This week it convinced nine semiconductor professionals to leave Renesas Electronics, one of the world's largest chipmakers, for scaleup life and second-generation chip development.",
+     "Among them is Jan Kovalský, who takes the helm as CEO.",
+     "Under the EU Cyber Resilience Act (CRA), manufacturers have been required to report actively exploited vulnerabilities and severe incidents since September 11, 2026, with the regulation taking full effect on December 11, 2027."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-10T10:38:47.000Z",
    "categories": [
-    "Funding"
+    "AI",
+    "Policy & ecosystem"
    ],
-   "score": 7.8
+   "score": 7
   },
   {
    "id": "zeropact-raises-600k-to-take-environmental-data-platform-across-europe",
@@ -731,7 +722,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 7.1
+   "score": 6.9
   },
   {
    "id": "deploying-ai-agents-in-practice-guardrails-token-spend-and-proving-value",
@@ -752,7 +743,39 @@
    "categories": [
     "AI"
    ],
-   "score": 6.8
+   "score": 6.5
+  },
+  {
+   "id": "from-guilds-to-gpus-ghent-is-getting-its-glow-up",
+   "title": "From guilds to GPUs, Ghent is getting its glow-up",
+   "url": "https://tech.eu/2026/12/11/from-guilds-to-gpus-ghent-is-getting-its-glow-up/",
+   "summary": "Ghent’s status as Europe’s one-to-watch tech ecosystem has been gathering momentum in recent years, with two recent consequential announcements underscoring the point.Aikido Security, the current supe...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/smart-2-217.jpg",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "From guilds to GPUs, Ghent is getting its glow-up",
+     "url": "https://tech.eu/2026/12/11/from-guilds-to-gpus-ghent-is-getting-its-glow-up/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Ghent’s status as Europe’s one-to-watch tech ecosystem has been gathering momentum in recent years, with two recent consequential announcements underscoring the point.",
+    "points": [
+     "Aikido Security , the current superstar of Ghent’s startup scene, announced its valuation had quadrupled in less than a year to $4bn as it raised a “pre-emptive” $370m funding round, making it Europe’s most valuable private cybersecurity startup.",
+     "They want to know who the next TechWolf is.” Three of Belgium’s seven unicorns (Aikido, Team.Blue and Deliverect) are located in Ghent, which has a population of just 270,000, with Dealroom data showing the value of Ghent startups and scaleups has leaped from €1bn to €50bn over the past 10 years.",
+     "Founded by Bouten, Louis Jonckheere and Peter Minne in 2011, Showpad attracted over $150m in funding, grew to around 500 staff and was sold to US company Vector Capital in 2025.",
+     "Meanwhile, workplace pension fintech Warren, which raised a €10m seed round this year, was co-founded by Showpad alumni Du Pré and Cedric De Vleeschauwer amongst others."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-11T13:50:00.000Z",
+   "categories": [
+    "Policy & ecosystem"
+   ],
+   "score": 6.4
   },
   {
    "id": "warsaw-s-viktor-com-hits-2b-valuation",
@@ -773,7 +796,60 @@
    "categories": [
     "Unicorns & scale-ups"
    ],
-   "score": 6.4
+   "score": 6.2
+  },
+  {
+   "id": "uk-startups-inherent-and-callosum-team-up-on-ai-led-research",
+   "title": "UK startups Inherent and Callosum team up on AI-led research",
+   "url": "https://sifted.eu/articles/uk-startups-inherent-and-callosum-team-up-on-ai-led-research/",
+   "summary": "",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "UK startups Inherent and Callosum team up on AI-led research",
+     "url": "https://sifted.eu/articles/uk-startups-inherent-and-callosum-team-up-on-ai-led-research/"
+    }
+   ],
+   "date": "2026-12-10T17:23:49.000Z",
+   "categories": [
+    "AI"
+   ],
+   "score": 6
+  },
+  {
+   "id": "beyond-the-traditional-agency-superson-s-blueprint-for-the-future-of-work",
+   "title": "Beyond the traditional agency: Superson’s blueprint for the future of work",
+   "url": "https://tech.eu/2026/12/11/beyond-the-traditional-agency-supersons-blueprint-for-the-future-of-work/",
+   "summary": "When I think about the future of work, I envisage an increase in freelancers and independent contractors, with many of the more mundane aspects of their work streamlined through vibe coding and agenti...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-59-36.png",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Beyond the traditional agency: Superson’s blueprint for the future of work",
+     "url": "https://tech.eu/2026/12/11/beyond-the-traditional-agency-supersons-blueprint-for-the-future-of-work/"
+    }
+   ],
+   "brief": {
+    "essentiel": "When I think about the future of work, I envisage an increase in freelancers and independent contractors, with many of the more mundane aspects of their work streamlined through vibe coding and agentic AI.",
+    "points": [
+     "Of course, freelance status is far from ideal for many people, particularly when it comes to securing health insurance, a redundancy payout, mortgage or a visa, depending on where they live.",
+     "But for those who actively choose independent careers, there is an opportunity to rethink how companies access talent and how people work together.",
+     "One company has spent years refining this way of working, offering an insight into what it might look like in practice.",
+     "Superson is a Finnish-founded international creative advertising company challenging the traditional advertising and marketing agency model."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-11T09:30:00.000Z",
+   "categories": [
+    "Policy & ecosystem"
+   ],
+   "score": 6
   },
   {
    "id": "raids-ai-launches-browser-extension-to-flag-rogue-chatgpt-responses",
@@ -804,50 +880,7 @@
    "categories": [
     "AI"
    ],
-   "score": 6.1
-  },
-  {
-   "id": "uk-startups-inherent-and-callosum-team-up-on-ai-led-research",
-   "title": "UK startups Inherent and Callosum team up on AI-led research",
-   "url": "https://sifted.eu/articles/uk-startups-inherent-and-callosum-team-up-on-ai-led-research/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "UK startups Inherent and Callosum team up on AI-led research",
-     "url": "https://sifted.eu/articles/uk-startups-inherent-and-callosum-team-up-on-ai-led-research/"
-    }
-   ],
-   "date": "2026-12-10T17:23:49.000Z",
-   "categories": [
-    "AI"
-   ],
-   "score": 6
-  },
-  {
-   "id": "ai-takes-two-thirds-of-uk-vc-as-fintech-funding-drops",
-   "title": "AI takes two-thirds of UK VC as fintech funding drops",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUpCWDRjZ1k2ZU5nU04yMzgya0FlWVRIczVvUmFjTWVRQVpmdkQzendodGtNM3NPWnNoLWZCQTZUb1ktUTNvZTd5d0o4MzU3MFZpY2tjZUsxSURkVGJ4QVh0a183Y1prSzFmeWZyZnhwX1NhNzJ1ZHEzRndsY0NieWF2SllENGI1dnI4QmFlbF9QbUFKck9NUGVB?oc=5",
-   "summary": "",
-   "sources": [
-    "Resultsense"
-   ],
-   "articles": [
-    {
-     "source": "Resultsense",
-     "title": "AI takes two-thirds of UK VC as fintech funding drops",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUpCWDRjZ1k2ZU5nU04yMzgya0FlWVRIczVvUmFjTWVRQVpmdkQzendodGtNM3NPWnNoLWZCQTZUb1ktUTNvZTd5d0o4MzU3MFZpY2tjZUsxSURkVGJ4QVh0a183Y1prSzFmeWZyZnhwX1NhNzJ1ZHEzRndsY0NieWF2SllENGI1dnI4QmFlbF9QbUFKck9NUGVB?oc=5"
-    }
-   ],
-   "date": "2026-12-10T08:50:57.000Z",
-   "categories": [
-    "AI",
-    "Policy & ecosystem"
-   ],
-   "score": 6
+   "score": 5.9
   },
   {
    "id": "the-ai-native-back-office-mapped-134-companies-billing-the-hours",
@@ -868,7 +901,7 @@
    "categories": [
     "AI"
    ],
-   "score": 5.9
+   "score": 5.6
   },
   {
    "id": "fresh-off-a-record-breaking-year-stockholm-s-legora-brings-its-legal-ai-to-those",
@@ -889,7 +922,7 @@
    "categories": [
     "AI"
    ],
-   "score": 5.4
+   "score": 5.2
   },
   {
    "id": "how-venture-debt-is-supporting-the-next-generation-of-healthcare-and-life-scienc",
@@ -908,28 +941,7 @@
    ],
    "date": "2026-12-11T12:04:00.000Z",
    "categories": [],
-   "score": 4.4
-  },
-  {
-   "id": "factorial-adds-kenjo-to-its-european-expansion-and-takes-the-leap-into-ai-agents",
-   "title": "Factorial adds Kenjo to its European expansion and takes the leap into AI agents",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWdyNTd2OHJJd1ZCbkRMRVUtaWlMTXpwakgtMnFFVVlIOXQ2NTAtdGhUeG54RHJOU0VHNDdZVUZiemNMcHRzNllTNEp1WVBGcHBVeHpiQ2pKQTVGNm4zWi1fWXRBMlQ1dms0UU14WUNQOW1jb1VFWUZiblJZblVzMFFHcF9RQ3ZqOUxzWlBWSnVFVjhJNXIyNQ?oc=5",
-   "summary": "",
-   "sources": [
-    "The New Barcelona Post"
-   ],
-   "articles": [
-    {
-     "source": "The New Barcelona Post",
-     "title": "Factorial adds Kenjo to its European expansion and takes the leap into AI agents",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWdyNTd2OHJJd1ZCbkRMRVUtaWlMTXpwakgtMnFFVVlIOXQ2NTAtdGhUeG54RHJOU0VHNDdZVUZiemNMcHRzNllTNEp1WVBGcHBVeHpiQ2pKQTVGNm4zWi1fWXRBMlQ1dms0UU14WUNQOW1jb1VFWUZiblJZblVzMFFHcF9RQ3ZqOUxzWlBWSnVFVjhJNXIyNQ?oc=5"
-    }
-   ],
-   "date": "2026-12-10T06:50:26.000Z",
-   "categories": [
-    "AI"
-   ],
-   "score": 4
+   "score": 4.2
   },
   {
    "id": "regulatory-hurdles-the-number-one-killer-for-europe-s-deeptech-food-and-ag-start",
@@ -953,25 +965,34 @@
    "score": 4
   },
   {
-   "id": "founders-outside-london-pay-1-800-ambition-tax-to-meet-investors",
-   "title": "Founders outside London pay £1,800 ‘ambition tax’ to meet investors",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLTBFenMtdkdHd0JUUld2bG9aVmgzSl9uRWhQdHhvRmZRVVp0RWNzdEZRSW9UMXhmX21sWGFBRV9KbWtZZHd2eTM2c2gwa2VLTHprc2plbnFaLVJxVHdLc0FyMXM3Nk8tT3NKczZvYjB1b0pPOG9JVE9RM1RrMlhEYUVMaV9Lekw4RXhZdTl3cWE0STQ?oc=5",
-   "summary": "",
+   "id": "meet-the-founder-challenging-healthcare-s-blind-spot-when-it-comes-to-jaw-pain",
+   "title": "Meet the founder challenging healthcare's blind spot when it comes to jaw pain",
+   "url": "https://tech.eu/2026/12/10/meet-the-founder-challenging-healthcare-s-blind-spot-when-it-comes-to-jaw-pain/",
+   "summary": "I used to suffer from temporomandibular joint (TMJ) problems and bruxism (teeth grinding) so severely that I cracked several of my front teeth in my sleep. I'm not alone.Temporomandibular disorders (T...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-33-269.png",
    "sources": [
-    "Business Matters"
+    "Tech.eu"
    ],
    "articles": [
     {
-     "source": "Business Matters",
-     "title": "Founders outside London pay £1,800 ‘ambition tax’ to meet investors",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLTBFenMtdkdHd0JUUld2bG9aVmgzSl9uRWhQdHhvRmZRVVp0RWNzdEZRSW9UMXhmX21sWGFBRV9KbWtZZHd2eTM2c2gwa2VLTHprc2plbnFaLVJxVHdLc0FyMXM3Nk8tT3NKczZvYjB1b0pPOG9JVE9RM1RrMlhEYUVMaV9Lekw4RXhZdTl3cWE0STQ?oc=5"
+     "source": "Tech.eu",
+     "title": "Meet the founder challenging healthcare's blind spot when it comes to jaw pain",
+     "url": "https://tech.eu/2026/12/10/meet-the-founder-challenging-healthcare-s-blind-spot-when-it-comes-to-jaw-pain/"
     }
    ],
-   "date": "2026-12-10T16:00:00.000Z",
-   "categories": [
-    "Policy & ecosystem"
-   ],
-   "score": 4
+   "brief": {
+    "essentiel": "I used to suffer from temporomandibular joint (TMJ) problems and bruxism (teeth grinding) so severely that I cracked several of my front teeth in my sleep.",
+    "points": [
+     "Temporomandibular disorders (TMD) affect up to one in 15 people in the UK, according to guidance from NHS England and the Royal College of Surgeons of England.",
+     "These conditions affect the jaw joints, chewing muscles and surrounding structures, with symptoms including jaw pain, headaches, jaw clicking and difficulty opening the mouth.",
+     "Stress and anxiety can worsen facial pain, while ongoing pain can affect mood, sleep and emotional wellbeing.",
+     "Yet people managing these symptoms often face fragmented care and inconsistent advice."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-10T15:24:00.000Z",
+   "categories": [],
+   "score": 3
   }
  ]
 }
