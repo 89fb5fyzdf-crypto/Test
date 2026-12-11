@@ -1,11 +1,11 @@
 {
  "date": "2026-12-11",
- "generatedAt": "2026-12-11T14:11:52.315Z",
+ "generatedAt": "2026-12-11T18:43:50.351Z",
  "windowHours": 36,
  "counts": {
-  "articles": 36,
-  "raw": 52,
-  "media": 13
+  "articles": 38,
+  "raw": 69,
+  "media": 18
  },
  "scope": "eu",
  "lang": "en",
@@ -13,7 +13,7 @@
   {
    "source": "City AM",
    "ok": true,
-   "items": 11
+   "items": 5
   },
   {
    "source": "EU-Startups",
@@ -23,7 +23,7 @@
   {
    "source": "Financial Times",
    "ok": true,
-   "items": 3
+   "items": 2
   },
   {
    "source": "Google News · Europe scaleup mega round billion",
@@ -33,17 +33,17 @@
   {
    "source": "Google News · European startup raises Series",
    "ok": true,
-   "items": 62
+   "items": 63
   },
   {
    "source": "Google News · European unicorn valuation",
    "ok": true,
-   "items": 9
+   "items": 8
   },
   {
    "source": "Google News · UK startup raises funding round",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "items": 66
   },
   {
    "source": "Sifted",
@@ -58,7 +58,7 @@
   {
    "source": "Tech.eu (via Google News)",
    "ok": true,
-   "items": 20
+   "items": 19
   },
   {
    "source": "TechCrunch Europe",
@@ -99,25 +99,48 @@
     "M&A & IPOs",
     "AI"
    ],
-   "score": 28.6
+   "score": 28.3
   },
   {
-   "id": "revolut-backer-bullhound-capital-closes-320m-for-new-fund-here-s-what-it-s-after",
-   "title": "Revolut-backer Bullhound Capital closes €320m for new fund – here’s what it’s after",
-   "url": "https://sifted.eu/articles/bullhound-capital-e320m-fund/",
-   "summary": "Growth-stage investor Bullhound Capital has closed €320m for its seventh fund: the largest in the firm’s 18-year history.",
-   "image": "https://images.sifted.eu/cdn-cgi/image/width=805,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/09154147/Screenshot-2026-12-09-at-15.41.37.png",
+   "id": "black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai",
+   "title": "Black Forest Labs acquires ETH spinout Mimic Robotics to bolster its physical AI bet",
+   "url": "https://sifted.eu/articles/black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai-bet/",
+   "summary": "The nine-figure deal builds on a partnership between Mimic Robots and Black Forest Labs, and aims to make robots for manufacturing work",
+   "image": "https://images.sifted.eu/cdn-cgi/image/width=800,quality=75,fit=cover,format=auto/wp-content/uploads/2025/10/31161635/mimics-Humanoid-Robot-Hands-Learn-from-Human-Action.jpg",
    "sources": [
     "Sifted",
-    "Tech.eu",
-    "Wisevoter"
+    "Tech.eu"
    ],
    "articles": [
     {
      "source": "Sifted",
-     "title": "Revolut-backer Bullhound Capital closes €320m for new fund – here’s what it’s after",
-     "url": "https://sifted.eu/articles/bullhound-capital-e320m-fund/"
+     "title": "Black Forest Labs acquires ETH spinout Mimic Robotics to bolster its physical AI bet",
+     "url": "https://sifted.eu/articles/black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai-bet/"
     },
+    {
+     "source": "Tech.eu",
+     "title": "Black Forest Labs buys Mimic Robotics in a nine-figure deal",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR0RPWVpSc3RLNTA3YTl4OTFaRjUyd1RmWW54RHFBNnBMdGRTUEd6TUNIei14UHJtVVpKd0s3TEZJZXUwT1FEWm9lU3VfMm1jVEFvR0xnRjBHc1dMaDNrOVJyWEhUanZiMkplU3gtSXdHSEZ0bm1OdmhhaHQ3Tjh0UVgwZmZBRjI1WDZNVXllWS0?oc=5"
+    }
+   ],
+   "date": "2026-12-10T08:15:03.000Z",
+   "categories": [
+    "Funding",
+    "M&A & IPOs",
+    "AI"
+   ],
+   "score": 23.7
+  },
+  {
+   "id": "bullhound-capital-raises-320m-for-new-fund",
+   "title": "Bullhound Capital raises €320M for new fund",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94RDlkeF9jclZKX0UtUkxfTFNGang0Sm11SjJmdGNWUjczaUJiQkNvLUx0cVQ3OHJZMGRnV2trY1dJb21xWURwd3JtV2dTUERtYkJUSU9tUUR6anBfdXZSSjZFZGpvOVdUSFRfbVBvRDdqZDNPZ2dIXzFR?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu",
+    "Wisevoter"
+   ],
+   "articles": [
     {
      "source": "Tech.eu",
      "title": "Bullhound Capital raises €320M for new fund",
@@ -129,12 +152,12 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWExCWWw2NVBpRHowdmVZS0xBeXY2d2ZFUDlFNWJlVFZuaUdqR2xBV091bkpEX01oYWloV1I2NFFpSzJBZi05VDE2T3BtS0JTamx2NXI2WnhsZlFaSlYzWFFKVnFlRXlEdURVVjB0d1hYby04X3YwY2RnS3FEbTJTanNaU1liTGpv?oc=5"
     }
    ],
-   "date": "2026-12-10T05:00:11.000Z",
+   "date": "2026-12-10T13:28:50.000Z",
    "categories": [
     "Funding",
     "Policy & ecosystem"
    ],
-   "score": 23
+   "score": 21
   },
   {
    "id": "nik-storonsky-s-quantumlight-targets-1bn-for-new-growth-fund-reports-say",
@@ -157,29 +180,71 @@
     "Funding",
     "Policy & ecosystem"
    ],
-   "score": 20.2
+   "score": 20
   },
   {
-   "id": "austrian-post-buys-berlin-shipping-startup-seven-senders-for-100-million",
-   "title": "Austrian Post Buys Berlin Shipping Startup Seven Senders for €100 Million",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hclVKNldfbFNwN3FlekxDQVk5VXRGU21fUTFvQ0lhYldiRHBnbXh5SzliN3lrTmFfeTB1M3VldWk5NE5JTERKTUloZHNyQjAteVNNRWw1VzRTT0tCbk5MY3daTkhpTENTdFJMSGh6Yjg5V2N3d0E?oc=5",
+   "id": "deep-tech-investment-surges-as-uk-startups-attract-33-2bn-in-vc-funding-in-2026",
+   "title": "Deep Tech Investment Surges As UK Startups Attract $33.2BN in VC Funding in 2026",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWURNZGFWRzh6YVViNGVGYko5UDFYdEpkUTFzd3ZSbWF3SG10STROamdoUXJXYWZDN2RPUEw3NjZqY3p6N3p6MFVULXlFd1AweXdPdXhWM0lRVXpUcjN5OWw1UDNwdG9Jb0JvSFlacmRuU3hLTjFQQTdTd3ZtSEYwbG9xRUVwWTVGUUdGaTBLRzBGcjJ6NVlXOEhhSzZXV3pqRUd5TQ?oc=5",
    "summary": "",
    "sources": [
-    "www.trendingtopics.eu"
+    "DIGIT.FYI"
    ],
    "articles": [
     {
-     "source": "www.trendingtopics.eu",
-     "title": "Austrian Post Buys Berlin Shipping Startup Seven Senders for €100 Million",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hclVKNldfbFNwN3FlekxDQVk5VXRGU21fUTFvQ0lhYldiRHBnbXh5SzliN3lrTmFfeTB1M3VldWk5NE5JTERKTUloZHNyQjAteVNNRWw1VzRTT0tCbk5MY3daTkhpTENTdFJMSGh6Yjg5V2N3d0E?oc=5"
+     "source": "DIGIT.FYI",
+     "title": "Deep Tech Investment Surges As UK Startups Attract $33.2BN in VC Funding in 2026",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWURNZGFWRzh6YVViNGVGYko5UDFYdEpkUTFzd3ZSbWF3SG10STROamdoUXJXYWZDN2RPUEw3NjZqY3p6N3p6MFVULXlFd1AweXdPdXhWM0lRVXpUcjN5OWw1UDNwdG9Jb0JvSFlacmRuU3hLTjFQQTdTd3ZtSEYwbG9xRUVwWTVGUUdGaTBLRzBGcjJ6NVlXOEhhSzZXV3pqRUd5TQ?oc=5"
     }
    ],
-   "date": "2026-12-10T17:14:30.000Z",
+   "date": "2026-12-10T11:07:34.000Z",
    "categories": [
     "Funding",
-    "M&A & IPOs"
+    "Policy & ecosystem"
    ],
-   "score": 17.3
+   "score": 19
+  },
+  {
+   "id": "european-infrastructure-funds-raise-300-2-billion-from-2020-to-mid-2026-report-s",
+   "title": "European Infrastructure Funds Raise €300.2 Billion From 2020 to Mid-2026, Report Says",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWHhuNGp1MkNPQ0FfTW4xQ21xTzZmWGxhV3FSLUIySEFtOTFQaE1QTVo0ejk3TDVnT1hEdVE5TjIyQTRHQ2VHYUZlS0pERi1uUUczOWpYUVg4b1NKa3VucE9MSkRuSzhRQzZEMk9GcWZOZm5XQWF6WlRYTVpRSGlJM2dHRFNsYWxtM1Rva0YwQQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Wisevoter"
+   ],
+   "articles": [
+    {
+     "source": "Wisevoter",
+     "title": "European Infrastructure Funds Raise €300.2 Billion From 2020 to Mid-2026, Report Says",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWHhuNGp1MkNPQ0FfTW4xQ21xTzZmWGxhV3FSLUIySEFtOTFQaE1QTVo0ejk3TDVnT1hEdVE5TjIyQTRHQ2VHYUZlS0pERi1uUUczOWpYUVg4b1NKa3VucE9MSkRuSzhRQzZEMk9GcWZOZm5XQWF6WlRYTVpRSGlJM2dHRFNsYWxtM1Rva0YwQQ?oc=5"
+    }
+   ],
+   "date": "2026-12-11T17:31:00.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 18.9
+  },
+  {
+   "id": "europe-s-300-billion-infrastructure-boom-what-does-it-mean-for-startups-and-inve",
+   "title": "Europe’s €300 billion infrastructure boom: What does it mean for startups and investors?",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR3V1ZWl3ZzdTdkF4TEpoTi13Qkw3V2tKT2M2VlFQQ2c5dEpZYzNfRzRuX2FmUF9aaHdwOTg1YXBrQkF1cDNpQlV6N0FLSFdDZHJCMk50aXBuY2lwSjAxV1UwbzZnTTJwSTFHajZnM1NUYkNTT1JhQWNfQkxHRjlBRnlUWDRrV1g4dUFmeHR5SEd2UDhkbUU0RUdvbDlnanFZdEpERno5WF95STFvSzBPaWNJODQ3SnBfeGFNbWlvUQ?oc=5",
+   "summary": "",
+   "sources": [
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
+     "title": "Europe’s €300 billion infrastructure boom: What does it mean for startups and investors?",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR3V1ZWl3ZzdTdkF4TEpoTi13Qkw3V2tKT2M2VlFQQ2c5dEpZYzNfRzRuX2FmUF9aaHdwOTg1YXBrQkF1cDNpQlV6N0FLSFdDZHJCMk50aXBuY2lwSjAxV1UwbzZnTTJwSTFHajZnM1NUYkNTT1JhQWNfQkxHRjlBRnlUWDRrV1g4dUFmeHR5SEd2UDhkbUU0RUdvbDlnanFZdEpERno5WF95STFvSzBPaWNJODQ3SnBfeGFNbWlvUQ?oc=5"
+    }
+   ],
+   "date": "2026-12-11T16:05:09.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 18.8
   },
   {
    "id": "conduct-raises-100m-at-1-35bn-valuation-to-accelerate-enterprise-it-transformati",
@@ -200,6 +265,28 @@
    "categories": [
     "Funding",
     "Unicorns & scale-ups"
+   ],
+   "score": 17
+  },
+  {
+   "id": "austrian-post-buys-berlin-shipping-startup-seven-senders-for-100-million",
+   "title": "Austrian Post Buys Berlin Shipping Startup Seven Senders for €100 Million",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hclVKNldfbFNwN3FlekxDQVk5VXRGU21fUTFvQ0lhYldiRHBnbXh5SzliN3lrTmFfeTB1M3VldWk5NE5JTERKTUloZHNyQjAteVNNRWw1VzRTT0tCbk5MY3daTkhpTENTdFJMSGh6Yjg5V2N3d0E?oc=5",
+   "summary": "",
+   "sources": [
+    "www.trendingtopics.eu"
+   ],
+   "articles": [
+    {
+     "source": "www.trendingtopics.eu",
+     "title": "Austrian Post Buys Berlin Shipping Startup Seven Senders for €100 Million",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hclVKNldfbFNwN3FlekxDQVk5VXRGU21fUTFvQ0lhYldiRHBnbXh5SzliN3lrTmFfeTB1M3VldWk5NE5JTERKTUloZHNyQjAteVNNRWw1VzRTT0tCbk5MY3daTkhpTENTdFJMSGh6Yjg5V2N3d0E?oc=5"
+    }
+   ],
+   "date": "2026-12-10T17:14:30.000Z",
+   "categories": [
+    "Funding",
+    "M&A & IPOs"
    ],
    "score": 17
   },
@@ -296,26 +383,65 @@
    "score": 14
   },
   {
-   "id": "boost-for-uk-deep-tech-as-british-business-bank-commits-50m-to-vc-fund",
-   "title": "Boost for UK deep tech as British Business Bank commits £50m to VC fund",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSEhDcXEtZS1tYTZSZTNucmY0dHpkY3czM1ZzX29rODlTbmZHRzVST253RWZ5Z1VuN21qZWN3ckw0a0pRQmthZzdSdml1Qm1uazlVT1VES19PbkNIdzI2Ry1HX1pBTGR6SkJRcE1CVjV3Ql9pZU1YQjBHNGJQR3JKakplRWkyakVmb3hYQXFVRG5fcXpwcFRtSW1B?oc=5",
+   "id": "ex-tesla-team-s-uk-startup-hubber-raises-18-54-million-for-its-powered-land-plat",
+   "title": "Ex-Tesla team’s UK startup Hubber raises €18.54 million for its powered-land platform for European cities",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbEdIQnNHaDZGN3hUb0Ryb2I5V3NPLWlzLWRRMnVkTjJPT3BwX2pMOTZETElWUWpteDBxNmo2YUttMWRRZS1mdEVPNnVWOWhfT19FOGZ1NnN2T0lvZFVuR2c2RTJ2VWNCMlhua2dhWlZJMVd0Z2c4MjlTMUpYV1dheUVxM2JlcjBxWnVkcmI5UGtLX1ZRdEV1UjQwMk1kc3g4cDI0OWJNMzNZMW1MdDVWSDd6WGxwQVpibnBoSEJYZTdiUWk2Qm1rMW9vNzlxbmxwVXRlYk5vWlM?oc=5",
    "summary": "",
    "sources": [
-    "City AM"
+    "EU-Startups",
+    "MLQ.ai",
+    "Dealroom"
    ],
    "articles": [
     {
-     "source": "City AM",
-     "title": "Boost for UK deep tech as British Business Bank commits £50m to VC fund",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSEhDcXEtZS1tYTZSZTNucmY0dHpkY3czM1ZzX29rODlTbmZHRzVST253RWZ5Z1VuN21qZWN3ckw0a0pRQmthZzdSdml1Qm1uazlVT1VES19PbkNIdzI2Ry1HX1pBTGR6SkJRcE1CVjV3Ql9pZU1YQjBHNGJQR3JKakplRWkyakVmb3hYQXFVRG5fcXpwcFRtSW1B?oc=5"
+     "source": "EU-Startups",
+     "title": "Ex-Tesla team’s UK startup Hubber raises €18.54 million for its powered-land platform for European cities",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbEdIQnNHaDZGN3hUb0Ryb2I5V3NPLWlzLWRRMnVkTjJPT3BwX2pMOTZETElWUWpteDBxNmo2YUttMWRRZS1mdEVPNnVWOWhfT19FOGZ1NnN2T0lvZFVuR2c2RTJ2VWNCMlhua2dhWlZJMVd0Z2c4MjlTMUpYV1dheUVxM2JlcjBxWnVkcmI5UGtLX1ZRdEV1UjQwMk1kc3g4cDI0OWJNMzNZMW1MdDVWSDd6WGxwQVpibnBoSEJYZTdiUWk2Qm1rMW9vNzlxbmxwVXRlYk5vWlM?oc=5"
+    },
+    {
+     "source": "MLQ.ai",
+     "title": "Ex-Tesla Supercharger team's Hubber raises $20M for London charging hubs",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeE5iSHBwRExzV0F3dFU0aFRtMnNqcGJPNWQxUzhlWEgzY0hJSnBlTWo0MVpFa0hwOE5hUm05U1J6OUFkUjU5VXJ3S0ZCdWxaVDhhV01YN2YtR3pVRFplQWtnYi1tMEpXUDVLLXZxOUVIS0tzMWJvNTJvT1VoZ1p1Ymhxd253WjdQdFNnUGh6amthV2I1eVE?oc=5"
+    },
+    {
+     "source": "Dealroom",
+     "title": "Tesla Supercharger veterans raise $20M to electrify London fleets",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcG1nOWxHa3ROWEtPMkZiLUhyUmZNV01JdThFaWlpdnI4UW0zUkVxNzNJTHA0c1dPYVh0dmZxbmVaMjdncnltXzc2TUNybjg2UDYzUmR3bUloZmdDWmVTcW11VnpqZzR3VENKMDNSQTQ4WEZRaEVwcFFRb3VXa251ZFU0N0JSVlBBaHhSaENTcDBWQTRYNWkzMnd4VjBpX1U?oc=5"
     }
    ],
-   "date": "2026-12-10T03:24:00.000Z",
+   "date": "2026-12-10T14:27:26.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 13.1
+  },
+  {
+   "id": "uk-defence-startup-arondite-raises-usd-30-million-series-a-led-by-hv",
+   "title": "UK Defence Startup Arondite Raises USD 30 Million Series A Led by HV",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTTgyOE15UTY5Sm4tT2dXQTRldzRiSXgxcDhzN1pVTFVxZzhEVGlwWVRPRUVCdl9KUW5kaUd2bFM5c1JxWUlpclNrZU82ejVtYzZIMktOdmdBZ0hpNVAxQ0dyclNnZUlhLXdwZUJjWG1yUFhqdExISUFJQUdTQ2JNeDBCMA?oc=5",
+   "summary": "",
+   "sources": [
+    "Wisevoter",
+    "Evertiq"
+   ],
+   "articles": [
+    {
+     "source": "Wisevoter",
+     "title": "UK Defence Startup Arondite Raises USD 30 Million Series A Led by HV",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTTgyOE15UTY5Sm4tT2dXQTRldzRiSXgxcDhzN1pVTFVxZzhEVGlwWVRPRUVCdl9KUW5kaUd2bFM5c1JxWUlpclNrZU82ejVtYzZIMktOdmdBZ0hpNVAxQ0dyclNnZUlhLXdwZUJjWG1yUFhqdExISUFJQUdTQ2JNeDBCMA?oc=5"
+    },
+    {
+     "source": "Evertiq",
+     "title": "Arondite raises $30M to accelerate deployment of AI across UK, allied forces",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQODlHaENDZEZ0R3lIeDdtWjduQ0hJVjJGX3Bvblg5cmd1RHUzR2xLQk9FR2M1cm95T2xBbXhvaDBwWGhxU054YXBqTFZHSHQwUDZqVndmUERRT1JGdzlleWFNOUJFNjJFOWp2Rl9nN1EtbzFuMHY3TnhJUDgxdzNYb3M5RkRjRWxRcHNraERBQUZQcUJiLXI2NmxxN2o0MU0yc3pOX2dwTzRSbjhIRlA0?oc=5"
+    }
+   ],
+   "date": "2026-12-11T07:00:00.000Z",
    "categories": [
     "Funding",
-    "Policy & ecosystem"
+    "AI"
    ],
-   "score": 13
+   "score": 13.1
   },
   {
    "id": "rivan-industries-raises-us-100-million-to-scale-up-synthetic-natural-gas-product",
@@ -339,32 +465,37 @@
    "score": 13
   },
   {
-   "id": "dutch-startup-noew-raises-400k-for-data-driven-supplement-personalisation",
-   "title": "Dutch startup noew raises €400K for data-driven supplement personalisation",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRWNTRER1ZG5aeFZqR2V3ek12akdfbndEdVYwdzVfX2trR1RNWmVlX0RyaGxUNmRsN1NSNDdLVUZaTTNzOXdLOHRJd2VweG1qWEtZUUlkbFFfV2poSjQtV1NKeVpuYUhjRDVSaG5Ra3JBT0pxNkczNUlRN2hDalV3dW5TZXEtakVnZnlTcWFCVzI4QXB1STg5VTRhYVJzT2ZISlEyY184QQ?oc=5",
+   "id": "amsterdam-s-noew-raises-400k-pre-seed-to-turn-wearable-data-into-personalised-su",
+   "title": "Amsterdam’s noew raises €400k pre-Seed to turn wearable data into personalised supplement advice",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb3JZT3M5Ul93UmJpdmJJYVlpWlp3Y0dCSGE4VDh4T2lJWWNpYXl3bjJBNy13OXA2RVFWUnNPTUpkcm80OV9oX21PLTBQNW4tbnBTSk1VTU0yMWVwX05ZTEV5UWNCd1NELS11cnRRYWcyV2J0dGd0QVlMRGJzdXpfMzktZFo2V2hoaG05OVlWenNsdTBDeDA2azg5b2MwNUVXaS14MmdsVVE0cWtVdGF2YUtZMjJqRnQxRmxZNHRmS0F6NFpFX3ZKQUNHNkc?oc=5",
    "summary": "",
    "sources": [
-    "Tech.eu"
+    "EU-Startups",
+    "Dealroom"
    ],
    "articles": [
     {
-     "source": "Tech.eu",
-     "title": "Dutch startup noew raises €400K for data-driven supplement personalisation",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRWNTRER1ZG5aeFZqR2V3ek12akdfbndEdVYwdzVfX2trR1RNWmVlX0RyaGxUNmRsN1NSNDdLVUZaTTNzOXdLOHRJd2VweG1qWEtZUUlkbFFfV2poSjQtV1NKeVpuYUhjRDVSaG5Ra3JBT0pxNkczNUlRN2hDalV3dW5TZXEtakVnZnlTcWFCVzI4QXB1STg5VTRhYVJzT2ZISlEyY184QQ?oc=5"
+     "source": "EU-Startups",
+     "title": "Amsterdam’s noew raises €400k pre-Seed to turn wearable data into personalised supplement advice",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb3JZT3M5Ul93UmJpdmJJYVlpWlp3Y0dCSGE4VDh4T2lJWWNpYXl3bjJBNy13OXA2RVFWUnNPTUpkcm80OV9oX21PLTBQNW4tbnBTSk1VTU0yMWVwX05ZTEV5UWNCd1NELS11cnRRYWcyV2J0dGd0QVlMRGJzdXpfMzktZFo2V2hoaG05OVlWenNsdTBDeDA2azg5b2MwNUVXaS14MmdsVVE0cWtVdGF2YUtZMjJqRnQxRmxZNHRmS0F6NFpFX3ZKQUNHNkc?oc=5"
+    },
+    {
+     "source": "Dealroom",
+     "title": "Amsterdam's noew raises €400K to tie supplements to your Apple Watch",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQlp6LWlXZHJpeVlFUGVpYXprSExocmhxT2IxOGZ2cVFCWVZKTTdTVEpPY0VqUzVuV0FjVUx4TEFldTFKWTZGc19hZGVBX2g2X3QzVFVyOG5Ld1BMMHRlbmFzRzhCUnZIeUdabVdZdjhwODBGN1FsRk5BSFZ3Q2lKMG1lWkphdThKMGYwbWttVl9ScG5sck9Dc3MtcTNhOFFremcw?oc=5"
     }
    ],
-   "date": "2026-12-11T07:18:55.000Z",
+   "date": "2026-12-11T07:47:35.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 9.4
+   "score": 9.5
   },
   {
    "id": "ai-is-the-biggest-driver-of-rising-cybersecurity-complexity-research-finds",
    "title": "AI is the biggest driver of rising cybersecurity complexity, research finds",
    "url": "https://www.uktech.news/cybersecurity/ai-is-the-biggest-driver-of-rising-cybersecurity-complexity-research-finds-20261210",
    "summary": "Almost nine in 10 businesses say cybersecurity has become more complex over the past three years, with AI named as the biggest cause, according to new research from HLB International. The global advisory and accounting network surveyed 500 senior cybersecurity, IT and technology professionals across the US and Western Europe. It found that 88% have […]",
-   "image": "https://www.uktech.news/wp-content/uploads/2025/11/shutterstock_2649976727.webp",
    "sources": [
     "UKTN"
    ],
@@ -390,14 +521,13 @@
     "M&A & IPOs",
     "AI"
    ],
-   "score": 9.2
+   "score": 9
   },
   {
    "id": "parkwalk-and-northern-gritstone-launch-second-fund-for-northern-university-spino",
    "title": "Parkwalk and Northern Gritstone launch second fund for Northern university spinouts",
    "url": "https://www.uktech.news/deep-tech/parkwalk-and-northern-gritstone-launch-second-fund-for-northern-university-spinouts-20261210",
    "summary": "Parkwalk and Northern Gritstone have launched a second fund to back early-stage spinouts from universities in the North of England. The Northern Universities Venture Fund II is an Enterprise Investment Scheme (EIS) fund managed by Parkwalk. It will invest in science and technology companies emerging principally from the universities of Leeds, Liverpool, Manchester and Sheffield. […]",
-   "image": "https://www.uktech.news/wp-content/uploads/2026/12/shutterstock_2334459465-1.webp",
    "sources": [
     "UKTN"
    ],
@@ -427,27 +557,6 @@
    "categories": [
     "Funding",
     "Policy & ecosystem"
-   ],
-   "score": 9.1
-  },
-  {
-   "id": "left-lane-capital-leads-beebop-s-20m-series-a-to-unlock-distributed-energy-flexi",
-   "title": "Left Lane Capital leads Beebop’s $20M Series A to unlock distributed energy flexibility",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaXV4QzY2MzdYbkxMZzBMNkJPZ1l6UFhTNWQ2R3JvOFhCWDUzc1BfN24yX3JrbzJBSWVyVDlKSkoxLU85QjZKS3ZqeVpkTlVieU94S21jUGF2dS1xR0YxazZOejgwcFhOVHlRT09PeU44LWVIb3Q0cHl3S2kzRGhhWHJ0anJoU1AzWnppTHpHYWtmM0g0TlRQYzJDdS1OeHBNaGJTMHVNTmM0ZmZsLXR4QWRXWQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Left Lane Capital leads Beebop’s $20M Series A to unlock distributed energy flexibility",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaXV4QzY2MzdYbkxMZzBMNkJPZ1l6UFhTNWQ2R3JvOFhCWDUzc1BfN24yX3JrbzJBSWVyVDlKSkoxLU85QjZKS3ZqeVpkTlVieU94S21jUGF2dS1xR0YxazZOejgwcFhOVHlRT09PeU44LWVIb3Q0cHl3S2kzRGhhWHJ0anJoU1AzWnppTHpHYWtmM0g0TlRQYzJDdS1OeHBNaGJTMHVNTmM0ZmZsLXR4QWRXWQ?oc=5"
-    }
-   ],
-   "date": "2026-12-10T06:12:56.000Z",
-   "categories": [
-    "Funding"
    ],
    "score": 9
   },
@@ -518,6 +627,27 @@
    "score": 9
   },
   {
+   "id": "dutch-startup-noew-raises-400k-for-data-driven-supplement-personalisation",
+   "title": "Dutch startup noew raises €400K for data-driven supplement personalisation",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRWNTRER1ZG5aeFZqR2V3ek12akdfbndEdVYwdzVfX2trR1RNWmVlX0RyaGxUNmRsN1NSNDdLVUZaTTNzOXdLOHRJd2VweG1qWEtZUUlkbFFfV2poSjQtV1NKeVpuYUhjRDVSaG5Ra3JBT0pxNkczNUlRN2hDalV3dW5TZXEtakVnZnlTcWFCVzI4QXB1STg5VTRhYVJzT2ZISlEyY184QQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Dutch startup noew raises €400K for data-driven supplement personalisation",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRWNTRER1ZG5aeFZqR2V3ek12akdfbndEdVYwdzVfX2trR1RNWmVlX0RyaGxUNmRsN1NSNDdLVUZaTTNzOXdLOHRJd2VweG1qWEtZUUlkbFFfV2poSjQtV1NKeVpuYUhjRDVSaG5Ra3JBT0pxNkczNUlRN2hDalV3dW5TZXEtakVnZnlTcWFCVzI4QXB1STg5VTRhYVJzT2ZISlEyY184QQ?oc=5"
+    }
+   ],
+   "date": "2026-12-11T07:18:55.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 9
+  },
+  {
    "id": "nato-fund-makes-first-eastern-european-bet-radar-startup-rxtx-raises-3-2-million",
    "title": "NATO Fund Makes First Eastern European Bet: Radar Startup RXTX Raises €3.2 Million",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVDdRRGdLTXlUUDVIS05LNU1UOFhrdWRZZkpyQnFSQURDWjIyWUFFWEZBOENrV09IS3Yxam9jRl82ZlNBcm5FaERrS0ZFUFFkZ05oRWo3RUlqcExFOGF0SURqTXZIVWdBeGRRTWVKQmFLRHdVNmZlRXY4SlNEUXF6OHA3bjRLU2lLTmphOHhHQ3BfZU1lNUdrREZQZkNKNE5MUWV5WjBXVXdYN2pBT0JIQThn?oc=5",
@@ -540,30 +670,31 @@
    "score": 8
   },
   {
-   "id": "poland-s-nava-secures-over-35-million-to-invest-in-local-property-managers-acros",
-   "title": "Poland’s Nava secures over €35 million to invest in local property managers across Poland and CEE",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPajgxOFExd21Ea3VQWW8tUnIyZm1TNlgwT3FKcVhKajgybkhBWUgwQTRQanlBLTh5ekRkNGNZYWsxU0VQLUo4Z0dDVU1HRm15SDctcnBsSWN4XzZwUEc1d2hULWdmZkZUbVFOeXRuWjlCSDRWbWg4NGkyQXpDYXVLSk9nMm0zdlZRMlU4M1B0LTVPV3BTYnZlQ3prNEpET1RUSWhjNzZwSWZWeFVoU2VWNmY4RUZOS2pkSk0xSWx3cHVMQlJ6ZGdKU3czQkJQdw?oc=5",
+   "id": "graphcore-cofounder-seeks-funds-for-new-ai-chip-startup-reports",
+   "title": "Graphcore cofounder seeks funds for new AI chip startup — reports",
+   "url": "https://sifted.eu/articles/graphcore-nigel-toon-founder-new-startup/",
    "summary": "",
    "sources": [
-    "EU-Startups"
+    "Sifted"
    ],
    "articles": [
     {
-     "source": "EU-Startups",
-     "title": "Poland’s Nava secures over €35 million to invest in local property managers across Poland and CEE",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPajgxOFExd21Ea3VQWW8tUnIyZm1TNlgwT3FKcVhKajgybkhBWUgwQTRQanlBLTh5ekRkNGNZYWsxU0VQLUo4Z0dDVU1HRm15SDctcnBsSWN4XzZwUEc1d2hULWdmZkZUbVFOeXRuWjlCSDRWbWg4NGkyQXpDYXVLSk9nMm0zdlZRMlU4M1B0LTVPV3BTYnZlQ3prNEpET1RUSWhjNzZwSWZWeFVoU2VWNmY4RUZOS2pkSk0xSWx3cHVMQlJ6ZGdKU3czQkJQdw?oc=5"
+     "source": "Sifted",
+     "title": "Graphcore cofounder seeks funds for new AI chip startup — reports",
+     "url": "https://sifted.eu/articles/graphcore-nigel-toon-founder-new-startup/"
     }
    ],
-   "date": "2026-12-10T06:08:18.000Z",
+   "date": "2026-12-11T16:06:07.000Z",
    "categories": [
-    "Funding"
+    "AI",
+    "People"
    ],
-   "score": 8
+   "score": 7.8
   },
   {
-   "id": "amsterdam-s-noew-raises-400k-pre-seed-to-turn-wearable-data-into-personalised-su",
-   "title": "Amsterdam’s noew raises €400k pre-Seed to turn wearable data into personalised supplement advice",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb3JZT3M5Ul93UmJpdmJJYVlpWlp3Y0dCSGE4VDh4T2lJWWNpYXl3bjJBNy13OXA2RVFWUnNPTUpkcm80OV9oX21PLTBQNW4tbnBTSk1VTU0yMWVwX05ZTEV5UWNCd1NELS11cnRRYWcyV2J0dGd0QVlMRGJzdXpfMzktZFo2V2hoaG05OVlWenNsdTBDeDA2azg5b2MwNUVXaS14MmdsVVE0cWtVdGF2YUtZMjJqRnQxRmxZNHRmS0F6NFpFX3ZKQUNHNkc?oc=5",
+   "id": "weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-th",
+   "title": "Weekly funding round-up! All of the European startup funding rounds we tracked this week (Dec. 07 – Dec. 11)",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd2FmLW9EaXRPX2tOQVlDeVI1SEZPdVRHM19fZzg4cWJvUkJ0dkdyRTVpaVRJQ3FoLURER1l3NTRrWE5KeXBMSEprZnBjTndrTEpZQWJzM2VyUXNXWjhWM0lJSFVpcUI3MmxCZjFGTTBJV2poRG5lRVZKbkhVNUpWQmpxaUxXU0hWemU2dnk0TEhvS1EyQldUOXBSLTZtblJyT25LLUxDT3hJOFB6cnNzMXhqWmliWmxlSVFCV2FqWl9nYlVrVDg4eVd0R25yNlUxU254ZQ?oc=5",
    "summary": "",
    "sources": [
     "EU-Startups"
@@ -571,15 +702,15 @@
    "articles": [
     {
      "source": "EU-Startups",
-     "title": "Amsterdam’s noew raises €400k pre-Seed to turn wearable data into personalised supplement advice",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb3JZT3M5Ul93UmJpdmJJYVlpWlp3Y0dCSGE4VDh4T2lJWWNpYXl3bjJBNy13OXA2RVFWUnNPTUpkcm80OV9oX21PLTBQNW4tbnBTSk1VTU0yMWVwX05ZTEV5UWNCd1NELS11cnRRYWcyV2J0dGd0QVlMRGJzdXpfMzktZFo2V2hoaG05OVlWenNsdTBDeDA2azg5b2MwNUVXaS14MmdsVVE0cWtVdGF2YUtZMjJqRnQxRmxZNHRmS0F6NFpFX3ZKQUNHNkc?oc=5"
+     "title": "Weekly funding round-up! All of the European startup funding rounds we tracked this week (Dec. 07 – Dec. 11)",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd2FmLW9EaXRPX2tOQVlDeVI1SEZPdVRHM19fZzg4cWJvUkJ0dkdyRTVpaVRJQ3FoLURER1l3NTRrWE5KeXBMSEprZnBjTndrTEpZQWJzM2VyUXNXWjhWM0lJSFVpcUI3MmxCZjFGTTBJV2poRG5lRVZKbkhVNUpWQmpxaUxXU0hWemU2dnk0TEhvS1EyQldUOXBSLTZtblJyT25LLUxDT3hJOFB6cnNzMXhqWmliWmxlSVFCV2FqWl9nYlVrVDg4eVd0R25yNlUxU254ZQ?oc=5"
     }
    ],
-   "date": "2026-12-11T12:51:07.000Z",
+   "date": "2026-12-11T16:31:05.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 7.9
+   "score": 7.8
   },
   {
    "id": "zeropact-raises-600k-to-take-environmental-data-platform-across-europe",
@@ -600,49 +731,28 @@
    "categories": [
     "Funding"
    ],
-   "score": 7.5
+   "score": 7.1
   },
   {
-   "id": "ex-tesla-team-s-uk-startup-hubber-raises-18-54-million-for-its-powered-land-plat",
-   "title": "Ex-Tesla team’s UK startup Hubber raises €18.54 million for its powered-land platform for European cities",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbEdIQnNHaDZGN3hUb0Ryb2I5V3NPLWlzLWRRMnVkTjJPT3BwX2pMOTZETElWUWpteDBxNmo2YUttMWRRZS1mdEVPNnVWOWhfT19FOGZ1NnN2T0lvZFVuR2c2RTJ2VWNCMlhua2dhWlZJMVd0Z2c4MjlTMUpYV1dheUVxM2JlcjBxWnVkcmI5UGtLX1ZRdEV1UjQwMk1kc3g4cDI0OWJNMzNZMW1MdDVWSDd6WGxwQVpibnBoSEJYZTdiUWk2Qm1rMW9vNzlxbmxwVXRlYk5vWlM?oc=5",
+   "id": "deploying-ai-agents-in-practice-guardrails-token-spend-and-proving-value",
+   "title": "Deploying AI agents in practice: guardrails, token spend, and proving value",
+   "url": "https://sifted.eu/articles/deploying-ai-agents-in-practice-brnd/",
    "summary": "",
    "sources": [
-    "EU-Startups"
+    "Sifted"
    ],
    "articles": [
     {
-     "source": "EU-Startups",
-     "title": "Ex-Tesla team’s UK startup Hubber raises €18.54 million for its powered-land platform for European cities",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbEdIQnNHaDZGN3hUb0Ryb2I5V3NPLWlzLWRRMnVkTjJPT3BwX2pMOTZETElWUWpteDBxNmo2YUttMWRRZS1mdEVPNnVWOWhfT19FOGZ1NnN2T0lvZFVuR2c2RTJ2VWNCMlhua2dhWlZJMVd0Z2c4MjlTMUpYV1dheUVxM2JlcjBxWnVkcmI5UGtLX1ZRdEV1UjQwMk1kc3g4cDI0OWJNMzNZMW1MdDVWSDd6WGxwQVpibnBoSEJYZTdiUWk2Qm1rMW9vNzlxbmxwVXRlYk5vWlM?oc=5"
+     "source": "Sifted",
+     "title": "Deploying AI agents in practice: guardrails, token spend, and proving value",
+     "url": "https://sifted.eu/articles/deploying-ai-agents-in-practice-brnd/"
     }
    ],
-   "date": "2026-12-11T07:25:24.000Z",
+   "date": "2026-12-11T16:04:09.000Z",
    "categories": [
-    "Funding"
+    "AI"
    ],
-   "score": 7.4
-  },
-  {
-   "id": "uk-defence-startup-arondite-raises-usd-30-million-series-a-led-by-hv",
-   "title": "UK Defence Startup Arondite Raises USD 30 Million Series A Led by HV",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTTgyOE15UTY5Sm4tT2dXQTRldzRiSXgxcDhzN1pVTFVxZzhEVGlwWVRPRUVCdl9KUW5kaUd2bFM5c1JxWUlpclNrZU82ejVtYzZIMktOdmdBZ0hpNVAxQ0dyclNnZUlhLXdwZUJjWG1yUFhqdExISUFJQUdTQ2JNeDBCMA?oc=5",
-   "summary": "",
-   "sources": [
-    "Wisevoter"
-   ],
-   "articles": [
-    {
-     "source": "Wisevoter",
-     "title": "UK Defence Startup Arondite Raises USD 30 Million Series A Led by HV",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTTgyOE15UTY5Sm4tT2dXQTRldzRiSXgxcDhzN1pVTFVxZzhEVGlwWVRPRUVCdl9KUW5kaUd2bFM5c1JxWUlpclNrZU82ejVtYzZIMktOdmdBZ0hpNVAxQ0dyclNnZUlhLXdwZUJjWG1yUFhqdExISUFJQUdTQ2JNeDBCMA?oc=5"
-    }
-   ],
-   "date": "2026-12-11T07:26:00.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 7.4
+   "score": 6.8
   },
   {
    "id": "warsaw-s-viktor-com-hits-2b-valuation",
@@ -663,7 +773,7 @@
    "categories": [
     "Unicorns & scale-ups"
    ],
-   "score": 6.8
+   "score": 6.4
   },
   {
    "id": "raids-ai-launches-browser-extension-to-flag-rogue-chatgpt-responses",
@@ -694,7 +804,7 @@
    "categories": [
     "AI"
    ],
-   "score": 6.5
+   "score": 6.1
   },
   {
    "id": "uk-startups-inherent-and-callosum-team-up-on-ai-led-research",
@@ -715,7 +825,29 @@
    "categories": [
     "AI"
    ],
-   "score": 6.3
+   "score": 6
+  },
+  {
+   "id": "ai-takes-two-thirds-of-uk-vc-as-fintech-funding-drops",
+   "title": "AI takes two-thirds of UK VC as fintech funding drops",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUpCWDRjZ1k2ZU5nU04yMzgya0FlWVRIczVvUmFjTWVRQVpmdkQzendodGtNM3NPWnNoLWZCQTZUb1ktUTNvZTd5d0o4MzU3MFZpY2tjZUsxSURkVGJ4QVh0a183Y1prSzFmeWZyZnhwX1NhNzJ1ZHEzRndsY0NieWF2SllENGI1dnI4QmFlbF9QbUFKck9NUGVB?oc=5",
+   "summary": "",
+   "sources": [
+    "Resultsense"
+   ],
+   "articles": [
+    {
+     "source": "Resultsense",
+     "title": "AI takes two-thirds of UK VC as fintech funding drops",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUpCWDRjZ1k2ZU5nU04yMzgya0FlWVRIczVvUmFjTWVRQVpmdkQzendodGtNM3NPWnNoLWZCQTZUb1ktUTNvZTd5d0o4MzU3MFZpY2tjZUsxSURkVGJ4QVh0a183Y1prSzFmeWZyZnhwX1NhNzJ1ZHEzRndsY0NieWF2SllENGI1dnI4QmFlbF9QbUFKck9NUGVB?oc=5"
+    }
+   ],
+   "date": "2026-12-10T08:50:57.000Z",
+   "categories": [
+    "AI",
+    "Policy & ecosystem"
+   ],
+   "score": 6
   },
   {
    "id": "the-ai-native-back-office-mapped-134-companies-billing-the-hours",
@@ -736,28 +868,28 @@
    "categories": [
     "AI"
    ],
-   "score": 6.2
+   "score": 5.9
   },
   {
-   "id": "tech-eu-european-startup-funding-and-technology-news",
-   "title": "Tech.eu - European Startup, Funding and Technology News",
-   "url": "https://news.google.com/rss/articles/CBMiMkFVX3lxTE1ERnplLWMxQkJsRzFjZVZDMkVvZ0FtamlUUlgtYnd2OTJ3VXdwUnhKY2V3?oc=5",
+   "id": "fresh-off-a-record-breaking-year-stockholm-s-legora-brings-its-legal-ai-to-those",
+   "title": "Fresh off a record-breaking year, Stockholm’s Legora brings its legal AI to those who cannot afford it",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVmE3SVdYS09JczFiemZNamlfNUJEWnFLczAxNGt1a0FOZ0NNSGVWMEI2d2s3X2Y0X2NUX3VMU2dPZzJ5cUR4MXFBZDh5T25WWGNKNVVITnhyckFCYU12YzlKU05qUVhrY0piSmFabW5ETEdhRTVCM05vNXN0SUF6a1U5UTMzU2lnUnI1RFM5RktYR2JfWVcwQ1k2S1RGUVlnQkNTWFlrRFphVF93UTRqN2wxRnN1bDVveVJ5ejF0cGVyWWJYOVczRE5kSmtENER6TEtN?oc=5",
    "summary": "",
    "sources": [
-    "Tech.eu"
+    "EU-Startups"
    ],
    "articles": [
     {
-     "source": "Tech.eu",
-     "title": "Tech.eu - European Startup, Funding and Technology News",
-     "url": "https://news.google.com/rss/articles/CBMiMkFVX3lxTE1ERnplLWMxQkJsRzFjZVZDMkVvZ0FtamlUUlgtYnd2OTJ3VXdwUnhKY2V3?oc=5"
+     "source": "EU-Startups",
+     "title": "Fresh off a record-breaking year, Stockholm’s Legora brings its legal AI to those who cannot afford it",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVmE3SVdYS09JczFiemZNamlfNUJEWnFLczAxNGt1a0FOZ0NNSGVWMEI2d2s3X2Y0X2NUX3VMU2dPZzJ5cUR4MXFBZDh5T25WWGNKNVVITnhyckFCYU12YzlKU05qUVhrY0piSmFabW5ETEdhRTVCM05vNXN0SUF6a1U5UTMzU2lnUnI1RFM5RktYR2JfWVcwQ1k2S1RGUVlnQkNTWFlrRFphVF93UTRqN2wxRnN1bDVveVJ5ejF0cGVyWWJYOVczRE5kSmtENER6TEtN?oc=5"
     }
    ],
-   "date": "2026-12-10T15:55:29.000Z",
+   "date": "2026-12-11T11:29:13.000Z",
    "categories": [
-    "Policy & ecosystem"
+    "AI"
    ],
-   "score": 6.1
+   "score": 5.4
   },
   {
    "id": "how-venture-debt-is-supporting-the-next-generation-of-healthcare-and-life-scienc",
@@ -776,66 +908,7 @@
    ],
    "date": "2026-12-11T12:04:00.000Z",
    "categories": [],
-   "score": 4.8
-  },
-  {
-   "id": "regulatory-hurdles-the-number-one-killer-for-europe-s-deeptech-food-and-ag-start",
-   "title": "Regulatory hurdles ‘the number one killer’ for Europe’s deeptech food and ag startups",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbGdhZHIzVlhOb0cxemJMYkpfSl9QdWw4WlFtZzJhSUpiTzZMNVBoaUxTNlpVTDY2NEg3TnhDQ0V3WFhQV09SSFF5NzlJazF4Wm5sclRMYjM5MzJjMmZRc3NNbk9YWmk4cTRjV1ZkaEo2MDV1TXdUTE1jTGRFN3RFM3JuVkR2cDVQM2VVZk01bjVRbXZmTTRpOXg1WEVoX3dHR2VWQUNrV05LZlU?oc=5",
-   "summary": "",
-   "sources": [
-    "AgFunderNews"
-   ],
-   "articles": [
-    {
-     "source": "AgFunderNews",
-     "title": "Regulatory hurdles ‘the number one killer’ for Europe’s deeptech food and ag startups",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbGdhZHIzVlhOb0cxemJMYkpfSl9QdWw4WlFtZzJhSUpiTzZMNVBoaUxTNlpVTDY2NEg3TnhDQ0V3WFhQV09SSFF5NzlJazF4Wm5sclRMYjM5MzJjMmZRc3NNbk9YWmk4cTRjV1ZkaEo2MDV1TXdUTE1jTGRFN3RFM3JuVkR2cDVQM2VVZk01bjVRbXZmTTRpOXg1WEVoX3dHR2VWQUNrV05LZlU?oc=5"
-    }
-   ],
-   "date": "2026-12-10T17:29:50.000Z",
-   "categories": [
-    "Policy & ecosystem"
-   ],
-   "score": 4.3
-  },
-  {
-   "id": "state-of-us-investing-in-europe-2026",
-   "title": "State of US investing in Europe 2026",
-   "url": "https://sifted.eu/articles/state-of-us-investing-in-europe-2026/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "State of US investing in Europe 2026",
-     "url": "https://sifted.eu/articles/state-of-us-investing-in-europe-2026/"
-    }
-   ],
-   "date": "2026-12-10T05:00:24.000Z",
-   "categories": [],
-   "score": 4
-  },
-  {
-   "id": "forget-the-us-european-founders-should-scale-in-brazil",
-   "title": "Forget the US. European founders should scale in Brazil",
-   "url": "https://sifted.eu/articles/forget-the-us-scale-in-brazil/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "Forget the US. European founders should scale in Brazil",
-     "url": "https://sifted.eu/articles/forget-the-us-scale-in-brazil/"
-    }
-   ],
-   "date": "2026-12-10T05:00:02.000Z",
-   "categories": [],
-   "score": 4
+   "score": 4.4
   },
   {
    "id": "factorial-adds-kenjo-to-its-european-expansion-and-takes-the-leap-into-ai-agents",
@@ -859,42 +932,46 @@
    "score": 4
   },
   {
-   "id": "robotics-europe-s-10-most-funded-companies-in-h1-2026",
-   "title": "Robotics: Europe’s 10 most-funded companies in H1 2026",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWkZPajFFT0FSR1hmOHk2M3dISDJEZTN4UWtfRVpxbW96aTFmZGdUMlRFSVdRMUprNnowTm12QjhBRnlHQjlxVVFud1FQc2ROazBRYXFuc1M0bjlySEhqUnFkUTVpWk1vSEZtVVBoVGZvam1WX2VCNHhIMzVuakppaHZwbzNhcU0?oc=5",
+   "id": "regulatory-hurdles-the-number-one-killer-for-europe-s-deeptech-food-and-ag-start",
+   "title": "Regulatory hurdles ‘the number one killer’ for Europe’s deeptech food and ag startups",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbGdhZHIzVlhOb0cxemJMYkpfSl9QdWw4WlFtZzJhSUpiTzZMNVBoaUxTNlpVTDY2NEg3TnhDQ0V3WFhQV09SSFF5NzlJazF4Wm5sclRMYjM5MzJjMmZRc3NNbk9YWmk4cTRjV1ZkaEo2MDV1TXdUTE1jTGRFN3RFM3JuVkR2cDVQM2VVZk01bjVRbXZmTTRpOXg1WEVoX3dHR2VWQUNrV05LZlU?oc=5",
    "summary": "",
    "sources": [
-    "Tech.eu"
+    "AgFunderNews"
    ],
    "articles": [
     {
-     "source": "Tech.eu",
-     "title": "Robotics: Europe’s 10 most-funded companies in H1 2026",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWkZPajFFT0FSR1hmOHk2M3dISDJEZTN4UWtfRVpxbW96aTFmZGdUMlRFSVdRMUprNnowTm12QjhBRnlHQjlxVVFud1FQc2ROazBRYXFuc1M0bjlySEhqUnFkUTVpWk1vSEZtVVBoVGZvam1WX2VCNHhIMzVuakppaHZwbzNhcU0?oc=5"
+     "source": "AgFunderNews",
+     "title": "Regulatory hurdles ‘the number one killer’ for Europe’s deeptech food and ag startups",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbGdhZHIzVlhOb0cxemJMYkpfSl9QdWw4WlFtZzJhSUpiTzZMNVBoaUxTNlpVTDY2NEg3TnhDQ0V3WFhQV09SSFF5NzlJazF4Wm5sclRMYjM5MzJjMmZRc3NNbk9YWmk4cTRjV1ZkaEo2MDV1TXdUTE1jTGRFN3RFM3JuVkR2cDVQM2VVZk01bjVRbXZmTTRpOXg1WEVoX3dHR2VWQUNrV05LZlU?oc=5"
     }
    ],
-   "date": "2026-12-10T11:00:40.000Z",
-   "categories": [],
+   "date": "2026-12-10T17:29:50.000Z",
+   "categories": [
+    "Policy & ecosystem"
+   ],
    "score": 4
   },
   {
-   "id": "iconiq-tag",
-   "title": "ICONIQ Tag",
-   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5sSzlGdEdMdWZGZ1dsTV9ybURvZ3I5WmIwaXZTMW12M25jUlMycTB3c3hHZndOU3RLVVJFNDl4alA?oc=5",
+   "id": "founders-outside-london-pay-1-800-ambition-tax-to-meet-investors",
+   "title": "Founders outside London pay £1,800 ‘ambition tax’ to meet investors",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLTBFenMtdkdHd0JUUld2bG9aVmgzSl9uRWhQdHhvRmZRVVp0RWNzdEZRSW9UMXhmX21sWGFBRV9KbWtZZHd2eTM2c2gwa2VLTHprc2plbnFaLVJxVHdLc0FyMXM3Nk8tT3NKczZvYjB1b0pPOG9JVE9RM1RrMlhEYUVMaV9Lekw4RXhZdTl3cWE0STQ?oc=5",
    "summary": "",
    "sources": [
-    "Tech.eu"
+    "Business Matters"
    ],
    "articles": [
     {
-     "source": "Tech.eu",
-     "title": "ICONIQ Tag",
-     "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5sSzlGdEdMdWZGZ1dsTV9ybURvZ3I5WmIwaXZTMW12M25jUlMycTB3c3hHZndOU3RLVVJFNDl4alA?oc=5"
+     "source": "Business Matters",
+     "title": "Founders outside London pay £1,800 ‘ambition tax’ to meet investors",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLTBFenMtdkdHd0JUUld2bG9aVmgzSl9uRWhQdHhvRmZRVVp0RWNzdEZRSW9UMXhmX21sWGFBRV9KbWtZZHd2eTM2c2gwa2VLTHprc2plbnFaLVJxVHdLc0FyMXM3Nk8tT3NKczZvYjB1b0pPOG9JVE9RM1RrMlhEYUVMaV9Lekw4RXhZdTl3cWE0STQ?oc=5"
     }
    ],
-   "date": "2026-12-10T16:39:58.000Z",
-   "categories": [],
-   "score": 3.6
+   "date": "2026-12-10T16:00:00.000Z",
+   "categories": [
+    "Policy & ecosystem"
+   ],
+   "score": 4
   }
  ]
 }

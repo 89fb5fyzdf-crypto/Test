@@ -1,11 +1,11 @@
 {
  "date": "2026-12-11",
- "generatedAt": "2026-12-11T14:11:46.692Z",
+ "generatedAt": "2026-12-11T18:43:42.988Z",
  "windowHours": 36,
  "counts": {
-  "articles": 52,
-  "raw": 109,
-  "media": 37
+  "articles": 53,
+  "raw": 116,
+  "media": 39
  },
  "scope": "fr",
  "lang": "fr",
@@ -28,7 +28,7 @@
   {
    "source": "Google News · \"French Tech\"",
    "ok": true,
-   "items": 8
+   "items": 11
   },
   {
    "source": "Google News · Bpifrance startup",
@@ -43,17 +43,17 @@
   {
    "source": "Google News · Mistral AI",
    "ok": true,
-   "items": 38
+   "items": 36
   },
   {
    "source": "Google News · startup française levée de fonds",
    "ok": true,
-   "items": 10
+   "items": 9
   },
   {
    "source": "Google News · Station F",
    "ok": true,
-   "items": 17
+   "items": 13
   },
   {
    "source": "Journal du Net",
@@ -101,7 +101,8 @@
    "sources": [
     "Maddyness",
     "Clubic.com",
-    "France 24",
+    "Bourse Direct",
+    "Les Smartgrids",
     "TradingView",
     "La Crème Du Gaming",
     "Le Singulier",
@@ -122,9 +123,14 @@
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUlFyTHgwNkF4WURIa1hSWWgyeUZ3SFEwRER1SFlRQkYwVzJXT0VUM1o1VkJKakRXajY4WlU4UDhmRlhvVEF0UUhZSHFCaElvU1E2UGlNQ3RnbVJGSUxGTFJ3SjM4MGdGNWx5a2xWNGF6RzFYTGhrVm5pR3RvUXJNS3JmSXJ6aDJ0SnBxZk5fQ1dtdzJUcXdybHZZd282WUU?oc=5"
     },
     {
-     "source": "France 24",
+     "source": "Bourse Direct",
      "title": "Macron appelle l'Europe à soutenir Mistral AI, \"bien public européen\"",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOU00tdTdoMUsweEF4cjd2cnlIcnhBVWpDTHRYWTdlalMtak8tVWVTUjZ3UVNMdWluaFJYQkNxdjlkS1J0cnhteUdRY0wxb19aaURRMU1BcmdORFNVai14UW9xU09GdFdTQ2tGdDF2TU1ybGgwMHpSVGdVa2M3dkx6SElFNWxqSm81U1RpSVM2alZfMDY2RkRKbmdURjV1aEZjRktadE5TSmM3OHFyMHNHeURNa0VPckducEVvbUN1VDlaMHMwMXBZdQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPa1NfdEMwYlVlWFN2M2Vwd3lMWXo0Z2NfSy1HT3N3aXB2SkpURU5kTlRacjdvQnF1NWdrcTBUOXFxMWZqZlY4R3RoOVNrUFBvQ0hnTXdWaW1HSDRwV3F6Q254ekdoS0g2Y1pJaEIxLTRyY0ZMbTBDcXkzLU90VkZUQzQwZE5jcExHeGg3a3J2T1VuOVBPZVdGUUtvd3lXYTZGVUtsV09BRjBiLVdXVFl1MHE1TGxhX0lfbWxMNXJUS3l2VElEdkEzSnZNSk5DRXpWYWkzelA0SzhCbDNyZWZwaEJKa29kQkRCd2VEWjJTUVN4QUtkZ2pONA?oc=5"
+    },
+    {
+     "source": "Les Smartgrids",
+     "title": "Macron mise sur Mistral AI pour l’Europe",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JRmN1WWd4V2tzY2FfVmtNbjFPSWdpSW9TaTlKX1ZJR2FTRGNhZU5POWpxTmJmaVpWUjZVd2liRjluNkQwdUVna2lNdUM2UWJtaTRZRUVEQ0pMMXc1WHU4eEtuLWdxLUFkYVBzcXdLb3RZRUlS?oc=5"
     },
     {
      "source": "TradingView",
@@ -166,48 +172,47 @@
    "categories": [
     "IA"
    ],
-   "score": 22.9
+   "score": 22.6
   },
   {
-   "id": "apres-l-elysee-emmanuel-macron-songe-a-une-carriere-d-entrepreneur-dans-la-tech-",
-   "title": "Après l’Élysée, Emmanuel Macron songe à une carrière d’entrepreneur dans la tech à l’étranger",
-   "url": "https://www.maddyness.com/2026/12/11/apres-lelysee-emmanuel-macron-songe-a-une-carriere-dentrepreneur-dans-la-tech-a-letranger/",
-   "summary": "Après dix ans à la tête de la France, Emmanuel Macron quittera ses fonctions de président de la République en mai 2027.",
-   "image": "https://www.maddyness.com/app/uploads/2026/12/Emmanuel-Macron-Adopt-AI-2026-1024x597.png",
+   "id": "mistral-ai-les-conditions-de-la-souverainete-francaise-en-ia",
+   "title": "Mistral AI : les conditions de la souveraineté française en IA",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYV9GU1c1Nkt0b29XZWlUaFlGaDE4Nlo3RWpRNTFIQ0FpMkZib1VKWWstMEEyU29Vb1hhU1BoQkp0OWp3Z09QMHpUTkVLbDdCSnhMODkxdWE3dkpybzk2V0RaWlc1b0FJSy1KSTJIQ0ZwcTNFN2RxVFBkNW9qQVRQMVpFLVI?oc=5",
+   "summary": "",
    "sources": [
-    "Maddyness",
-    "Epoch Times",
-    "Atlantico"
+    "laclepublique.fr",
+    "HackerNoon",
+    "JeChange"
    ],
    "articles": [
     {
-     "source": "Maddyness",
-     "title": "Après l’Élysée, Emmanuel Macron songe à une carrière d’entrepreneur dans la tech à l’étranger",
-     "url": "https://www.maddyness.com/2026/12/11/apres-lelysee-emmanuel-macron-songe-a-une-carriere-dentrepreneur-dans-la-tech-a-letranger/"
+     "source": "laclepublique.fr",
+     "title": "Mistral AI : les conditions de la souveraineté française en IA",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYV9GU1c1Nkt0b29XZWlUaFlGaDE4Nlo3RWpRNTFIQ0FpMkZib1VKWWstMEEyU29Vb1hhU1BoQkp0OWp3Z09QMHpUTkVLbDdCSnhMODkxdWE3dkpybzk2V0RaWlc1b0FJSy1KSTJIQ0ZwcTNFN2RxVFBkNW9qQVRQMVpFLVI?oc=5"
     },
     {
-     "source": "Epoch Times",
-     "title": "« Macron Corp » : après l'Élysée, Emmanuel Macron songerait à une carrière dans la tech à l'étranger",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX0VfX09DbnY2MGJ1VmlENnpyY0lsTktyM2xIR2tEN0hZUDhUd0RoN1lKWFY1anBkZVphM3NtMUNBR2dpX19SQTFfQzdlSktMZE5aaVVZdzdZM3RHb1llOHo2eTd0bnhIbW1NNUhlR2ZnZHh4Um1md1piQTJ4UE1PUV9yODF1cklrbFR5X3FDX1ByYlcyNzNlSkhPM0g0aU9rOTViaEVpaUlsRkh0MGM4cWZvcUJVNjR0ZHJhVkFGb3NWX3o4R3NXUmtn?oc=5"
+     "source": "HackerNoon",
+     "title": "Au revoir Claude Code ? Mes premiers pas avec Mistral Vibe",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdm9aZUJqQVQtX0ZTZUx2bWRtWlcyS2ZUa2ZFN1NGaEJEcVNpWnoyOURGM0xFUTlsck10YW1fRG1WbklpZkg2eUNxMmd1elVaOVQ5OWtqai1ZTThvQUtsZ2ZrOHdaT2xROTJGYkQyaExfLUV4ZlhMQnB6RGxnbE13dWhSTEE0RElfM2FR?oc=5"
     },
     {
-     "source": "Atlantico",
-     "title": "« Macron Corp » : le président de la République envisage de créer un incubateur de start-ups et une fondation après son départ de l'Élysée",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNQ0Y5akppNjlITnpOek9PbnNBVEdRRmtTRFdoOVJ6dGd3RjB0V0RLbjFEYVdkLVF5eUtfZEtIZUZfa3o4YWFVa1BJRnBZc3hBSWU0Z3hLOER0Q3A3T3p2VWFFdUMtcWZmdkVHQ2k3T0NhMHowNGVDZ3pGZUJmaGkzaHB1UUFJRUJLN2xpNDlFYmpEbGJPQk1qSVlDaWNTdHo0SEJLeW1jVWZBdG1TMVhzdWNTcS1kd3dNQ0xVbkVUa01Lei1iTW1mYkhOMUxBR21zam9OSzFnNnNMTDdDbS04YU5MbWRIU21pZE9qMXB4MU05azNVVzdicnJ5YzNYZDlDYnc?oc=5"
+     "source": "JeChange",
+     "title": "Mistral Vibe coûte 5 € de moins que ChatGPT Plus : ce que l'IA française sait faire, ce qui lui manque encore",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUVh0WmxVUEQ2UXRWZlpJRkhCTHlpVV9DQlpSbjRoMFhwOEpRdHVlZVNzaS0wa3I5cXdmY1dUOFpwYWE4TTNfNTFhMnJJNm1hM0luNVl0S29DVVIwSFVNMEVIU0I0Y2ZLNHVDQk5IT0J4U3Y4NWVQc25LdVFoMmZDeWxaX3JNWTdJTzNQM0Npcl9pMS1UQjQ5Q1pqUjhObGt2UzA5dXFR?oc=5"
     }
    ],
-   "date": "2026-12-10T13:18:11.000Z",
+   "date": "2026-12-10T09:56:00.000Z",
    "categories": [
-    "Politique & écosystème",
-    "Talents & nominations"
+    "IA",
+    "Politique & écosystème"
    ],
-   "score": 14.5
+   "score": 14.3
   },
   {
    "id": "blynt-leve-5-6-millions-d-euros-pour-apprendre-aux-agents-vocaux-le-langage-des-",
    "title": "BLYNT lève 5,6 millions d’euros pour apprendre aux agents vocaux le langage des métiers",
    "url": "https://www.frenchweb.fr/blynt-leve-5-6-millions-d-euros-pour-apprendre-aux-agents-vocaux-le-langage-des-metiers/900000114?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Accès réservé — consultez les conditions sur FrenchWeb La jeune pousse fondée par deux anciens de SONOS et l’entrepreneur Benjamin Lalanne veut permettre aux entreprises d’adapter leurs modèles de reconnaissance vocale à leur propre vocabulaire. DAPHNI mène ce tour de pré-amorçage sur un marché où les spécialistes de la transcription et les grands fournisseurs cloud proposent déjà plusieurs degrés",
+   "summary": "La jeune pousse fondée par deux anciens de SONOS et l’entrepreneur Benjamin Lalanne veut permettre aux entreprises d’adapter leurs modèles de reconnaissance vocale à leur propre vocabulaire. DAPHNI mène ce tour de pré-amorçage sur un marché où les spécialistes de la transcription et les grands fournisseurs cloud proposent déjà plusieurs degrés de personnalisation.",
    "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/2ab67a7dd8691e23abfadc8566813349d09bdb2f7d703baff2f8ac17fdb63333.webp",
    "sources": [
     "FrenchWeb",
@@ -226,9 +231,9 @@
     }
    ],
    "brief": {
-    "essentiel": "Accès réservé — consultez les conditions sur FrenchWeb La jeune pousse fondée par deux anciens de SONOS et l’entrepreneur Benjamin Lalanne veut permettre aux entreprises d’adapter leurs modèles de reconnaissance vocale à leur propre vocabulaire.",
+    "essentiel": "La jeune pousse fondée par deux anciens de SONOS et l’entrepreneur Benjamin Lalanne veut permettre aux entreprises d’adapter leurs modèles de reconnaissance vocale à leur propre vocabulaire.",
     "points": [
-     "DAPHNI mène ce tour de pré-amorçage sur un marché où les spécialistes de la transcription et les grands fournisseurs cloud proposent déjà plusieurs degrés"
+     "DAPHNI mène ce tour de pré-amorçage sur un marché où les spécialistes de la transcription et les grands fournisseurs cloud proposent déjà plusieurs degrés de personnalisation."
     ],
     "facts": [
      {
@@ -245,7 +250,36 @@
    "categories": [
     "Levées de fonds"
    ],
-   "score": 11.7
+   "score": 11.3
+  },
+  {
+   "id": "apres-l-elysee-emmanuel-macron-songe-a-une-carriere-d-entrepreneur-dans-la-tech-",
+   "title": "Après l’Élysée, Emmanuel Macron songe à une carrière d’entrepreneur dans la tech à l’étranger",
+   "url": "https://www.maddyness.com/2026/12/11/apres-lelysee-emmanuel-macron-songe-a-une-carriere-dentrepreneur-dans-la-tech-a-letranger/",
+   "summary": "Après dix ans à la tête de la France, Emmanuel Macron quittera ses fonctions de président de la République en mai 2027.",
+   "image": "https://www.maddyness.com/app/uploads/2026/12/Emmanuel-Macron-Adopt-AI-2026-1024x597.png",
+   "sources": [
+    "Maddyness",
+    "Atlantico"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "Après l’Élysée, Emmanuel Macron songe à une carrière d’entrepreneur dans la tech à l’étranger",
+     "url": "https://www.maddyness.com/2026/12/11/apres-lelysee-emmanuel-macron-songe-a-une-carriere-dentrepreneur-dans-la-tech-a-letranger/"
+    },
+    {
+     "source": "Atlantico",
+     "title": "« Macron Corp » : le président de la République envisage de créer un incubateur de start-ups et une fondation après son départ de l'Élysée",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNQ0Y5akppNjlITnpOek9PbnNBVEdRRmtTRFdoOVJ6dGd3RjB0V0RLbjFEYVdkLVF5eUtfZEtIZUZfa3o4YWFVa1BJRnBZc3hBSWU0Z3hLOER0Q3A3T3p2VWFFdUMtcWZmdkVHQ2k3T0NhMHowNGVDZ3pGZUJmaGkzaHB1UUFJRUJLN2xpNDlFYmpEbGJPQk1qSVlDaWNTdHo0SEJLeW1jVWZBdG1TMVhzdWNTcS1kd3dNQ0xVbkVUa01Lei1iTW1mYkhOMUxBR21zam9OSzFnNnNMTDdDbS04YU5MbWRIU21pZE9qMXB4MU05azNVVzdicnJ5YzNYZDlDYnc?oc=5"
+    }
+   ],
+   "date": "2026-12-10T13:18:11.000Z",
+   "categories": [
+    "Politique & écosystème",
+    "Talents & nominations"
+   ],
+   "score": 11.1
   },
   {
    "id": "mistral-crash-dynamics-crashtral-modele-de-base-physique",
@@ -278,7 +312,7 @@
    "categories": [
     "IA"
    ],
-   "score": 10.6
+   "score": 10.2
   },
   {
    "id": "les-startups-francaises-ont-leve-54-millions-d-euros-cette-semaine",
@@ -300,35 +334,29 @@
    "categories": [
     "Levées de fonds"
    ],
-   "score": 10
+   "score": 9.6
   },
   {
-   "id": "mistral-ai-pourrait-il-s-installer-sur-l-ancien-site-d-ynsect",
-   "title": "MISTRAL AI pourrait-il s’installer sur l’ancien site d’ŸNSECT ?",
-   "url": "https://www.frenchweb.fr/breaking-news/mistral-ai-pourrait-il-s-installer-sur-l-ancien-site-d-ynsect/426dc9c7-eb4c-4393-b5d1-f32e662c0932?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "summary": "MISTRAL AI pourrait-il s’installer sur l’ancien site d’ŸNSECT ?",
-   "image": "https://www.frenchweb.fr/breaking-news/images/r23/ai.jpg",
+   "id": "collecte-des-dechets-adeo-factory-rejoint-le-french-tech-bfc20",
+   "title": "Collecte des déchets : Adeo Factory rejoint le French Tech BFC20",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOUZtM2lUZEs3TThCMk1vbEljRlhJa1luTzE2RnNWVElqcXZpQ2FFVTJkbkFkMFp2Yi1QUTAySmw3TXRsNkowZ0hUazZyUGFjZ1NGekxEY3NuWTRLUHBWSTVnU09TX01GTGtrY2FITDdNc1ljS3d1Q1FOYnE2amF3aEp6VHBNQzREZlhaM3ZUMTNRLW9BUTRpeThZb1pQYnBQVkNxUE1fVHQxNjRsX1hMZFNDMmo3N3RUYUliUTRLNFdVN0xKcjk0c3J3?oc=5",
+   "summary": "",
    "sources": [
-    "FrenchWeb",
-    "FrenchWeb.fr"
+    "Les Echos"
    ],
    "articles": [
     {
-     "source": "FrenchWeb",
-     "title": "MISTRAL AI pourrait-il s’installer sur l’ancien site d’ŸNSECT ?",
-     "url": "https://www.frenchweb.fr/breaking-news/mistral-ai-pourrait-il-s-installer-sur-l-ancien-site-d-ynsect/426dc9c7-eb4c-4393-b5d1-f32e662c0932?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
-    },
-    {
-     "source": "FrenchWeb.fr",
-     "title": "MISTRAL AI pourrait-il s’installer sur l’ancien site d’ŸNSECT ?",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX1NyelRYR0xMME81dTREamN2R1lia1NVdGdOeHZWVEZEbHY5QmxyZ24zdkJIVHFKSlJTMGJYNzVLNU4wanhxMm52N29VWHhQcDdadjlETEU0S29iNXNDRHlfSUtUTVlVbGZnOG5oODRmOE00RjdzSE9BdXFabThxRFRmSTFBQnlVVUFPT0RuYV8zUlNpb21pQU9iazkybVh2d21nb2lFdFVZWnNaTW8tREQ3OVRZNkhTeEZGeUM2MDZqc1BCTVZoZFhJeUw2bldHb3Nz?oc=5"
+     "source": "Les Echos",
+     "title": "Collecte des déchets : Adeo Factory rejoint le French Tech BFC20",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOUZtM2lUZEs3TThCMk1vbEljRlhJa1luTzE2RnNWVElqcXZpQ2FFVTJkbkFkMFp2Yi1QUTAySmw3TXRsNkowZ0hUazZyUGFjZ1NGekxEY3NuWTRLUHBWSTVnU09TX01GTGtrY2FITDdNc1ljS3d1Q1FOYnE2amF3aEp6VHBNQzREZlhaM3ZUMTNRLW9BUTRpeThZb1pQYnBQVkNxUE1fVHQxNjRsX1hMZFNDMmo3N3RUYUliUTRLNFdVN0xKcjk0c3J3?oc=5"
     }
    ],
-   "date": "2026-12-11T04:40:10.000Z",
+   "date": "2026-12-11T14:10:09.000Z",
    "categories": [
-    "IA"
+    "Politique & écosystème",
+    "Talents & nominations"
    ],
-   "score": 9.2
+   "score": 9.6
   },
   {
    "id": "factorial-signe-un-accord-pour-racheter-kenjo-et-acquiert-agyn-pour-lancer-son-l",
@@ -359,60 +387,130 @@
    "score": 9
   },
   {
-   "id": "au-revoir-claude-code-mes-premiers-pas-avec-mistral-vibe",
-   "title": "Au revoir Claude Code ? Mes premiers pas avec Mistral Vibe",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdm9aZUJqQVQtX0ZTZUx2bWRtWlcyS2ZUa2ZFN1NGaEJEcVNpWnoyOURGM0xFUTlsck10YW1fRG1WbklpZkg2eUNxMmd1elVaOVQ5OWtqai1ZTThvQUtsZ2ZrOHdaT2xROTJGYkQyaExfLUV4ZlhMQnB6RGxnbE13dWhSTEE0RElfM2FR?oc=5",
-   "summary": "",
+   "id": "mistral-ai-pourrait-il-s-installer-sur-l-ancien-site-d-ynsect",
+   "title": "MISTRAL AI pourrait-il s’installer sur l’ancien site d’ŸNSECT ?",
+   "url": "https://www.frenchweb.fr/breaking-news/mistral-ai-pourrait-il-s-installer-sur-l-ancien-site-d-ynsect/426dc9c7-eb4c-4393-b5d1-f32e662c0932?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "summary": "MISTRAL AI pourrait-il s’installer sur l’ancien site d’ŸNSECT ?",
+   "image": "https://www.frenchweb.fr/breaking-news/images/r23/ai.jpg",
    "sources": [
-    "HackerNoon",
-    "JeChange"
+    "FrenchWeb",
+    "FrenchWeb.fr"
    ],
    "articles": [
     {
-     "source": "HackerNoon",
-     "title": "Au revoir Claude Code ? Mes premiers pas avec Mistral Vibe",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdm9aZUJqQVQtX0ZTZUx2bWRtWlcyS2ZUa2ZFN1NGaEJEcVNpWnoyOURGM0xFUTlsck10YW1fRG1WbklpZkg2eUNxMmd1elVaOVQ5OWtqai1ZTThvQUtsZ2ZrOHdaT2xROTJGYkQyaExfLUV4ZlhMQnB6RGxnbE13dWhSTEE0RElfM2FR?oc=5"
+     "source": "FrenchWeb",
+     "title": "MISTRAL AI pourrait-il s’installer sur l’ancien site d’ŸNSECT ?",
+     "url": "https://www.frenchweb.fr/breaking-news/mistral-ai-pourrait-il-s-installer-sur-l-ancien-site-d-ynsect/426dc9c7-eb4c-4393-b5d1-f32e662c0932?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
     },
     {
-     "source": "JeChange",
-     "title": "Mistral Vibe coûte 5 € de moins que ChatGPT Plus : ce que l'IA française sait faire, ce qui lui manque encore",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUVh0WmxVUEQ2UXRWZlpJRkhCTHlpVV9DQlpSbjRoMFhwOEpRdHVlZVNzaS0wa3I5cXdmY1dUOFpwYWE4TTNfNTFhMnJJNm1hM0luNVl0S29DVVIwSFVNMEVIU0I0Y2ZLNHVDQk5IT0J4U3Y4NWVQc25LdVFoMmZDeWxaX3JNWTdJTzNQM0Npcl9pMS1UQjQ5Q1pqUjhObGt2UzA5dXFR?oc=5"
+     "source": "FrenchWeb.fr",
+     "title": "MISTRAL AI pourrait-il s’installer sur l’ancien site d’ŸNSECT ?",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX1NyelRYR0xMME81dTREamN2R1lia1NVdGdOeHZWVEZEbHY5QmxyZ24zdkJIVHFKSlJTMGJYNzVLNU4wanhxMm52N29VWHhQcDdadjlETEU0S29iNXNDRHlfSUtUTVlVbGZnOG5oODRmOE00RjdzSE9BdXFabThxRFRmSTFBQnlVVUFPT0RuYV8zUlNpb21pQU9iazkybVh2d21nb2lFdFVZWnNaTW8tREQ3OVRZNkhTeEZGeUM2MDZqc1BCTVZoZFhJeUw2bldHb3Nz?oc=5"
     }
    ],
-   "date": "2026-12-10T09:56:00.000Z",
+   "date": "2026-12-11T04:40:10.000Z",
    "categories": [
     "IA"
    ],
-   "score": 8.6
+   "score": 8.8
   },
   {
-   "id": "le-francais-orisha-veut-racheter-dix-entreprises-par-an-pour-conquerir-l-europe",
-   "title": "Le français Orisha veut racheter dix entreprises par an pour conquérir l'Europe",
-   "url": "https://www.maddyness.com/2026/12/10/le-francais-orisha-veut-racheter-dix-entreprises-par-an-pour-conquerir-leurope/",
-   "summary": "L’éditeur français de logiciels Orisha accélère son expansion européenne et veut doubler son chiffre d’affaires d'ici 2030.",
-   "image": "https://www.maddyness.com/app/uploads/2026/12/ORISHA_Prinex3-2-1024x768.png",
+   "id": "les-dm-de-charlie-david-lisnard-le-candidat-de-la-french-tech",
+   "title": "Les DM de Charlie : David Lisnard, le candidat de la French Tech ?",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRkRPWE9sMlY0Vnk3SExMSm9vMGtlWUljWDU3cmM0d3NhTFZlZVdKR3pDTVIybUVJZllZeXlrYVM0WDJOb1Z6dndvVi1SYU1OaDgzV0duQ3ljN19WS3hnMXVxXzZvQ0Fld1RuTzFQcW1kVFlpU0EwYnFidmFwSzZOOWQ2eTliYnBWMXJTeW5SYm9ObWliRXI3b1Z0aVhTaUV6OVkwbU9tRU5vczFQY3g0eHlVRl9LeTJ2blE?oc=5",
+   "summary": "",
    "sources": [
-    "Maddyness"
+    "Les Echos"
    ],
    "articles": [
     {
-     "source": "Maddyness",
-     "title": "Le français Orisha veut racheter dix entreprises par an pour conquérir l'Europe",
-     "url": "https://www.maddyness.com/2026/12/10/le-francais-orisha-veut-racheter-dix-entreprises-par-an-pour-conquerir-leurope/"
+     "source": "Les Echos",
+     "title": "Les DM de Charlie : David Lisnard, le candidat de la French Tech ?",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRkRPWE9sMlY0Vnk3SExMSm9vMGtlWUljWDU3cmM0d3NhTFZlZVdKR3pDTVIybUVJZllZeXlrYVM0WDJOb1Z6dndvVi1SYU1OaDgzV0duQ3ljN19WS3hnMXVxXzZvQ0Fld1RuTzFQcW1kVFlpU0EwYnFidmFwSzZOOWQ2eTliYnBWMXJTeW5SYm9ObWliRXI3b1Z0aVhTaUV6OVkwbU9tRU5vczFQY3g0eHlVRl9LeTJ2blE?oc=5"
     }
    ],
-   "date": "2026-12-10T07:00:03.000Z",
+   "date": "2026-12-11T16:15:19.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 8.8
+  },
+  {
+   "id": "clair-obscur-s-offre-le-stade-de-france",
+   "title": "\"Clair Obscur\" s'offre le Stade de France !",
+   "url": "https://www.bfmtv.com/tech/actualites/video-clair-obscur-s-offre-le-stade-de-france_VN-202612110777.html",
+   "summary": "Le jeu de rôle \"Clair Obscur: Expedition 33\", créé à Montpellier par Sandfall Interactive, conclura sa tournée de concerts le 29 juillet 2028 au Stade de France, pour ce que ses organisateurs présentent comme le plus grand concert jamais consacré à un jeu vidéo.",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/riLflQUlTnqe4nc8BL-ov98QhuU=/0x0:1280x720/800x0/images/Clair-Obscur-s-offre-le-Stade-de-France-2400236.jpg",
+   "sources": [
+    "BFM Tech"
+   ],
+   "articles": [
+    {
+     "source": "BFM Tech",
+     "title": "\"Clair Obscur\" s'offre le Stade de France !",
+     "url": "https://www.bfmtv.com/tech/actualites/video-clair-obscur-s-offre-le-stade-de-france_VN-202612110777.html"
+    }
+   ],
+   "brief": {
+    "essentiel": "Le jeu de rôle \"Clair Obscur: Expedition 33\", créé à Montpellier par Sandfall Interactive, conclura sa tournée de concerts le 29 juillet 2028 au Stade de France, pour ce que ses organisateurs présentent comme le plus grand concert jamais consacré à un jeu vidéo.",
+    "points": [],
+    "facts": []
+   },
+   "date": "2026-12-11T18:40:58.000Z",
    "categories": [
     "Rachats & IPO"
    ],
    "score": 8
   },
   {
+   "id": "ordinateur-quantique-souverain-alice-bob-quandela-et-quobly-retenus-pour-la-proc",
+   "title": "Ordinateur quantique souverain : Alice & Bob, Quandela et Quobly retenus pour la prochaine phase, Pasqal et C12 recalés",
+   "url": "https://www.maddyness.com/2026/12/11/ordinateur-quantique-souverain-alice-bob-quandela-et-quobly-retenus-pour-la-prochaine-phase-pasqal-et-c12-recales/",
+   "summary": "Alice & Bob, Quandela et Quobly ont reçu le feu vert du ministère des Armées pour la prochaine phase de son programme Proqcima.",
+   "image": "https://www.maddyness.com/app/uploads/2025/01/Alice-et-Bob.png",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "Ordinateur quantique souverain : Alice & Bob, Quandela et Quobly retenus pour la prochaine phase, Pasqal et C12 recalés",
+     "url": "https://www.maddyness.com/2026/12/11/ordinateur-quantique-souverain-alice-bob-quandela-et-quobly-retenus-pour-la-prochaine-phase-pasqal-et-c12-recales/"
+    }
+   ],
+   "date": "2026-12-11T17:51:40.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 7.9
+  },
+  {
+   "id": "intelligence-artificielle-la-souverainete-par-la-recherche",
+   "title": "Intelligence artificielle : la souveraineté par la recherche",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONVdhTlVWa0NFVHlmOHVYNElBZWR4YUN2RzRieFE2RHpfbUwweEpVVllod2F4elBPTjQtazUydFZnYnJFQUVzMEQwOWxqd0E0Z09kTUNQRS1rMXlfNmpRRVVmWEdpMDZ0OU1VNk5XcEFLblZJTXllTFNTQnU5QUZ0WHhDZlRScF9QbWhUdU5WVVc0ZHpMbW5WVkFhZjExbVFzMVFuQ19hQ1BHT1Q2ZkpmazgtU2dRUW9SY1ow?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Intelligence artificielle : la souveraineté par la recherche",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONVdhTlVWa0NFVHlmOHVYNElBZWR4YUN2RzRieFE2RHpfbUwweEpVVllod2F4elBPTjQtazUydFZnYnJFQUVzMEQwOWxqd0E0Z09kTUNQRS1rMXlfNmpRRVVmWEdpMDZ0OU1VNk5XcEFLblZJTXllTFNTQnU5QUZ0WHhDZlRScF9QbWhUdU5WVVc0ZHpMbW5WVkFhZjExbVFzMVFuQ19hQ1BHT1Q2ZkpmazgtU2dRUW9SY1ow?oc=5"
+    }
+   ],
+   "date": "2026-12-11T16:15:27.000Z",
+   "categories": [
+    "IA",
+    "Politique & écosystème"
+   ],
+   "score": 7.8
+  },
+  {
    "id": "les-pays-bas-reduisent-l-etat-avec-l-ia-la-france-n-a-pas-le-temps-d-y-penser",
    "title": "Les Pays-Bas réduisent l'État avec l'IA. La France n'a pas le temps d'y penser",
    "url": "https://www.maddyness.com/2026/12/11/ia-services-publics-reforme-pays-bas-france/",
-   "summary": "IA et services publics : les Pays-Bas misent sur l'automatisation pour réduire leurs effectifs. Pourquoi la France peine-t-elle à suivre ?",
-   "image": "https://www.maddyness.com/app/uploads/2026/12/Illus-V5-94.png",
+   "summary": "",
    "sources": [
     "Maddyness"
    ],
@@ -427,66 +525,29 @@
    "categories": [
     "IA"
    ],
-   "score": 7.5
+   "score": 7.1
   },
   {
-   "id": "eclairion-prepare-un-data-center-d-ia-a-poulainville-ou-la-presence-de-mistral-a",
-   "title": "ÉCLAIRION prépare un data center d'IA à Poulainville, où la présence de MISTRAL AI reste à confirmer",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSUlHODhzS0ZkRS16bmJ5TlNCemROSmN1R2dxVUEtSjZZS3EwSHphTU80TXVBUEMxLU1qTUpicndlZl9oSFVCVktub1RGcWkwYzd6QUE0U3AzdnlLUzFtU040eDBSMnNzNGYwU3lOLUhoN1ZleFdnMEpvcjRMVmlMVUlrdDc4SWVvdnd3N3dqQl9NZVhuWmJ2OEsxVzdoeGVzZUo1UWhGZGIxZmFuZ0NyTmtrcVlNemc5ZDZpNGhYbWJnT0MzZ05BdHpEcVNsNjdsQzlTVw?oc=5",
+   "id": "le-patron-de-harmattan-ai-juge-logique-d-echanger-de-la-souverainete-sur-la-diss",
+   "title": "Le patron de Harmattan AI juge «logique» d'échanger de la souveraineté sur la dissuasion française contre les centaines de milliards que l'Allemagne peut investir",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNUXczYzl1X2RtbThHYVo1elRfVWp1ZUdqMGI1cjlaalFBMkNLMWRHdjFDWmttVWQ5YWphZ3k3N2FGdWpfWjZraHpzd1NkbzZ5ZldHY203elJKNXVpeEhQMGpnWkdHdGtpZUtwMWtKNFQ5Z0tma1RNS3d3eWt3SndFUFZjZ0pabFZPRll3MnFBelJkY2hQdlJZSi1JTF9RaG1Hd0x6ZC11Qzlsemt3d0g3U200akVYMC1sX1RheS1Gb0pDZGEtVzdoU1c0eVlNWEVGamlONGhZWEVPLWNBc0RCTlFqRVFBa2FPWHkzanBIVUJoeC00bEhsZE1pbmJlTnJDZ1k5c0I4ZFJ0d3hCSkFMVERaVnU0VUk?oc=5",
    "summary": "",
    "sources": [
-    "lefilia.fr",
-    "Brief IA"
+    "Le Grand Continent"
    ],
    "articles": [
     {
-     "source": "lefilia.fr",
-     "title": "ÉCLAIRION prépare un data center d'IA à Poulainville, où la présence de MISTRAL AI reste à confirmer",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSUlHODhzS0ZkRS16bmJ5TlNCemROSmN1R2dxVUEtSjZZS3EwSHphTU80TXVBUEMxLU1qTUpicndlZl9oSFVCVktub1RGcWkwYzd6QUE0U3AzdnlLUzFtU040eDBSMnNzNGYwU3lOLUhoN1ZleFdnMEpvcjRMVmlMVUlrdDc4SWVvdnd3N3dqQl9NZVhuWmJ2OEsxVzdoeGVzZUo1UWhGZGIxZmFuZ0NyTmtrcVlNemc5ZDZpNGhYbWJnT0MzZ05BdHpEcVNsNjdsQzlTVw?oc=5"
-    },
-    {
-     "source": "Brief IA",
-     "title": "ÉCLAIRION prépare un centre de calcul sur la friche ŸNSECT",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeVBzelZ2RnZITUVRZzBuODhBS1QwZW1FU3Z2cUJ3V1hHV3dVWlpqZzJIRThVOVZPa21feDA2WG0tUUZNNElRblNIRG1CazIwU1dmNGJTb3BxQm5zOFB3UElXajZEb0IyYy1MMHliaWlvQXMtalB1WnJwZ3ItNTd5aktHcXA3S1V4OGF2TmZXY0VROEE?oc=5"
+     "source": "Le Grand Continent",
+     "title": "Le patron de Harmattan AI juge «logique» d'échanger de la souveraineté sur la dissuasion française contre les centaines de milliards que l'Allemagne peut investir",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNUXczYzl1X2RtbThHYVo1elRfVWp1ZUdqMGI1cjlaalFBMkNLMWRHdjFDWmttVWQ5YWphZ3k3N2FGdWpfWjZraHpzd1NkbzZ5ZldHY203elJKNXVpeEhQMGpnWkdHdGtpZUtwMWtKNFQ5Z0tma1RNS3d3eWt3SndFUFZjZ0pabFZPRll3MnFBelJkY2hQdlJZSi1JTF9RaG1Hd0x6ZC11Qzlsemt3d0g3U200akVYMC1sX1RheS1Gb0pDZGEtVzdoU1c0eVlNWEVGamlONGhZWEVPLWNBc0RCTlFqRVFBa2FPWHkzanBIVUJoeC00bEhsZE1pbmJlTnJDZ1k5c0I4ZFJ0d3hCSkFMVERaVnU0VUk?oc=5"
     }
    ],
-   "date": "2026-12-11T05:05:10.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 7.3
-  },
-  {
-   "id": "pres-d-un-francais-sur-deux-envisage-de-s-appuyer-sur-l-ia-pour-choisir-son-proc",
-   "title": "Près d’un Français sur deux envisage de s’appuyer sur l’IA pour choisir son prochain président",
-   "url": "https://siecledigital.fr/2026/12/10/pres-dun-francais-sur-deux-envisage-de-sappuyer-sur-lia-pour-choisir-son-prochain-president/",
-   "summary": "L’élection présidentielle approche à grands pas, mais les Français n’ont pas forcément une idée précise du candidat qu’ils pourraient soutenir. L’intelligence artificielle pourrait leur venir en aide. Une étude montre que 42 % des sondés envisagent d’utiliser cette technologie pour les aider à choisir le futur président. L’IA va-t-elle aider les Français à choisir leur […]",
-   "image": "https://siecledigital.fr/wp-content/uploads/2026/12/7663139170-600x350.jpg",
-   "sources": [
-    "Siècle Digital"
-   ],
-   "articles": [
-    {
-     "source": "Siècle Digital",
-     "title": "Près d’un Français sur deux envisage de s’appuyer sur l’IA pour choisir son prochain président",
-     "url": "https://siecledigital.fr/2026/12/10/pres-dun-francais-sur-deux-envisage-de-sappuyer-sur-lia-pour-choisir-son-prochain-president/"
-    }
-   ],
-   "brief": {
-    "essentiel": "L’élection présidentielle approche à grands pas, mais les Français n’ont pas forcément une idée précise du candidat qu’ils pourraient soutenir.",
-    "points": [
-     "L’intelligence artificielle pourrait leur venir en aide.",
-     "Une étude montre que 42 % des sondés envisagent d’utiliser cette technologie pour les aider à choisir le futur président.",
-     "L’IA va-t-elle aider les Français à choisir leur […]"
-    ],
-    "facts": []
-   },
-   "date": "2026-12-10T15:43:25.000Z",
+   "date": "2026-12-10T12:26:28.000Z",
    "categories": [
     "IA",
     "Politique & écosystème"
    ],
-   "score": 7.1
+   "score": 7
   },
   {
    "id": "exclusif-french-tech-une-insurtech-qui-monte-a-moindres-frais-des-ex-preligens-d",
@@ -531,28 +592,6 @@
    "score": 7
   },
   {
-   "id": "le-patron-de-harmattan-ai-juge-logique-d-echanger-de-la-souverainete-sur-la-diss",
-   "title": "Le patron de Harmattan AI juge «logique» d'échanger de la souveraineté sur la dissuasion française contre les centaines de milliards que l'Allemagne peut investir",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNUXczYzl1X2RtbThHYVo1elRfVWp1ZUdqMGI1cjlaalFBMkNLMWRHdjFDWmttVWQ5YWphZ3k3N2FGdWpfWjZraHpzd1NkbzZ5ZldHY203elJKNXVpeEhQMGpnWkdHdGtpZUtwMWtKNFQ5Z0tma1RNS3d3eWt3SndFUFZjZ0pabFZPRll3MnFBelJkY2hQdlJZSi1JTF9RaG1Hd0x6ZC11Qzlsemt3d0g3U200akVYMC1sX1RheS1Gb0pDZGEtVzdoU1c0eVlNWEVGamlONGhZWEVPLWNBc0RCTlFqRVFBa2FPWHkzanBIVUJoeC00bEhsZE1pbmJlTnJDZ1k5c0I4ZFJ0d3hCSkFMVERaVnU0VUk?oc=5",
-   "summary": "",
-   "sources": [
-    "Le Grand Continent"
-   ],
-   "articles": [
-    {
-     "source": "Le Grand Continent",
-     "title": "Le patron de Harmattan AI juge «logique» d'échanger de la souveraineté sur la dissuasion française contre les centaines de milliards que l'Allemagne peut investir",
-     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNUXczYzl1X2RtbThHYVo1elRfVWp1ZUdqMGI1cjlaalFBMkNLMWRHdjFDWmttVWQ5YWphZ3k3N2FGdWpfWjZraHpzd1NkbzZ5ZldHY203elJKNXVpeEhQMGpnWkdHdGtpZUtwMWtKNFQ5Z0tma1RNS3d3eWt3SndFUFZjZ0pabFZPRll3MnFBelJkY2hQdlJZSi1JTF9RaG1Hd0x6ZC11Qzlsemt3d0g3U200akVYMC1sX1RheS1Gb0pDZGEtVzdoU1c0eVlNWEVGamlONGhZWEVPLWNBc0RCTlFqRVFBa2FPWHkzanBIVUJoeC00bEhsZE1pbmJlTnJDZ1k5c0I4ZFJ0d3hCSkFMVERaVnU0VUk?oc=5"
-    }
-   ],
-   "date": "2026-12-10T12:26:28.000Z",
-   "categories": [
-    "IA",
-    "Politique & écosystème"
-   ],
-   "score": 7
-  },
-  {
    "id": "souverainete-des-paiements-visa-choisit-la-france-pour-implanter-son-nouveau-dat",
    "title": "Souveraineté des paiements : Visa choisit la France pour implanter son nouveau data center européen",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNE9BOGpnZjNDUnpTVndPakdBYVBTR0hqTW5IeG9XRl9INFc0RUpYSGEyMXRwYnN4TjlBUnpFYVdNY3lYZUdOOUNsOS1hMm12M0ZVUEtrdFZmWTJiOUg3UWd6Q1Q1MUpwNXp5dVB5aGU4OENhN2JkRGNNc1NCTU56bzNzLWVTSEppS1daOGJqdVRtdkFhU09fTjY1TTIxdGN0TlFGYUVTSlhxM0JfalR4bEFNSXRVVWFRczYyM0lLb05mcF9YMkJWRE9ac25YQS1ZYU5YNXN2SVp0MUhUSEQwYzZ3dWE5QmpqSDhIRXNwMW5YU2NqWFE?oc=5",
@@ -569,6 +608,38 @@
    ],
    "date": "2026-12-10T10:00:16.000Z",
    "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 7
+  },
+  {
+   "id": "pres-d-un-francais-sur-deux-envisage-de-s-appuyer-sur-l-ia-pour-choisir-son-proc",
+   "title": "Près d’un Français sur deux envisage de s’appuyer sur l’IA pour choisir son prochain président",
+   "url": "https://siecledigital.fr/2026/12/10/pres-dun-francais-sur-deux-envisage-de-sappuyer-sur-lia-pour-choisir-son-prochain-president/",
+   "summary": "L’élection présidentielle approche à grands pas, mais les Français n’ont pas forcément une idée précise du candidat qu’ils pourraient soutenir. L’intelligence artificielle pourrait leur venir en aide. Une étude montre que 42 % des sondés envisagent d’utiliser cette technologie pour les aider à choisir le futur président. L’IA va-t-elle aider les Français à choisir leur […]",
+   "image": "https://siecledigital.fr/wp-content/uploads/2026/12/7663139170-600x350.jpg",
+   "sources": [
+    "Siècle Digital"
+   ],
+   "articles": [
+    {
+     "source": "Siècle Digital",
+     "title": "Près d’un Français sur deux envisage de s’appuyer sur l’IA pour choisir son prochain président",
+     "url": "https://siecledigital.fr/2026/12/10/pres-dun-francais-sur-deux-envisage-de-sappuyer-sur-lia-pour-choisir-son-prochain-president/"
+    }
+   ],
+   "brief": {
+    "essentiel": "L’élection présidentielle approche à grands pas, mais les Français n’ont pas forcément une idée précise du candidat qu’ils pourraient soutenir.",
+    "points": [
+     "L’intelligence artificielle pourrait leur venir en aide.",
+     "Une étude montre que 42 % des sondés envisagent d’utiliser cette technologie pour les aider à choisir le futur président.",
+     "L’IA va-t-elle aider les Français à choisir leur […]"
+    ],
+    "facts": []
+   },
+   "date": "2026-12-10T15:43:25.000Z",
+   "categories": [
+    "IA",
     "Politique & écosystème"
    ],
    "score": 7
@@ -608,23 +679,50 @@
    "score": 7
   },
   {
-   "id": "herault-tassadit-quivy-french-tech-mediterranee-passe-au-shaker-a-id",
-   "title": "Hérault - Tassadit Quivy (French Tech Méditerranée) passe au Shaker à ID",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUJEdU9nbHRYTmhlX2thUzhCRTV5UTczTjl2SEVSUU1yWlZVOW5CajRiR1hmQTdWWUFWdVg5RDV5QmZMdGtSb3FhU0JqV0t3YUhMN1pmSUd5UVFTYnc1WUI3V1A1TDB6aHdfLU9FUHNUdi1JTTZya09GSjU3aWw3Z2ZEQ2xiWjFkakp2MGZrV2dSVTZ5RXV6Nldn?oc=5",
+   "id": "c-est-vraiment-un-truc-d-ovni-la-nouvel-ere-des-levees-de-fonds-d-amorcage-a-100",
+   "title": "« C'est vraiment un truc d'ovni » : la nouvel ère des levées de fonds d'amorçage à 100 millions",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPelRoTGhXU0g2bU42WGo1bl9UZWRNR0VqV01ZeVJOblRaZWJTd19DdVU3NjBYejZreDgxZlRuNDZCY0k3NnR2YWVMcnZhc09hT2ZqZFdHSDNPdWpDTncxbFJCQi1JVmI5enBjMFp3T2JwbFhnSHdKMnk0ZmZqcmZfZXZGMVZPb2wzOXc5bk54WXZtUThFOUExQUhtWkJuNFBmd0FBYktDZGRvZTJndm9kUFhvLWxxeXlubU9lYl9sYTd4TnJZYXcwVFhPdXh6a01XMjUwdw?oc=5",
    "summary": "",
    "sources": [
-    "La Lettre M"
+    "Les Echos"
    ],
    "articles": [
     {
-     "source": "La Lettre M",
-     "title": "Hérault - Tassadit Quivy (French Tech Méditerranée) passe au Shaker à ID",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUJEdU9nbHRYTmhlX2thUzhCRTV5UTczTjl2SEVSUU1yWlZVOW5CajRiR1hmQTdWWUFWdVg5RDV5QmZMdGtSb3FhU0JqV0t3YUhMN1pmSUd5UVFTYnc1WUI3V1A1TDB6aHdfLU9FUHNUdi1JTTZya09GSjU3aWw3Z2ZEQ2xiWjFkakp2MGZrV2dSVTZ5RXV6Nldn?oc=5"
+     "source": "Les Echos",
+     "title": "« C'est vraiment un truc d'ovni » : la nouvel ère des levées de fonds d'amorçage à 100 millions",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPelRoTGhXU0g2bU42WGo1bl9UZWRNR0VqV01ZeVJOblRaZWJTd19DdVU3NjBYejZreDgxZlRuNDZCY0k3NnR2YWVMcnZhc09hT2ZqZFdHSDNPdWpDTncxbFJCQi1JVmI5enBjMFp3T2JwbFhnSHdKMnk0ZmZqcmZfZXZGMVZPb2wzOXc5bk54WXZtUThFOUExQUhtWkJuNFBmd0FBYktDZGRvZTJndm9kUFhvLWxxeXlubU9lYl9sYTd4TnJZYXcwVFhPdXh6a01XMjUwdw?oc=5"
     }
    ],
-   "date": "2026-12-11T13:16:10.000Z",
+   "date": "2026-12-11T17:48:14.000Z",
    "categories": [
-    "Politique & écosystème"
+    "Levées de fonds"
+   ],
+   "score": 6.9
+  },
+  {
+   "id": "eclairion-prepare-un-data-center-d-ia-a-poulainville-ou-la-presence-de-mistral-a",
+   "title": "ÉCLAIRION prépare un data center d'IA à Poulainville, où la présence de MISTRAL AI reste à confirmer",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSUlHODhzS0ZkRS16bmJ5TlNCemROSmN1R2dxVUEtSjZZS3EwSHphTU80TXVBUEMxLU1qTUpicndlZl9oSFVCVktub1RGcWkwYzd6QUE0U3AzdnlLUzFtU040eDBSMnNzNGYwU3lOLUhoN1ZleFdnMEpvcjRMVmlMVUlrdDc4SWVvdnd3N3dqQl9NZVhuWmJ2OEsxVzdoeGVzZUo1UWhGZGIxZmFuZ0NyTmtrcVlNemc5ZDZpNGhYbWJnT0MzZ05BdHpEcVNsNjdsQzlTVw?oc=5",
+   "summary": "",
+   "sources": [
+    "lefilia.fr",
+    "Brief IA"
+   ],
+   "articles": [
+    {
+     "source": "lefilia.fr",
+     "title": "ÉCLAIRION prépare un data center d'IA à Poulainville, où la présence de MISTRAL AI reste à confirmer",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSUlHODhzS0ZkRS16bmJ5TlNCemROSmN1R2dxVUEtSjZZS3EwSHphTU80TXVBUEMxLU1qTUpicndlZl9oSFVCVktub1RGcWkwYzd6QUE0U3AzdnlLUzFtU040eDBSMnNzNGYwU3lOLUhoN1ZleFdnMEpvcjRMVmlMVUlrdDc4SWVvdnd3N3dqQl9NZVhuWmJ2OEsxVzdoeGVzZUo1UWhGZGIxZmFuZ0NyTmtrcVlNemc5ZDZpNGhYbWJnT0MzZ05BdHpEcVNsNjdsQzlTVw?oc=5"
+    },
+    {
+     "source": "Brief IA",
+     "title": "ÉCLAIRION prépare un centre de calcul sur la friche ŸNSECT",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeVBzelZ2RnZITUVRZzBuODhBS1QwZW1FU3Z2cUJ3V1hHV3dVWlpqZzJIRThVOVZPa21feDA2WG0tUUZNNElRblNIRG1CazIwU1dmNGJTb3BxQm5zOFB3UElXajZEb0IyYy1MMHliaWlvQXMtalB1WnJwZ3ItNTd5aktHcXA3S1V4OGF2TmZXY0VROEE?oc=5"
+    }
+   ],
+   "date": "2026-12-11T05:05:10.000Z",
+   "categories": [
+    "IA"
    ],
    "score": 6.9
   },
@@ -647,7 +745,28 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6.9
+   "score": 6.6
+  },
+  {
+   "id": "herault-tassadit-quivy-french-tech-mediterranee-passe-au-shaker-a-id",
+   "title": "Hérault - Tassadit Quivy (French Tech Méditerranée) passe au Shaker à ID",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUJEdU9nbHRYTmhlX2thUzhCRTV5UTczTjl2SEVSUU1yWlZVOW5CajRiR1hmQTdWWUFWdVg5RDV5QmZMdGtSb3FhU0JqV0t3YUhMN1pmSUd5UVFTYnc1WUI3V1A1TDB6aHdfLU9FUHNUdi1JTTZya09GSjU3aWw3Z2ZEQ2xiWjFkakp2MGZrV2dSVTZ5RXV6Nldn?oc=5",
+   "summary": "",
+   "sources": [
+    "La Lettre M"
+   ],
+   "articles": [
+    {
+     "source": "La Lettre M",
+     "title": "Hérault - Tassadit Quivy (French Tech Méditerranée) passe au Shaker à ID",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUJEdU9nbHRYTmhlX2thUzhCRTV5UTczTjl2SEVSUU1yWlZVOW5CajRiR1hmQTdWWUFWdVg5RDV5QmZMdGtSb3FhU0JqV0t3YUhMN1pmSUd5UVFTYnc1WUI3V1A1TDB6aHdfLU9FUHNUdi1JTTZya09GSjU3aWw3Z2ZEQ2xiWjFkakp2MGZrV2dSVTZ5RXV6Nldn?oc=5"
+    }
+   ],
+   "date": "2026-12-11T13:16:10.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 6.5
   },
   {
    "id": "french-tech-fairmat-deeptech-qui-recycle-les-fibres-de-carbone-11-12",
@@ -668,7 +787,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6.4
+   "score": 6.1
   },
   {
    "id": "de-nice-aux-pistes-d-auron-et-isola-2000-l-ia-de-cette-startup-de-sophia-antipol",
@@ -690,7 +809,7 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 6.3
+   "score": 6
   },
   {
    "id": "seo-et-intelligence-artificielle-comment-l-expertise-metier-permet-de-concevoir-",
@@ -719,7 +838,7 @@
    "categories": [
     "IA"
    ],
-   "score": 6.3
+   "score": 6
   },
   {
    "id": "hylight-leve-13-millions-d-euros-pour-deployer-ses-dirigeables-autonomes-d-inspe",
@@ -740,72 +859,7 @@
    "categories": [
     "Levées de fonds"
    ],
-   "score": 6.1
-  },
-  {
-   "id": "ubisoft-de-la-sortie-de-vivendi-aux-448-millions-d-euros-du-refinancement-commen",
-   "title": "UBISOFT, de la sortie de VIVENDI aux 448 millions d’euros du refinancement, comment TENCENT a gagné en influence",
-   "url": "https://www.frenchweb.fr/ubisoft-de-la-sortie-de-vivendi-aux-448-millions-d-euros-du-refinancement-comment-tencent-a-gagne-en-influence/900000111?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Crédit : Photo FRENCHWEB.FR Accès réservé — consultez les conditions sur FrenchWeb Entré au capital d’UBISOFT en 2018, TENCENT est devenu en huit ans actionnaire de la holding des Guillemot, associé dans la filiale des trois grandes franchises et partenaire du refinancement du groupe. Le nouvel accord de 448 millions d’euros lui permet de monter jusqu’à 32,53 % de VANTAGE STUDIOS et lui donne un d",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/254ea21fb56f737523ee2d200a05cb6e543f06f5190fe80b832f726508f5d9a9.webp",
-   "sources": [
-    "FrenchWeb",
-    "Siècle Digital"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "UBISOFT, de la sortie de VIVENDI aux 448 millions d’euros du refinancement, comment TENCENT a gagné en influence",
-     "url": "https://www.frenchweb.fr/ubisoft-de-la-sortie-de-vivendi-aux-448-millions-d-euros-du-refinancement-comment-tencent-a-gagne-en-influence/900000111?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-    },
-    {
-     "source": "Siècle Digital",
-     "title": "En difficulté financière, Ubisoft obtient un nouvel investissement de 448 millions d’euros de Tencent",
-     "url": "https://siecledigital.fr/2026/12/10/en-difficulte-financiere-ubisoft-obtient-un-nouvel-investissement-de-448-millions-deuros-de-tencent/"
-    }
-   ],
-   "brief": {
-    "essentiel": "Crédit : Photo FRENCHWEB.FR Accès réservé — consultez les conditions sur FrenchWeb Entré au capital d’UBISOFT en 2018, TENCENT est devenu en huit ans actionnaire de la holding des Guillemot, associé dans la filiale des trois grandes franchises et partenaire du refinancement du groupe.",
-    "points": [
-     "Après avoir accusé de lourdes pertes au cours du premier semestre de son exercice 2026-2027, le géant français du jeu vidéo Ubisoft vient de conclure un accord portant sur un nouvel investissement de 448 millions d’euros de la part de Tencent.",
-     "Le nouvel accord de 448 millions d’euros lui permet de monter jusqu’à 32,53 % de VANTAGE STUDIOS et lui donne un d"
-    ],
-    "facts": []
-   },
-   "date": "2026-12-10T06:24:11.000Z",
-   "categories": [],
-   "score": 6.1
-  },
-  {
-   "id": "aws-et-azure-sous-dma-bruxelles-veut-rendre-le-cloud-plus-facile-a-quitter",
-   "title": "AWS et AZURE sous DMA, Bruxelles veut rendre le cloud plus facile à quitter",
-   "url": "https://www.frenchweb.fr/aws-et-azure-sous-dma-bruxelles-veut-rendre-le-cloud-plus-facile-a-quitter/900000109?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Accès réservé — consultez les conditions sur FrenchWeb La Commission européenne a donné six mois à AMAZON et MICROSOFT pour mettre leurs services cloud en conformité avec le règlement sur les marchés numériques. Pour leurs clients, l’enjeu se mesure à un choix très concret. Pourront-ils remplacer une base de données ou un service d’IA sans déplacer toute leur application ?",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/dc3f7aec1eb160973b182810112e8bbe2b2018345add20d7f0e5751c4595d536.webp",
-   "sources": [
-    "FrenchWeb"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "AWS et AZURE sous DMA, Bruxelles veut rendre le cloud plus facile à quitter",
-     "url": "https://www.frenchweb.fr/aws-et-azure-sous-dma-bruxelles-veut-rendre-le-cloud-plus-facile-a-quitter/900000109?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-    }
-   ],
-   "brief": {
-    "essentiel": "Accès réservé — consultez les conditions sur FrenchWeb La Commission européenne a donné six mois à AMAZON et MICROSOFT pour mettre leurs services cloud en conformité avec le règlement sur les marchés numériques.",
-    "points": [
-     "Pourront-ils remplacer une base de données ou un service d’IA sans déplacer toute leur application ?",
-     "Pour leurs clients, l’enjeu se mesure à un choix très concret."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-10T06:02:11.000Z",
-   "categories": [
-    "IA",
-    "Talents & nominations"
-   ],
-   "score": 6
+   "score": 5.7
   },
   {
    "id": "programme-future-of-tourism-deux-start-up-s-envolent-pour-alula",
@@ -830,101 +884,7 @@
    ],
    "date": "2026-12-10T07:19:40.000Z",
    "categories": [],
-   "score": 5.9
-  },
-  {
-   "id": "zainar-annonce-un-financement-de-190-millions-de-dollars",
-   "title": "ZaiNar annonce un financement de 190 millions de dollars",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUXVmOU42WHNnbl9zU3FGLU9PMEJhcEtxeTRadjZSZUVwdTRQMExTOUpid1FBaDEzbk1OdUZQV3NXMHVPd2diU0tWeWlLdlZjOVJpLTZ2YmNWSTRuTS1nM2RMVHJHU2F5VUtpQnBKWENpcHBPeDU1R2pRQWdpOElsLUdFZ0dtN2Q5T29WNDNVdTM?oc=5",
-   "summary": "",
-   "sources": [
-    "Brief IA"
-   ],
-   "articles": [
-    {
-     "source": "Brief IA",
-     "title": "ZaiNar annonce un financement de 190 millions de dollars",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUXVmOU42WHNnbl9zU3FGLU9PMEJhcEtxeTRadjZSZUVwdTRQMExTOUpid1FBaDEzbk1OdUZQV3NXMHVPd2diU0tWeWlLdlZjOVJpLTZ2YmNWSTRuTS1nM2RMVHJHU2F5VUtpQnBKWENpcHBPeDU1R2pRQWdpOElsLUdFZ0dtN2Q5T29WNDNVdTM?oc=5"
-    }
-   ],
-   "date": "2026-12-10T20:29:03.000Z",
-   "categories": [
-    "Levées de fonds"
-   ],
    "score": 5.5
-  },
-  {
-   "id": "amiens-annonce-le-boycott-de-wissam-ben-yedder-pour-la-rencontre-face-au-paris-1",
-   "title": "Amiens annonce le boycott de Wissam Ben Yedder pour la rencontre face au Paris 13 Atletico",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbGRFVWp1RzNpRmNaVzlNQWF3cG9IMjF3MzU5UFlLQ0g1VVBxZmJhVUZfNTN2eHhFdGszYVBUblNoUnpVR3kzSmc2RW11RmdvdldRZGUyZ0wwbFE3ZXhhNVVlYmNycXRab09HMGhzSUdBTC00dmRmQ0pySEUzX1BmWGd2TF80VnRYVEw3UXUxLTMxRGljcGVuNDJpNEZiejBYQlA5bGtpdDBqU0VQTXhUUEVKeDBDbWRIbV9JeEwxMXllNjBqTm5J?oc=5",
-   "summary": "",
-   "sources": [
-    "SO FOOT.com",
-    "YSscores"
-   ],
-   "articles": [
-    {
-     "source": "SO FOOT.com",
-     "title": "Amiens annonce le boycott de Wissam Ben Yedder pour la rencontre face au Paris 13 Atletico",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbGRFVWp1RzNpRmNaVzlNQWF3cG9IMjF3MzU5UFlLQ0g1VVBxZmJhVUZfNTN2eHhFdGszYVBUblNoUnpVR3kzSmc2RW11RmdvdldRZGUyZ0wwbFE3ZXhhNVVlYmNycXRab09HMGhzSUdBTC00dmRmQ0pySEUzX1BmWGd2TF80VnRYVEw3UXUxLTMxRGljcGVuNDJpNEZiejBYQlA5bGtpdDBqU0VQTXhUUEVKeDBDbWRIbV9JeEwxMXllNjBqTm5J?oc=5"
-    },
-    {
-     "source": "YSscores",
-     "title": "Amiens impose une 'punition de négligence' sur Ben Y...",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd0N2OV9XMDFvRkotZi02R2xlMjZvcm1oMEtiOW1fVE45d2VPTHRSUFUtX3RwbDR5eW9YOGFwR1lqZ0VaV09fVFg1TnpLcExKdC1qVkJtRXRBbGM2YkhfbVhlU2kwY1pPS0tYUlBWbzZ5bEliY25VeVV3Wlh3SDhVUFB0cEpmc0JTLWRMMHdObUFwZmZXM2RlYVlrVjBaMTdXNU5qaFZDcTR2OWhGdVEwN2tGNENXd2dieURZRnJQajU?oc=5"
-    }
-   ],
-   "date": "2026-12-10T16:34:12.000Z",
-   "categories": [],
-   "score": 5.5
-  },
-  {
-   "id": "les-salaires-augmentent-d-au-moins-20-dans-ce-secteur-et-il-recrute-encore-parto",
-   "title": "Les salaires augmentent d'au moins 20% dans ce secteur et il recrute encore partout en France",
-   "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1559943-rv1-secteur-ou-les-remunerations-explosent/",
-   "summary": "Malgré la crise économique en France, certains secteurs d'activité parviennent à augmenter nettement les salaires. Zoom sur l'un d'entre eux.",
-   "image": "https://media.ccmbg.com/vc/5551181651/1027397",
-   "sources": [
-    "Journal du Net"
-   ],
-   "articles": [
-    {
-     "source": "Journal du Net",
-     "title": "Les salaires augmentent d'au moins 20% dans ce secteur et il recrute encore partout en France",
-     "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1559943-rv1-secteur-ou-les-remunerations-explosent/"
-    }
-   ],
-   "brief": {
-    "essentiel": "Malgré la crise économique en France, certains secteurs d'activité parviennent à augmenter nettement les salaires.",
-    "points": [],
-    "facts": []
-   },
-   "date": "2026-12-11T05:55:02.000Z",
-   "categories": [
-    "Talents & nominations"
-   ],
-   "score": 5.3
-  },
-  {
-   "id": "il-y-en-a-une-sur-trois-qui-reussit-les-acquisitions-un-jeu-d-equilibriste-pour-",
-   "title": "« Il y en a une sur trois qui réussit » : les acquisitions, un jeu d'équilibriste pour les start-up",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSXFOMTJoTEU4YXo0QU8zQXRjdFNuYWlqNGVXQ1picEt1SU9lMzF5WnVzT0NpWm9QaTh5OTBWZDNNVlNydy0xdXJqaXRINXZXUzNwd0djNUpkODduSnUzMTliWm03MmlzT3RBVTI5cUI4a3JkbFY3YjlweVozbjJCSl8yaU44WVZqVm5aSlc3YWdPNXFWMzJpdUt4cUFYTTlTOTd6TV9MTE8xZEdVM2s2aFFLSHI4TUdrb05PMnA0NlhzWGpCV0kxMXJaYm53T2xZbnV2RHYtV2d1dkU?oc=5",
-   "summary": "",
-   "sources": [
-    "Les Echos"
-   ],
-   "articles": [
-    {
-     "source": "Les Echos",
-     "title": "« Il y en a une sur trois qui réussit » : les acquisitions, un jeu d'équilibriste pour les start-up",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSXFOMTJoTEU4YXo0QU8zQXRjdFNuYWlqNGVXQ1picEt1SU9lMzF5WnVzT0NpWm9QaTh5OTBWZDNNVlNydy0xdXJqaXRINXZXUzNwd0djNUpkODduSnUzMTliWm03MmlzT3RBVTI5cUI4a3JkbFY3YjlweVozbjJCSl8yaU44WVZqVm5aSlc3YWdPNXFWMzJpdUt4cUFYTTlTOTd6TV9MTE8xZEdVM2s2aFFLSHI4TUdrb05PMnA0NlhzWGpCV0kxMXJaYm53T2xZbnV2RHYtV2d1dkU?oc=5"
-    }
-   ],
-   "date": "2026-12-10T16:19:17.000Z",
-   "categories": [
-    "Rachats & IPO"
-   ],
-   "score": 5.2
   },
   {
    "id": "l-ia-ouvre-aux-pme-les-portes-du-logiciel-metier-sur-mesure",
@@ -1032,6 +992,27 @@
    "score": 5
   },
   {
+   "id": "start-up-comment-bien-reussir-ses-acquisitions",
+   "title": "Start-up : comment bien réussir ses acquisitions",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSXFOMTJoTEU4YXo0QU8zQXRjdFNuYWlqNGVXQ1picEt1SU9lMzF5WnVzT0NpWm9QaTh5OTBWZDNNVlNydy0xdXJqaXRINXZXUzNwd0djNUpkODduSnUzMTliWm03MmlzT3RBVTI5cUI4a3JkbFY3YjlweVozbjJCSl8yaU44WVZqVm5aSlc3YWdPNXFWMzJpdUt4cUFYTTlTOTd6TV9MTE8xZEdVM2s2aFFLSHI4TUdrb05PMnA0NlhzWGpCV0kxMXJaYm53T2xZbnV2RHYtV2d1dkU?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Start-up : comment bien réussir ses acquisitions",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSXFOMTJoTEU4YXo0QU8zQXRjdFNuYWlqNGVXQ1picEt1SU9lMzF5WnVzT0NpWm9QaTh5OTBWZDNNVlNydy0xdXJqaXRINXZXUzNwd0djNUpkODduSnUzMTliWm03MmlzT3RBVTI5cUI4a3JkbFY3YjlweVozbjJCSl8yaU44WVZqVm5aSlc3YWdPNXFWMzJpdUt4cUFYTTlTOTd6TV9MTE8xZEdVM2s2aFFLSHI4TUdrb05PMnA0NlhzWGpCV0kxMXJaYm53T2xZbnV2RHYtV2d1dkU?oc=5"
+    }
+   ],
+   "date": "2026-12-10T16:19:17.000Z",
+   "categories": [
+    "Rachats & IPO"
+   ],
+   "score": 5
+  },
+  {
    "id": "french-tech-mh-france-nouveau-site-logistique-dans-le-loiret-10-12",
    "title": "French Tech : MH France, nouveau site logistique dans le Loiret - 10/12",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ1pxWUc3UmFGcVJxN0NOOVc2d0xaNzNCdmt4SXJRYUdtNTZ6Vk9ZanhHUjVMSVl0YnBBSTM2Ul8wa1c5ekcxd0tDMy1IZjgwRVlreFBBWjJPTjJpSjdWc2lDU2xEVlpDMVg2NXI3MGlkTzJRLXBPempqZG1wV1FULWpNM1BwMmVaWWZvVkVvcXQ5S2lXLURRbGxqaGxhcnIyNHg4ZWZNZUlKRnc2bmlneV9ZYldVN2hjR3VnR3JNa2F6T1k?oc=5",
@@ -1053,34 +1034,73 @@
    "score": 5
   },
   {
-   "id": "ai-act-les-30-notions-que-tout-dirigeant-doit-maitriser-en-2027",
-   "title": "AI ACT : les 30 notions que tout dirigeant doit maîtriser en 2027",
-   "url": "https://www.frenchweb.fr/ai-act-les-30-notions-que-tout-dirigeant-doit-maitriser-en-2027/900000110?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "L’intelligence artificielle entre dans une nouvelle phase de son développement en Europe. Après les expérimentations et les premiers déploiements à grande échelle, les entreprises doivent désormais être en mesure de qualifier les risques associés à leurs systèmes, de déterminer leurs responsabilités et de documenter leurs usages. Derrière l’AI Act se dessine une nouvelle organisation de la chaîne ",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/c281a02f7fe8d0e41af4e575878a441b7c9002159c4413de735aaa276b01288f.webp",
+   "id": "les-salaires-augmentent-d-au-moins-20-dans-ce-secteur-et-il-recrute-encore-parto",
+   "title": "Les salaires augmentent d'au moins 20% dans ce secteur et il recrute encore partout en France",
+   "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1559943-rv1-secteur-ou-les-remunerations-explosent/",
+   "summary": "Malgré la crise économique en France, certains secteurs d'activité parviennent à augmenter nettement les salaires. Zoom sur l'un d'entre eux.",
+   "image": "https://media.ccmbg.com/vc/5551181651/1027397",
    "sources": [
-    "FrenchWeb"
+    "Journal du Net"
    ],
    "articles": [
     {
-     "source": "FrenchWeb",
-     "title": "AI ACT : les 30 notions que tout dirigeant doit maîtriser en 2027",
-     "url": "https://www.frenchweb.fr/ai-act-les-30-notions-que-tout-dirigeant-doit-maitriser-en-2027/900000110?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+     "source": "Journal du Net",
+     "title": "Les salaires augmentent d'au moins 20% dans ce secteur et il recrute encore partout en France",
+     "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1559943-rv1-secteur-ou-les-remunerations-explosent/"
     }
    ],
    "brief": {
-    "essentiel": "L’intelligence artificielle entre dans une nouvelle phase de son développement en Europe.",
-    "points": [
-     "Derrière l’AI Act se dessine une nouvelle organisation de la chaîne",
-     "Après les expérimentations et les premiers déploiements à grande échelle, les entreprises doivent désormais être en mesure de qualifier les risques associés à leurs systèmes, de déterminer leurs responsabilités et de documenter leurs usages."
-    ],
+    "essentiel": "Malgré la crise économique en France, certains secteurs d'activité parviennent à augmenter nettement les salaires.",
+    "points": [],
     "facts": []
    },
-   "date": "2026-12-10T06:14:59.000Z",
+   "date": "2026-12-11T05:55:02.000Z",
+   "categories": [
+    "Talents & nominations"
+   ],
+   "score": 4.9
+  },
+  {
+   "id": "j-ai-encore-du-mal-a-y-croire-basee-en-pays-bigouden-la-start-up-glaz-propulsee-",
+   "title": "« J’ai encore du mal à y croire » : basée en Pays bigouden, la start-up Glaz propulsée sur le devant de la scène tech nationale",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOVlMzNlVudlJOMnhUblEwQTBBZWszOFhJWGg3VE1BYXEwemNDSmZoZkxDTF9CSmRIQXJrLWJwVjNBdk5QMHJYZWttY1RUTlVtWl9pYmFtS0M2amlWUHpSTUphcWVJNGxHYi1SX2FXeklqR3JiT0U2ODFONERIRjFfUXBfcWk0aFhfZWlMU2ZjMUkyVUlKdkM4eGoyVUpqNVVZT0hETy1waksyMnQySnU2dXlQRGpHbEs5UkY5UWdVWkthU3BnMUJWXzJUNHUzLVM0R0MwZ1hSVzJwMDZzTDRIbS1CYklSVDU3QkdKSUlvUFl5b0phN3MtV2N1TGZNNzBMRW1JeThKX3Y1c2VjLUVUcjRIM25ZQQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Le Télégramme"
+   ],
+   "articles": [
+    {
+     "source": "Le Télégramme",
+     "title": "« J’ai encore du mal à y croire » : basée en Pays bigouden, la start-up Glaz propulsée sur le devant de la scène tech nationale",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOVlMzNlVudlJOMnhUblEwQTBBZWszOFhJWGg3VE1BYXEwemNDSmZoZkxDTF9CSmRIQXJrLWJwVjNBdk5QMHJYZWttY1RUTlVtWl9pYmFtS0M2amlWUHpSTUphcWVJNGxHYi1SX2FXeklqR3JiT0U2ODFONERIRjFfUXBfcWk0aFhfZWlMU2ZjMUkyVUlKdkM4eGoyVUpqNVVZT0hETy1waksyMnQySnU2dXlQRGpHbEs5UkY5UWdVWkthU3BnMUJWXzJUNHUzLVM0R0MwZ1hSVzJwMDZzTDRIbS1CYklSVDU3QkdKSUlvUFl5b0phN3MtV2N1TGZNNzBMRW1JeThKX3Y1c2VjLUVUcjRIM25ZQQ?oc=5"
+    }
+   ],
+   "date": "2026-12-11T17:00:03.000Z",
    "categories": [
     "IA"
    ],
-   "score": 5
+   "score": 4.9
+  },
+  {
+   "id": "clement-baccar-devient-chief-data-ai-officer-de-cma-media",
+   "title": "Clément Baccar devient Chief Data & AI Officer de CMA Media",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORHFhUkhORGFJalZ6QUFodlE0aC1mSUxleS1EaFczVjVHRnFKdXpNQkZkX2hacVE5WW9Pa2ttaVF6Y3ZTQ2dXZnREcFJ4aEd6UWNLNTh3NWw0cjJVemEtM2tPZ0tNUFFaWi1maGZ4cEF3MEZuZWh2dTlYVUxyQXNQZUE1OTFhSHhtQ3JtRGhqSGNkQkVlY09BUEF3QjUwV01ZU2h1MEdMLV9DRS1wQnk3djR4dTZIZlBROUE?oc=5",
+   "summary": "",
+   "sources": [
+    "Alliancy"
+   ],
+   "articles": [
+    {
+     "source": "Alliancy",
+     "title": "Clément Baccar devient Chief Data & AI Officer de CMA Media",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORHFhUkhORGFJalZ6QUFodlE0aC1mSUxleS1EaFczVjVHRnFKdXpNQkZkX2hacVE5WW9Pa2ttaVF6Y3ZTQ2dXZnREcFJ4aEd6UWNLNTh3NWw0cjJVemEtM2tPZ0tNUFFaWi1maGZ4cEF3MEZuZWh2dTlYVUxyQXNQZUE1OTFhSHhtQ3JtRGhqSGNkQkVlY09BUEF3QjUwV01ZU2h1MEdMLV9DRS1wQnk3djR4dTZIZlBROUE?oc=5"
+    }
+   ],
+   "date": "2026-12-11T14:44:11.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.7
   },
   {
    "id": "lana-nova-the-unicorn-au-theatre-bo-saint-martin-2027-billets",
@@ -1101,7 +1121,7 @@
    "categories": [
     "Licornes & scale-ups"
    ],
-   "score": 4.8
+   "score": 4.4
   },
   {
    "id": "lemlist-sans-levee-de-fonds-atteint-une-valorisation-de-270-millions-de-dollars",
@@ -1120,48 +1140,7 @@
    ],
    "date": "2026-12-10T15:42:06.000Z",
    "categories": [],
-   "score": 4.5
-  },
-  {
-   "id": "emmanuel-macron-souhaite-accorder-un-role-plus-important-a-l-ia-et-a-la-robotiqu",
-   "title": "Emmanuel Macron souhaite accorder un rôle plus important à l'IA et à la robotique dans les opérations militaires françaises",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZjFYWnFxcWJ4RWZmLXMtM3JIbkVYSGtCdFpYY0VMcm5teW1heE5KWEwyTGVHTDlmczEwWS1sUlBRejA0OWEtT0xDdEtBZVljMlJiNTNqQ09RU2JxUmsyZ29Sd1BHZWZ2OHkteTlvdUEzcGtGbnd2S3pTZ3pDOEZiMV9DanFiVFE0TVltOHFUR1JoSTJwaFYxTFE5V0c2MjMyNHMtcThsRTREaXRFTHRQUi1BYWVSOVdDeGpzMlJ5TnRIVnoxWFRGTnRkT050Ty16bkNUdVpZbmYzUzZnUElIak53?oc=5",
-   "summary": "",
-   "sources": [
-    "Business AM"
-   ],
-   "articles": [
-    {
-     "source": "Business AM",
-     "title": "Emmanuel Macron souhaite accorder un rôle plus important à l'IA et à la robotique dans les opérations militaires françaises",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZjFYWnFxcWJ4RWZmLXMtM3JIbkVYSGtCdFpYY0VMcm5teW1heE5KWEwyTGVHTDlmczEwWS1sUlBRejA0OWEtT0xDdEtBZVljMlJiNTNqQ09RU2JxUmsyZ29Sd1BHZWZ2OHkteTlvdUEzcGtGbnd2S3pTZ3pDOEZiMV9DanFiVFE0TVltOHFUR1JoSTJwaFYxTFE5V0c2MjMyNHMtcThsRTREaXRFTHRQUi1BYWVSOVdDeGpzMlJ5TnRIVnoxWFRGTnRkT050Ty16bkNUdVpZbmYzUzZnUElIak53?oc=5"
-    }
-   ],
-   "date": "2026-12-10T17:33:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.3
-  },
-  {
-   "id": "ovhcloud-retrouve-le-sbf-120-m6-en-sort",
-   "title": "OVHCLOUD retrouve le SBF 120, M6 en sort",
-   "url": "https://www.frenchweb.fr/breaking-news/ovhcloud-retrouve-le-sbf-120-m6-en-sort/7077f9a5-d406-4f0b-b452-ba6bc5cec5c4?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "summary": "OVHCLOUD retrouve le SBF 120, M6 en sort",
-   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
-   "sources": [
-    "FrenchWeb"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "OVHCLOUD retrouve le SBF 120, M6 en sort",
-     "url": "https://www.frenchweb.fr/breaking-news/ovhcloud-retrouve-le-sbf-120-m6-en-sort/7077f9a5-d406-4f0b-b452-ba6bc5cec5c4?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
-    }
-   ],
-   "date": "2026-12-11T05:13:10.000Z",
-   "categories": [],
-   "score": 4.3
+   "score": 4.1
   },
   {
    "id": "decryptage-ce-que-l-entree-de-mistral-chez-france-datacenter-dit-de-sa-strategie",
@@ -1179,6 +1158,27 @@
     }
    ],
    "date": "2026-12-10T09:44:12.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4
+  },
+  {
+   "id": "emmanuel-macron-souhaite-accorder-un-role-plus-important-a-l-ia-et-a-la-robotiqu",
+   "title": "Emmanuel Macron souhaite accorder un rôle plus important à l'IA et à la robotique dans les opérations militaires françaises",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZjFYWnFxcWJ4RWZmLXMtM3JIbkVYSGtCdFpYY0VMcm5teW1heE5KWEwyTGVHTDlmczEwWS1sUlBRejA0OWEtT0xDdEtBZVljMlJiNTNqQ09RU2JxUmsyZ29Sd1BHZWZ2OHkteTlvdUEzcGtGbnd2S3pTZ3pDOEZiMV9DanFiVFE0TVltOHFUR1JoSTJwaFYxTFE5V0c2MjMyNHMtcThsRTREaXRFTHRQUi1BYWVSOVdDeGpzMlJ5TnRIVnoxWFRGTnRkT050Ty16bkNUdVpZbmYzUzZnUElIak53?oc=5",
+   "summary": "",
+   "sources": [
+    "Business AM"
+   ],
+   "articles": [
+    {
+     "source": "Business AM",
+     "title": "Emmanuel Macron souhaite accorder un rôle plus important à l'IA et à la robotique dans les opérations militaires françaises",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZjFYWnFxcWJ4RWZmLXMtM3JIbkVYSGtCdFpYY0VMcm5teW1heE5KWEwyTGVHTDlmczEwWS1sUlBRejA0OWEtT0xDdEtBZVljMlJiNTNqQ09RU2JxUmsyZ29Sd1BHZWZ2OHkteTlvdUEzcGtGbnd2S3pTZ3pDOEZiMV9DanFiVFE0TVltOHFUR1JoSTJwaFYxTFE5V0c2MjMyNHMtcThsRTREaXRFTHRQUi1BYWVSOVdDeGpzMlJ5TnRIVnoxWFRGTnRkT050Ty16bkNUdVpZbmYzUzZnUElIak53?oc=5"
+    }
+   ],
+   "date": "2026-12-10T17:33:00.000Z",
    "categories": [
     "IA"
    ],
@@ -1206,25 +1206,24 @@
    "score": 4
   },
   {
-   "id": "avgo-custom-xpus-open-ethernet-and-site-verified-supply-anchor-a-focused-ai-grow",
-   "title": "AVGO: Custom XPUs, open Ethernet and site-verified supply anchor a focused AI growth strategy",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQUWVZeUNvMkpNQ0xHUVkzckJkUGR3UjNnUTJRQWVwMHNUR3BSVGdQMTdydHZwQ1VuZlV3WjJzZGloS1BibUdtNHJjU1NMQllwRDNaRjl5SEgwaFdhUjZjbVVNQ0QyckpYbGlxOUJPWk4waDFMbjdhbWF0eThnYUs5V1Z4QTBrUkVJbVcyZGxKMEU0bWN0QmU4cktqeFpzRkxjY3VhOHpRS3BSV0NSN0lubUxPVVpTbHEwelpNTjRpbFFFN0RHYVNaX2NGX1VzZ2s3V3pSbUo0ZTRLOWFCRlBFSm1DU2dFWEY4aW90Z1Z0ZzFsdnpmN19tNkNfQnpvRWo3dEw0R1dMWTk?oc=5",
-   "summary": "",
+   "id": "ovhcloud-retrouve-le-sbf-120-m6-en-sort",
+   "title": "OVHCLOUD retrouve le SBF 120, M6 en sort",
+   "url": "https://www.frenchweb.fr/breaking-news/ovhcloud-retrouve-le-sbf-120-m6-en-sort/7077f9a5-d406-4f0b-b452-ba6bc5cec5c4?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "summary": "OVHCLOUD retrouve le SBF 120, M6 en sort",
+   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
    "sources": [
-    "TradingView"
+    "FrenchWeb"
    ],
    "articles": [
     {
-     "source": "TradingView",
-     "title": "AVGO: Custom XPUs, open Ethernet and site-verified supply anchor a focused AI growth strategy",
-     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQUWVZeUNvMkpNQ0xHUVkzckJkUGR3UjNnUTJRQWVwMHNUR3BSVGdQMTdydHZwQ1VuZlV3WjJzZGloS1BibUdtNHJjU1NMQllwRDNaRjl5SEgwaFdhUjZjbVVNQ0QyckpYbGlxOUJPWk4waDFMbjdhbWF0eThnYUs5V1Z4QTBrUkVJbVcyZGxKMEU0bWN0QmU4cktqeFpzRkxjY3VhOHpRS3BSV0NSN0lubUxPVVpTbHEwelpNTjRpbFFFN0RHYVNaX2NGX1VzZ2s3V3pSbUo0ZTRLOWFCRlBFSm1DU2dFWEY4aW90Z1Z0ZzFsdnpmN19tNkNfQnpvRWo3dEw0R1dMWTk?oc=5"
+     "source": "FrenchWeb",
+     "title": "OVHCLOUD retrouve le SBF 120, M6 en sort",
+     "url": "https://www.frenchweb.fr/breaking-news/ovhcloud-retrouve-le-sbf-120-m6-en-sort/7077f9a5-d406-4f0b-b452-ba6bc5cec5c4?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
     }
    ],
-   "date": "2026-12-10T21:04:54.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.6
+   "date": "2026-12-11T05:13:10.000Z",
+   "categories": [],
+   "score": 3.9
   },
   {
    "id": "electrification-des-ports-les-startups-a-l-assaut-d-un-vaste-chantier-energetiqu",
@@ -1243,7 +1242,7 @@
    ],
    "date": "2026-12-10T15:00:46.000Z",
    "categories": [],
-   "score": 3.1
+   "score": 3
   },
   {
    "id": "acceder-24h-24-a-l-expertise-d-un-top-consultant-sans-avoir-le-budget-d-un-grand",
@@ -1262,49 +1261,7 @@
    ],
    "date": "2026-12-10T08:58:04.000Z",
    "categories": [],
-   "score": 3.1
-  },
-  {
-   "id": "palantir-stock-rises-on-ai-platform-upgrade",
-   "title": "Palantir Stock Rises on AI Platform Upgrade",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSGNwSTNIX2d5cm80U05ZYUNLbHVhUXVZcl9ENXFjVG13bWRpZ0hwaE1lWXl0N19ZMlYwaFdGTm9HXy14UjRoVk5CekFhbW03NzNqTjBBT01vZ3hQVjhXdGJ0Y2d1RGhOM0VfMHlBRktPZ3lIclpSOXRuWkJpWDNNNXdhRHZqOS1Dd1RKU243SGd3ZWhWbG9PNVFoRm5uTEs1NVloNw?oc=5",
-   "summary": "",
-   "sources": [
-    "TradingView"
-   ],
-   "articles": [
-    {
-     "source": "TradingView",
-     "title": "Palantir Stock Rises on AI Platform Upgrade",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSGNwSTNIX2d5cm80U05ZYUNLbHVhUXVZcl9ENXFjVG13bWRpZ0hwaE1lWXl0N19ZMlYwaFdGTm9HXy14UjRoVk5CekFhbW03NzNqTjBBT01vZ3hQVjhXdGJ0Y2d1RGhOM0VfMHlBRktPZ3lIclpSOXRuWkJpWDNNNXdhRHZqOS1Dd1RKU243SGd3ZWhWbG9PNVFoRm5uTEs1NVloNw?oc=5"
-    }
-   ],
-   "date": "2026-12-10T14:48:48.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.1
-  },
-  {
-   "id": "nvidia-ai-chips-are-selling-for-2-7-million-on-china-black-market",
-   "title": "Nvidia AI Chips Are Selling for $2.7 Million on China Black Market",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZXhfZHdFSDdOdngxUnYtUHhtd3dJM25sRE5PeG4wU1NXYmJoX1lTcXNjMzVfYk1FTU5yZk9XMjlpLVF4RTI0ZDFKVzB3YUpaYk5KR05kNVRITXZnZDFLSXRRYWlNWTBDak9rMGRGRHNjenhfYXFZcG55RjdxWGRmN29OVnBuaFNhSWU3QXljdlhOeG9xY01NanZFTl9zb3NsazdreUJJbnVRdERiSzFhRXlKSHVnVnZ2RGZDV3dHUlJ6QQ?oc=5",
-   "summary": "",
-   "sources": [
-    "TradingView"
-   ],
-   "articles": [
-    {
-     "source": "TradingView",
-     "title": "Nvidia AI Chips Are Selling for $2.7 Million on China Black Market",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZXhfZHdFSDdOdngxUnYtUHhtd3dJM25sRE5PeG4wU1NXYmJoX1lTcXNjMzVfYk1FTU5yZk9XMjlpLVF4RTI0ZDFKVzB3YUpaYk5KR05kNVRITXZnZDFLSXRRYWlNWTBDak9rMGRGRHNjenhfYXFZcG55RjdxWGRmN29OVnBuaFNhSWU3QXljdlhOeG9xY01NanZFTl9zb3NsazdreUJJbnVRdERiSzFhRXlKSHVnVnZ2RGZDV3dHUlJ6QQ?oc=5"
-    }
-   ],
-   "date": "2026-12-10T15:05:10.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.1
+   "score": 3
   },
   {
    "id": "mistral-ai-glm-5-2-le-virage-du-champion-europeen-de-l-ia",
@@ -1370,6 +1327,27 @@
    "score": 3
   },
   {
+   "id": "crwd-record-q3-results-meet-rising-demand-for-flex-and-ai-security",
+   "title": "CRWD: Record Q3 results meet rising demand for Flex and AI security",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMjRPaWYyVkRrY2ZnQ25FUV9KSERDZ0N1Wmp6Yld6ZVdvSnhQVFRhZjZEMGlLSlprblZEYnJQSmNHYTJDRmtpM0dQN0ZUSUF5VEdTbFJvVnVQTDhvM3o1MnBQYi1UT2s1bnd6djdBdUxqdllWSFFsU1lWcWNFVE9JTDhITjU0dmJSQkRrR2N1SlNhcGlVZEpicTRaS29lUkhUaUszSERFalJLNEd2LWxKZmtvUnJXcURhb1pGOEtpUHZjbGdnR1N0bHhKMDFpMjhtd1ZPNzJsc3pWY1VDSUNDNVNYOXdKbGM?oc=5",
+   "summary": "",
+   "sources": [
+    "TradingView"
+   ],
+   "articles": [
+    {
+     "source": "TradingView",
+     "title": "CRWD: Record Q3 results meet rising demand for Flex and AI security",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMjRPaWYyVkRrY2ZnQ25FUV9KSERDZ0N1Wmp6Yld6ZVdvSnhQVFRhZjZEMGlLSlprblZEYnJQSmNHYTJDRmtpM0dQN0ZUSUF5VEdTbFJvVnVQTDhvM3o1MnBQYi1UT2s1bnd6djdBdUxqdllWSFFsU1lWcWNFVE9JTDhITjU0dmJSQkRrR2N1SlNhcGlVZEpicTRaS29lUkhUaUszSERFalJLNEd2LWxKZmtvUnJXcURhb1pGOEtpUHZjbGdnR1N0bHhKMDFpMjhtd1ZPNzJsc3pWY1VDSUNDNVNYOXdKbGM?oc=5"
+    }
+   ],
+   "date": "2026-12-10T19:12:57.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
    "id": "le-web-summit-depasse-les-100-millions-d-euros-lisbonne-joue-sa-place-apres-2028",
    "title": "Le WEB SUMMIT dépasse les 100 millions d’euros, Lisbonne joue sa place après 2028",
    "url": "https://www.frenchweb.fr/breaking-news/le-web-summit-depasse-les-100-millions-d-euros-lisbonne-joue-sa-place-apres-2028/da021551-968d-406a-827e-b3a31a0be8b7?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
@@ -1393,6 +1371,33 @@
    "date": "2026-12-10T09:16:08.000Z",
    "categories": [],
    "score": 3
+  },
+  {
+   "id": "game-awards-2026-des-stars-des-surprises-et-gta-6-mp4",
+   "title": "Game Awards 2026: des stars, des surprises… Et GTA 6 !.mp4",
+   "url": "https://www.bfmtv.com/tech/replay-emissions/multijoueurs/video-game-awards-2026-des-stars-des-surprises-et-gta-6-mp4_VN-202612110765.html",
+   "summary": "Dans Multijoueurs, Melinda Davan-Soulas reçoit Olivier Bénis, journaliste chez France Inter, et Patrick Beja, podcasteur et créateur du Rendez-vous Jeux. Ils reviennent sur les Game Awards et le sacre de “GTA 6”. Une soirée marquée aussi par la présence de Lady Gaga, Keanu Reeves, The Weeknd et plein d’autres stars, mais aussi par les retours de “Bioshock”, “Star Wars: Knights of the Old Republic”",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6T2L5X4bGClEpgpmIUwyRBtnn8Q=/0x0:1280x720/800x0/images/Game-Awards-2026-des-stars-des-surprises-Et-GTA-6-mp4-2400226.jpg",
+   "sources": [
+    "BFM Tech"
+   ],
+   "articles": [
+    {
+     "source": "BFM Tech",
+     "title": "Game Awards 2026: des stars, des surprises… Et GTA 6 !.mp4",
+     "url": "https://www.bfmtv.com/tech/replay-emissions/multijoueurs/video-game-awards-2026-des-stars-des-surprises-et-gta-6-mp4_VN-202612110765.html"
+    }
+   ],
+   "brief": {
+    "essentiel": "Ils reviennent sur les Game Awards et le sacre de “GTA 6”.",
+    "points": [
+     "Une soirée marquée aussi par la présence de Lady Gaga, Keanu Reeves, The Weeknd et plein d’autres stars, mais aussi par les retours de “Bioshock”, “Star Wars: Knights of the Old Republic”"
+    ],
+    "facts": []
+   },
+   "date": "2026-12-11T17:08:06.000Z",
+   "categories": [],
+   "score": 2.9
   }
  ]
 }
