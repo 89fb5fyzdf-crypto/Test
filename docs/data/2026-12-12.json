@@ -1,11 +1,11 @@
 {
  "date": "2026-12-12",
- "generatedAt": "2026-12-12T09:51:53.959Z",
+ "generatedAt": "2026-12-12T13:52:14.750Z",
  "windowHours": 36,
  "counts": {
-  "articles": 25,
-  "raw": 57,
-  "media": 14
+  "articles": 35,
+  "raw": 84,
+  "media": 27
  },
  "scope": "fr",
  "lang": "fr",
@@ -33,7 +33,7 @@
   {
    "source": "Google News · Bpifrance startup",
    "ok": true,
-   "items": 6
+   "items": 7
   },
   {
    "source": "Google News · licorne française",
@@ -42,18 +42,18 @@
   },
   {
    "source": "Google News · Mistral AI",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "items": 43
   },
   {
    "source": "Google News · startup française levée de fonds",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "source": "Google News · Station F",
    "ok": true,
-   "items": 12
+   "items": 11
   },
   {
    "source": "Journal du Net",
@@ -63,7 +63,7 @@
   {
    "source": "L'Usine Digitale",
    "ok": true,
-   "items": 2
+   "items": 1
   },
   {
    "source": "Les Echos (start-up)",
@@ -100,7 +100,10 @@
    "image": "https://www.maddyness.com/app/uploads/2026/12/Emmanuel-Macron-Adopt-AI-2026-1024x597.png",
    "sources": [
     "Maddyness",
-    "Epoch Times"
+    "Epoch Times",
+    "Clubic.com",
+    "Les Smartgrids",
+    "La Crème Du Gaming"
    ],
    "articles": [
     {
@@ -112,13 +115,113 @@
      "source": "Epoch Times",
      "title": "« Macron Corp » : après l'Élysée, Emmanuel Macron songerait à une carrière dans la tech à l'étranger",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX0VfX09DbnY2MGJ1VmlENnpyY0lsTktyM2xIR2tEN0hZUDhUd0RoN1lKWFY1anBkZVphM3NtMUNBR2dpX19SQTFfQzdlSktMZE5aaVVZdzdZM3RHb1llOHo2eTd0bnhIbW1NNUhlR2ZnZHh4Um1md1piQTJ4UE1PUV9yODF1cklrbFR5X3FDX1ByYlcyNzNlSkhPM0g0aU9rOTViaEVpaUlsRkh0MGM4cWZvcUJVNjR0ZHJhVkFGb3NWX3o4R3NXUmtn?oc=5"
+    },
+    {
+     "source": "Clubic.com",
+     "title": "Emmanuel Macron appelle les Européens à soutenir Mistral AI",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUlFyTHgwNkF4WURIa1hSWWgyeUZ3SFEwRER1SFlRQkYwVzJXT0VUM1o1VkJKakRXajY4WlU4UDhmRlhvVEF0UUhZSHFCaElvU1E2UGlNQ3RnbVJGSUxGTFJ3SjM4MGdGNWx5a2xWNGF6RzFYTGhrVm5pR3RvUXJNS3JmSXJ6aDJ0SnBxZk5fQ1dtdzJUcXdybHZZd282WUU?oc=5"
+    },
+    {
+     "source": "Les Smartgrids",
+     "title": "Macron mise sur Mistral AI pour l’Europe",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JRmN1WWd4V2tzY2FfVmtNbjFPSWdpSW9TaTlKX1ZJR2FTRGNhZU5POWpxTmJmaVpWUjZVd2liRjluNkQwdUVna2lNdUM2UWJtaTRZRUVEQ0pMMXc1WHU4eEtuLWdxLUFkYVBzcXdLb3RZRUlS?oc=5"
+    },
+    {
+     "source": "La Crème Du Gaming",
+     "title": "Emmanuel Macron annonce une alliance de 8 géants industriels européens pour gagner la course à l'intelligence artificielle",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdG5vcTdOelhnQkVEUnFmS1R1X0R4YU9oWnN0OXJWb2xZUWNyNG5pM2JTZlUzWXZrQ1pscnYxWGhJOWhOY0JVV3JjcUhqMWMtQWVRNEhTRm9OZFIzQ1hVck1YWTRUakx0RVBQaUxrVTRkcHJOakRnREpiX09pVTJ4bUJwTTBoNFROc08xNWFxWXg5SU5FM1lVVFh4S3pUQTRJenk2TE93T2RBU3hQZUZqRDdZRTdTRzcyaXpjRmVNWXQxVWQ3TkRhdGxqMXRIWFI0RFNRQTZDUF9GaTM2ZVBPdGFLZHAxQnozNUNQQWphLWQ0S184UFpKMjE4VEdZb1JRMlBuMQ?oc=5"
     }
    ],
    "date": "2026-12-11T03:02:17.000Z",
    "categories": [
+    "IA",
     "Politique & écosystème"
    ],
-   "score": 9
+   "score": 20.1
+  },
+  {
+   "id": "blynt-leve-5-6-millions-d-euros-pour-apprendre-aux-agents-vocaux-le-langage-des-",
+   "title": "BLYNT lève 5,6 millions d’euros pour apprendre aux agents vocaux le langage des métiers",
+   "url": "https://www.frenchweb.fr/blynt-leve-5-6-millions-d-euros-pour-apprendre-aux-agents-vocaux-le-langage-des-metiers/900000114?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "summary": "La jeune pousse fondée par deux anciens de SONOS et l’entrepreneur Benjamin Lalanne veut permettre aux entreprises d’adapter leurs modèles de reconnaissance vocale à leur propre vocabulaire. DAPHNI mène ce tour de pré-amorçage sur un marché où les spécialistes de la transcription et les grands fournisseurs cloud proposent déjà plusieurs degrés de personnalisation.",
+   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/2ab67a7dd8691e23abfadc8566813349d09bdb2f7d703baff2f8ac17fdb63333.webp",
+   "sources": [
+    "FrenchWeb",
+    "https://www.leconseilpatrimoine.fr/",
+    "FrenchWeb.fr"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "BLYNT lève 5,6 millions d’euros pour apprendre aux agents vocaux le langage des métiers",
+     "url": "https://www.frenchweb.fr/blynt-leve-5-6-millions-d-euros-pour-apprendre-aux-agents-vocaux-le-langage-des-metiers/900000114?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+    },
+    {
+     "source": "https://www.leconseilpatrimoine.fr/",
+     "title": "Blynt : 6 M$ pour les modèles d’IA vocale",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSUdNZlA4N2pnMll5bEVUM0E2Vy1MZmFEN0pmV0M3cmVXcXdzenh1Tzl3dUpRRWlCLVRwZHc0dWFfLWlTUU5YazROUDNDNXhCZmlfVDJkNjFiaTZLYUlVOVNJbmE3NlRKU3hwYkVqbmJpSlhGUHlGUzVZaXduYVBobjlTdzVaRWdvakRYaw?oc=5"
+    },
+    {
+     "source": "FrenchWeb.fr",
+     "title": "BLYNT lève 5,6 millions d’euros pour apprendre aux agents vocaux le langage des métiers",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUFpQU1ZWSW1scGlkaWxwdEhQcG8yZ0s1NTNibHhubkVBWEk4T1hDRVlOYUgxU2NYMkxWaWVTSTd6M1NxTXhCc1kyRzVhNkdwRml5a0tMbVUxODI2X2MzTmE5ZnVHNm96YU9GN0VIVFZTR0ViTEQ5UU9NMkFySW1YbkFQelZTVGg3S1FJZC1VbDIyV3UwOWp2UHU1NUhyNzZzZkplNGdyTEg0R0tjTTlWaXFsNWxKREF0Z3IyUjgtYw?oc=5"
+    }
+   ],
+   "brief": {
+    "essentiel": "La jeune pousse fondée par deux anciens de SONOS et l’entrepreneur Benjamin Lalanne veut permettre aux entreprises d’adapter leurs modèles de reconnaissance vocale à leur propre vocabulaire.",
+    "points": [
+     "DAPHNI mène ce tour de pré-amorçage sur un marché où les spécialistes de la transcription et les grands fournisseurs cloud proposent déjà plusieurs degrés de personnalisation."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "5,6 millions d’euros"
+     },
+     {
+      "key": "round",
+      "value": "Amorçage"
+     }
+    ]
+   },
+   "date": "2026-12-11T10:23:55.000Z",
+   "categories": [
+    "Levées de fonds",
+    "IA"
+   ],
+   "score": 16.5
+  },
+  {
+   "id": "eclairion-prepare-un-data-center-d-ia-a-poulainville-ou-la-presence-de-mistral-a",
+   "title": "ÉCLAIRION prépare un data center d'IA à Poulainville, où la présence de MISTRAL AI reste à confirmer",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSUlHODhzS0ZkRS16bmJ5TlNCemROSmN1R2dxVUEtSjZZS3EwSHphTU80TXVBUEMxLU1qTUpicndlZl9oSFVCVktub1RGcWkwYzd6QUE0U3AzdnlLUzFtU040eDBSMnNzNGYwU3lOLUhoN1ZleFdnMEpvcjRMVmlMVUlrdDc4SWVvdnd3N3dqQl9NZVhuWmJ2OEsxVzdoeGVzZUo1UWhGZGIxZmFuZ0NyTmtrcVlNemc5ZDZpNGhYbWJnT0MzZ05BdHpEcVNsNjdsQzlTVw?oc=5",
+   "summary": "",
+   "sources": [
+    "lefilia.fr",
+    "Brief IA",
+    "www.lavoixdefrance.fr"
+   ],
+   "articles": [
+    {
+     "source": "lefilia.fr",
+     "title": "ÉCLAIRION prépare un data center d'IA à Poulainville, où la présence de MISTRAL AI reste à confirmer",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSUlHODhzS0ZkRS16bmJ5TlNCemROSmN1R2dxVUEtSjZZS3EwSHphTU80TXVBUEMxLU1qTUpicndlZl9oSFVCVktub1RGcWkwYzd6QUE0U3AzdnlLUzFtU040eDBSMnNzNGYwU3lOLUhoN1ZleFdnMEpvcjRMVmlMVUlrdDc4SWVvdnd3N3dqQl9NZVhuWmJ2OEsxVzdoeGVzZUo1UWhGZGIxZmFuZ0NyTmtrcVlNemc5ZDZpNGhYbWJnT0MzZ05BdHpEcVNsNjdsQzlTVw?oc=5"
+    },
+    {
+     "source": "Brief IA",
+     "title": "ÉCLAIRION prépare un centre de calcul sur la friche ŸNSECT",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeVBzelZ2RnZITUVRZzBuODhBS1QwZW1FU3Z2cUJ3V1hHV3dVWlpqZzJIRThVOVZPa21feDA2WG0tUUZNNElRblNIRG1CazIwU1dmNGJTb3BxQm5zOFB3UElXajZEb0IyYy1MMHliaWlvQXMtalB1WnJwZ3ItNTd5aktHcXA3S1V4OGF2TmZXY0VROEE?oc=5"
+    },
+    {
+     "source": "www.lavoixdefrance.fr",
+     "title": "Près d’Amiens, Éclairion veut transformer l’ancienne usine Ÿnsect en centre de calcul intensif pour l’intelligence artificielle",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUTdJbGVoS3JRMmZhYVhlOVBMcEpBdFp4dEFIcl8xRmpZLTFtTU5rWHZ4Z0lCcTBzR1hCS2FQQWNWWTRCWFhPbEMtcVVWbGVpQXhiTXBMR0tSZVhPdVFoa3dKYU9NN0poZkNWWTJaeVdmRGFiclNGdm1aYkZYRVNBNjdGUG9WcmZMc1FzTnZVV3Bza1E1LXc2V3dVaTZDWDUtMnhWd1B1LXdYbXRhekR6N2JPQWk3WEQ0X2s2WjI4dUxHNld3bFZzd3d3VmZ1NUYyY3NyZTdPWTBTQUJtUXY3cU5RQ1RMc0h4alZvM1FUT1FSUQ?oc=5"
+    }
+   ],
+   "date": "2026-12-11T05:05:10.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 10.7
   },
   {
    "id": "drones-francais-le-defi-de-l-independance-face-aux-composants-asiatiques",
@@ -149,7 +252,7 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 8.6
+   "score": 8.3
   },
   {
    "id": "les-startups-francaises-ont-leve-54-millions-d-euros-cette-semaine",
@@ -171,7 +274,70 @@
    "categories": [
     "Levées de fonds"
    ],
-   "score": 8.4
+   "score": 8
+  },
+  {
+   "id": "mistral-ai-pourrait-il-s-installer-sur-l-ancien-site-d-ynsect",
+   "title": "MISTRAL AI pourrait-il s’installer sur l’ancien site d’ŸNSECT ?",
+   "url": "https://www.frenchweb.fr/breaking-news/mistral-ai-pourrait-il-s-installer-sur-l-ancien-site-d-ynsect/426dc9c7-eb4c-4393-b5d1-f32e662c0932?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "summary": "MISTRAL AI pourrait-il s’installer sur l’ancien site d’ŸNSECT ?",
+   "image": "https://www.frenchweb.fr/breaking-news/images/r23/ai.jpg",
+   "sources": [
+    "FrenchWeb",
+    "FrenchWeb.fr"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "MISTRAL AI pourrait-il s’installer sur l’ancien site d’ŸNSECT ?",
+     "url": "https://www.frenchweb.fr/breaking-news/mistral-ai-pourrait-il-s-installer-sur-l-ancien-site-d-ynsect/426dc9c7-eb4c-4393-b5d1-f32e662c0932?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
+    },
+    {
+     "source": "FrenchWeb.fr",
+     "title": "MISTRAL AI pourrait-il s’installer sur l’ancien site d’ŸNSECT ?",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX1NyelRYR0xMME81dTREamN2R1lia1NVdGdOeHZWVEZEbHY5QmxyZ24zdkJIVHFKSlJTMGJYNzVLNU4wanhxMm52N29VWHhQcDdadjlETEU0S29iNXNDRHlfSUtUTVlVbGZnOG5oODRmOE00RjdzSE9BdXFabThxRFRmSTFBQnlVVUFPT0RuYV8zUlNpb21pQU9iazkybVh2d21nb2lFdFVZWnNaTW8tREQ3OVRZNkhTeEZGeUM2MDZqc1BCTVZoZFhJeUw2bldHb3Nz?oc=5"
+    }
+   ],
+   "date": "2026-12-11T04:40:10.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 8
+  },
+  {
+   "id": "seo-et-intelligence-artificielle-comment-l-expertise-metier-permet-de-concevoir-",
+   "title": "SEO et intelligence artificielle : comment l’expertise métier permet de concevoir ses propres outils",
+   "url": "https://www.frenchweb.fr/seo-et-intelligence-artificielle-comment-l-expertise-metier-permet-de-concevoir-ses-propres-outils/900000113?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "summary": "Longtemps réservé aux développeurs, le développement d’applications informatiques devient progressivement accessible aux experts métiers grâce à l’intelligence artificielle. Directeur SEO chez Karavel, Damien Hernandez expérimente cette évolution à travers AXIOM, un laboratoire IA auto-hébergé dans lequel il conçoit des outils d’analyse, orchestre des agents spécialisés et automatise certains proc",
+   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/6b0dd37d5099e0416af64c1aad4758a7305288514a3dd7a19b1e49f3614de91d.png",
+   "sources": [
+    "FrenchWeb",
+    "FrenchWeb.fr"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "SEO et intelligence artificielle : comment l’expertise métier permet de concevoir ses propres outils",
+     "url": "https://www.frenchweb.fr/seo-et-intelligence-artificielle-comment-l-expertise-metier-permet-de-concevoir-ses-propres-outils/900000113?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+    },
+    {
+     "source": "FrenchWeb.fr",
+     "title": "SEO et intelligence artificielle : comment l’expertise métier permet de concevoir ses propres outils",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQelBqbzhKX3VzT3BaYkFITXVwaUNVM2xZc3Zqd2JSNGRhUjBDaXNBdU9kVURQblF3cUQzb09JNGp6MjdNOUVfSENjU0x0SmpHeUZxRnZLWm1JU21oQ21YdmYtMXQ1OXJUUlQtWGY3SzVJREFJc21Demp2UGxLelNVWHNGZm9XVUcwMTNVNEJLM1JFSmU0VVUyZmZwZUttSGthUHFRb19OaXJRYk9tTDg4NUVjOUs5aUFwLU52Q1czNVE5dko1b1JfR195TjBSQQ?oc=5"
+    }
+   ],
+   "brief": {
+    "essentiel": "Longtemps réservé aux développeurs, le développement d’applications informatiques devient progressivement accessible aux experts métiers grâce à l’intelligence artificielle.",
+    "points": [
+     "Directeur SEO chez Karavel, Damien Hernandez expérimente cette évolution à travers AXIOM, un laboratoire IA auto-hébergé dans lequel il conçoit des outils d’analyse, orchestre des agents spécialisés et automatise certains proc"
+    ],
+    "facts": []
+   },
+   "date": "2026-12-11T06:17:17.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 8
   },
   {
    "id": "collecte-des-dechets-adeo-factory-rejoint-le-french-tech-bfc20",
@@ -193,7 +359,29 @@
     "Politique & écosystème",
     "Talents & nominations"
    ],
-   "score": 8.4
+   "score": 8
+  },
+  {
+   "id": "mouad-m-ghari-l-entrepreneur-marocain-qui-batit-une-licorne-de-la-defense-grace-",
+   "title": "Mouad M’Ghari, l’entrepreneur marocain qui bâtit une licorne de la défense grâce à l’IA",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLTk00SFhPN3Q1XzJJOXhKd1d4V0JYN1h2WFpNbjNwMG5GSk5mUzMxTHAwUVZmS3Buc3JiQnllMUZDTkRmQW9GNnB5SXJ4TDltaHhfNFlCR3VfZmNoT0ZtelZaclAwV3RsUi1yWnYtTWRmdmRDX2FVTThzaDA?oc=5",
+   "summary": "",
+   "sources": [
+    "Industrie du Maroc"
+   ],
+   "articles": [
+    {
+     "source": "Industrie du Maroc",
+     "title": "Mouad M’Ghari, l’entrepreneur marocain qui bâtit une licorne de la défense grâce à l’IA",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLTk00SFhPN3Q1XzJJOXhKd1d4V0JYN1h2WFpNbjNwMG5GSk5mUzMxTHAwUVZmS3Buc3JiQnllMUZDTkRmQW9GNnB5SXJ4TDltaHhfNFlCR3VfZmNoT0ZtelZaclAwV3RsUi1yWnYtTWRmdmRDX2FVTThzaDA?oc=5"
+    }
+   ],
+   "date": "2026-12-12T11:30:24.000Z",
+   "categories": [
+    "Licornes & scale-ups",
+    "IA"
+   ],
+   "score": 7.8
   },
   {
    "id": "les-dm-de-charlie-david-lisnard-le-candidat-de-la-french-tech",
@@ -214,67 +402,29 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 7.5
+   "score": 7.2
   },
   {
-   "id": "blynt-leve-5-6-millions-d-euros-pour-apprendre-aux-agents-vocaux-le-langage-des-",
-   "title": "BLYNT lève 5,6 millions d’euros pour apprendre aux agents vocaux le langage des métiers",
-   "url": "https://www.frenchweb.fr/blynt-leve-5-6-millions-d-euros-pour-apprendre-aux-agents-vocaux-le-langage-des-metiers/900000114?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "La jeune pousse fondée par deux anciens de SONOS et l’entrepreneur Benjamin Lalanne veut permettre aux entreprises d’adapter leurs modèles de reconnaissance vocale à leur propre vocabulaire. DAPHNI mène ce tour de pré-amorçage sur un marché où les spécialistes de la transcription et les grands fournisseurs cloud proposent déjà plusieurs degrés de personnalisation.",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/2ab67a7dd8691e23abfadc8566813349d09bdb2f7d703baff2f8ac17fdb63333.webp",
+   "id": "mistral-ai-les-conditions-de-la-souverainete-francaise-en-ia",
+   "title": "Mistral AI : les conditions de la souveraineté française en IA",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYV9GU1c1Nkt0b29XZWlUaFlGaDE4Nlo3RWpRNTFIQ0FpMkZib1VKWWstMEEyU29Vb1hhU1BoQkp0OWp3Z09QMHpUTkVLbDdCSnhMODkxdWE3dkpybzk2V0RaWlc1b0FJSy1KSTJIQ0ZwcTNFN2RxVFBkNW9qQVRQMVpFLVI?oc=5",
+   "summary": "",
    "sources": [
-    "FrenchWeb"
+    "laclepublique.fr"
    ],
    "articles": [
     {
-     "source": "FrenchWeb",
-     "title": "BLYNT lève 5,6 millions d’euros pour apprendre aux agents vocaux le langage des métiers",
-     "url": "https://www.frenchweb.fr/blynt-leve-5-6-millions-d-euros-pour-apprendre-aux-agents-vocaux-le-langage-des-metiers/900000114?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+     "source": "laclepublique.fr",
+     "title": "Mistral AI : les conditions de la souveraineté française en IA",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYV9GU1c1Nkt0b29XZWlUaFlGaDE4Nlo3RWpRNTFIQ0FpMkZib1VKWWstMEEyU29Vb1hhU1BoQkp0OWp3Z09QMHpUTkVLbDdCSnhMODkxdWE3dkpybzk2V0RaWlc1b0FJSy1KSTJIQ0ZwcTNFN2RxVFBkNW9qQVRQMVpFLVI?oc=5"
     }
    ],
-   "brief": {
-    "essentiel": "La jeune pousse fondée par deux anciens de SONOS et l’entrepreneur Benjamin Lalanne veut permettre aux entreprises d’adapter leurs modèles de reconnaissance vocale à leur propre vocabulaire.",
-    "points": [
-     "DAPHNI mène ce tour de pré-amorçage sur un marché où les spécialistes de la transcription et les grands fournisseurs cloud proposent déjà plusieurs degrés de personnalisation."
-    ],
-    "facts": [
-     {
-      "key": "amount",
-      "value": "5,6 millions d’euros"
-     },
-     {
-      "key": "round",
-      "value": "Amorçage"
-     }
-    ]
-   },
-   "date": "2026-12-11T10:23:55.000Z",
+   "date": "2026-12-11T10:00:37.000Z",
    "categories": [
-    "Levées de fonds"
-   ],
-   "score": 7
-  },
-  {
-   "id": "ordinateur-quantique-souverain-alice-bob-quandela-et-quobly-retenus-pour-la-proc",
-   "title": "Ordinateur quantique souverain : Alice & Bob, Quandela et Quobly retenus pour la prochaine phase, Pasqal et C12 recalés",
-   "url": "https://www.maddyness.com/2026/12/11/ordinateur-quantique-souverain-alice-bob-quandela-et-quobly-retenus-pour-la-prochaine-phase-pasqal-et-c12-recales/",
-   "summary": "Alice & Bob, Quandela et Quobly ont reçu le feu vert du ministère des Armées pour la prochaine phase de son programme Proqcima.",
-   "image": "https://www.maddyness.com/app/uploads/2025/01/Alice-et-Bob.png",
-   "sources": [
-    "Maddyness"
-   ],
-   "articles": [
-    {
-     "source": "Maddyness",
-     "title": "Ordinateur quantique souverain : Alice & Bob, Quandela et Quobly retenus pour la prochaine phase, Pasqal et C12 recalés",
-     "url": "https://www.maddyness.com/2026/12/11/ordinateur-quantique-souverain-alice-bob-quandela-et-quobly-retenus-pour-la-prochaine-phase-pasqal-et-c12-recales/"
-    }
-   ],
-   "date": "2026-12-11T17:51:40.000Z",
-   "categories": [
+    "IA",
     "Politique & écosystème"
    ],
-   "score": 6.7
+   "score": 7
   },
   {
    "id": "clair-obscur-s-offre-le-stade-de-france",
@@ -301,11 +451,55 @@
    "categories": [
     "Rachats & IPO"
    ],
-   "score": 6.7
+   "score": 6.4
   },
   {
-   "id": "delocalisations-ia-bnp-paribas-revoit-l-organisation-de-sa-banque-de-financement",
-   "title": "Délocalisations, IA : BNP Paribas revoit l'organisation de sa banque de financement et d'investissement en France",
+   "id": "ordinateur-quantique-souverain-alice-bob-quandela-et-quobly-retenus-pour-la-proc",
+   "title": "Ordinateur quantique souverain : Alice & Bob, Quandela et Quobly retenus pour la prochaine phase, Pasqal et C12 recalés",
+   "url": "https://www.maddyness.com/2026/12/11/ordinateur-quantique-souverain-alice-bob-quandela-et-quobly-retenus-pour-la-prochaine-phase-pasqal-et-c12-recales/",
+   "summary": "Alice & Bob, Quandela et Quobly ont reçu le feu vert du ministère des Armées pour la prochaine phase de son programme Proqcima.",
+   "image": "https://www.maddyness.com/app/uploads/2025/01/Alice-et-Bob.png",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "Ordinateur quantique souverain : Alice & Bob, Quandela et Quobly retenus pour la prochaine phase, Pasqal et C12 recalés",
+     "url": "https://www.maddyness.com/2026/12/11/ordinateur-quantique-souverain-alice-bob-quandela-et-quobly-retenus-pour-la-prochaine-phase-pasqal-et-c12-recales/"
+    }
+   ],
+   "date": "2026-12-11T17:51:40.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 6.3
+  },
+  {
+   "id": "intelligence-artificielle-la-souverainete-par-la-recherche",
+   "title": "Intelligence artificielle : la souveraineté par la recherche",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONVdhTlVWa0NFVHlmOHVYNElBZWR4YUN2RzRieFE2RHpfbUwweEpVVllod2F4elBPTjQtazUydFZnYnJFQUVzMEQwOWxqd0E0Z09kTUNQRS1rMXlfNmpRRVVmWEdpMDZ0OU1VNk5XcEFLblZJTXllTFNTQnU5QUZ0WHhDZlRScF9QbWhUdU5WVVc0ZHpMbW5WVkFhZjExbVFzMVFuQ19hQ1BHT1Q2ZkpmazgtU2dRUW9SY1ow?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Intelligence artificielle : la souveraineté par la recherche",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONVdhTlVWa0NFVHlmOHVYNElBZWR4YUN2RzRieFE2RHpfbUwweEpVVllod2F4elBPTjQtazUydFZnYnJFQUVzMEQwOWxqd0E0Z09kTUNQRS1rMXlfNmpRRVVmWEdpMDZ0OU1VNk5XcEFLblZJTXllTFNTQnU5QUZ0WHhDZlRScF9QbWhUdU5WVVc0ZHpMbW5WVkFhZjExbVFzMVFuQ19hQ1BHT1Q2ZkpmazgtU2dRUW9SY1ow?oc=5"
+    }
+   ],
+   "date": "2026-12-11T16:15:27.000Z",
+   "categories": [
+    "IA",
+    "Politique & écosystème"
+   ],
+   "score": 6.2
+  },
+  {
+   "id": "delocalisations-ia-bnp-paribas-lance-la-reorganisation-de-sa-banque-de-financeme",
+   "title": "Délocalisations, IA : BNP Paribas lance la réorganisation de sa banque de financement et d'investissement en France",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNSU1BOEJLR1FXRmV5Q3dMSHF6VWRCdkdVS2F1TTZRZ0FYSkEwNDd5QW5ncWhDcjNoMERKWUFEYmp5Q3RrUmZtZEFpMFpsQUhtSDRteUpySUV4MmlNNmJFS0pSNHFpVXRRU0tQNEtkR09kdy10aXZUbEN3d2duYjZ3NUx5ZmxWTXo3dk5jSmQ0WFNEaDFWUmpNb2hBaXBFdDNUOEZKS3lVOHR1RUZ3LXFWZlhHQlM4OUFUYlB6ZFRjM3EzeHZlY0dSd1pEdkRHeF8zZGRvdWh6RG1KaV9tek9hX2YwWTlPM0FDcTNaQUhEa09wQVBnOGpfZHl4OFR2TGI4a1J6Umo0MTg?oc=5",
    "summary": "",
    "sources": [
@@ -314,7 +508,7 @@
    "articles": [
     {
      "source": "Les Echos",
-     "title": "Délocalisations, IA : BNP Paribas revoit l'organisation de sa banque de financement et d'investissement en France",
+     "title": "Délocalisations, IA : BNP Paribas lance la réorganisation de sa banque de financement et d'investissement en France",
      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNSU1BOEJLR1FXRmV5Q3dMSHF6VWRCdkdVS2F1TTZRZ0FYSkEwNDd5QW5ncWhDcjNoMERKWUFEYmp5Q3RrUmZtZEFpMFpsQUhtSDRteUpySUV4MmlNNmJFS0pSNHFpVXRRU0tQNEtkR09kdy10aXZUbEN3d2duYjZ3NUx5ZmxWTXo3dk5jSmQ0WFNEaDFWUmpNb2hBaXBFdDNUOEZKS3lVOHR1RUZ3LXFWZlhHQlM4OUFUYlB6ZFRjM3EzeHZlY0dSd1pEdkRHeF8zZGRvdWh6RG1KaV9tek9hX2YwWTlPM0FDcTNaQUhEa09wQVBnOGpfZHl4OFR2TGI4a1J6Umo0MTg?oc=5"
     }
    ],
@@ -322,14 +516,13 @@
    "categories": [
     "IA"
    ],
-   "score": 6.4
+   "score": 6.1
   },
   {
    "id": "les-pays-bas-reduisent-l-etat-avec-l-ia-la-france-n-a-pas-le-temps-d-y-penser",
    "title": "Les Pays-Bas réduisent l'État avec l'IA. La France n'a pas le temps d'y penser",
    "url": "https://www.maddyness.com/2026/12/11/ia-services-publics-reforme-pays-bas-france/",
-   "summary": "IA et services publics : les Pays-Bas misent sur l'automatisation pour réduire leurs effectifs. Pourquoi la France peine-t-elle à suivre ?",
-   "image": "https://www.maddyness.com/app/uploads/2026/12/Illus-V5-94.png",
+   "summary": "",
    "sources": [
     "Maddyness"
    ],
@@ -345,6 +538,27 @@
     "IA"
    ],
    "score": 6
+  },
+  {
+   "id": "blue-origin-leve-10-milliards-de-dollars",
+   "title": "Blue Origin lève 10 milliards de dollars",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jeU5YRm9XakNwTXhrYUdSc2J2bWh0RURzM1lrVjNKcTVrY0w2NHdvMDE0cDB1YXI1aHN4UjJ0eVVwcjBqaEVCWWY4bzVNMW5qbnRmWnRDMGRhcU50U2RsTWlJQUxtSkVDb1R1M3N0alRDakE2T3VQVHQycw?oc=5",
+   "summary": "",
+   "sources": [
+    "Brief IA"
+   ],
+   "articles": [
+    {
+     "source": "Brief IA",
+     "title": "Blue Origin lève 10 milliards de dollars",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jeU5YRm9XakNwTXhrYUdSc2J2bWh0RURzM1lrVjNKcTVrY0w2NHdvMDE0cDB1YXI1aHN4UjJ0eVVwcjBqaEVCWWY4bzVNMW5qbnRmWnRDMGRhcU50U2RsTWlJQUxtSkVDb1R1M3N0alRDakE2T3VQVHQycw?oc=5"
+    }
+   ],
+   "date": "2026-12-11T20:09:05.000Z",
+   "categories": [
+    "Levées de fonds"
+   ],
+   "score": 5.5
   },
   {
    "id": "c-est-vraiment-un-truc-d-ovni-la-nouvel-ere-des-levees-de-fonds-d-amorcage-a-100",
@@ -365,49 +579,7 @@
    "categories": [
     "Levées de fonds"
    ],
-   "score": 5.4
-  },
-  {
-   "id": "herault-tassadit-quivy-french-tech-mediterranee-passe-au-shaker-a-id",
-   "title": "Hérault - Tassadit Quivy (French Tech Méditerranée) passe au Shaker à ID",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUJEdU9nbHRYTmhlX2thUzhCRTV5UTczTjl2SEVSUU1yWlZVOW5CajRiR1hmQTdWWUFWdVg5RDV5QmZMdGtSb3FhU0JqV0t3YUhMN1pmSUd5UVFTYnc1WUI3V1A1TDB6aHdfLU9FUHNUdi1JTTZya09GSjU3aWw3Z2ZEQ2xiWjFkakp2MGZrV2dSVTZ5RXV6Nldn?oc=5",
-   "summary": "",
-   "sources": [
-    "La Lettre M"
-   ],
-   "articles": [
-    {
-     "source": "La Lettre M",
-     "title": "Hérault - Tassadit Quivy (French Tech Méditerranée) passe au Shaker à ID",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUJEdU9nbHRYTmhlX2thUzhCRTV5UTczTjl2SEVSUU1yWlZVOW5CajRiR1hmQTdWWUFWdVg5RDV5QmZMdGtSb3FhU0JqV0t3YUhMN1pmSUd5UVFTYnc1WUI3V1A1TDB6aHdfLU9FUHNUdi1JTTZya09GSjU3aWw3Z2ZEQ2xiWjFkakp2MGZrV2dSVTZ5RXV6Nldn?oc=5"
-    }
-   ],
-   "date": "2026-12-11T13:16:10.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
-   "score": 5.3
-  },
-  {
-   "id": "sous-locations-illicites-de-hlm-une-innovation-vosgienne-distinguee-par-la-frenc",
-   "title": "Sous-locations illicites de HLM : une innovation vosgienne distinguée par la French Tech au service de la justice sociale",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPS0p2RFdLVEZlU0xlcExBM2hJSG9LNXI3VDhDc002MzJDSUxYYnNwcEdscm9vdkRXNUVwdkVYWGhfX2J5cUEtWjdOZnJ6d21RYTZ5OXYtWWRCZUVxRVVrdGpFVXc4a3VYV0FrdDRENjRSSS02NTlrMHl3anVybmQwNzRlNjdlYkVYR044cDExYWl3Q3NDYXlDU0ROcWVtSlBoanc1NUNUUG1HcUxlV1RHbWZLTG9manNiTklLZ2VtdzE3eWhUa0FNSHlfWmhaYTZUMDFTVnNDNXg4WDNrZE5CbElXVXRuQzFHcG52THBwQnJ3RnpjTDd1dQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Vosges Info"
-   ],
-   "articles": [
-    {
-     "source": "Vosges Info",
-     "title": "Sous-locations illicites de HLM : une innovation vosgienne distinguée par la French Tech au service de la justice sociale",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPS0p2RFdLVEZlU0xlcExBM2hJSG9LNXI3VDhDc002MzJDSUxYYnNwcEdscm9vdkRXNUVwdkVYWGhfX2J5cUEtWjdOZnJ6d21RYTZ5OXYtWWRCZUVxRVVrdGpFVXc4a3VYV0FrdDRENjRSSS02NTlrMHl3anVybmQwNzRlNjdlYkVYR044cDExYWl3Q3NDYXlDU0ROcWVtSlBoanc1NUNUUG1HcUxlV1RHbWZLTG9manNiTklLZ2VtdzE3eWhUa0FNSHlfWmhaYTZUMDFTVnNDNXg4WDNrZE5CbElXVXRuQzFHcG52THBwQnJ3RnpjTDd1dQ?oc=5"
-    }
-   ],
-   "date": "2026-12-11T13:21:10.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
-   "score": 5.3
+   "score": 5.1
   },
   {
    "id": "alerte-attention-aux-faux-conseillers-se-faisant-passer-pour-bpifrance-et-meille",
@@ -425,6 +597,27 @@
     }
    ],
    "date": "2026-12-11T08:00:00.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 5
+  },
+  {
+   "id": "herault-tassadit-quivy-french-tech-mediterranee-passe-au-shaker-a-id",
+   "title": "Hérault - Tassadit Quivy (French Tech Méditerranée) passe au Shaker à ID",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUJEdU9nbHRYTmhlX2thUzhCRTV5UTczTjl2SEVSUU1yWlZVOW5CajRiR1hmQTdWWUFWdVg5RDV5QmZMdGtSb3FhU0JqV0t3YUhMN1pmSUd5UVFTYnc1WUI3V1A1TDB6aHdfLU9FUHNUdi1JTTZya09GSjU3aWw3Z2ZEQ2xiWjFkakp2MGZrV2dSVTZ5RXV6Nldn?oc=5",
+   "summary": "",
+   "sources": [
+    "La Lettre M"
+   ],
+   "articles": [
+    {
+     "source": "La Lettre M",
+     "title": "Hérault - Tassadit Quivy (French Tech Méditerranée) passe au Shaker à ID",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUJEdU9nbHRYTmhlX2thUzhCRTV5UTczTjl2SEVSUU1yWlZVOW5CajRiR1hmQTdWWUFWdVg5RDV5QmZMdGtSb3FhU0JqV0t3YUhMN1pmSUd5UVFTYnc1WUI3V1A1TDB6aHdfLU9FUHNUdi1JTTZya09GSjU3aWw3Z2ZEQ2xiWjFkakp2MGZrV2dSVTZ5RXV6Nldn?oc=5"
+    }
+   ],
+   "date": "2026-12-11T13:16:10.000Z",
    "categories": [
     "Politique & écosystème"
    ],
@@ -452,76 +645,54 @@
    "score": 5
   },
   {
-   "id": "hylight-leve-13-millions-d-euros-pour-deployer-ses-dirigeables-autonomes-d-inspe",
-   "title": "HyLight lève 13 millions d’euros pour déployer ses dirigeables autonomes d’inspection",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX3JZRURVSC0tcFdLMndvbHBEb1V3VXI3OEhQc1VVQXBjaHJwUzhOWHJDaTB0ZkY1WDVDbWxjR1B5TVExcndGMW1ERGNIckVqbGd5UUl0RHptdDM3WmlwMloyQjFjT2xibjZabWRhQ2FFT2M4V3FnaHFOVnUySTJHUFBzYjlUM2FUdk0yQngyVlRORHhjN3p2TmV0Z0FIeXZ6ZlNnWjFOOTVCZ0hSa0k2MQ?oc=5",
+   "id": "sous-locations-illicites-de-hlm-une-innovation-vosgienne-distinguee-par-la-frenc",
+   "title": "Sous-locations illicites de HLM : une innovation vosgienne distinguée par la French Tech au service de la justice sociale",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPS0p2RFdLVEZlU0xlcExBM2hJSG9LNXI3VDhDc002MzJDSUxYYnNwcEdscm9vdkRXNUVwdkVYWGhfX2J5cUEtWjdOZnJ6d21RYTZ5OXYtWWRCZUVxRVVrdGpFVXc4a3VYV0FrdDRENjRSSS02NTlrMHl3anVybmQwNzRlNjdlYkVYR044cDExYWl3Q3NDYXlDU0ROcWVtSlBoanc1NUNUUG1HcUxlV1RHbWZLTG9manNiTklLZ2VtdzE3eWhUa0FNSHlfWmhaYTZUMDFTVnNDNXg4WDNrZE5CbElXVXRuQzFHcG52THBwQnJ3RnpjTDd1dQ?oc=5",
    "summary": "",
    "sources": [
-    "J'aime les Startups"
+    "Vosges Info"
    ],
    "articles": [
     {
-     "source": "J'aime les Startups",
-     "title": "HyLight lève 13 millions d’euros pour déployer ses dirigeables autonomes d’inspection",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX3JZRURVSC0tcFdLMndvbHBEb1V3VXI3OEhQc1VVQXBjaHJwUzhOWHJDaTB0ZkY1WDVDbWxjR1B5TVExcndGMW1ERGNIckVqbGd5UUl0RHptdDM3WmlwMloyQjFjT2xibjZabWRhQ2FFT2M4V3FnaHFOVnUySTJHUFBzYjlUM2FUdk0yQngyVlRORHhjN3p2TmV0Z0FIeXZ6ZlNnWjFOOTVCZ0hSa0k2MQ?oc=5"
+     "source": "Vosges Info",
+     "title": "Sous-locations illicites de HLM : une innovation vosgienne distinguée par la French Tech au service de la justice sociale",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPS0p2RFdLVEZlU0xlcExBM2hJSG9LNXI3VDhDc002MzJDSUxYYnNwcEdscm9vdkRXNUVwdkVYWGhfX2J5cUEtWjdOZnJ6d21RYTZ5OXYtWWRCZUVxRVVrdGpFVXc4a3VYV0FrdDRENjRSSS02NTlrMHl3anVybmQwNzRlNjdlYkVYR044cDExYWl3Q3NDYXlDU0ROcWVtSlBoanc1NUNUUG1HcUxlV1RHbWZLTG9manNiTklLZ2VtdzE3eWhUa0FNSHlfWmhaYTZUMDFTVnNDNXg4WDNrZE5CbElXVXRuQzFHcG52THBwQnJ3RnpjTDd1dQ?oc=5"
     }
    ],
-   "date": "2026-12-11T02:54:02.000Z",
+   "date": "2026-12-11T13:21:10.000Z",
    "categories": [
-    "Levées de fonds"
+    "Politique & écosystème"
    ],
    "score": 5
   },
   {
-   "id": "seo-et-intelligence-artificielle-comment-l-expertise-metier-permet-de-concevoir-",
-   "title": "SEO et intelligence artificielle : comment l’expertise métier permet de concevoir ses propres outils",
-   "url": "https://www.frenchweb.fr/seo-et-intelligence-artificielle-comment-l-expertise-metier-permet-de-concevoir-ses-propres-outils/900000113?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Longtemps réservé aux développeurs, le développement d’applications informatiques devient progressivement accessible aux experts métiers grâce à l’intelligence artificielle. Directeur SEO chez Karavel, Damien Hernandez expérimente cette évolution à travers AXIOM, un laboratoire IA auto-hébergé dans lequel il conçoit des outils d’analyse, orchestre des agents spécialisés et automatise certains proc",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/6b0dd37d5099e0416af64c1aad4758a7305288514a3dd7a19b1e49f3614de91d.png",
+   "id": "nous-avons-passe-un-mois-avec-le-moflin-le-robot-hamster-mignon-et-tout-doux-de-",
+   "title": "Nous avons passé un mois avec le Moflin, le robot hamster mignon et tout doux de Casio, pensé comme un \"soutien émotionnel\" avec une touche d’IA",
+   "url": "https://www.bfmtv.com/tech/tests/nous-avons-passe-un-mois-avec-le-moflin-le-robot-hamster-mignon-et-tout-doux-de-casio-pense-comme-un-soutien-emotionnel-avec-une-touche-d-ia_AV-202612120173.html",
+   "summary": "Venu du Japon, le Moflin débarque en France et en Allemagne pour les fêtes de fin d'année. Vendu 400 euros, il cherche à se démarquer des jouets IA basiques en étant aussi un support émotionnel, qui veut voir loin en évitant les critiques. Doux et mignon, vaut-il son prix?",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/5Kn8q5O7g-OVuGFM1e3ocEM6RWU=/4x120:1188x786/800x0/images/Le-Moflin-de-Casio-2398012.jpg",
    "sources": [
-    "FrenchWeb"
+    "BFM Tech"
    ],
    "articles": [
     {
-     "source": "FrenchWeb",
-     "title": "SEO et intelligence artificielle : comment l’expertise métier permet de concevoir ses propres outils",
-     "url": "https://www.frenchweb.fr/seo-et-intelligence-artificielle-comment-l-expertise-metier-permet-de-concevoir-ses-propres-outils/900000113?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+     "source": "BFM Tech",
+     "title": "Nous avons passé un mois avec le Moflin, le robot hamster mignon et tout doux de Casio, pensé comme un \"soutien émotionnel\" avec une touche d’IA",
+     "url": "https://www.bfmtv.com/tech/tests/nous-avons-passe-un-mois-avec-le-moflin-le-robot-hamster-mignon-et-tout-doux-de-casio-pense-comme-un-soutien-emotionnel-avec-une-touche-d-ia_AV-202612120173.html"
     }
    ],
    "brief": {
-    "essentiel": "Longtemps réservé aux développeurs, le développement d’applications informatiques devient progressivement accessible aux experts métiers grâce à l’intelligence artificielle.",
+    "essentiel": "Venu du Japon, le Moflin débarque en France et en Allemagne pour les fêtes de fin d'année.",
     "points": [
-     "Directeur SEO chez Karavel, Damien Hernandez expérimente cette évolution à travers AXIOM, un laboratoire IA auto-hébergé dans lequel il conçoit des outils d’analyse, orchestre des agents spécialisés et automatise certains proc"
+     "Vendu 400 euros, il cherche à se démarquer des jouets IA basiques en étant aussi un support émotionnel, qui veut voir loin en évitant les critiques."
     ],
     "facts": []
    },
-   "date": "2026-12-11T06:17:17.000Z",
+   "date": "2026-12-12T12:39:31.000Z",
    "categories": [
     "IA"
    ],
-   "score": 5
-  },
-  {
-   "id": "mistral-ai-pourrait-il-s-installer-sur-l-ancien-site-d-ynsect",
-   "title": "MISTRAL AI pourrait-il s’installer sur l’ancien site d’ŸNSECT ?",
-   "url": "https://www.frenchweb.fr/breaking-news/mistral-ai-pourrait-il-s-installer-sur-l-ancien-site-d-ynsect/426dc9c7-eb4c-4393-b5d1-f32e662c0932?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "summary": "MISTRAL AI pourrait-il s’installer sur l’ancien site d’ŸNSECT ?",
-   "image": "https://www.frenchweb.fr/breaking-news/images/r23/ai.jpg",
-   "sources": [
-    "FrenchWeb"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "MISTRAL AI pourrait-il s’installer sur l’ancien site d’ŸNSECT ?",
-     "url": "https://www.frenchweb.fr/breaking-news/mistral-ai-pourrait-il-s-installer-sur-l-ancien-site-d-ynsect/426dc9c7-eb4c-4393-b5d1-f32e662c0932?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
-    }
-   ],
-   "date": "2026-12-11T04:40:10.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 5
+   "score": 4.9
   },
   {
    "id": "dubai-l-emirat-du-golfe-gagne-par-la-fievre-de-l-ia-agentique",
@@ -542,28 +713,28 @@
    "categories": [
     "IA"
    ],
-   "score": 4.8
+   "score": 4.5
   },
   {
-   "id": "lana-nova-the-unicorn-au-theatre-bo-saint-martin-2027-billets",
-   "title": "Lana Nova - The Unicorn au Théâtre BO Saint-Martin 2027 | billets",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVd3SUVrVDI0TzI3OFQtSzRYbVJpLW1uUHZMUVpfWTgwRnJhOURGZWt1M2syMXFTYnV0VVhoV25EQnVxRzBXcmFqNERmbUJnN0N6U0NzR21BdlhxV0ZMS1JWa3RvSjFfaUZBOGpIRjBSemgyZ0F4T1ZnRDFsYkVBQ3RfUVA0X2l4WC1r?oc=5",
+   "id": "odoo-premiere-decacorne-belge-pilotee-depuis-le-brabant-wallon",
+   "title": "Odoo, première décacorne belge, pilotée depuis le Brabant wallon",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUzVydDVwR2UtbkFwaWpEVDQ1alYtNTFBWnBsZndWZk1qUEZfUGxYel8xZmw0T2NaRDlOSVp2eDN4S2JfN3h6R2h5TDZUTFEzT24wZ1VsQ05ZMWRiTEgyYjA4YXFFZHlKclNlUWZibEJiWjV4ZDdVX1k0aFE3VnowTEdyRG90LVJiVWJ5OFhLQktRRTdrMmE5MkRjRXJxbkNKV0E?oc=5",
    "summary": "",
    "sources": [
-    "jds.fr"
+    "Solutions-Numeriques"
    ],
    "articles": [
     {
-     "source": "jds.fr",
-     "title": "Lana Nova - The Unicorn au Théâtre BO Saint-Martin 2027 | billets",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVd3SUVrVDI0TzI3OFQtSzRYbVJpLW1uUHZMUVpfWTgwRnJhOURGZWt1M2syMXFTYnV0VVhoV25EQnVxRzBXcmFqNERmbUJnN0N6U0NzR21BdlhxV0ZMS1JWa3RvSjFfaUZBOGpIRjBSemgyZ0F4T1ZnRDFsYkVBQ3RfUVA0X2l4WC1r?oc=5"
+     "source": "Solutions-Numeriques",
+     "title": "Odoo, première décacorne belge, pilotée depuis le Brabant wallon",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUzVydDVwR2UtbkFwaWpEVDQ1alYtNTFBWnBsZndWZk1qUEZfUGxYel8xZmw0T2NaRDlOSVp2eDN4S2JfN3h6R2h5TDZUTFEzT24wZ1VsQ05ZMWRiTEgyYjA4YXFFZHlKclNlUWZibEJiWjV4ZDdVX1k0aFE3VnowTEdyRG90LVJiVWJ5OFhLQktRRTdrMmE5MkRjRXJxbkNKV0E?oc=5"
     }
    ],
-   "date": "2026-12-10T23:34:10.000Z",
+   "date": "2026-12-11T16:44:57.000Z",
    "categories": [
     "Licornes & scale-ups"
    ],
-   "score": 4
+   "score": 4.2
   },
   {
    "id": "les-salaires-augmentent-d-au-moins-20-dans-ce-secteur-et-il-recrute-encore-parto",
@@ -593,25 +764,25 @@
    "score": 4
   },
   {
-   "id": "j-ai-encore-du-mal-a-y-croire-basee-en-pays-bigouden-la-start-up-glaz-propulsee-",
-   "title": "« J’ai encore du mal à y croire » : basée en Pays bigouden, la start-up Glaz propulsée sur le devant de la scène tech nationale",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOVlMzNlVudlJOMnhUblEwQTBBZWszOFhJWGg3VE1BYXEwemNDSmZoZkxDTF9CSmRIQXJrLWJwVjNBdk5QMHJYZWttY1RUTlVtWl9pYmFtS0M2amlWUHpSTUphcWVJNGxHYi1SX2FXeklqR3JiT0U2ODFONERIRjFfUXBfcWk0aFhfZWlMU2ZjMUkyVUlKdkM4eGoyVUpqNVVZT0hETy1waksyMnQySnU2dXlQRGpHbEs5UkY5UWdVWkthU3BnMUJWXzJUNHUzLVM0R0MwZ1hSVzJwMDZzTDRIbS1CYklSVDU3QkdKSUlvUFl5b0phN3MtV2N1TGZNNzBMRW1JeThKX3Y1c2VjLUVUcjRIM25ZQQ?oc=5",
+   "id": "les-europeens-appeles-a-renforcer-leur-cooperation-dans-l-ia-president-francais",
+   "title": "Les Européens appelés à renforcer leur coopération dans l’IA (Président français)",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaHhSY2Y2ZGFCSmJqbzdQMjgtdUlkOTM4VXg3b2c4dEVreF9QQ3RxT1dfQUJEUnRJUkFoMnFtZm9WZXladm9GV2RyN3RKWHZTN3hVNW5Tb25aaEloSjVXaHEydVpkWGlBV1FOTUxZNmEza0czM1VCa3lVVnBNWG1IQl9QYjhSamR3WHM2Y0JjN2lwMUI3TDU5OEVZSTB1amkwTFl3bm5ZeGg?oc=5",
    "summary": "",
    "sources": [
-    "Le Télégramme"
+    "ACP | Agence Congolaise de Presse"
    ],
    "articles": [
     {
-     "source": "Le Télégramme",
-     "title": "« J’ai encore du mal à y croire » : basée en Pays bigouden, la start-up Glaz propulsée sur le devant de la scène tech nationale",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOVlMzNlVudlJOMnhUblEwQTBBZWszOFhJWGg3VE1BYXEwemNDSmZoZkxDTF9CSmRIQXJrLWJwVjNBdk5QMHJYZWttY1RUTlVtWl9pYmFtS0M2amlWUHpSTUphcWVJNGxHYi1SX2FXeklqR3JiT0U2ODFONERIRjFfUXBfcWk0aFhfZWlMU2ZjMUkyVUlKdkM4eGoyVUpqNVVZT0hETy1waksyMnQySnU2dXlQRGpHbEs5UkY5UWdVWkthU3BnMUJWXzJUNHUzLVM0R0MwZ1hSVzJwMDZzTDRIbS1CYklSVDU3QkdKSUlvUFl5b0phN3MtV2N1TGZNNzBMRW1JeThKX3Y1c2VjLUVUcjRIM25ZQQ?oc=5"
+     "source": "ACP | Agence Congolaise de Presse",
+     "title": "Les Européens appelés à renforcer leur coopération dans l’IA (Président français)",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaHhSY2Y2ZGFCSmJqbzdQMjgtdUlkOTM4VXg3b2c4dEVreF9QQ3RxT1dfQUJEUnRJUkFoMnFtZm9WZXladm9GV2RyN3RKWHZTN3hVNW5Tb25aaEloSjVXaHEydVpkWGlBV1FOTUxZNmEza0czM1VCa3lVVnBNWG1IQl9QYjhSamR3WHM2Y0JjN2lwMUI3TDU5OEVZSTB1amkwTFl3bm5ZeGg?oc=5"
     }
    ],
-   "date": "2026-12-11T17:00:03.000Z",
+   "date": "2026-12-11T12:28:00.000Z",
    "categories": [
     "IA"
    ],
-   "score": 3.6
+   "score": 4
   },
   {
    "id": "la-croissance-des-ventes-a-ete-superieure-de-69-chez-les-enseignes-dotees-d-ia-p",
@@ -632,7 +803,112 @@
    "categories": [
     "IA"
    ],
-   "score": 3.6
+   "score": 3.3
+  },
+  {
+   "id": "j-ai-encore-du-mal-a-y-croire-basee-en-pays-bigouden-la-start-up-glaz-propulsee-",
+   "title": "« J’ai encore du mal à y croire » : basée en Pays bigouden, la start-up Glaz propulsée sur le devant de la scène tech nationale",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOVlMzNlVudlJOMnhUblEwQTBBZWszOFhJWGg3VE1BYXEwemNDSmZoZkxDTF9CSmRIQXJrLWJwVjNBdk5QMHJYZWttY1RUTlVtWl9pYmFtS0M2amlWUHpSTUphcWVJNGxHYi1SX2FXeklqR3JiT0U2ODFONERIRjFfUXBfcWk0aFhfZWlMU2ZjMUkyVUlKdkM4eGoyVUpqNVVZT0hETy1waksyMnQySnU2dXlQRGpHbEs5UkY5UWdVWkthU3BnMUJWXzJUNHUzLVM0R0MwZ1hSVzJwMDZzTDRIbS1CYklSVDU3QkdKSUlvUFl5b0phN3MtV2N1TGZNNzBMRW1JeThKX3Y1c2VjLUVUcjRIM25ZQQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Le Télégramme"
+   ],
+   "articles": [
+    {
+     "source": "Le Télégramme",
+     "title": "« J’ai encore du mal à y croire » : basée en Pays bigouden, la start-up Glaz propulsée sur le devant de la scène tech nationale",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOVlMzNlVudlJOMnhUblEwQTBBZWszOFhJWGg3VE1BYXEwemNDSmZoZkxDTF9CSmRIQXJrLWJwVjNBdk5QMHJYZWttY1RUTlVtWl9pYmFtS0M2amlWUHpSTUphcWVJNGxHYi1SX2FXeklqR3JiT0U2ODFONERIRjFfUXBfcWk0aFhfZWlMU2ZjMUkyVUlKdkM4eGoyVUpqNVVZT0hETy1waksyMnQySnU2dXlQRGpHbEs5UkY5UWdVWkthU3BnMUJWXzJUNHUzLVM0R0MwZ1hSVzJwMDZzTDRIbS1CYklSVDU3QkdKSUlvUFl5b0phN3MtV2N1TGZNNzBMRW1JeThKX3Y1c2VjLUVUcjRIM25ZQQ?oc=5"
+    }
+   ],
+   "date": "2026-12-11T17:00:03.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.3
+  },
+  {
+   "id": "clement-baccar-devient-chief-data-ai-officer-de-cma-media",
+   "title": "Clément Baccar devient Chief Data & AI Officer de CMA Media",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPREN2ekdGeXZpeFk2Z0g3SmFvbmVfV0RrZDZ1LXFjOW40ekUxRjNDbTFUSmJ1UGlldDhYa3dERGZiQ0pJNHl6UTJyR2NBYW9EOTJ6TnNwNHYyMHlGaEQzWmM1OVpXYWV1U094bjcxU2VIaTlNWE9UR0x2UTVxOTRnU0FhZXBmQmNfY25vY0dGVXlCZkdaRU14NDZCRHhMSzBvYmJXNFV4NHUtSEZ3NmJyWWJxalNId0oxTm1hZjhQWXFCQUFBNXkteUZXWQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Alliancy"
+   ],
+   "articles": [
+    {
+     "source": "Alliancy",
+     "title": "Clément Baccar devient Chief Data & AI Officer de CMA Media",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPREN2ekdGeXZpeFk2Z0g3SmFvbmVfV0RrZDZ1LXFjOW40ekUxRjNDbTFUSmJ1UGlldDhYa3dERGZiQ0pJNHl6UTJyR2NBYW9EOTJ6TnNwNHYyMHlGaEQzWmM1OVpXYWV1U094bjcxU2VIaTlNWE9UR0x2UTVxOTRnU0FhZXBmQmNfY25vY0dGVXlCZkdaRU14NDZCRHhMSzBvYmJXNFV4NHUtSEZ3NmJyWWJxalNId0oxTm1hZjhQWXFCQUFBNXkteUZXWQ?oc=5"
+    }
+   ],
+   "date": "2026-12-11T15:23:23.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.1
+  },
+  {
+   "id": "les-ai-swing-states-ces-pays-qui-ont-leur-carte-a-jouer-dans-l-ia-entre-les-etat",
+   "title": "Les « AI swing states », ces pays qui ont leur carte à jouer dans l'IA entre les Etats-Unis et la Chine",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPc1lLNnR3LUxwb3NuWnJEMXRlNmhWaDR1Z056WWd3UkR3djNfS0t3VEFNbm5iQ2ttSkItVGk0UVFrYUx2Z3E1YWtMQzV5ZkxyUVlrdVcyOUMtOTU3YldzVHRzTjVmckNNbmwtYzlPZUJibjlkRlM1YnJwSWtpWGVJYXQyblZzR3hzMzlIUnFTckU2enV4YVNoM19PSDZmS1FudXJmcEZtYko2c1lvNURTekpYZTJYeVlEYURVVHpuZng1WHJOUDdZbXRqcHcxYzlyR3ZTbmJmLVdKOUU3clNpNW0yaTc?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Les « AI swing states », ces pays qui ont leur carte à jouer dans l'IA entre les Etats-Unis et la Chine",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPc1lLNnR3LUxwb3NuWnJEMXRlNmhWaDR1Z056WWd3UkR3djNfS0t3VEFNbm5iQ2ttSkItVGk0UVFrYUx2Z3E1YWtMQzV5ZkxyUVlrdVcyOUMtOTU3YldzVHRzTjVmckNNbmwtYzlPZUJibjlkRlM1YnJwSWtpWGVJYXQyblZzR3hzMzlIUnFTckU2enV4YVNoM19PSDZmS1FudXJmcEZtYko2c1lvNURTekpYZTJYeVlEYURVVHpuZng1WHJOUDdZbXRqcHcxYzlyR3ZTbmJmLVdKOUU3clNpNW0yaTc?oc=5"
+    }
+   ],
+   "date": "2026-12-11T14:52:15.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.1
+  },
+  {
+   "id": "crashtral-alors-qu-on-se-focalisait-sur-son-chat-grand-public-mistral-preparait-",
+   "title": "Crashtral : alors qu'on se focalisait sur son chat grand public, Mistral préparait son offensive industrielle",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ2NJZmVhbjQ3SnNPbm43VGlXeC10SXZreGxLblozdFQtXy1CQ3ZHOU5FZUI3RnpYVGJ6RVVzSGhNM0FfaVlnNTVnRURseXpScF9IZnFyam1BWi10dWlQUGZVUnJRVDBhWk5JOXhpZUZ3NGl3TXJiUW9VR2FQbUp1d2dtXzBMVUJoSUYzNjNHbjUtNGsxTjBxNFRSZDdaSDNtajRSOE5yNTB5N1RDSjlRWFd5TUdiczVoblZwQ0Jod1NkNkRkUU5lUERFdEVMMEk0cXF2UTl4dW4xN0ZkU1FZ?oc=5",
+   "summary": "",
+   "sources": [
+    "Atlantico"
+   ],
+   "articles": [
+    {
+     "source": "Atlantico",
+     "title": "Crashtral : alors qu'on se focalisait sur son chat grand public, Mistral préparait son offensive industrielle",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ2NJZmVhbjQ3SnNPbm43VGlXeC10SXZreGxLblozdFQtXy1CQ3ZHOU5FZUI3RnpYVGJ6RVVzSGhNM0FfaVlnNTVnRURseXpScF9IZnFyam1BWi10dWlQUGZVUnJRVDBhWk5JOXhpZUZ3NGl3TXJiUW9VR2FQbUp1d2dtXzBMVUJoSUYzNjNHbjUtNGsxTjBxNFRSZDdaSDNtajRSOE5yNTB5N1RDSjlRWFd5TUdiczVoblZwQ0Jod1NkNkRkUU5lUERFdEVMMEk0cXF2UTl4dW4xN0ZkU1FZ?oc=5"
+    }
+   ],
+   "date": "2026-12-11T09:10:31.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
+   "id": "au-revoir-claude-code-mes-premiers-pas-avec-mistral-vibe",
+   "title": "Au revoir Claude Code ? Mes premiers pas avec Mistral Vibe",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdm9aZUJqQVQtX0ZTZUx2bWRtWlcyS2ZUa2ZFN1NGaEJEcVNpWnoyOURGM0xFUTlsck10YW1fRG1WbklpZkg2eUNxMmd1elVaOVQ5OWtqai1ZTThvQUtsZ2ZrOHdaT2xROTJGYkQyaExfLUV4ZlhMQnB6RGxnbE13dWhSTEE0RElfM2FR?oc=5",
+   "summary": "",
+   "sources": [
+    "HackerNoon"
+   ],
+   "articles": [
+    {
+     "source": "HackerNoon",
+     "title": "Au revoir Claude Code ? Mes premiers pas avec Mistral Vibe",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdm9aZUJqQVQtX0ZTZUx2bWRtWlcyS2ZUa2ZFN1NGaEJEcVNpWnoyOURGM0xFUTlsck10YW1fRG1WbklpZkg2eUNxMmd1elVaOVQ5OWtqai1ZTThvQUtsZ2ZrOHdaT2xROTJGYkQyaExfLUV4ZlhMQnB6RGxnbE13dWhSTEE0RElfM2FR?oc=5"
+    }
+   ],
+   "date": "2026-12-11T09:24:34.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
   },
   {
    "id": "ovhcloud-retrouve-le-sbf-120-m6-en-sort",
@@ -679,7 +955,7 @@
    },
    "date": "2026-12-11T17:08:06.000Z",
    "categories": [],
-   "score": 1.7
+   "score": 1.3
   }
  ]
 }
