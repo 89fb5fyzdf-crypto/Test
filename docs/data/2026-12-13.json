@@ -1,11 +1,11 @@
 {
  "date": "2026-12-13",
- "generatedAt": "2026-12-13T13:55:19.962Z",
+ "generatedAt": "2026-12-13T18:20:49.025Z",
  "windowHours": 36,
  "counts": {
-  "articles": 16,
-  "raw": 46,
-  "media": 14
+  "articles": 18,
+  "raw": 58,
+  "media": 18
  },
  "scope": "fr",
  "lang": "fr",
@@ -28,32 +28,32 @@
   {
    "source": "Google News · \"French Tech\"",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "source": "Google News · Bpifrance startup",
    "ok": true,
-   "items": 2
+   "items": 0
   },
   {
    "source": "Google News · licorne française",
    "ok": true,
-   "items": 8
+   "items": 7
   },
   {
    "source": "Google News · Mistral AI",
    "ok": true,
-   "items": 32
+   "items": 28
   },
   {
    "source": "Google News · startup française levée de fonds",
    "ok": true,
-   "items": 9
+   "items": 6
   },
   {
    "source": "Google News · Station F",
    "ok": true,
-   "items": 4
+   "items": 1
   },
   {
    "source": "Journal du Net",
@@ -68,7 +68,7 @@
   {
    "source": "Les Echos (start-up)",
    "ok": true,
-   "items": 98
+   "items": 71
   },
   {
    "source": "Maddyness",
@@ -93,6 +93,60 @@
  ],
  "items": [
   {
+   "id": "plug-baby-plug-sur-les-109-milliards-annonces-pour-l-ia-seul-le-campus-geant-de-",
+   "title": "« Plug, baby, plug » : sur les 109 milliards annoncés pour l'IA, seul le campus géant de Fouju est en chantier",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONXRYN214dVJnVkRSLU52eGtxVFJYM3ZlZzdtS1ZQSmZHb1hkOURFUmMyZzRFR1U2ZEhacGdkVnBQdGJudjBHeGJyVmdUYzlEdENLOFh3aWw5azNvczV1YmdtYlNKd1pWYlRfMWxGT19SdXFsTEdsYU4tdlZ6MDBodmtiZDZMX1hhMm41LTlHWUo1azFPRDZRNVNkN0U5ZWM5cGMxS3lKZDRuTnZjd1prQ21EUXI5ZDA?oc=5",
+   "summary": "",
+   "sources": [
+    "JeChange",
+    "www.linformatique.org"
+   ],
+   "articles": [
+    {
+     "source": "JeChange",
+     "title": "« Plug, baby, plug » : sur les 109 milliards annoncés pour l'IA, seul le campus géant de Fouju est en chantier",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONXRYN214dVJnVkRSLU52eGtxVFJYM3ZlZzdtS1ZQSmZHb1hkOURFUmMyZzRFR1U2ZEhacGdkVnBQdGJudjBHeGJyVmdUYzlEdENLOFh3aWw5azNvczV1YmdtYlNKd1pWYlRfMWxGT19SdXFsTEdsYU4tdlZ6MDBodmtiZDZMX1hhMm41LTlHWUo1azFPRDZRNVNkN0U5ZWM5cGMxS3lKZDRuTnZjd1prQ21EUXI5ZDA?oc=5"
+    },
+    {
+     "source": "www.linformatique.org",
+     "title": "Seul le campus IA de Fouju démarre parmi les 109 milliards promis",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYkNQRk5GRkFpeUlpNEpmOWF4N1NMbmdYc2kxQlowb1diaGsxQUhBdEtnenR3THZxck5hU0htUGJFcDFEOF9KSzVmUHVWUTgtbUV0RmROcGRYbnNac21BdHpWaWhrb1d2eUlpcnUwZnEyRG1ka3B6cTlTZ3laRklzVThB?oc=5"
+    }
+   ],
+   "date": "2026-12-13T12:28:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 7.7
+  },
+  {
+   "id": "mistral-ai-n-est-pas-cote-comment-positionner-des-maintenant",
+   "title": "Mistral AI n’est pas coté : comment positionner dès maintenant ?",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfMWVrZmhPMnFHZ3BQTWtab2RPZjBCWXRzcWdtam1ESXZsbmRUMzkzWkZ1QnYxcDlyeXVMVDhSbE4zVkJiaXhrQXRXV0p3Rld5LTVrUlQzSFhIYS1QWTZVdDhn?oc=5",
+   "summary": "",
+   "sources": [
+    "Bonnières Informatique",
+    "shattered.io"
+   ],
+   "articles": [
+    {
+     "source": "Bonnières Informatique",
+     "title": "Mistral AI n’est pas coté : comment positionner dès maintenant ?",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfMWVrZmhPMnFHZ3BQTWtab2RPZjBCWXRzcWdtam1ESXZsbmRUMzkzWkZ1QnYxcDlyeXVMVDhSbE4zVkJiaXhrQXRXV0p3Rld5LTVrUlQzSFhIYS1QWTZVdDhn?oc=5"
+    },
+    {
+     "source": "shattered.io",
+     "title": "Macron mise sur Mistral : 3 Md€ levés, Large 4 à 0,70 $",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOVFwTENUdkZ6YUotdnNBTzZaZUtnVnZhZlJCeGtVQ2R4ZWtFdC1JZUMwUmE1LU1YMnNWOUdpWC1TbG5Ta3Z6VkJFdkhCUzVBRjd6aU9HUjZ1dVRUQUp2ODVDLW1QQ0taM1VYellSWUNJT3VFNldGTW5yN3lrUGxEY2h4dw?oc=5"
+    }
+   ],
+   "date": "2026-12-13T03:46:35.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 7.1
+  },
+  {
    "id": "macon-quatre-entreprises-distinguees-pour-leurs-innovations-aux-trophees-french-",
    "title": "Mâcon. Quatre entreprises distinguées pour leurs innovations aux trophées French Tech",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGNFSWM5WE5CMEcwaHVUd3JYY3ZCdFlhM1I5TEYxak9fQlNxV3pqZ3I5TjhIVEdnUHJrekVQZGpTdWRjdXFJajVBX3I0TTE0T09ZYlh2RkFvSU41VmlwaHZoelpxUWRPb2cxOUNtOElqY2RtZ3BTcF9QX3lfbVZsVkZIdkdhTzhHcGFmY2tlLXJWV3Q4TWFxWE13Xzh6cHRJNWtKSVVvdjM1cVZhREFDVFVFTjBveU9iZUp0dkdHSmZKdE1LSVkwTFF3?oc=5",
@@ -111,28 +165,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6.3
-  },
-  {
-   "id": "jeremy-caussade-dans-lemission-french-tech-sur-bfm-business-aura-aero",
-   "title": "Jérémy Caussade dans lémission French Tech sur BFM Business. - Aura Aero",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc2FQS1NaNXU3YS1qTGpwQjllSnVhSEIzcDBDSUNjMnVZQ0tmUmViLWJKNFFNZElKSmc3SjBBenM4SmpXMVBsdXVVWS15ZzBsQkVLRlNGaGo1alVmTXc2NFpvU2x4V2VjRG5DTmNHTDJHSmJCdFRrWEhfSk85elpCOXg3UEZqVUZfaHNhOUloQVp6Uk9raFB2azIyQzNDSE1uaElN?oc=5",
-   "summary": "",
-   "sources": [
-    "Aerocontact.com"
-   ],
-   "articles": [
-    {
-     "source": "Aerocontact.com",
-     "title": "Jérémy Caussade dans lémission French Tech sur BFM Business. - Aura Aero",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc2FQS1NaNXU3YS1qTGpwQjllSnVhSEIzcDBDSUNjMnVZQ0tmUmViLWJKNFFNZElKSmc3SjBBenM4SmpXMVBsdXVVWS15ZzBsQkVLRlNGaGo1alVmTXc2NFpvU2x4V2VjRG5DTmNHTDJHSmJCdFRrWEhfSk85elpCOXg3UEZqVUZfaHNhOUloQVp6Uk9raFB2azIyQzNDSE1uaElN?oc=5"
-    }
-   ],
-   "date": "2026-12-13T03:39:52.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
-   "score": 6.1
+   "score": 6
   },
   {
    "id": "mouad-m-ghari-l-entrepreneur-marocain-qui-batit-une-licorne-de-la-defense-grace-",
@@ -155,6 +188,27 @@
     "IA"
    ],
    "score": 6
+  },
+  {
+   "id": "jeremy-caussade-dans-lemission-french-tech-sur-bfm-business-aura-aero",
+   "title": "Jérémy Caussade dans lémission French Tech sur BFM Business. - Aura Aero",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc2FQS1NaNXU3YS1qTGpwQjllSnVhSEIzcDBDSUNjMnVZQ0tmUmViLWJKNFFNZElKSmc3SjBBenM4SmpXMVBsdXVVWS15ZzBsQkVLRlNGaGo1alVmTXc2NFpvU2x4V2VjRG5DTmNHTDJHSmJCdFRrWEhfSk85elpCOXg3UEZqVUZfaHNhOUloQVp6Uk9raFB2azIyQzNDSE1uaElN?oc=5",
+   "summary": "",
+   "sources": [
+    "Aerocontact.com"
+   ],
+   "articles": [
+    {
+     "source": "Aerocontact.com",
+     "title": "Jérémy Caussade dans lémission French Tech sur BFM Business. - Aura Aero",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc2FQS1NaNXU3YS1qTGpwQjllSnVhSEIzcDBDSUNjMnVZQ0tmUmViLWJKNFFNZElKSmc3SjBBenM4SmpXMVBsdXVVWS15ZzBsQkVLRlNGaGo1alVmTXc2NFpvU2x4V2VjRG5DTmNHTDJHSmJCdFRrWEhfSk85elpCOXg3UEZqVUZfaHNhOUloQVp6Uk9raFB2azIyQzNDSE1uaElN?oc=5"
+    }
+   ],
+   "date": "2026-12-13T03:39:52.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 5.8
   },
   {
    "id": "la-plupart-des-createurs-qui-ont-essaye-s-y-sont-casse-les-dents-entre-collabora",
@@ -184,7 +238,7 @@
    "categories": [
     "IA"
    ],
-   "score": 5.7
+   "score": 5.3
   },
   {
    "id": "claude-ia-en-france-gratuit-ou-pro-face-a-chatgpt-et-mistral",
@@ -192,11 +246,11 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbW1KTEFYQVJlX0s4RXlxTDBuX09zTzRYb2wtVmFEcTI5NVU0aUVPekJCdU4xOGp2ODVkanFPdTlIMks3TXQtZnZtcS1wMl91VWotZVZLR2RTRVkycEVXbEJZaE80cmdBZjJ0N21qYjZrRzh5djJQMVRtYmp5bXJkRm55ZUZFNi0wMHFaTVVydGhLTWs5SlF4MQ?oc=5",
    "summary": "",
    "sources": [
-    "www.linformatique.org"
+    "Linformatique.org"
    ],
    "articles": [
     {
-     "source": "www.linformatique.org",
+     "source": "Linformatique.org",
      "title": "Claude IA en France, gratuit ou Pro face à ChatGPT et Mistral",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbW1KTEFYQVJlX0s4RXlxTDBuX09zTzRYb2wtVmFEcTI5NVU0aUVPekJCdU4xOGp2ODVkanFPdTlIMks3TXQtZnZtcS1wMl91VWotZVZLR2RTRVkycEVXbEJZaE80cmdBZjJ0N21qYjZrRzh5djJQMVRtYmp5bXJkRm55ZUZFNi0wMHFaTVVydGhLTWs5SlF4MQ?oc=5"
     }
@@ -205,7 +259,7 @@
    "categories": [
     "IA"
    ],
-   "score": 5.6
+   "score": 5.3
   },
   {
    "id": "matchas-glaces-et-drones-autonomes-comment-ces-jeunes-geeks-de-la-deftech-bouscu",
@@ -230,28 +284,28 @@
    ],
    "date": "2026-12-12T13:01:00.000Z",
    "categories": [],
-   "score": 5.3
+   "score": 5
   },
   {
-   "id": "plug-baby-plug-sur-les-109-milliards-annonces-pour-l-ia-seul-le-campus-geant-de-",
-   "title": "« Plug, baby, plug » : sur les 109 milliards annoncés pour l'IA, seul le campus géant de Fouju est en chantier",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONXRYN214dVJnVkRSLU52eGtxVFJYM3ZlZzdtS1ZQSmZHb1hkOURFUmMyZzRFR1U2ZEhacGdkVnBQdGJudjBHeGJyVmdUYzlEdENLOFh3aWw5azNvczV1YmdtYlNKd1pWYlRfMWxGT19SdXFsTEdsYU4tdlZ6MDBodmtiZDZMX1hhMm41LTlHWUo1azFPRDZRNVNkN0U5ZWM5cGMxS3lKZDRuTnZjd1prQ21EUXI5ZDA?oc=5",
+   "id": "brief-ia-du-dimanche-13-decembre-2026",
+   "title": "Brief IA du dimanche 13 décembre 2026",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iRkh2cTdSRW5NY0s4R1dzMjhqLWUtbDMxeGhYZ0RvZlRIX0k5RVFrbEwwaGMwOXFrS3JZUGxETXQ0UExKanV2Y3Y5VjlHRGtR?oc=5",
    "summary": "",
    "sources": [
-    "JeChange"
+    "Brief IA"
    ],
    "articles": [
     {
-     "source": "JeChange",
-     "title": "« Plug, baby, plug » : sur les 109 milliards annoncés pour l'IA, seul le campus géant de Fouju est en chantier",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONXRYN214dVJnVkRSLU52eGtxVFJYM3ZlZzdtS1ZQSmZHb1hkOURFUmMyZzRFR1U2ZEhacGdkVnBQdGJudjBHeGJyVmdUYzlEdENLOFh3aWw5azNvczV1YmdtYlNKd1pWYlRfMWxGT19SdXFsTEdsYU4tdlZ6MDBodmtiZDZMX1hhMm41LTlHWUo1azFPRDZRNVNkN0U5ZWM5cGMxS3lKZDRuTnZjd1prQ21EUXI5ZDA?oc=5"
+     "source": "Brief IA",
+     "title": "Brief IA du dimanche 13 décembre 2026",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iRkh2cTdSRW5NY0s4R1dzMjhqLWUtbDMxeGhYZ0RvZlRIX0k5RVFrbEwwaGMwOXFrS3JZUGxETXQ0UExKanV2Y3Y5VjlHRGtR?oc=5"
     }
    ],
-   "date": "2026-12-13T12:28:00.000Z",
+   "date": "2026-12-13T15:26:46.000Z",
    "categories": [
     "IA"
    ],
-   "score": 4.9
+   "score": 4.8
   },
   {
    "id": "wikipedia-ouvre-un-calendrier-de-l-avent-pour-nettoyer-ses-sources-generees-par-",
@@ -272,28 +326,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.9
-  },
-  {
-   "id": "un-hacker-interpelle-pour-avoir-pirate-le-rn-et-l-om-en-se-disant-testeur-de-sec",
-   "title": "Un hacker interpellé pour avoir piraté le RN et l'OM en se disant testeur de sécurité auprès d'une IA",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWGVkSHhyakdXVGRWV3hrQmtaSFQ3aTREaDRjRUdwTHNrdmJROUNJMkJaZElNZ2NUeXB0NXhPdFQyTzk1WmRwbG5zYVV4eDR2RzdfQmV2WTBHRF9VNHdMQmxrNjIzY3U0RXpsTEE0TlJiTG0xYlFyMktqWUVSbm1OSUNTaVBjaVJ4V09JYVFjNlg?oc=5",
-   "summary": "",
-   "sources": [
-    "Clubic.com"
-   ],
-   "articles": [
-    {
-     "source": "Clubic.com",
-     "title": "Un hacker interpellé pour avoir piraté le RN et l'OM en se disant testeur de sécurité auprès d'une IA",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWGVkSHhyakdXVGRWV3hrQmtaSFQ3aTREaDRjRUdwTHNrdmJROUNJMkJaZElNZ2NUeXB0NXhPdFQyTzk1WmRwbG5zYVV4eDR2RzdfQmV2WTBHRF9VNHdMQmxrNjIzY3U0RXpsTEE0TlJiTG0xYlFyMktqWUVSbm1OSUNTaVBjaVJ4V09JYVFjNlg?oc=5"
-    }
-   ],
-   "date": "2026-12-13T11:20:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.8
+   "score": 4.5
   },
   {
    "id": "tuteur-ia-en-maths-le-professeur-garde-un-atout",
@@ -314,28 +347,49 @@
    "categories": [
     "IA"
    ],
-   "score": 4.7
+   "score": 4.3
   },
   {
-   "id": "macron-mise-sur-mistral-3-md-leves-large-4-a-0-70",
-   "title": "Macron mise sur Mistral : 3 Md€ levés, Large 4 à 0,70 $",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOVFwTENUdkZ6YUotdnNBTzZaZUtnVnZhZlJCeGtVQ2R4ZWtFdC1JZUMwUmE1LU1YMnNWOUdpWC1TbG5Ta3Z6VkJFdkhCUzVBRjd6aU9HUjZ1dVRUQUp2ODVDLW1QQ0taM1VYellSWUNJT3VFNldGTW5yN3lrUGxEY2h4dw?oc=5",
+   "id": "ai-engineer-genai-agents-chez-storm-group",
+   "title": "AI Engineer GenAI & Agents chez STORM GROUP",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4eEhuSk9DZlBiaXgxN29wS2FySmpOT1pmVnVQTEJJR2EzM2xVc0hHSm9pdFNVVGtZb3VuRnZTMWJZSExUYVgtOVRJdHBHZHZaU1NSZHE4MHZ0THM2R2F3Q1VXVUtrTGw4ZVpyRHQ3M3AwQXVzWmd2bFpwZGc?oc=5",
    "summary": "",
    "sources": [
-    "shattered.io"
+    "Brief IA"
    ],
    "articles": [
     {
-     "source": "shattered.io",
-     "title": "Macron mise sur Mistral : 3 Md€ levés, Large 4 à 0,70 $",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOVFwTENUdkZ6YUotdnNBTzZaZUtnVnZhZlJCeGtVQ2R4ZWtFdC1JZUMwUmE1LU1YMnNWOUdpWC1TbG5Ta3Z6VkJFdkhCUzVBRjd6aU9HUjZ1dVRUQUp2ODVDLW1QQ0taM1VYellSWUNJT3VFNldGTW5yN3lrUGxEY2h4dw?oc=5"
+     "source": "Brief IA",
+     "title": "AI Engineer GenAI & Agents chez STORM GROUP",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4eEhuSk9DZlBiaXgxN29wS2FySmpOT1pmVnVQTEJJR2EzM2xVc0hHSm9pdFNVVGtZb3VuRnZTMWJZSExUYVgtOVRJdHBHZHZaU1NSZHE4MHZ0THM2R2F3Q1VXVUtrTGw4ZVpyRHQ3M3AwQXVzWmd2bFpwZGc?oc=5"
     }
    ],
-   "date": "2026-12-13T03:46:35.000Z",
+   "date": "2026-12-13T07:01:53.000Z",
    "categories": [
     "IA"
    ],
-   "score": 4.2
+   "score": 4.1
+  },
+  {
+   "id": "cloud-ce-qu-il-faut-garder-sortir-ou-souverainiser",
+   "title": "Cloud : ce qu’il faut garder, sortir… ou souverainiser",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HeVZKVjY3UllBN1dTNnh2dHRURXRvQWJCbHRuNi1XM2F3ZkF0RUw2TDRld2FiWUx5VGJHSjYwWDZLNUxTUUpzRmJuVG5UTGEyVFhLMzYzSmsxYkx1MFE4WTd4VUtPazVqYkdzSmN5N1dsS3V2LXFscEo0NU0?oc=5",
+   "summary": "",
+   "sources": [
+    "InformatiqueNews"
+   ],
+   "articles": [
+    {
+     "source": "InformatiqueNews",
+     "title": "Cloud : ce qu’il faut garder, sortir… ou souverainiser",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HeVZKVjY3UllBN1dTNnh2dHRURXRvQWJCbHRuNi1XM2F3ZkF0RUw2TDRld2FiWUx5VGJHSjYwWDZLNUxTUUpzRmJuVG5UTGEyVFhLMzYzSmsxYkx1MFE4WTd4VUtPazVqYkdzSmN5N1dsS3V2LXFscEo0NU0?oc=5"
+    }
+   ],
+   "date": "2026-12-12T14:29:39.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 4
   },
   {
    "id": "deputes-et-senateurs-ont-trouve-un-accord-sur-le-texte-nis-2",
@@ -356,7 +410,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 4.1
+   "score": 4
   },
   {
    "id": "nous-avons-passe-un-mois-avec-le-moflin-le-robot-hamster-mignon-et-tout-doux-de-",
@@ -388,27 +442,6 @@
    "score": 3
   },
   {
-   "id": "blynt-6-m-pour-les-modeles-d-ia-vocale",
-   "title": "Blynt : 6 M$ pour les modèles d’IA vocale",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSUdNZlA4N2pnMll5bEVUM0E2Vy1MZmFEN0pmV0M3cmVXcXdzenh1Tzl3dUpRRWlCLVRwZHc0dWFfLWlTUU5YazROUDNDNXhCZmlfVDJkNjFiaTZLYUlVOVNJbmE3NlRKU3hwYkVqbmJpSlhGUHlGUzVZaXduYVBobjlTdzVaRWdvakRYaw?oc=5",
-   "summary": "",
-   "sources": [
-    "https://www.leconseilpatrimoine.fr/"
-   ],
-   "articles": [
-    {
-     "source": "https://www.leconseilpatrimoine.fr/",
-     "title": "Blynt : 6 M$ pour les modèles d’IA vocale",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSUdNZlA4N2pnMll5bEVUM0E2Vy1MZmFEN0pmV0M3cmVXcXdzenh1Tzl3dUpRRWlCLVRwZHc0dWFfLWlTUU5YazROUDNDNXhCZmlfVDJkNjFiaTZLYUlVOVNJbmE3NlRKU3hwYkVqbmJpSlhGUHlGUzVZaXduYVBobjlTdzVaRWdvakRYaw?oc=5"
-    }
-   ],
-   "date": "2026-12-12T07:31:29.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3
-  },
-  {
    "id": "pres-d-amiens-eclairion-veut-transformer-l-ancienne-usine-ynsect-en-centre-de-ca",
    "title": "Près d’Amiens, Éclairion veut transformer l’ancienne usine Ÿnsect en centre de calcul intensif pour l’intelligence artificielle",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUTdJbGVoS3JRMmZhYVhlOVBMcEpBdFp4dEFIcl8xRmpZLTFtTU5rWHZ4Z0lCcTBzR1hCS2FQQWNWWTRCWFhPbEMtcVVWbGVpQXhiTXBMR0tSZVhPdVFoa3dKYU9NN0poZkNWWTJaeVdmRGFiclNGdm1aYkZYRVNBNjdGUG9WcmZMc1FzTnZVV3Bza1E1LXc2V3dVaTZDWDUtMnhWd1B1LXdYbXRhekR6N2JPQWk3WEQ0X2s2WjI4dUxHNld3bFZzd3d3VmZ1NUYyY3NyZTdPWTBTQUJtUXY3cU5RQ1RMc0h4alZvM1FUT1FSUQ?oc=5",
@@ -424,6 +457,27 @@
     }
    ],
    "date": "2026-12-12T10:29:02.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
+   "id": "comment-les-llm-americains-et-chinois-s-appuient-les-uns-sur-les-autres-cote-arc",
+   "title": "Comment les LLM américains et chinois s'appuient les uns sur les autres, côté architecture",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc2h0VXBLUDlqRFRVQTRIQmt1Mk9fUTNGSmtnbGh6al9takx1NmQwNTBJQlozV05lYjN3RkZJOXhUUVpiTks4R0JBbmV2SWNYRW41aFRyVkxIZ09EMElsTVYxNTBicDhod3dpZzR0eF9RWVhTN1IyNWd0UFhUVnppRXRQNUJRX0o3RkU4VGJFb09ZeHFBVlBUbl8xcDRJNUFJelp6OG1zWU92U2tCb19hb0dBejVvaDRia1N4bkg0X2duNEhfWFdJ?oc=5",
+   "summary": "",
+   "sources": [
+    "lefilia.fr"
+   ],
+   "articles": [
+    {
+     "source": "lefilia.fr",
+     "title": "Comment les LLM américains et chinois s'appuient les uns sur les autres, côté architecture",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc2h0VXBLUDlqRFRVQTRIQmt1Mk9fUTNGSmtnbGh6al9takx1NmQwNTBJQlozV05lYjN3RkZJOXhUUVpiTks4R0JBbmV2SWNYRW41aFRyVkxIZ09EMElsTVYxNTBicDhod3dpZzR0eF9RWVhTN1IyNWd0UFhUVnppRXRQNUJRX0o3RkU4VGJFb09ZeHFBVlBUbl8xcDRJNUFJelp6OG1zWU92U2tCb19hb0dBejVvaDRia1N4bkg0X2duNEhfWFdJ?oc=5"
+    }
+   ],
+   "date": "2026-12-12T14:25:36.000Z",
    "categories": [
     "IA"
    ],
