@@ -1,11 +1,11 @@
 {
  "date": "2026-12-14",
- "generatedAt": "2026-12-14T10:35:52.673Z",
+ "generatedAt": "2026-12-14T14:28:46.096Z",
  "windowHours": 36,
  "counts": {
-  "articles": 24,
-  "raw": 54,
-  "media": 24
+  "articles": 33,
+  "raw": 74,
+  "media": 27
  },
  "scope": "fr",
  "lang": "fr",
@@ -33,12 +33,12 @@
   {
    "source": "Google News · Bpifrance startup",
    "ok": true,
-   "items": 0
+   "items": 1
   },
   {
    "source": "Google News · licorne française",
    "ok": true,
-   "items": 8
+   "items": 5
   },
   {
    "source": "Google News · Mistral AI",
@@ -53,7 +53,7 @@
   {
    "source": "Google News · Station F",
    "ok": true,
-   "items": 0
+   "items": 1
   },
   {
    "source": "Journal du Net",
@@ -68,7 +68,7 @@
   {
    "source": "Les Echos (start-up)",
    "ok": true,
-   "items": 79
+   "items": 97
   },
   {
    "source": "Maddyness",
@@ -129,7 +129,42 @@
    "categories": [
     "IA"
    ],
-   "score": 12.9
+   "score": 12.5
+  },
+  {
+   "id": "d-audi-a-flux-pourquoi-black-forest-labs-rachete-mimic-robotics",
+   "title": "D’AUDI à FLUX, pourquoi BLACK FOREST LABS rachète MIMIC ROBOTICS",
+   "url": "https://www.frenchweb.fr/d-audi-a-flux-pourquoi-black-forest-labs-rachete-mimic-robotics/900000116?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "summary": "Crédit : BLACK FOREST LABS Accès réservé — consultez les conditions sur FrenchWeb Chez AUDI, les robots de MIMIC ROBOTICS ont été mis à l’épreuve sur des tâches de manipulation de pièces souples, difficiles à automatiser lorsque les variantes se multiplient. En rachetant la start-up zurichoise, le laboratoire allemand derrière les modèles d’image et de vidéo FLUX veut réduire le coût d’apprentissa",
+   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/9bf1abd8aa8cdf793dad7371cf735021edc04fc35acf43e2f3815d96d3d91421.webp",
+   "sources": [
+    "FrenchWeb",
+    "FrenchWeb.fr"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "D’AUDI à FLUX, pourquoi BLACK FOREST LABS rachète MIMIC ROBOTICS",
+     "url": "https://www.frenchweb.fr/d-audi-a-flux-pourquoi-black-forest-labs-rachete-mimic-robotics/900000116?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+    },
+    {
+     "source": "FrenchWeb.fr",
+     "title": "D’AUDI à FLUX, pourquoi BLACK FOREST LABS rachète MIMIC ROBOTICS",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ3prSmtVcHhxRnNlcm5PNERMT3hqS1l1UnBVLVY1NWNRc290VGVsRDQwVS1hdHZ2cjRRdmZGelJrOUFUc3VMTUQ3QXBCeVBMR3FweVZSdHI3emFBaG5lRkFVa2hwaXIwSkgwRUpUXzdBLXZjR01aVlFxLUt1R2VZcFdiUXA4SzItZnVZQzhZdk4zTmp2dnlpaTdkVGZTQVE?oc=5"
+    }
+   ],
+   "brief": {
+    "essentiel": "Crédit : BLACK FOREST LABS Accès réservé — consultez les conditions sur FrenchWeb Chez AUDI, les robots de MIMIC ROBOTICS ont été mis à l’épreuve sur des tâches de manipulation de pièces souples, difficiles à automatiser lorsque les variantes se multiplient.",
+    "points": [
+     "En rachetant la start-up zurichoise, le laboratoire allemand derrière les modèles d’image et de vidéo FLUX veut réduire le coût d’apprentissa"
+    ],
+    "facts": []
+   },
+   "date": "2026-12-14T13:46:09.000Z",
+   "categories": [
+    "Rachats & IPO"
+   ],
+   "score": 11.9
   },
   {
    "id": "presidentielle-2027-pourquoi-la-france-de-marine-le-pen-ne-serait-pas-l-italie-d",
@@ -150,7 +185,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 8.6
+   "score": 8.3
   },
   {
    "id": "zainar-leve-190-millions-de-dollars-la-licorne-a-3-5-milliards-qui-veut-donner-a",
@@ -172,7 +207,103 @@
     "Levées de fonds",
     "Licornes & scale-ups"
    ],
-   "score": 8.3
+   "score": 8
+  },
+  {
+   "id": "capitaux-talents-confiance-trois-priorites-s-imposent-pour-que-l-ia-francaise-gr",
+   "title": "Capitaux, talents, confiance… « Trois priorités s'imposent » pour que l'IA française grandisse en France",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNN2RfNnhwMFBSQ1pXTHhsaE50Ym42LUtYbUY0TnNRa1R4Tkg0RExXVnl0OEcxQlJzTW1oUnczRTdEbHVndTFvcVVja1JLdUJmcmI2d1V5RWhhd1hJbUo1Ui1RTmEtNWlqc1NWWk9MTmF6MXhVQ3hBcU9TS0Nic0ZQY3JoSHNLNXowSTd5SGhLN2VBa19LSV9lS215aEpsNTFrYXdheXZCTUtVaDJfU3lTeHRCNzRYM0RvRmdrdVJ1M0s0Vks4cXZPWkVSM1Z4TEtZcFp3X3RSTXRTNGhkWGdFZA?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Capitaux, talents, confiance… « Trois priorités s'imposent » pour que l'IA française grandisse en France",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNN2RfNnhwMFBSQ1pXTHhsaE50Ym42LUtYbUY0TnNRa1R4Tkg0RExXVnl0OEcxQlJzTW1oUnczRTdEbHVndTFvcVVja1JLdUJmcmI2d1V5RWhhd1hJbUo1Ui1RTmEtNWlqc1NWWk9MTmF6MXhVQ3hBcU9TS0Nic0ZQY3JoSHNLNXowSTd5SGhLN2VBa19LSV9lS215aEpsNTFrYXdheXZCTUtVaDJfU3lTeHRCNzRYM0RvRmdrdVJ1M0s0Vks4cXZPWkVSM1Z4TEtZcFp3X3RSTXRTNGhkWGdFZA?oc=5"
+    }
+   ],
+   "date": "2026-12-14T13:15:09.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 7.9
+  },
+  {
+   "id": "j-ai-toujours-su-que-je-monterais-mon-entreprise-cette-finaliste-du-meilleur-pat",
+   "title": "« J'ai toujours su que je monterais mon entreprise » : cette finaliste du Meilleur Pâtissier ouvre un atelier à Paris",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPMHY4dE9nWXRZbU1aNnZzWGlqYzlxT2xUdWJsTEh6UWJVNHdZMVpyNEpLRGJMZ1YzendyRTFxT25rRXdaZV9tU2g2QmRpelg0dTVQbkNNQURlQ2wyWDRRTTNvZTBGMnBrT1VxX05jTWF6ZGgwZEQybFRYMFZtYW5ieVhZcDBuZ0lNaFhtUm9QYWdmemw1b1ZDSmlsOUowVVptZmFwb2NWa1Y3am5uamhic1dPZlh4MEJUcUNpNVA3NmpWWDk3a0NYYlVmRDBfWFVIOVBWemNoaVVveTBNQ2ZYYlk5cnRwZl82Slo3OVltVFY3cEVXcUhWRjlrWjcxN0pwOUpEcnFUTW9yLTUtVUlHeG5OSDZBV3hONlpnbzl3VQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "« J'ai toujours su que je monterais mon entreprise » : cette finaliste du Meilleur Pâtissier ouvre un atelier à Paris",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPMHY4dE9nWXRZbU1aNnZzWGlqYzlxT2xUdWJsTEh6UWJVNHdZMVpyNEpLRGJMZ1YzendyRTFxT25rRXdaZV9tU2g2QmRpelg0dTVQbkNNQURlQ2wyWDRRTTNvZTBGMnBrT1VxX05jTWF6ZGgwZEQybFRYMFZtYW5ieVhZcDBuZ0lNaFhtUm9QYWdmemw1b1ZDSmlsOUowVVptZmFwb2NWa1Y3am5uamhic1dPZlh4MEJUcUNpNVA3NmpWWDk3a0NYYlVmRDBfWFVIOVBWemNoaVVveTBNQ2ZYYlk5cnRwZl82Slo3OVltVFY3cEVXcUhWRjlrWjcxN0pwOUpEcnFUTW9yLTUtVUlHeG5OSDZBV3hONlpnbzl3VQ?oc=5"
+    }
+   ],
+   "date": "2026-12-14T13:00:09.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 7.9
+  },
+  {
+   "id": "rockfi-une-fintech-nee-des-deux-cotes-du-bureau-du-banquier-prive",
+   "title": "ROCKFI, une fintech née des deux côtés du bureau du banquier privé",
+   "url": "https://www.frenchweb.fr/rockfi-une-fintech-nee-des-deux-cotes-du-bureau-du-banquier-prive/900000115?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "summary": "En trois ans, les fondateurs de ROCKFI ont convaincu 60 conseillers de les rejoindre et des compagnies d’assurance de revoir leurs contrats. Pierre Marin raconte à FRENCHWEB comment d’anciens banquiers privés se sont retrouvés à concevoir avec des ingénieurs le logiciel dont ils se servent chaque jour.",
+   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/21b9bd83a6896b85a1c830b8258006ca37c65cadf5abfc01349246a355b9473c.webp",
+   "sources": [
+    "FrenchWeb",
+    "FrenchWeb.fr"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "ROCKFI, une fintech née des deux côtés du bureau du banquier privé",
+     "url": "https://www.frenchweb.fr/rockfi-une-fintech-nee-des-deux-cotes-du-bureau-du-banquier-prive/900000115?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+    },
+    {
+     "source": "FrenchWeb.fr",
+     "title": "ROCKFI, une fintech née des deux côtés du bureau du banquier privé",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWllmcUpPU2xrRTZOaTF0cmhMd1RSUE5mUTdISExCRURjemVrdjF3RnRGMG1rS2xfVnUtNTRtTTZDcWtiV245Vlg2c0NaSnk4RzI1ekQzZkdSS3VvejN5SWVWNWV1ck9BVEI3N2h4MWJLU2pEekZYdy1Rd1A1bUE1cTNORWUzam41aXJmWWdhM3RZTWE5N29jQTU0US1EQzRDLXc?oc=5"
+    }
+   ],
+   "brief": {
+    "essentiel": "En trois ans, les fondateurs de ROCKFI ont convaincu 60 conseillers de les rejoindre et des compagnies d’assurance de revoir leurs contrats.",
+    "points": [
+     "Pierre Marin raconte à FRENCHWEB comment d’anciens banquiers privés se sont retrouvés à concevoir avec des ingénieurs le logiciel dont ils se servent chaque jour."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-14T11:54:40.000Z",
+   "categories": [],
+   "score": 7.8
+  },
+  {
+   "id": "dotfile-leve-11-m-visa-choisit-la-france-boursobank-prepare-la-crypto",
+   "title": "Dotfile lève 11 M€, Visa choisit la France, BoursoBank prépare la crypto",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONTdmZnNRZ0djSC1PV0EtYUJXenh4VkI2ZEc3eElCZkc4NV9taVZodEhDRkxSN09DTWFTQW51bm56VjRtOEtxdUVyaW9WaEEzRjZYbGRycTZfM25RRE9oTGZBSGhPcmsyY2hkYnNEVHhxUU8wVjBiUTJVclpZUHBRd2tpRVdEZkdabnFlYWIxbm5yaXhlT1E?oc=5",
+   "summary": "",
+   "sources": [
+    "Finyear"
+   ],
+   "articles": [
+    {
+     "source": "Finyear",
+     "title": "Dotfile lève 11 M€, Visa choisit la France, BoursoBank prépare la crypto",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONTdmZnNRZ0djSC1PV0EtYUJXenh4VkI2ZEc3eElCZkc4NV9taVZodEhDRkxSN09DTWFTQW51bm56VjRtOEtxdUVyaW9WaEEzRjZYbGRycTZfM25RRE9oTGZBSGhPcmsyY2hkYnNEVHhxUU8wVjBiUTJVclpZUHBRd2tpRVdEZkdabnFlYWIxbm5yaXhlT1E?oc=5"
+    }
+   ],
+   "date": "2026-12-14T08:32:02.000Z",
+   "categories": [
+    "Levées de fonds"
+   ],
+   "score": 7.5
   },
   {
    "id": "mistral-ai-l-europe-forge-ses-modeles-de-langage-autour-de-l-efficacite-et-de-la",
@@ -194,28 +325,34 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 7.9
+   "score": 7.5
   },
   {
-   "id": "dotfile-leve-11-m-visa-choisit-la-france-boursobank-prepare-la-crypto",
-   "title": "Dotfile lève 11 M€, Visa choisit la France, BoursoBank prépare la crypto",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONTdmZnNRZ0djSC1PV0EtYUJXenh4VkI2ZEc3eElCZkc4NV9taVZodEhDRkxSN09DTWFTQW51bm56VjRtOEtxdUVyaW9WaEEzRjZYbGRycTZfM25RRE9oTGZBSGhPcmsyY2hkYnNEVHhxUU8wVjBiUTJVclpZUHBRd2tpRVdEZkdabnFlYWIxbm5yaXhlT1E?oc=5",
+   "id": "mistral-ai-applique-le-data-act-a-ses-produits-d-ia-que-les-contrats-d-openai-et",
+   "title": "Mistral AI applique le Data Act à ses produits d'IA, que les contrats d'OpenAI et d'Anthropic ignorent",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaDAxbUNjTk5Gd052RUpNYmpTUVFkVFZWLVJWZVBGYkxsVDR1a2QyaG1hb19RMTN0eWhZaFdLTWYxVkJreVRsX1g3Y2dvNVZ3QklFSHkwcE5INWdYaENJYXNjVV96RW9MaU42UTJEZkVxMFRoU3JkSjBCX0lIRXZ5RHdDdjI1a0xULUhPMUxPaVpjU2NwQkdTVU5HY2NnekxOQmpHaFMwc09STzNPWHFYVTlfVkFReU1aWFNnbVVBX1lIRTBFWjVtZ0xkNWR4Z21oRzFIaDJaSQ?oc=5",
    "summary": "",
    "sources": [
-    "Finyear"
+    "lefilia.fr",
+    "ActuIA"
    ],
    "articles": [
     {
-     "source": "Finyear",
-     "title": "Dotfile lève 11 M€, Visa choisit la France, BoursoBank prépare la crypto",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONTdmZnNRZ0djSC1PV0EtYUJXenh4VkI2ZEc3eElCZkc4NV9taVZodEhDRkxSN09DTWFTQW51bm56VjRtOEtxdUVyaW9WaEEzRjZYbGRycTZfM25RRE9oTGZBSGhPcmsyY2hkYnNEVHhxUU8wVjBiUTJVclpZUHBRd2tpRVdEZkdabnFlYWIxbm5yaXhlT1E?oc=5"
+     "source": "lefilia.fr",
+     "title": "Mistral AI applique le Data Act à ses produits d'IA, que les contrats d'OpenAI et d'Anthropic ignorent",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaDAxbUNjTk5Gd052RUpNYmpTUVFkVFZWLVJWZVBGYkxsVDR1a2QyaG1hb19RMTN0eWhZaFdLTWYxVkJreVRsX1g3Y2dvNVZ3QklFSHkwcE5INWdYaENJYXNjVV96RW9MaU42UTJEZkVxMFRoU3JkSjBCX0lIRXZ5RHdDdjI1a0xULUhPMUxPaVpjU2NwQkdTVU5HY2NnekxOQmpHaFMwc09STzNPWHFYVTlfVkFReU1aWFNnbVVBX1lIRTBFWjVtZ0xkNWR4Z21oRzFIaDJaSQ?oc=5"
+    },
+    {
+     "source": "ActuIA",
+     "title": "Le Data Act peut s'appliquer aux abonnements d'IA générative des entreprises",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWkUxUk9lNEhoRnNkM2pXdFBiZlh3VEN1dkdzT2ZmOUwxRDlRZy1pQUczY0E1ODI3QTBFeFNvanNJUXlXbENXMlJqSXZyUWJocENNOGM2V2xmSV9vQ1hqSnFpbkR0ZnFtNXJGQjh0eHBqc0doYWdDMkxmYUM0VzJvRVNsM2RoV0c5eWQ4elJPR3FOZW50cWhrRjNCMmU0ODdHT3BUejBTYlRZUjh0?oc=5"
     }
    ],
-   "date": "2026-12-14T08:32:02.000Z",
+   "date": "2026-12-14T06:40:00.000Z",
    "categories": [
-    "Levées de fonds"
+    "IA"
    ],
-   "score": 7.8
+   "score": 7.5
   },
   {
    "id": "presidentielle-2027-en-meeting-a-lyon-david-lisnard-assume-son-liberalisme",
@@ -236,7 +373,28 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 7.7
+   "score": 7.3
+  },
+  {
+   "id": "formule-1-apres-une-saison-mouvementee-le-francais-frederic-vasseur-quitte-la-di",
+   "title": "Formule 1 : après une saison mouvementée, le Français Frédéric Vasseur quitte la direction de Ferrari",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOS2N2ZmI0ZDhtZzBGUEJRSFE1VFl1aTZjbkdobkllRV9NVWVSeXdzMW84c3pQTUhvVDZVMmZTOWNCYjlKX1d0cmw0cURQYTZHSGFobU5MMy1VUmtqT1N0MmJlOTd1Sk55c1FKQzhDbEtiMU1qS2JwbERQY3lBa0lMTVlPUDI3Zk11WGdaOU5lUU9NRS1WTE9IaGJXT2o2UWNJOE9PYjEyUDJaZWhDNjJEcWF3ajBEYTdUUUhxc3ZybFVMWFpDdTlFZTRIMXpsajFRdFJVc3h6Z1B1Ukc2cGh5RlFrUUJMWkV5YWI4RjN0VlhfcTVxQkMxaWx4V2U?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Formule 1 : après une saison mouvementée, le Français Frédéric Vasseur quitte la direction de Ferrari",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOS2N2ZmI0ZDhtZzBGUEJRSFE1VFl1aTZjbkdobkllRV9NVWVSeXdzMW84c3pQTUhvVDZVMmZTOWNCYjlKX1d0cmw0cURQYTZHSGFobU5MMy1VUmtqT1N0MmJlOTd1Sk55c1FKQzhDbEtiMU1qS2JwbERQY3lBa0lMTVlPUDI3Zk11WGdaOU5lUU9NRS1WTE9IaGJXT2o2UWNJOE9PYjEyUDJaZWhDNjJEcWF3ajBEYTdUUUhxc3ZybFVMWFpDdTlFZTRIMXpsajFRdFJVc3h6Z1B1Ukc2cGh5RlFrUUJMWkV5YWI4RjN0VlhfcTVxQkMxaWx4V2U?oc=5"
+    }
+   ],
+   "date": "2026-12-14T11:57:40.000Z",
+   "categories": [
+    "Talents & nominations"
+   ],
+   "score": 6.8
   },
   {
    "id": "french-tech-la-biotech-priothera-cible-la-leucemie-aigue-myeloide-14-12",
@@ -257,7 +415,34 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6.7
+   "score": 6.4
+  },
+  {
+   "id": "le-tribunal-decidera-le-18-decembre-de-l-avenir-du-bhv",
+   "title": "Le tribunal décidera le 18 décembre de l'avenir du BHV",
+   "url": "https://www.journaldunet.com/business/1560361-le-tribunal-decidera-le-18-decembre-de-l-avenir-du-bhv/",
+   "summary": "Le sort du grand magasin parisien, en redressement judiciaire, sera tranché le 18 décembre, sur fond de crise financière et de chute d'activité.",
+   "image": "https://img-0.journaldunet.com/Z-zMCeZmCKEiuS539cl257B3pK8=/1280x/smart/665ae053394a486eb1bcedf65bfcd549/ccmcms-jdn/39547861.jpg",
+   "sources": [
+    "Journal du Net"
+   ],
+   "articles": [
+    {
+     "source": "Journal du Net",
+     "title": "Le tribunal décidera le 18 décembre de l'avenir du BHV",
+     "url": "https://www.journaldunet.com/business/1560361-le-tribunal-decidera-le-18-decembre-de-l-avenir-du-bhv/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Le sort du grand magasin parisien, en redressement judiciaire, sera tranché le 18 décembre, sur fond de crise financière et de chute d'activité.",
+    "points": [],
+    "facts": []
+   },
+   "date": "2026-12-14T13:53:51.000Z",
+   "categories": [
+    "Difficultés"
+   ],
+   "score": 6
   },
   {
    "id": "plug-baby-plug-sur-les-109-milliards-annonces-pour-l-ia-seul-le-campus-geant-de-",
@@ -284,7 +469,55 @@
    "categories": [
     "IA"
    ],
-   "score": 6.3
+   "score": 6
+  },
+  {
+   "id": "oriane-mainard-succede-au-patron-de-voodoo-a-la-tete-de-bereal",
+   "title": "Oriane Mainard succède au patron de Voodoo à la tête de BeReal",
+   "url": "https://www.maddyness.com/2026/12/14/oriane-mainard-succede-au-patron-de-voodoo-a-la-tete-de-bereal/",
+   "summary": "",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "Oriane Mainard succède au patron de Voodoo à la tête de BeReal",
+     "url": "https://www.maddyness.com/2026/12/14/oriane-mainard-succede-au-patron-de-voodoo-a-la-tete-de-bereal/"
+    }
+   ],
+   "date": "2026-12-14T12:03:50.000Z",
+   "categories": [
+    "Talents & nominations"
+   ],
+   "score": 5.8
+  },
+  {
+   "id": "meta-muse-vs-openai-dots-le-match-des-agents-ia-qui-agissent-a-votre-place",
+   "title": "Meta Muse vs OpenAI Dots : le match des agents IA qui agissent à votre place",
+   "url": "https://www.journaldunet.com/intelligence-artificielle/1560379-meta-muse-vs-openai-dots-le-match-des-agents-ia-qui-agissent-a-votre-place/",
+   "summary": "Lancés en France début décembre, les agents IA du groupe de Mark Zuckerberg et du créateur de ChatGPT réservent, comparent et remplissent des formulaires à votre place. Nous les avons testés sur quatre cas concrets.",
+   "image": "https://img-0.journaldunet.com/00NyUBAGJAb9Iptk0DUnNhYwUT4=/1280x/smart/ac932dacde644994b38bc856013efd9b/ccmcms-jdn/39547853.jpg",
+   "sources": [
+    "Journal du Net"
+   ],
+   "articles": [
+    {
+     "source": "Journal du Net",
+     "title": "Meta Muse vs OpenAI Dots : le match des agents IA qui agissent à votre place",
+     "url": "https://www.journaldunet.com/intelligence-artificielle/1560379-meta-muse-vs-openai-dots-le-match-des-agents-ia-qui-agissent-a-votre-place/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Lancés en France début décembre, les agents IA du groupe de Mark Zuckerberg et du créateur de ChatGPT réservent, comparent et remplissent des formulaires à votre place.",
+    "points": [],
+    "facts": []
+   },
+   "date": "2026-12-14T11:20:14.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 5.7
   },
   {
    "id": "macon-quatre-entreprises-distinguees-pour-leurs-innovations-aux-trophees-french-",
@@ -329,11 +562,92 @@
    "score": 5
   },
   {
+   "id": "c-est-un-vrai-sujet-quand-les-entreprises-cherchent-a-reduire-leurs-depenses-en-",
+   "title": "« C’est un vrai sujet » : quand les entreprises cherchent à réduire leurs dépenses en intelligence artificielle",
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNbzhta3pDajV1Q2tlMXVfSmxGQjNkSWpmY3Z4a05pYzZhUVcyQlVkMTlsR2RfaUpiTFlOdjdyM0l3ZU1KeVZHSV82QmxzVmk4MEhpUnRNVm9zRFRSWnZVYjYtdlZsVVo2R1NSS0QzeUg0a2FCbm93d0RabThkZGRyRVdxQnR4aGYwYVR4U0pSWEZvMEhscVhKSjlaR3hBNkM0SzZINGZrZ3RuMFdjSjhZOU1sR2FuVGM4Rk03bFhPM1MyNXI2SVp0WV9LY2w1M1BaMkVoQi0xekNWSThxUE11aWVJMXZMRG4ySVl4QmhuWlVsZkJNWUNORjBDVm9BSGgza1V4X21zbzRHZklaMEhQcXFxOXZtbjcxX0F5UVhBekowSmNSaTdwWUFTcWVZUQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Ouest-France"
+   ],
+   "articles": [
+    {
+     "source": "Ouest-France",
+     "title": "« C’est un vrai sujet » : quand les entreprises cherchent à réduire leurs dépenses en intelligence artificielle",
+     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNbzhta3pDajV1Q2tlMXVfSmxGQjNkSWpmY3Z4a05pYzZhUVcyQlVkMTlsR2RfaUpiTFlOdjdyM0l3ZU1KeVZHSV82QmxzVmk4MEhpUnRNVm9zRFRSWnZVYjYtdlZsVVo2R1NSS0QzeUg0a2FCbm93d0RabThkZGRyRVdxQnR4aGYwYVR4U0pSWEZvMEhscVhKSjlaR3hBNkM0SzZINGZrZ3RuMFdjSjhZOU1sR2FuVGM4Rk03bFhPM1MyNXI2SVp0WV9LY2w1M1BaMkVoQi0xekNWSThxUE11aWVJMXZMRG4ySVl4QmhuWlVsZkJNWUNORjBDVm9BSGgza1V4X21zbzRHZklaMEhQcXFxOXZtbjcxX0F5UVhBekowSmNSaTdwWUFTcWVZUQ?oc=5"
+    }
+   ],
+   "date": "2026-12-14T14:09:11.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 5
+  },
+  {
+   "id": "francois-provost-patron-de-renault-sur-verkor-j-attends-mes-batteries",
+   "title": "François Provost, patron de Renault, sur Verkor : «J’attends mes batteries !»",
+   "url": "https://www.maddyness.com/?p=1445382",
+   "summary": "",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "François Provost, patron de Renault, sur Verkor : «J’attends mes batteries !»",
+     "url": "https://www.maddyness.com/?p=1445382"
+    }
+   ],
+   "date": "2026-12-14T13:30:20.000Z",
+   "categories": [],
+   "score": 4.9
+  },
+  {
+   "id": "l-ia-des-milliards-aux-metres-carres",
+   "title": "L’IA, des milliards aux mètres carrés",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYXdrMTJzdFpKMWk0TTFmMDBBWndzd3YzV3BfUWZrOUdiUDJiR2RISnBrYWhPTFJ6MnZKRzJlWHRTLUNUNzJXMnFIOTZ0UkJnNTN2Wk1SZnNibkg3MlV5TE5ldXVMVVU0T3J0RTY0Ym40TEIyWk1Id2Fxck44VWFIWENMYTJxR1RwbDFrSnNvTzl2Wi1hc1hjV2d3?oc=5",
+   "summary": "",
+   "sources": [
+    "Business Immo"
+   ],
+   "articles": [
+    {
+     "source": "Business Immo",
+     "title": "L’IA, des milliards aux mètres carrés",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYXdrMTJzdFpKMWk0TTFmMDBBWndzd3YzV3BfUWZrOUdiUDJiR2RISnBrYWhPTFJ6MnZKRzJlWHRTLUNUNzJXMnFIOTZ0UkJnNTN2Wk1SZnNibkg3MlV5TE5ldXVMVVU0T3J0RTY0Ym40TEIyWk1Id2Fxck44VWFIWENMYTJxR1RwbDFrSnNvTzl2Wi1hc1hjV2d3?oc=5"
+    }
+   ],
+   "date": "2026-12-14T11:24:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.7
+  },
+  {
+   "id": "ia-le-royaume-uni-en-tete-en-europe-avec-un-score-de-44-7",
+   "title": "IA : le Royaume-Uni en tête en Europe avec un score de 44,7",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVV9nNndGZTZxQWUzZEdGdkJXdkpQU3dCcnhQUHZoQ2pKSjdWaHpQLVoya2hPbml3WVpGRzlDeTh2c3RNTndTczN6WjdrOWhDanB0elZxOWQ3TFVzVTJLd3d3M2x2SHR2ZmJtUWZmaEdwNl9aTjEyUmh0R1U2U2lVS2h6VmJZUEpNeWx6MTNiMGw0Zw?oc=5",
+   "summary": "",
+   "sources": [
+    "Brief IA"
+   ],
+   "articles": [
+    {
+     "source": "Brief IA",
+     "title": "IA : le Royaume-Uni en tête en Europe avec un score de 44,7",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVV9nNndGZTZxQWUzZEdGdkJXdkpQU3dCcnhQUHZoQ2pKSjdWaHpQLVoya2hPbml3WVpGRzlDeTh2c3RNTndTczN6WjdrOWhDanB0elZxOWQ3TFVzVTJLd3d3M2x2SHR2ZmJtUWZmaEdwNl9aTjEyUmh0R1U2U2lVS2h6VmJZUEpNeWx6MTNiMGw0Zw?oc=5"
+    }
+   ],
+   "date": "2026-12-14T11:05:01.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.7
+  },
+  {
    "id": "pourquoi-l-accompagnement-entrepreneurial-doit-sans-cesse-se-reinventer",
    "title": "Pourquoi l'accompagnement entrepreneurial doit sans cesse se réinventer",
    "url": "https://www.maddyness.com/2026/12/14/pourquoi-laccompagnement-entrepreneurial-doit-sans-cesse-se-reinventer/",
-   "summary": "En dix ans, financement, IA et besoins des fondateurs ont changé. Le parcours du HUB612 montre comment l'accompagnement entrepreneurial se réinvente.",
-   "image": "https://www.maddyness.com/app/uploads/2026/12/Illus-V5-10.png",
+   "summary": "",
    "sources": [
     "Maddyness"
    ],
@@ -346,7 +660,7 @@
    ],
    "date": "2026-12-14T09:00:13.000Z",
    "categories": [],
-   "score": 4.9
+   "score": 4.5
   },
   {
    "id": "intelligence-artificielle-le-maroc-vise-10-milliards-de-dollars-de-pib-additionn",
@@ -367,49 +681,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.8
-  },
-  {
-   "id": "inesia-des-agents-ia-permettent-des-attaques-pour-des-prix-modiques",
-   "title": "INESIA : des agents IA permettent des attaques pour des prix modiques",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUVNJT2djLU1BVUlfaURKb0N0YWxqcjNuSWpPaXJGYlhfaEJzSGVSdGc0VkNKYmRjVXctUmtyU21xUWY4S1hFMlhNSXEycTd3dU1JOXZMeklyamJzTWxZSFN6LV9GMVRIcVBqalNiZTRsbm10WjhpckJJb0RldVhBSURRejRkcDY2VjFxRkZWcHlyTmtvMUhV?oc=5",
-   "summary": "",
-   "sources": [
-    "next.ink"
-   ],
-   "articles": [
-    {
-     "source": "next.ink",
-     "title": "INESIA : des agents IA permettent des attaques pour des prix modiques",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUVNJT2djLU1BVUlfaURKb0N0YWxqcjNuSWpPaXJGYlhfaEJzSGVSdGc0VkNKYmRjVXctUmtyU21xUWY4S1hFMlhNSXEycTd3dU1JOXZMeklyamJzTWxZSFN6LV9GMVRIcVBqalNiZTRsbm10WjhpckJJb0RldVhBSURRejRkcDY2VjFxRkZWcHlyTmtvMUhV?oc=5"
-    }
-   ],
-   "date": "2026-12-14T08:11:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.8
-  },
-  {
-   "id": "le-data-act-peut-s-appliquer-aux-abonnements-d-ia-generative-des-entreprises",
-   "title": "Le Data Act peut s'appliquer aux abonnements d'IA générative des entreprises",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWkUxUk9lNEhoRnNkM2pXdFBiZlh3VEN1dkdzT2ZmOUwxRDlRZy1pQUczY0E1ODI3QTBFeFNvanNJUXlXbENXMlJqSXZyUWJocENNOGM2V2xmSV9vQ1hqSnFpbkR0ZnFtNXJGQjh0eHBqc0doYWdDMkxmYUM0VzJvRVNsM2RoV0c5eWQ4elJPR3FOZW50cWhrRjNCMmU0ODdHT3BUejBTYlRZUjh0?oc=5",
-   "summary": "",
-   "sources": [
-    "ActuIA"
-   ],
-   "articles": [
-    {
-     "source": "ActuIA",
-     "title": "Le Data Act peut s'appliquer aux abonnements d'IA générative des entreprises",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWkUxUk9lNEhoRnNkM2pXdFBiZlh3VEN1dkdzT2ZmOUwxRDlRZy1pQUczY0E1ODI3QTBFeFNvanNJUXlXbENXMlJqSXZyUWJocENNOGM2V2xmSV9vQ1hqSnFpbkR0ZnFtNXJGQjh0eHBqc0doYWdDMkxmYUM0VzJvRVNsM2RoV0c5eWQ4elJPR3FOZW50cWhrRjNCMmU0ODdHT3BUejBTYlRZUjh0?oc=5"
-    }
-   ],
-   "date": "2026-12-14T06:40:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.7
+   "score": 4.5
   },
   {
    "id": "ia-et-cybersecurite-l-europe-mise-15-millions-d-euros-pour-reparer-les-failles-a",
@@ -430,7 +702,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.6
+   "score": 4.3
   },
   {
    "id": "la-plupart-des-createurs-qui-ont-essaye-s-y-sont-casse-les-dents-entre-collabora",
@@ -463,27 +735,6 @@
    "score": 4
   },
   {
-   "id": "l-ia-de-google-cite-reddit-dans-23-reponses-sur-100-selon-initia-ai",
-   "title": "L’IA de Google cite Reddit dans 23 réponses sur 100, selon Initia.ai",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdVRPbTVHd09EZHYxOWd2V3ZkcG1yeTZTNFBCQWduWll0Z3M3eTVtWGY5Znd4NTM3cmhGYUtrQnllYXl6Nm1ZSlBYeF95cDg2cmctVjJnZ3FNcUlQdE9uNjhmSnBZUGkxa3NySUhTNk00VE9kcDk0ZWVLYVJVMjYxZFd5YmpJVTU3dTBLM1VyM3NCci1YVHl1d3dBSjlNUQ?oc=5",
-   "summary": "",
-   "sources": [
-    "The Media Leader"
-   ],
-   "articles": [
-    {
-     "source": "The Media Leader",
-     "title": "L’IA de Google cite Reddit dans 23 réponses sur 100, selon Initia.ai",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdVRPbTVHd09EZHYxOWd2V3ZkcG1yeTZTNFBCQWduWll0Z3M3eTVtWGY5Znd4NTM3cmhGYUtrQnllYXl6Nm1ZSlBYeF95cDg2cmctVjJnZ3FNcUlQdE9uNjhmSnBZUGkxa3NySUhTNk00VE9kcDk0ZWVLYVJVMjYxZFd5YmpJVTU3dTBLM1VyM3NCci1YVHl1d3dBSjlNUQ?oc=5"
-    }
-   ],
-   "date": "2026-12-13T22:37:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4
-  },
-  {
    "id": "claude-ia-en-france-gratuit-ou-pro-face-a-chatgpt-et-mistral",
    "title": "Claude IA en France, gratuit ou Pro face à ChatGPT et Mistral",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbW1KTEFYQVJlX0s4RXlxTDBuX09zTzRYb2wtVmFEcTI5NVU0aUVPekJCdU4xOGp2ODVkanFPdTlIMks3TXQtZnZtcS1wMl91VWotZVZLR2RTRVkycEVXbEJZaE80cmdBZjJ0N21qYjZrRzh5djJQMVRtYmp5bXJkRm55ZUZFNi0wMHFaTVVydGhLTWs5SlF4MQ?oc=5",
@@ -505,6 +756,27 @@
    "score": 4
   },
   {
+   "id": "l-ia-de-google-cite-reddit-dans-23-reponses-sur-100-selon-initia-ai",
+   "title": "L’IA de Google cite Reddit dans 23 réponses sur 100, selon Initia.ai",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdVRPbTVHd09EZHYxOWd2V3ZkcG1yeTZTNFBCQWduWll0Z3M3eTVtWGY5Znd4NTM3cmhGYUtrQnllYXl6Nm1ZSlBYeF95cDg2cmctVjJnZ3FNcUlQdE9uNjhmSnBZUGkxa3NySUhTNk00VE9kcDk0ZWVLYVJVMjYxZFd5YmpJVTU3dTBLM1VyM3NCci1YVHl1d3dBSjlNUQ?oc=5",
+   "summary": "",
+   "sources": [
+    "The Media Leader"
+   ],
+   "articles": [
+    {
+     "source": "The Media Leader",
+     "title": "L’IA de Google cite Reddit dans 23 réponses sur 100, selon Initia.ai",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdVRPbTVHd09EZHYxOWd2V3ZkcG1yeTZTNFBCQWduWll0Z3M3eTVtWGY5Znd4NTM3cmhGYUtrQnllYXl6Nm1ZSlBYeF95cDg2cmctVjJnZ3FNcUlQdE9uNjhmSnBZUGkxa3NySUhTNk00VE9kcDk0ZWVLYVJVMjYxZFd5YmpJVTU3dTBLM1VyM3NCci1YVHl1d3dBSjlNUQ?oc=5"
+    }
+   ],
+   "date": "2026-12-13T22:37:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.7
+  },
+  {
    "id": "securite-de-l-intelligence-artificielle-aucune-des-11-grandes-entreprises-evalue",
    "title": "Sécurité de l’intelligence artificielle : aucune des 11 grandes entreprises évaluées ne dépasse la note C",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR1IwYXozOFJGT0ZaNmo3LXFWQzVqdW1rS1d2ZVlLSGU2REpZRmNKaTE1MldWNlExSlViaWdycC1WRU9nWGdwQXNITFNUMFVxeHJJdTVqRzl2VjBqSF9Sb3R0UkJ1WFlOU0Rfd0taRFJWZW5ZSDdaalRtMXRlMGllTE80NjlLbDVZcDZvTktFbGNLVk9kWExteFQ0eUVfcXhWTGI3UjBONVNDTHB4MEtrbWc3TXlZZ29FVWpKWGpxWQ?oc=5",
@@ -523,7 +795,7 @@
    "categories": [
     "IA"
    ],
-   "score": 3.8
+   "score": 3.5
   },
   {
    "id": "brief-ia-du-dimanche-13-decembre-2026",
@@ -541,27 +813,6 @@
     }
    ],
    "date": "2026-12-13T15:26:46.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.4
-  },
-  {
-   "id": "wikipedia-ouvre-un-calendrier-de-l-avent-pour-nettoyer-ses-sources-generees-par-",
-   "title": "Wikipédia ouvre un calendrier de l'Avent pour nettoyer ses sources générées par IA",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0sza2pHQ0NPa2hpR0s2d0tHdUFXY0NyNkxmbTA1d1hUc1BiZ2xLSTdBRVNPUzNuaS0yRU80by0tbUhNc3NaOERRNWRpY3dlSVVZRXVPLUpleUthRTR3MzJYbmVvZEZFSUJFYUdteUVUN0pjTWJ6V0wxdGE3cGpLUDNyUi1tZlpkaXpvZFpKYUhGVVVFalRsMDFwMFU?oc=5",
-   "summary": "",
-   "sources": [
-    "Clubic.com"
-   ],
-   "articles": [
-    {
-     "source": "Clubic.com",
-     "title": "Wikipédia ouvre un calendrier de l'Avent pour nettoyer ses sources générées par IA",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0sza2pHQ0NPa2hpR0s2d0tHdUFXY0NyNkxmbTA1d1hUc1BiZ2xLSTdBRVNPUzNuaS0yRU80by0tbUhNc3NaOERRNWRpY3dlSVVZRXVPLUpleUthRTR3MzJYbmVvZEZFSUJFYUdteUVUN0pjTWJ6V0wxdGE3cGpLUDNyUi1tZlpkaXpvZFpKYUhGVVVFalRsMDFwMFU?oc=5"
-    }
-   ],
-   "date": "2026-12-13T12:15:00.000Z",
    "categories": [
     "IA"
    ],
@@ -583,27 +834,6 @@
     }
    ],
    "date": "2026-12-13T07:49:54.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3
-  },
-  {
-   "id": "ai-engineer-genai-agents-chez-storm-group",
-   "title": "AI Engineer GenAI & Agents chez STORM GROUP",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4eEhuSk9DZlBiaXgxN29wS2FySmpOT1pmVnVQTEJJR2EzM2xVc0hHSm9pdFNVVGtZb3VuRnZTMWJZSExUYVgtOVRJdHBHZHZaU1NSZHE4MHZ0THM2R2F3Q1VXVUtrTGw4ZVpyRHQ3M3AwQXVzWmd2bFpwZGc?oc=5",
-   "summary": "",
-   "sources": [
-    "Brief IA"
-   ],
-   "articles": [
-    {
-     "source": "Brief IA",
-     "title": "AI Engineer GenAI & Agents chez STORM GROUP",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4eEhuSk9DZlBiaXgxN29wS2FySmpOT1pmVnVQTEJJR2EzM2xVc0hHSm9pdFNVVGtZb3VuRnZTMWJZSExUYVgtOVRJdHBHZHZaU1NSZHE4MHZ0THM2R2F3Q1VXVUtrTGw4ZVpyRHQ3M3AwQXVzWmd2bFpwZGc?oc=5"
-    }
-   ],
-   "date": "2026-12-13T07:01:53.000Z",
    "categories": [
     "IA"
    ],

@@ -1,11 +1,11 @@
 {
  "date": "2026-12-14",
- "generatedAt": "2026-12-14T10:35:59.031Z",
+ "generatedAt": "2026-12-14T14:28:51.655Z",
  "windowHours": 36,
  "counts": {
-  "articles": 12,
-  "raw": 20,
-  "media": 7
+  "articles": 21,
+  "raw": 37,
+  "media": 13
  },
  "scope": "eu",
  "lang": "en",
@@ -13,7 +13,7 @@
   {
    "source": "City AM",
    "ok": true,
-   "items": 0
+   "items": 5
   },
   {
    "source": "EU-Startups",
@@ -23,7 +23,7 @@
   {
    "source": "Financial Times",
    "ok": true,
-   "items": 0
+   "items": 3
   },
   {
    "source": "Google News · Europe scaleup mega round billion",
@@ -33,17 +33,17 @@
   {
    "source": "Google News · European startup raises Series",
    "ok": true,
-   "items": 21
+   "items": 34
   },
   {
    "source": "Google News · European unicorn valuation",
    "ok": true,
-   "items": 2
+   "items": 6
   },
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 24
+   "items": 39
   },
   {
    "source": "Sifted",
@@ -58,7 +58,7 @@
   {
    "source": "Tech.eu (via Google News)",
    "ok": true,
-   "items": 5
+   "items": 10
   },
   {
    "source": "TechCrunch Europe",
@@ -72,6 +72,116 @@
   }
  ],
  "items": [
+  {
+   "id": "monzo-raises-500m-at-9-4bn-valuation",
+   "title": "Monzo raises $500m at $9.4bn valuation",
+   "url": "https://sifted.eu/articles/monzo-funding-round-500/",
+   "summary": "",
+   "sources": [
+    "Sifted",
+    "Tech.eu",
+    "Bloomberg",
+    "www.trendingtopics.eu"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "Monzo raises $500m at $9.4bn valuation",
+     "url": "https://sifted.eu/articles/monzo-funding-round-500/"
+    },
+    {
+     "source": "Tech.eu",
+     "title": "Monzo’s valuation jumps to $9.4B as it raises $500M",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNWROTlpmMWs2eXBFaDFPWTdWVGJ2Vm1scmRWakM5TXVNMFBGdUFPT2d4UVNJY2tVMEhjbldyUXloUV9wbzN4dFJhdlBUOE9lcEVlOVRtMTFwT2h5N2M4b2dwc3ZiVFVVWV9NXzFrTWs0dVFqS3BUdVAwb0lTcnRiR19R?oc=5"
+    },
+    {
+     "source": "Bloomberg",
+     "title": "UK’s Monzo Raises From D.E. Shaw at $9.4 Billion Valuation",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdHhvSUFQQ0R5UXd0N3dNdWdRaUpyVlJheGlkT0dNQUFZVkZqaGw4ODVCQ205SDkyanR1X0VYS3dEOWRpa1Vmd1FjU1JhazJQRTJLMENleDdJeUloUHFheDBWLURzdlJZTWUzOGJvMDJYaV82d2RLOXpxWHEtLWhtUEs5RkxkQVk2UWVVR0JVNFFWV01TYUtSOVlnRnozLUpNVkVWSTdjQW9wZFZBVjVR?oc=5"
+    },
+    {
+     "source": "www.trendingtopics.eu",
+     "title": "Monzo Raises $500 Million to Take On N26 and Revolut in Europe",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZEtrYlNvUVljMFdCQzA5RklyNWFqaXN4WXdwVTQ2SUpHMHVSRG9sVlF2ZzlkOTkzOFYyWVBvY3ZCa2FXWTN4Q25iX2l2bDloSlBrc1hUMFU2RDY5N3JlUHJNQ29uTlZTM0pvdG5RY1dCdGJoSHpRRGhnekFCU2lNZGZHaXhHcVlOVkhSOV9EaVlJQzJIZFdJ?oc=5"
+    }
+   ],
+   "date": "2026-12-14T11:27:36.000Z",
+   "categories": [
+    "Funding",
+    "Unicorns & scale-ups"
+   ],
+   "score": 29.8
+  },
+  {
+   "id": "theker-backer-kibo-ventures-closes-150m-fund",
+   "title": "Theker backer Kibo Ventures closes €150M fund",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc0VWRjN4OEx1M1FTZFhBa2R6aVN1MlVmZE05a3BQZkNmYlhQRkxYZ2ZqM1FFT2twY1lYdlFRRWVDTVNfNFIyXzBzdDd1WkdNMHRBa2R2Z3d4MlFOOXNQNDE1dWgwRXYxcFA0cFFBNGVGOWZ4bkY4YWsxTTg4ZXU0bg?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Theker backer Kibo Ventures closes €150M fund",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc0VWRjN4OEx1M1FTZFhBa2R6aVN1MlVmZE05a3BQZkNmYlhQRkxYZ2ZqM1FFT2twY1lYdlFRRWVDTVNfNFIyXzBzdDd1WkdNMHRBa2R2Z3d4MlFOOXNQNDE1dWgwRXYxcFA0cFFBNGVGOWZ4bkY4YWsxTTg4ZXU0bg?oc=5"
+    }
+   ],
+   "date": "2026-12-14T12:15:01.000Z",
+   "categories": [
+    "Funding",
+    "Policy & ecosystem"
+   ],
+   "score": 17.8
+  },
+  {
+   "id": "esa-s-estonia-space-incubator-lifts-grant-to-80k-after-127m-raised",
+   "title": "ESA's Estonia space incubator lifts grant to €80K after €127M raised",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZl9NWTA3WXpZeThGZnYydEtRNTgwbUVQOHFPWGN0SWdqUlZvLXlOWDNQZmd4ZGx2MmlyRlVMMGlKaUIzdHZ3VFM2VGs2cGlWUmFHMDFTcWw3NTR1RDNtb2VDS01LVS1SUUh1Q0NEeGhqZjRRb1pPRWx6NDZ3N2ZQZHVIZlRyZ3FmakwxUEFQZ050NkRmVGhPY3JuYVNrT295eVE?oc=5",
+   "summary": "",
+   "sources": [
+    "Dealroom"
+   ],
+   "articles": [
+    {
+     "source": "Dealroom",
+     "title": "ESA's Estonia space incubator lifts grant to €80K after €127M raised",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZl9NWTA3WXpZeThGZnYydEtRNTgwbUVQOHFPWGN0SWdqUlZvLXlOWDNQZmd4ZGx2MmlyRlVMMGlKaUIzdHZ3VFM2VGs2cGlWUmFHMDFTcWw3NTR1RDNtb2VDS01LVS1SUUh1Q0NEeGhqZjRRb1pPRWx6NDZ3N2ZQZHVIZlRyZ3FmakwxUEFQZ050NkRmVGhPY3JuYVNrT295eVE?oc=5"
+    }
+   ],
+   "date": "2026-12-14T09:46:40.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 14.6
+  },
+  {
+   "id": "nala-bets-on-uk-payments-market-with-mon-remit-acquisition",
+   "title": "NALA bets on UK payments market with Mon Remit acquisition",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMWowSFV6YjlkZXE3dDFzZE1LRzI1WXJPaG9LQVM0VUQxbHFjWWdlVG9HTTVuQlE0dVhqdW1nTG45ZVp6MG1vWk9fYnEzc0w4ZngwT1JBVi0tUjM4dmFjWVpvQjFmbi11SGRzWVdpWlF0a25DRS1UMXEyU3M0b01YSDNYZzVaS3Z0aV92VkZvWQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu",
+    "- Disrupt Africa"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "NALA bets on UK payments market with Mon Remit acquisition",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMWowSFV6YjlkZXE3dDFzZE1LRzI1WXJPaG9LQVM0VUQxbHFjWWdlVG9HTTVuQlE0dVhqdW1nTG45ZVp6MG1vWk9fYnEzc0w4ZngwT1JBVi0tUjM4dmFjWVpvQjFmbi11SGRzWVdpWlF0a25DRS1UMXEyU3M0b01YSDNYZzVaS3Z0aV92VkZvWQ?oc=5"
+    },
+    {
+     "source": "- Disrupt Africa",
+     "title": "NALA acquires FCA-authorised UK payment institution Mon Remit",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd2NSUF9DZ0Z4V0hDcFBuY0lOeWpEMHRpWHg2OXFaU3dXck95eG1oSUp0U0ZDcGF3LW9WZGpWcWlHeFcwRHhKSFJYM2lRYXUzOEVjX3RRRjVSbWUyMERITTlCb3BSUUxiTVBRSHdhajZuRFA3WjF6RWJiYXZlX3BRX3FNa3M0NEpmLUtaQjlTN2hBeENOOGVPclVubG05dFdI?oc=5"
+    }
+   ],
+   "date": "2026-12-14T12:19:03.000Z",
+   "categories": [
+    "M&A & IPOs"
+   ],
+   "score": 11.8
+  },
   {
    "id": "pulposemi-raises-10-5m-to-cut-power-delivery-losses-in-ai-data-centres-by-over-5",
    "title": "PulpoSemi raises $10.5M to cut power-delivery losses in AI data centres by over 50%",
@@ -87,33 +197,55 @@
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOXVRS0RGMlBLQjlGa1Qydi1vd1pLTEpQal84c201S2pkOUF0cjJ0U0EtR3NrNlFEMFZIMFo5OGwtYkl2TEY5b3I1NGNaZkpNcWZYR1pwcVlOQW9yNFRxOE5XdHVoNUREREEzQW5nMDZCNTlhTDU0STllbWNVaU9hYzB3ZTg0Q3FJa1BMZnBRR1JFdExrQ2ZRSTBaUEJUWkdWZWpaUjU4LU5FNjIz?oc=5"
     }
    ],
-   "date": "2026-12-14T08:24:57.000Z",
+   "date": "2026-12-14T08:00:59.000Z",
    "categories": [
     "Funding",
     "AI"
    ],
-   "score": 10.9
+   "score": 10.6
   },
   {
-   "id": "10-european-startups-that-raised-40m-early-stage-rounds-in-2026",
-   "title": "10 European startups that raised $40M+ early-stage rounds in 2026",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZzRUV3oxSk5RTzJjN05ZYWlBNmVPQVp0NzVMOG9YQTlfS1lQVFA1OG9BcUdLWHVqSWJDUGFEUUI1ZlNOM09Td0ZOWVhzc19JRU9QcWF0Z09SNEFqWWdHRzdLVFBGWUV4X0FlY1FhOE0xdzVrckgwNHdOdmNEY21STmVRXzBPVVdIWEZobkJZUy1Id24yX0lv?oc=5",
+   "id": "znext-acquires-stemdo-to-bridge-europe-s-geographic-digital-skills-divide",
+   "title": "ZNEXT acquires STEMDO to bridge Europe’s geographic digital skills divide",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcmhaYWlaSGFrUTl2M2lYd18xREQ2WWc2UWxjWGt0SjdINUJ3RXBiZmNQeDdzaV9NR0FwM3d3R3RiWHJPdHQyczVJd29Hd0Y5NHZvZWRJWkNTcWhUOUlBZHlLRlVGdGw3b2NnbFpkR3BfUkpRUVBWelhZWlpUQ1JBdXFvTXQ4X1NaaUZhY1BCRUFIOS1KeEc5WjBkSW1mZU1SS3c?oc=5",
    "summary": "",
    "sources": [
-    "Tech Funding News"
+    "Tech.eu"
    ],
    "articles": [
     {
-     "source": "Tech Funding News",
-     "title": "10 European startups that raised $40M+ early-stage rounds in 2026",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZzRUV3oxSk5RTzJjN05ZYWlBNmVPQVp0NzVMOG9YQTlfS1lQVFA1OG9BcUdLWHVqSWJDUGFEUUI1ZlNOM09Td0ZOWVhzc19JRU9QcWF0Z09SNEFqWWdHRzdLVFBGWUV4X0FlY1FhOE0xdzVrckgwNHdOdmNEY21STmVRXzBPVVdIWEZobkJZUy1Id24yX0lv?oc=5"
+     "source": "Tech.eu",
+     "title": "ZNEXT acquires STEMDO to bridge Europe’s geographic digital skills divide",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcmhaYWlaSGFrUTl2M2lYd18xREQ2WWc2UWxjWGt0SjdINUJ3RXBiZmNQeDdzaV9NR0FwM3d3R3RiWHJPdHQyczVJd29Hd0Y5NHZvZWRJWkNTcWhUOUlBZHlLRlVGdGw3b2NnbFpkR3BfUkpRUVBWelhZWlpUQ1JBdXFvTXQ4X1NaaUZhY1BCRUFIOS1KeEc5WjBkSW1mZU1SS3c?oc=5"
     }
    ],
-   "date": "2026-12-14T06:35:27.000Z",
+   "date": "2026-12-14T13:59:39.000Z",
    "categories": [
-    "Funding"
+    "M&A & IPOs"
    ],
-   "score": 9.7
+   "score": 10
+  },
+  {
+   "id": "munich-s-breathment-raises-1-2-million-in-seed-funding-for-ai-powered-lung-rehab",
+   "title": "Munich’s Breathment raises €1.2 million in Seed funding for AI-powered lung rehabilitation at home",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUENTUnFaMUtzMHJqTWNOTEN0djRXZ05WV285SnZPeER6bHlJU1ZNTlRxSGM0NnZlQkNRWDF6SnQwazhNZGFUcUktanFodXNRajMtdWxsLS1mX3NXX1IzQTc4YUJ2X2FOTGEwd08yWkZOYXpvN2gybFB1MWRsdU9WY0NLTHBWcmU2Q1BNZ1JHVFNxMVRsdFNGSXU1WlQ3TUZhRnZTUUJwcFQzdzdlYmdQdXMzMHNpTWRtNWdfX2FXeEZfSDM0RlVPRkhqZC1VNnc?oc=5",
+   "summary": "",
+   "sources": [
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
+     "title": "Munich’s Breathment raises €1.2 million in Seed funding for AI-powered lung rehabilitation at home",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUENTUnFaMUtzMHJqTWNOTEN0djRXZ05WV285SnZPeER6bHlJU1ZNTlRxSGM0NnZlQkNRWDF6SnQwazhNZGFUcUktanFodXNRajMtdWxsLS1mX3NXX1IzQTc4YUJ2X2FOTGEwd08yWkZOYXpvN2gybFB1MWRsdU9WY0NLTHBWcmU2Q1BNZ1JHVFNxMVRsdFNGSXU1WlQ3TUZhRnZTUUJwcFQzdzdlYmdQdXMzMHNpTWRtNWdfX2FXeEZfSDM0RlVPRkhqZC1VNnc?oc=5"
+    }
+   ],
+   "date": "2026-12-14T13:03:05.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 9.9
   },
   {
    "id": "european-startup-funding-5-of-10-40m-rounds-confirmed",
@@ -134,29 +266,70 @@
    "categories": [
     "Funding"
    ],
-   "score": 9.7
+   "score": 9.4
   },
   {
-   "id": "london-vc-plural-raises-1b-for-energy-tech",
-   "title": "London VC Plural Raises €1B for Energy Tech",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVTZmQjBoa2Z3WERmNDdPUWhyajYyTUllOEllMHdyRGxRQ2lIU21yeENETWgxQWdYb0VjdzA2Y1FxTXcwN1dlX1RvU2JjcC1zVEZRZzNOSkpPa0Etc09vV1JqYkxQY0pMZkdjWWhvMjQwWlZUVUk4Nko5OW9uWDN3SGRhb19aU1lsTWdjNktzeXFwZw?oc=5",
+   "id": "10-european-startups-that-raised-40m-early-stage-rounds-in-2026",
+   "title": "10 European startups that raised $40M+ early-stage rounds in 2026",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZzRUV3oxSk5RTzJjN05ZYWlBNmVPQVp0NzVMOG9YQTlfS1lQVFA1OG9BcUdLWHVqSWJDUGFEUUI1ZlNOM09Td0ZOWVhzc19JRU9QcWF0Z09SNEFqWWdHRzdLVFBGWUV4X0FlY1FhOE0xdzVrckgwNHdOdmNEY21STmVRXzBPVVdIWEZobkJZUy1Id24yX0lv?oc=5",
    "summary": "",
    "sources": [
-    "Briefs Finance"
+    "Tech Funding News"
    ],
    "articles": [
     {
-     "source": "Briefs Finance",
-     "title": "London VC Plural Raises €1B for Energy Tech",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVTZmQjBoa2Z3WERmNDdPUWhyajYyTUllOEllMHdyRGxRQ2lIU21yeENETWgxQWdYb0VjdzA2Y1FxTXcwN1dlX1RvU2JjcC1zVEZRZzNOSkpPa0Etc09vV1JqYkxQY0pMZkdjWWhvMjQwWlZUVUk4Nko5OW9uWDN3SGRhb19aU1lsTWdjNktzeXFwZw?oc=5"
+     "source": "Tech Funding News",
+     "title": "10 European startups that raised $40M+ early-stage rounds in 2026",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZzRUV3oxSk5RTzJjN05ZYWlBNmVPQVp0NzVMOG9YQTlfS1lQVFA1OG9BcUdLWHVqSWJDUGFEUUI1ZlNOM09Td0ZOWVhzc19JRU9QcWF0Z09SNEFqWWdHRzdLVFBGWUV4X0FlY1FhOE0xdzVrckgwNHdOdmNEY21STmVRXzBPVVdIWEZobkJZUy1Id24yX0lv?oc=5"
     }
    ],
-   "date": "2026-12-12T22:46:00.000Z",
+   "date": "2026-12-14T06:35:27.000Z",
    "categories": [
-    "Funding",
-    "Policy & ecosystem"
+    "Funding"
    ],
-   "score": 8
+   "score": 9.3
+  },
+  {
+   "id": "europe-s-share-of-creator-economy-funding-rounds-rises-to-29-this-year-report-fi",
+   "title": "Europe's Share Of Creator Economy Funding Rounds Rises To 29% This Year, Report Finds",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVmp4ZjlfTl9MNDE0WE15NXJFdDZsSlRqYWlWYUczMDdTWFR2QU9wdUlGdXVmLUY2dk9YX2tiN1V2WExMdDliUG14ZEVkTW1pZC1ZY1ZBMWN3ZG1nMkN2aEp4blVUVTRXcjdkQWNCT2dfanJmUXY0cTh0dTU4M2M2TWk0TktwdFV4clNnM0xUazh2OXNzRnVPckxuN1FjYzJZWjVmOWxIR19NM0FCZlFNbUNwOE9LZ3ZQR3dzVA?oc=5",
+   "summary": "",
+   "sources": [
+    "Net Influencer"
+   ],
+   "articles": [
+    {
+     "source": "Net Influencer",
+     "title": "Europe's Share Of Creator Economy Funding Rounds Rises To 29% This Year, Report Finds",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVmp4ZjlfTl9MNDE0WE15NXJFdDZsSlRqYWlWYUczMDdTWFR2QU9wdUlGdXVmLUY2dk9YX2tiN1V2WExMdDliUG14ZEVkTW1pZC1ZY1ZBMWN3ZG1nMkN2aEp4blVUVTRXcjdkQWNCT2dfanJmUXY0cTh0dTU4M2M2TWk0TktwdFV4clNnM0xUazh2OXNzRnVPckxuN1FjYzJZWjVmOWxIR19NM0FCZlFNbUNwOE9LZ3ZQR3dzVA?oc=5"
+    }
+   ],
+   "date": "2026-12-14T12:50:34.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 7.9
+  },
+  {
+   "id": "british-business-bank-makes-first-defence-builder-bet-with-10m-in-gallos",
+   "title": "British Business Bank makes first defence-builder bet with £10M in GALLOS",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc0luQnVmUDAyRlRfX0V2bXlxNWxwRHJ3dUZIeGlvQzk2UWF0NjlvY01od1owN1hIWTdsRzdsU1VsQXJETHhpRllfaFV2eDVWdE9FMEtZTDFaaGVNemRLd2hPV2dqQWFMZVhON2Z0T2ZIVFBFTnhuX041VW1STHhzc2hBbV9zaDNMaThDalQ0WnItSk5IdGQ4ZTdPRV81UzdXbHluaEZvZ29mdw?oc=5",
+   "summary": "",
+   "sources": [
+    "Dealroom"
+   ],
+   "articles": [
+    {
+     "source": "Dealroom",
+     "title": "British Business Bank makes first defence-builder bet with £10M in GALLOS",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc0luQnVmUDAyRlRfX0V2bXlxNWxwRHJ3dUZIeGlvQzk2UWF0NjlvY01od1owN1hIWTdsRzdsU1VsQXJETHhpRllfaFV2eDVWdE9FMEtZTDFaaGVNemRLd2hPV2dqQWFMZVhON2Z0T2ZIVFBFTnhuX041VW1STHhzc2hBbV9zaDNMaThDalQ0WnItSk5IdGQ4ZTdPRV81UzdXbHluaEZvZ29mdw?oc=5"
+    }
+   ],
+   "date": "2026-12-14T11:43:00.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 7.8
   },
   {
    "id": "europe-s-next-tech-champions-are-here-who-will-find-fund-and-buy-from-them",
@@ -173,11 +346,11 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeFNaYzEweXJMbHc3NjZqUW00NThMNDFzZGtZT0RIazlXX1RRako5dktmVHdrdVdYNG80TUc1eWt1Q2JuX0hkakRMUWVWNGxxWUIwRnY4VG5Eb1hNOE5ScG5wWlk3aXp6X25lTjhMZ0pFLVZSakp1RHEwTWhxOTRNY0R0RDJmb1NJNzFKdi1OekZFbWFkSHZ1MG0xTnB3Z1NHZ1BJ?oc=5"
     }
    ],
-   "date": "2026-12-14T07:24:58.000Z",
+   "date": "2026-12-14T07:00:39.000Z",
    "categories": [
     "Policy & ecosystem"
    ],
-   "score": 7.7
+   "score": 7.4
   },
   {
    "id": "planqc-led-team-wins-nearly-16-77-million-uk-govt-contract-to-push-fault-toleran",
@@ -198,7 +371,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 7.7
+   "score": 7.4
   },
   {
    "id": "opinion-why-europe-s-exit-drought-demands-a-structural-reset-in-2027",
@@ -219,7 +392,7 @@
    "categories": [
     "M&A & IPOs"
    ],
-   "score": 7.6
+   "score": 7.3
   },
   {
    "id": "zephyrus-raises-nis-301-million-through-series-a-bond-expansion-to-support-europ",
@@ -240,7 +413,49 @@
    "categories": [
     "Funding"
    ],
-   "score": 7.6
+   "score": 7.2
+  },
+  {
+   "id": "eu-funded-eu-scale-project-simplifying-early-stage-investment-across-europe",
+   "title": "EU-funded EU SCALE project: simplifying early-stage investment across Europe",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbDFqQ0t0VnRITWg3bHRveVRUc1czWFJkdWRYaEk1ZVBLQlZTVDlLNV9FTzZLSUxwQ255SlBNRHZTWTBBR3VWbTVTaE9qb1haR3Zna1gxNHBqaGdBeVBWRWotSVQtYVppdkYyZDB1bXVOanFvMmlQRGNQV05nTnpJQjUxeWFmOFdJb0RoTEFWNEFiay1VZXY4aEEwbGthR09xR2dYZm1xdmR3eE03eVNmeHBpLWFCYTlhb2pqdldIcw?oc=5",
+   "summary": "",
+   "sources": [
+    "European Innovation Council and SMEs Executive Agency (EISMEA)"
+   ],
+   "articles": [
+    {
+     "source": "European Innovation Council and SMEs Executive Agency (EISMEA)",
+     "title": "EU-funded EU SCALE project: simplifying early-stage investment across Europe",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbDFqQ0t0VnRITWg3bHRveVRUc1czWFJkdWRYaEk1ZVBLQlZTVDlLNV9FTzZLSUxwQ255SlBNRHZTWTBBR3VWbTVTaE9qb1haR3Zna1gxNHBqaGdBeVBWRWotSVQtYVppdkYyZDB1bXVOanFvMmlQRGNQV05nTnpJQjUxeWFmOFdJb0RoTEFWNEFiay1VZXY4aEEwbGthR09xR2dYZm1xdmR3eE03eVNmeHBpLWFCYTlhb2pqdldIcw?oc=5"
+    }
+   ],
+   "date": "2026-12-14T14:01:28.000Z",
+   "categories": [
+    "Policy & ecosystem"
+   ],
+   "score": 6
+  },
+  {
+   "id": "with-eu-inc-europe-wants-to-make-life-easier-for-businesses",
+   "title": "With EU Inc., Europe wants to make life easier for businesses",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX0FnRDNfQVB0QTJKUnlVWUprRklOUW45QnJRa3ozOG52dWE5Zk5ydmtFelREQjI2NE1Hb1c1TEJ0LTVPTnhsYVJvVXE2ZmQ5dmZOR1B5ZXpWTkpyMmxDY1diUU81SG1LMFAtcXp1OFZ1YVE5RFdjNGhPWHpzUlRiUlNDOVZwbmI2aE40VnNR?oc=5",
+   "summary": "",
+   "sources": [
+    "inkl"
+   ],
+   "articles": [
+    {
+     "source": "inkl",
+     "title": "With EU Inc., Europe wants to make life easier for businesses",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX0FnRDNfQVB0QTJKUnlVWUprRklOUW45QnJRa3ozOG52dWE5Zk5ydmtFelREQjI2NE1Hb1c1TEJ0LTVPTnhsYVJvVXE2ZmQ5dmZOR1B5ZXpWTkpyMmxDY1diUU81SG1LMFAtcXp1OFZ1YVE5RFdjNGhPWHpzUlRiUlNDOVZwbmI2aE40VnNR?oc=5"
+    }
+   ],
+   "date": "2026-12-14T10:50:14.000Z",
+   "categories": [
+    "Policy & ecosystem"
+   ],
+   "score": 5.7
   },
   {
    "id": "european-tech-weekly-recap-more-than-75-tech-funding-deals-worth-over-1-6b",
@@ -259,7 +474,7 @@
    ],
    "date": "2026-12-14T09:00:57.000Z",
    "categories": [],
-   "score": 5.9
+   "score": 5.5
   },
   {
    "id": "european-investors-generosity-should-start-at-home",
@@ -278,14 +493,13 @@
    ],
    "date": "2026-12-14T05:00:45.000Z",
    "categories": [],
-   "score": 5.5
+   "score": 5.2
   },
   {
    "id": "humanoid-startups-to-watch-according-to-investors",
    "title": "Humanoid startups to watch, according to investors",
    "url": "https://sifted.eu/articles/humanoid-startups-to-watch-according-to-investors/",
-   "summary": "There's been a wave of new humanoid startups in Europe in 2026, but which companies are investors watching?",
-   "image": "https://images.sifted.eu/cdn-cgi/image/width=2000,quality=75,fit=cover,format=auto/wp-content/uploads/2025/09/18120855/CR3_2967-scaled-e1758193768165.jpg",
+   "summary": "",
    "sources": [
     "Sifted"
    ],
@@ -298,14 +512,13 @@
    ],
    "date": "2026-12-14T05:00:43.000Z",
    "categories": [],
-   "score": 4.5
+   "score": 4.2
   },
   {
    "id": "dawn-capital-a-saaspocalypse-victim-or-a-warning-for-mid-stage-vcs",
    "title": "Dawn Capital: a SaaSpocalypse victim — or a warning for mid-stage VCs?",
    "url": "https://sifted.eu/articles/dawn-capital-saaspocalyse-mid-size/",
-   "summary": "Staff were told last week Dawn would not raise a sixth fund. Departures are expected, though a team will remain in place to support existing portfolio companies.",
-   "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2021/11/08092840/Team_DawnCapital-1-1-scaled.jpg",
+   "summary": "",
    "sources": [
     "Sifted"
    ],
@@ -318,7 +531,7 @@
    ],
    "date": "2026-12-14T05:00:18.000Z",
    "categories": [],
-   "score": 4.5
+   "score": 4.2
   }
  ]
 }
