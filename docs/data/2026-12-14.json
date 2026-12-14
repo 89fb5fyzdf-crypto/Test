@@ -1,11 +1,11 @@
 {
  "date": "2026-12-14",
- "generatedAt": "2026-12-14T14:28:46.096Z",
+ "generatedAt": "2026-12-14T18:54:14.390Z",
  "windowHours": 36,
  "counts": {
-  "articles": 33,
-  "raw": 74,
-  "media": 27
+  "articles": 46,
+  "raw": 79,
+  "media": 36
  },
  "scope": "fr",
  "lang": "fr",
@@ -28,7 +28,7 @@
   {
    "source": "Google News · \"French Tech\"",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "source": "Google News · Bpifrance startup",
@@ -43,17 +43,17 @@
   {
    "source": "Google News · Mistral AI",
    "ok": true,
-   "items": 28
+   "items": 31
   },
   {
    "source": "Google News · startup française levée de fonds",
    "ok": true,
-   "items": 6
+   "items": 9
   },
   {
    "source": "Google News · Station F",
    "ok": true,
-   "items": 1
+   "items": 0
   },
   {
    "source": "Journal du Net",
@@ -63,12 +63,12 @@
   {
    "source": "L'Usine Digitale",
    "ok": true,
-   "items": 1
+   "items": 2
   },
   {
    "source": "Les Echos (start-up)",
    "ok": true,
-   "items": 97
+   "items": 100
   },
   {
    "source": "Maddyness",
@@ -92,45 +92,6 @@
   }
  ],
  "items": [
-  {
-   "id": "emmanuel-macron-assure-que-la-france-est-ouverte-a-plusieurs-candidatures-a-l-on",
-   "title": "Emmanuel Macron assure que la France est ouverte à plusieurs candidatures à l'ONU",
-   "url": "https://www.journaldunet.com/business/action-publique/1560353-emmanuel-macron-assure-que-la-france-est-ouverte-a-plusieurs-candidatures-a-l-onu/",
-   "summary": "Le président français détaille la position de la France alors que le choix du prochain secrétaire général de l'ONU reste bloqué par les divisions entre grandes puissances.",
-   "image": "https://img-0.journaldunet.com/i6BEoQ8KcU-La-DGd9rJ5NEU5Qc=/1280x/smart/a59348b683784b8987e51ed564b44e90/ccmcms-jdn/39547837.jpg",
-   "sources": [
-    "Journal du Net",
-    "Revue économique de France",
-    "shattered.io"
-   ],
-   "articles": [
-    {
-     "source": "Journal du Net",
-     "title": "Emmanuel Macron assure que la France est ouverte à plusieurs candidatures à l'ONU",
-     "url": "https://www.journaldunet.com/business/action-publique/1560353-emmanuel-macron-assure-que-la-france-est-ouverte-a-plusieurs-candidatures-a-l-onu/"
-    },
-    {
-     "source": "Revue économique de France",
-     "title": "École de guerre : Macron demande de garantir financements et débouchés à Mistral AI",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcVZWR0xkc3lxWkNRUTRkb3p1YkFyeEdackc5dmtkTU9KY05RLTliVHpmUk9Xd3VWemJiLTl2dGNwbFJ4am5PdUZsUDNyNVBmTWdRTHQzTHM1YTgySHotVEE4M0FEajhPbFkzUUR0MTluVVlMZ2tJVnNJTUhRZnFiX0M5T0JyQ0kwWUNZbl9xTGg0ZGdZUHZKZnNUckRucWtnOVU4Yg?oc=5"
-    },
-    {
-     "source": "shattered.io",
-     "title": "Macron mise sur Mistral : 3 Md€ levés, Large 4 à 0,70 $",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOVFwTENUdkZ6YUotdnNBTzZaZUtnVnZhZlJCeGtVQ2R4ZWtFdC1JZUMwUmE1LU1YMnNWOUdpWC1TbG5Ta3Z6VkJFdkhCUzVBRjd6aU9HUjZ1dVRUQUp2ODVDLW1QQ0taM1VYellSWUNJT3VFNldGTW5yN3lrUGxEY2h4dw?oc=5"
-    }
-   ],
-   "brief": {
-    "essentiel": "Le président français détaille la position de la France alors que le choix du prochain secrétaire général de l'ONU reste bloqué par les divisions entre grandes puissances.",
-    "points": [],
-    "facts": []
-   },
-   "date": "2026-12-13T03:46:35.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 12.5
-  },
   {
    "id": "d-audi-a-flux-pourquoi-black-forest-labs-rachete-mimic-robotics",
    "title": "D’AUDI à FLUX, pourquoi BLACK FOREST LABS rachète MIMIC ROBOTICS",
@@ -164,7 +125,95 @@
    "categories": [
     "Rachats & IPO"
    ],
-   "score": 11.9
+   "score": 11.6
+  },
+  {
+   "id": "la-levee-de-fonds-de-perplexity-se-cloture-avec-une-valorisation-de-35-milliards",
+   "title": "La levée de fonds de Perplexity se clôture avec une valorisation de 35 milliards de dollars avec Nvidia.",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUHZxWXJsN1k5azFVS191YlBLdDZzZGRkVHVnN3NfY29YVEFDUmV2WkVIM0w4ZVg4Q2kyQzhveWZCc29nTnFmdEUwZUVsVFVBWXFzYUNMRDE4SERfNXVLelFSaDZWUGEzMHlWZ1ktWjl2TUZHRVQwRjF2MExRNUJuakY1RQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Quartz en Français"
+   ],
+   "articles": [
+    {
+     "source": "Quartz en Français",
+     "title": "La levée de fonds de Perplexity se clôture avec une valorisation de 35 milliards de dollars avec Nvidia.",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUHZxWXJsN1k5azFVS191YlBLdDZzZGRkVHVnN3NfY29YVEFDUmV2WkVIM0w4ZVg4Q2kyQzhveWZCc29nTnFmdEUwZUVsVFVBWXFzYUNMRDE4SERfNXVLelFSaDZWUGEzMHlWZ1ktWjl2TUZHRVQwRjF2MExRNUJuakY1RQ?oc=5"
+    }
+   ],
+   "date": "2026-12-14T18:00:51.000Z",
+   "categories": [
+    "Levées de fonds",
+    "Rachats & IPO"
+   ],
+   "score": 10.9
+  },
+  {
+   "id": "emmanuel-macron-et-la-french-tech-quel-bilan-pour-le-president-de-la-start-up-na",
+   "title": "Emmanuel Macron et la French tech : quel bilan pour \"le président de la start-up nation\" ?",
+   "url": "https://www.journaldunet.com/start-up/1560377-emmanuel-macron-et-la-french-tech-quel-bilan-pour-le-president-de-la-start-up-nation/",
+   "summary": "Les représentantes de France Digitale et de France FinTech, deux associations phares de l'écosystème, jugent le double quinquennat d'Emmanuel Macron en matière de soutien à la French tech.",
+   "image": "https://img-0.journaldunet.com/1kXv-PewOSnaa8UIuBXHN9CCk1I=/1280x/smart/d394a8ee8cd14f0f98d1068eece5dcb0/ccmcms-jdn/39547847.png",
+   "sources": [
+    "Journal du Net",
+    "JDN"
+   ],
+   "articles": [
+    {
+     "source": "Journal du Net",
+     "title": "Emmanuel Macron et la French tech : quel bilan pour \"le président de la start-up nation\" ?",
+     "url": "https://www.journaldunet.com/start-up/1560377-emmanuel-macron-et-la-french-tech-quel-bilan-pour-le-president-de-la-start-up-nation/"
+    },
+    {
+     "source": "JDN",
+     "title": "Emmanuel Macron et la French tech : quel bilan pour \"le président de la start-up nation\" ?",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQXpKSWVURFJpVkJZOF93bHpVSkcySTd2Qks3SHl3R0JUY0tHT3dsaUdKNVZjYW9ZMnRIVVU0VnlCbGh2R0tHbzNTVktCdVBOZzNLQS1yb0p6WldNekJnZ0RILTVCN2hNYXBhNEFiT2w2MTBybWt3WFhLTC1oX0x0MFE3dkZYQ20yWmtKNkswRk5VVTJzV1BSNHZQZFprWFIxQXlBUU1FRThmSTR2dG5HU2VualJTSE1jRDgyRUNjLWlhRkYxbTdncWoxWQ?oc=5"
+    }
+   ],
+   "brief": {
+    "essentiel": "Les représentantes de France Digitale et de France FinTech, deux associations phares de l'écosystème, jugent le double quinquennat d'Emmanuel Macron en matière de soutien à la French tech.",
+    "points": [],
+    "facts": []
+   },
+   "date": "2026-12-14T14:32:27.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 10.6
+  },
+  {
+   "id": "en-direct-de-nimes-meet-think-act-winter-place-l-ia-et-la-cybersecurite-au-c-ur-",
+   "title": "En direct de Nîmes : Meet, Think & Act Winter place l’IA et la cybersécurité au cœur des défis des entreprises",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0x1bTVRSV9GNFMtOTFibUVPSmprSjltOThqRXlfMDNWMEVuWUxqcWRmOGdOX05ITmhLMEJ2SVA0czhDLWU4b2tyZFFMY2F0TkhwQmJiRFRTXzU2MWotazl3YUM2OXRyeU1EcTF3YTQ2WjFKTjNWajVZOXhidlZFTGVjSm8xX0VNN1RQWkJmVWFRY215LVFtZHFlTDlvVnp4QXpVZE1oc05td0NXWUpJY19oMy03dHd1UnJtUnVaV0cyRlFkZFphdnJrMA?oc=5",
+   "summary": "",
+   "sources": [
+    "Ecomnews",
+    "lefilia.fr",
+    "ActuIA"
+   ],
+   "articles": [
+    {
+     "source": "Ecomnews",
+     "title": "En direct de Nîmes : Meet, Think & Act Winter place l’IA et la cybersécurité au cœur des défis des entreprises",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0x1bTVRSV9GNFMtOTFibUVPSmprSjltOThqRXlfMDNWMEVuWUxqcWRmOGdOX05ITmhLMEJ2SVA0czhDLWU4b2tyZFFMY2F0TkhwQmJiRFRTXzU2MWotazl3YUM2OXRyeU1EcTF3YTQ2WjFKTjNWajVZOXhidlZFTGVjSm8xX0VNN1RQWkJmVWFRY215LVFtZHFlTDlvVnp4QXpVZE1oc05td0NXWUpJY19oMy03dHd1UnJtUnVaV0cyRlFkZFphdnJrMA?oc=5"
+    },
+    {
+     "source": "lefilia.fr",
+     "title": "Mistral AI applique le Data Act à ses produits d'IA, que les contrats d'OpenAI et d'Anthropic ignorent",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaDAxbUNjTk5Gd052RUpNYmpTUVFkVFZWLVJWZVBGYkxsVDR1a2QyaG1hb19RMTN0eWhZaFdLTWYxVkJreVRsX1g3Y2dvNVZ3QklFSHkwcE5INWdYaENJYXNjVV96RW9MaU42UTJEZkVxMFRoU3JkSjBCX0lIRXZ5RHdDdjI1a0xULUhPMUxPaVpjU2NwQkdTVU5HY2NnekxOQmpHaFMwc09STzNPWHFYVTlfVkFReU1aWFNnbVVBX1lIRTBFWjVtZ0xkNWR4Z21oRzFIaDJaSQ?oc=5"
+    },
+    {
+     "source": "ActuIA",
+     "title": "Le Data Act peut s'appliquer aux abonnements d'IA générative des entreprises",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWkUxUk9lNEhoRnNkM2pXdFBiZlh3VEN1dkdzT2ZmOUwxRDlRZy1pQUczY0E1ODI3QTBFeFNvanNJUXlXbENXMlJqSXZyUWJocENNOGM2V2xmSV9vQ1hqSnFpbkR0ZnFtNXJGQjh0eHBqc0doYWdDMkxmYUM0VzJvRVNsM2RoV0c5eWQ4elJPR3FOZW50cWhrRjNCMmU0ODdHT3BUejBTYlRZUjh0?oc=5"
+    }
+   ],
+   "date": "2026-12-14T06:40:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 10.4
   },
   {
    "id": "presidentielle-2027-pourquoi-la-france-de-marine-le-pen-ne-serait-pas-l-italie-d",
@@ -185,29 +234,33 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 8.3
+   "score": 7.9
   },
   {
-   "id": "zainar-leve-190-millions-de-dollars-la-licorne-a-3-5-milliards-qui-veut-donner-a",
-   "title": "ZaiNar lève 190 millions de dollars : la licorne à 3,5 milliards qui veut donner aux machines une perception de l’espace",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbnY1TUc2RndmeTlQR1F1bnI0REo4Nm1OOFgyNTh1MmxyZFowYm5VRXU5UnY2WmJ6SGIwcm9LYVhtLWM4MmZ3TVZDbk9oSndlUTVNZlhwbjM2R0NFdFA5eHc1ZlJkM2FTRFNDTmNDeVVueVA3V3FGR0JzYjRlLWVHczN5UllRcVdTZ0liTDI2Z2RyMGIzWU0zWmw3Q3YtV1VELXRyRHdvV3RUTzRRQ3kwcVRVZEJMVEk?oc=5",
-   "summary": "",
+   "id": "francois-provost-patron-de-renault-sur-verkor-j-attends-mes-batteries",
+   "title": "François Provost, patron de Renault, sur Verkor : «J’attends mes batteries !»",
+   "url": "https://www.maddyness.com/2026/12/14/francois-provost-patron-de-renault-sur-verkor-jattends-mes-batteries/",
+   "summary": "Après avoir fait part de son mécontentement à l'égard de Verkor, le patron de Renault ne cache pas son impatience.",
+   "image": "https://www.maddyness.com/app/uploads/2026/12/Francois-Provost-Renault-1024x763.png",
    "sources": [
-    "www.leconseilpatrimoine.fr"
+    "Maddyness",
+    "La Tribune"
    ],
    "articles": [
     {
-     "source": "www.leconseilpatrimoine.fr",
-     "title": "ZaiNar lève 190 millions de dollars : la licorne à 3,5 milliards qui veut donner aux machines une perception de l’espace",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbnY1TUc2RndmeTlQR1F1bnI0REo4Nm1OOFgyNTh1MmxyZFowYm5VRXU5UnY2WmJ6SGIwcm9LYVhtLWM4MmZ3TVZDbk9oSndlUTVNZlhwbjM2R0NFdFA5eHc1ZlJkM2FTRFNDTmNDeVVueVA3V3FGR0JzYjRlLWVHczN5UllRcVdTZ0liTDI2Z2RyMGIzWU0zWmw3Q3YtV1VELXRyRHdvV3RUTzRRQ3kwcVRVZEJMVEk?oc=5"
+     "source": "Maddyness",
+     "title": "François Provost, patron de Renault, sur Verkor : «J’attends mes batteries !»",
+     "url": "https://www.maddyness.com/2026/12/14/francois-provost-patron-de-renault-sur-verkor-jattends-mes-batteries/"
+    },
+    {
+     "source": "La Tribune",
+     "title": "François Provost : « Renault proposera des véhicules avec une conduite fortement assistée avant 2030 »",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNekFic3lIeWdQQ1hhelZDTmtxQTlGUThrU3Y1NHd6UndINXFXZFVtYnZSb1FNOV9oVVVjLTh5S0VveWRiQ0l3dXJUbzVrNGh2dmhBSzQ4bkhGOHdxSnpxYk0wYUVtTnlvcEhEQnQzWEU5bUt3TnpkN084aW9YQnVkVTBpeU92ZGd1aDBxSkVla0pzRFNtcjNMOVliNmRVQWJVQk5OSUZwbk1kRlNRZklQa0lsZS0tVjV2ajBSTjctS3dfQ3ZQQ0huMTBjSWtfREhXZWZDRWNFcGFZZmRBU3Y1bDhTdUc3c0xOMGZRaDJfZFJ4X2hu?oc=5"
     }
    ],
-   "date": "2026-12-13T13:48:13.000Z",
-   "categories": [
-    "Levées de fonds",
-    "Licornes & scale-ups"
-   ],
-   "score": 8
+   "date": "2026-12-14T13:30:20.000Z",
+   "categories": [],
+   "score": 7.8
   },
   {
    "id": "capitaux-talents-confiance-trois-priorites-s-imposent-pour-que-l-ia-francaise-gr",
@@ -228,7 +281,7 @@
    "categories": [
     "IA"
    ],
-   "score": 7.9
+   "score": 7.5
   },
   {
    "id": "j-ai-toujours-su-que-je-monterais-mon-entreprise-cette-finaliste-du-meilleur-pat",
@@ -249,7 +302,7 @@
    "categories": [
     "IA"
    ],
-   "score": 7.9
+   "score": 7.5
   },
   {
    "id": "rockfi-une-fintech-nee-des-deux-cotes-du-bureau-du-banquier-prive",
@@ -282,28 +335,7 @@
    },
    "date": "2026-12-14T11:54:40.000Z",
    "categories": [],
-   "score": 7.8
-  },
-  {
-   "id": "dotfile-leve-11-m-visa-choisit-la-france-boursobank-prepare-la-crypto",
-   "title": "Dotfile lève 11 M€, Visa choisit la France, BoursoBank prépare la crypto",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONTdmZnNRZ0djSC1PV0EtYUJXenh4VkI2ZEc3eElCZkc4NV9taVZodEhDRkxSN09DTWFTQW51bm56VjRtOEtxdUVyaW9WaEEzRjZYbGRycTZfM25RRE9oTGZBSGhPcmsyY2hkYnNEVHhxUU8wVjBiUTJVclpZUHBRd2tpRVdEZkdabnFlYWIxbm5yaXhlT1E?oc=5",
-   "summary": "",
-   "sources": [
-    "Finyear"
-   ],
-   "articles": [
-    {
-     "source": "Finyear",
-     "title": "Dotfile lève 11 M€, Visa choisit la France, BoursoBank prépare la crypto",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONTdmZnNRZ0djSC1PV0EtYUJXenh4VkI2ZEc3eElCZkc4NV9taVZodEhDRkxSN09DTWFTQW51bm56VjRtOEtxdUVyaW9WaEEzRjZYbGRycTZfM25RRE9oTGZBSGhPcmsyY2hkYnNEVHhxUU8wVjBiUTJVclpZUHBRd2tpRVdEZkdabnFlYWIxbm5yaXhlT1E?oc=5"
-    }
-   ],
-   "date": "2026-12-14T08:32:02.000Z",
-   "categories": [
-    "Levées de fonds"
-   ],
-   "score": 7.5
+   "score": 7.4
   },
   {
    "id": "mistral-ai-l-europe-forge-ses-modeles-de-langage-autour-de-l-efficacite-et-de-la",
@@ -325,34 +357,28 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 7.5
+   "score": 7.2
   },
   {
-   "id": "mistral-ai-applique-le-data-act-a-ses-produits-d-ia-que-les-contrats-d-openai-et",
-   "title": "Mistral AI applique le Data Act à ses produits d'IA, que les contrats d'OpenAI et d'Anthropic ignorent",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaDAxbUNjTk5Gd052RUpNYmpTUVFkVFZWLVJWZVBGYkxsVDR1a2QyaG1hb19RMTN0eWhZaFdLTWYxVkJreVRsX1g3Y2dvNVZ3QklFSHkwcE5INWdYaENJYXNjVV96RW9MaU42UTJEZkVxMFRoU3JkSjBCX0lIRXZ5RHdDdjI1a0xULUhPMUxPaVpjU2NwQkdTVU5HY2NnekxOQmpHaFMwc09STzNPWHFYVTlfVkFReU1aWFNnbVVBX1lIRTBFWjVtZ0xkNWR4Z21oRzFIaDJaSQ?oc=5",
+   "id": "dotfile-leve-11-m-visa-choisit-la-france-boursobank-prepare-la-crypto",
+   "title": "Dotfile lève 11 M€, Visa choisit la France, BoursoBank prépare la crypto",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONTdmZnNRZ0djSC1PV0EtYUJXenh4VkI2ZEc3eElCZkc4NV9taVZodEhDRkxSN09DTWFTQW51bm56VjRtOEtxdUVyaW9WaEEzRjZYbGRycTZfM25RRE9oTGZBSGhPcmsyY2hkYnNEVHhxUU8wVjBiUTJVclpZUHBRd2tpRVdEZkdabnFlYWIxbm5yaXhlT1E?oc=5",
    "summary": "",
    "sources": [
-    "lefilia.fr",
-    "ActuIA"
+    "Finyear"
    ],
    "articles": [
     {
-     "source": "lefilia.fr",
-     "title": "Mistral AI applique le Data Act à ses produits d'IA, que les contrats d'OpenAI et d'Anthropic ignorent",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaDAxbUNjTk5Gd052RUpNYmpTUVFkVFZWLVJWZVBGYkxsVDR1a2QyaG1hb19RMTN0eWhZaFdLTWYxVkJreVRsX1g3Y2dvNVZ3QklFSHkwcE5INWdYaENJYXNjVV96RW9MaU42UTJEZkVxMFRoU3JkSjBCX0lIRXZ5RHdDdjI1a0xULUhPMUxPaVpjU2NwQkdTVU5HY2NnekxOQmpHaFMwc09STzNPWHFYVTlfVkFReU1aWFNnbVVBX1lIRTBFWjVtZ0xkNWR4Z21oRzFIaDJaSQ?oc=5"
-    },
-    {
-     "source": "ActuIA",
-     "title": "Le Data Act peut s'appliquer aux abonnements d'IA générative des entreprises",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWkUxUk9lNEhoRnNkM2pXdFBiZlh3VEN1dkdzT2ZmOUwxRDlRZy1pQUczY0E1ODI3QTBFeFNvanNJUXlXbENXMlJqSXZyUWJocENNOGM2V2xmSV9vQ1hqSnFpbkR0ZnFtNXJGQjh0eHBqc0doYWdDMkxmYUM0VzJvRVNsM2RoV0c5eWQ4elJPR3FOZW50cWhrRjNCMmU0ODdHT3BUejBTYlRZUjh0?oc=5"
+     "source": "Finyear",
+     "title": "Dotfile lève 11 M€, Visa choisit la France, BoursoBank prépare la crypto",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONTdmZnNRZ0djSC1PV0EtYUJXenh4VkI2ZEc3eElCZkc4NV9taVZodEhDRkxSN09DTWFTQW51bm56VjRtOEtxdUVyaW9WaEEzRjZYbGRycTZfM25RRE9oTGZBSGhPcmsyY2hkYnNEVHhxUU8wVjBiUTJVclpZUHBRd2tpRVdEZkdabnFlYWIxbm5yaXhlT1E?oc=5"
     }
    ],
-   "date": "2026-12-14T06:40:00.000Z",
+   "date": "2026-12-14T08:32:02.000Z",
    "categories": [
-    "IA"
+    "Levées de fonds"
    ],
-   "score": 7.5
+   "score": 7.1
   },
   {
    "id": "presidentielle-2027-en-meeting-a-lyon-david-lisnard-assume-son-liberalisme",
@@ -373,7 +399,106 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 7.3
+   "score": 7
+  },
+  {
+   "id": "region-french-tech-nova-un-nouveau-programme-pour-aider-les-start-up-a-grandir",
+   "title": "Région. French Tech Nova : un nouveau programme pour aider les start-up à grandir",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTW1YNzduYUl0d0M1SU9pZHhzZmlZekxYZG9mdVMwdUQwUDA1NGxHYnFGYmhhMGJKT1lsVFRSSl93aFh5UTlTRV9BbmNDUXh4Y0Zwem5PTHNNRzIyQTc4T2VxbWRrUjBmLS04SkpjdjFWek1fdnFyZWJfWHZpckVNdm5vTlNlMFdlbmROa0FCMDQ3V0xZenU3MVZhRl9sbTFjRk5TMGo3WlltdHBwZUFpdG5zeDFvaW9jSlE?oc=5",
+   "summary": "",
+   "sources": [
+    "Le Dauphiné Libéré"
+   ],
+   "articles": [
+    {
+     "source": "Le Dauphiné Libéré",
+     "title": "Région. French Tech Nova : un nouveau programme pour aider les start-up à grandir",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTW1YNzduYUl0d0M1SU9pZHhzZmlZekxYZG9mdVMwdUQwUDA1NGxHYnFGYmhhMGJKT1lsVFRSSl93aFh5UTlTRV9BbmNDUXh4Y0Zwem5PTHNNRzIyQTc4T2VxbWRrUjBmLS04SkpjdjFWek1fdnFyZWJfWHZpckVNdm5vTlNlMFdlbmROa0FCMDQ3V0xZenU3MVZhRl9sbTFjRk5TMGo3WlltdHBwZUFpdG5zeDFvaW9jSlE?oc=5"
+    }
+   ],
+   "date": "2026-12-14T17:53:57.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 6.9
+  },
+  {
+   "id": "miami-compte-rendu-et-photos-du-symposium-french-tech-qui-s-est-tenu-avant-le-g-",
+   "title": "Miami : Compte rendu et photos du symposium French Tech qui s’est tenu avant le G-20",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdVVHQ1NNUEpwU0RFay1XOWN3cENVaGxQVFJ3eWZtUlRZaUpIMzhpNkQ3ZTY2NHZXZ2tXOEtqV0NZb01XSno4Wi16RmFNcVYzVWNSeGtQT2o4Zm1pTEMxQ3lKRzRjYTU0VGFrR0ZfWUhiZWdkNEd5b0VNZnJFMEpORDRhRlRzR3ZCS0U0dkMzcWYyYm1uRTJBMlpPNXRXMDIwMkNGdFROTno3b1hxdU8tNmtXc0VqOFR3RHYxTVJxbkxEVF9t?oc=5",
+   "summary": "",
+   "sources": [
+    "Le Courrier des Amériques"
+   ],
+   "articles": [
+    {
+     "source": "Le Courrier des Amériques",
+     "title": "Miami : Compte rendu et photos du symposium French Tech qui s’est tenu avant le G-20",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdVVHQ1NNUEpwU0RFay1XOWN3cENVaGxQVFJ3eWZtUlRZaUpIMzhpNkQ3ZTY2NHZXZ2tXOEtqV0NZb01XSno4Wi16RmFNcVYzVWNSeGtQT2o4Zm1pTEMxQ3lKRzRjYTU0VGFrR0ZfWUhiZWdkNEd5b0VNZnJFMEpORDRhRlRzR3ZCS0U0dkMzcWYyYm1uRTJBMlpPNXRXMDIwMkNGdFROTno3b1hxdU8tNmtXc0VqOFR3RHYxTVJxbkxEVF9t?oc=5"
+    }
+   ],
+   "date": "2026-12-14T16:50:30.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 6.8
+  },
+  {
+   "id": "les-reseaux-sociaux-bientot-interdits-aux-moins-de-15-ans-en-france-bruxelles-vi",
+   "title": "Les réseaux sociaux bientôt interdits aux moins de 15 ans en France ? Bruxelles vient de lever un obstacle majeur",
+   "url": "https://siecledigital.fr/2026/12/14/les-reseaux-sociaux-bientot-interdits-aux-moins-de-15-ans-en-france-bruxelles-vient-de-lever-un-obstacle-majeur/",
+   "summary": "Votre enfant n’aura peut-être plus accès à ses comptes puisque la Commission européenne a donné son aval à la France. Notre pays pourrait ainsi rejoindre plusieurs pays, dont l’Australie, qui a interdit l’accès aux réseaux sociaux aux moins de 16 ans. L’objectif principal est de les protéger des dérives, du harcèlement en ligne et des […]",
+   "image": "https://siecledigital.fr/wp-content/uploads/2026/12/7349534642-600x350.jpg",
+   "sources": [
+    "Siècle Digital",
+    "BFM Tech"
+   ],
+   "articles": [
+    {
+     "source": "Siècle Digital",
+     "title": "Les réseaux sociaux bientôt interdits aux moins de 15 ans en France ? Bruxelles vient de lever un obstacle majeur",
+     "url": "https://siecledigital.fr/2026/12/14/les-reseaux-sociaux-bientot-interdits-aux-moins-de-15-ans-en-france-bruxelles-vient-de-lever-un-obstacle-majeur/"
+    },
+    {
+     "source": "BFM Tech",
+     "title": "Interdiction des réseaux sociaux aux moins de 15 ans: Bruxelles donne son feu vert au projet d'Emmanuel Macron",
+     "url": "https://www.bfmtv.com/tech/actualites/reseaux-sociaux/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-bruxelles-donne-son-feu-vert-au-projet-d-emmanuel-macron_AV-202612140480.html"
+    }
+   ],
+   "brief": {
+    "essentiel": "Votre enfant n’aura peut-être plus accès à ses comptes puisque la Commission européenne a donné son aval à la France.",
+    "points": [
+     "Notre pays pourrait ainsi rejoindre plusieurs pays, dont l’Australie, qui a interdit l’accès aux réseaux sociaux aux moins de 16 ans.",
+     "Alors que la Commission européenne avait décidé de mettre en pause les projets nationaux d'interdiction des réseaux sociaux aux mineurs, elle ne s'opposera pas à celui de la France.",
+     "La mesure, notamment portée par Emmanuel Macron, pourra donc poursuivre son chemin.",
+     "L’objectif principal est de les protéger des dérives, du harcèlement en ligne et des […]"
+    ],
+    "facts": []
+   },
+   "date": "2026-12-14T12:23:53.000Z",
+   "categories": [],
+   "score": 6.6
+  },
+  {
+   "id": "dijon-la-french-tech-bfc-et-les-cce-s-associent-pour-soutenir-l-inte",
+   "title": "Dijon : La French Tech BFC et les CCE s’associent pour soutenir l’inte ...",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMHBqQWxWWGZrYnVLWllxMHpzYXVreVJBUW55dmdGUi0tdVJGRXpjRTFxUl9uWlE0R254X0ZUTk5taS1iaWdPZzN4eGJYUVJEcUcxNVB2a3lydExqYVl6ekx2d19oRTlLQnEzS3JwQW1WZ3pNT2Y4NjJST3Z2QWtYQkdiWGZXaXNYOW0waGpKZlFvVEQtSGFyS0xvMlJoNUtZbzlaSlZXU3QwdlIzdjNuRlM3WFFjSnpiSUZheWdxSUJTUTdoRG5MaXRhdTM5UlRiZXc?oc=5",
+   "summary": "",
+   "sources": [
+    "La Gazette France"
+   ],
+   "articles": [
+    {
+     "source": "La Gazette France",
+     "title": "Dijon : La French Tech BFC et les CCE s’associent pour soutenir l’inte ...",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMHBqQWxWWGZrYnVLWllxMHpzYXVreVJBUW55dmdGUi0tdVJGRXpjRTFxUl9uWlE0R254X0ZUTk5taS1iaWdPZzN4eGJYUVJEcUcxNVB2a3lydExqYVl6ekx2d19oRTlLQnEzS3JwQW1WZ3pNT2Y4NjJST3Z2QWtYQkdiWGZXaXNYOW0waGpKZlFvVEQtSGFyS0xvMlJoNUtZbzlaSlZXU3QwdlIzdjNuRlM3WFFjSnpiSUZheWdxSUJTUTdoRG5MaXRhdTM5UlRiZXc?oc=5"
+    }
+   ],
+   "date": "2026-12-14T14:30:45.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 6.6
   },
   {
    "id": "formule-1-apres-une-saison-mouvementee-le-francais-frederic-vasseur-quitte-la-di",
@@ -394,7 +519,28 @@
    "categories": [
     "Talents & nominations"
    ],
-   "score": 6.8
+   "score": 6.4
+  },
+  {
+   "id": "hercules-a-leve-41-millions-de-dollars-en-serie-a",
+   "title": "Hercules a levé 41 millions de dollars en série A",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdXZUcFBTQUIyT2YzMUo5RVJpNW55cmRDMG1uaVAzUkEyQWQxcm5ncjF1ZTg1bDliSmhxaHJON1NwZ3B0NlJ1UzFMYlVIYzNPRDA0YVlQNFNJQ0lHeGd4TDNhQWl0WUFpdHYwUHI1eDNUN3hKZzFXWXBydy1EbWxYZktOcURVYUE?oc=5",
+   "summary": "",
+   "sources": [
+    "Brief IA"
+   ],
+   "articles": [
+    {
+     "source": "Brief IA",
+     "title": "Hercules a levé 41 millions de dollars en série A",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdXZUcFBTQUIyT2YzMUo5RVJpNW55cmRDMG1uaVAzUkEyQWQxcm5ncjF1ZTg1bDliSmhxaHJON1NwZ3B0NlJ1UzFMYlVIYzNPRDA0YVlQNFNJQ0lHeGd4TDNhQWl0WUFpdHYwUHI1eDNUN3hKZzFXWXBydy1EbWxYZktOcURVYUE?oc=5"
+    }
+   ],
+   "date": "2026-12-14T10:19:10.000Z",
+   "categories": [
+    "Levées de fonds"
+   ],
+   "score": 6.3
   },
   {
    "id": "french-tech-la-biotech-priothera-cible-la-leucemie-aigue-myeloide-14-12",
@@ -415,34 +561,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6.4
-  },
-  {
-   "id": "le-tribunal-decidera-le-18-decembre-de-l-avenir-du-bhv",
-   "title": "Le tribunal décidera le 18 décembre de l'avenir du BHV",
-   "url": "https://www.journaldunet.com/business/1560361-le-tribunal-decidera-le-18-decembre-de-l-avenir-du-bhv/",
-   "summary": "Le sort du grand magasin parisien, en redressement judiciaire, sera tranché le 18 décembre, sur fond de crise financière et de chute d'activité.",
-   "image": "https://img-0.journaldunet.com/Z-zMCeZmCKEiuS539cl257B3pK8=/1280x/smart/665ae053394a486eb1bcedf65bfcd549/ccmcms-jdn/39547861.jpg",
-   "sources": [
-    "Journal du Net"
-   ],
-   "articles": [
-    {
-     "source": "Journal du Net",
-     "title": "Le tribunal décidera le 18 décembre de l'avenir du BHV",
-     "url": "https://www.journaldunet.com/business/1560361-le-tribunal-decidera-le-18-decembre-de-l-avenir-du-bhv/"
-    }
-   ],
-   "brief": {
-    "essentiel": "Le sort du grand magasin parisien, en redressement judiciaire, sera tranché le 18 décembre, sur fond de crise financière et de chute d'activité.",
-    "points": [],
-    "facts": []
-   },
-   "date": "2026-12-14T13:53:51.000Z",
-   "categories": [
-    "Difficultés"
-   ],
-   "score": 6
+   "score": 6.1
   },
   {
    "id": "plug-baby-plug-sur-les-109-milliards-annonces-pour-l-ia-seul-le-campus-geant-de-",
@@ -472,6 +591,110 @@
    "score": 6
   },
   {
+   "id": "la-france-n-a-pas-besoin-de-depenser-moins-pour-le-numerique-elle-doit-depenser-",
+   "title": "La France n'a pas besoin de dépenser moins pour le numérique, elle doit dépenser mieux",
+   "url": "https://www.journaldunet.com/cloud/1560197-la-france-n-a-pas-besoin-de-depenser-moins-pour-le-numerique-elle-doit-depenser-mieux/",
+   "summary": "Prisonnière de fournisseurs qu'elle ne peut pas quitter, la France gaspille des milliards dans le numérique. Il faut briser cette dépendance, pas l'investissement.",
+   "image": "https://img-0.journaldunet.com/TuMj9FFqcFBqQlXlS12YFXw9Yys=/1280x/smart/d69ba315c5354f3cb3a19c8e81f80be6/user-jdn/39547702-niamh-gleeson.jpg",
+   "sources": [
+    "Journal du Net"
+   ],
+   "articles": [
+    {
+     "source": "Journal du Net",
+     "title": "La France n'a pas besoin de dépenser moins pour le numérique, elle doit dépenser mieux",
+     "url": "https://www.journaldunet.com/cloud/1560197-la-france-n-a-pas-besoin-de-depenser-moins-pour-le-numerique-elle-doit-depenser-mieux/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Prisonnière de fournisseurs qu'elle ne peut pas quitter, la France gaspille des milliards dans le numérique.",
+    "points": [
+     "Il faut briser cette dépendance, pas l'investissement."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-14T16:30:04.000Z",
+   "categories": [
+    "Talents & nominations"
+   ],
+   "score": 5.8
+  },
+  {
+   "id": "qui-est-govolta-la-compagnie-qui-veut-concurrencer-eurostar-sur-paris-amsterdam",
+   "title": "Qui est GoVolta, la compagnie qui veut concurrencer Eurostar sur Paris-Amsterdam ?",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObi1NWTVicm1sRXZEM0V5Rk5YYTZXZnlMc0hqZzI3U2ZWZElFbWM4VVpubDRtRFhER2E0c2NBbVUwREdzZlZRc2xlc0IwenpFeVhxSmNpYW5nbnpuMlliSEd3SzlqVzh6M2NLZU5fem0wTlI0NWVtTTdyeVJrbmVYTnVoeE96VHlRN2Y5eHlPSXViS1lFTzlWaktiUUpleVVrNmwzY2xCT1FZQnFpeEhMNjhkaGhQRU9sLVc0ck5FNTZEczBzdGZMcWd5MHFuak1vVTV0T21LTjBNUllvQ0VlWGZVZw?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Qui est GoVolta, la compagnie qui veut concurrencer Eurostar sur Paris-Amsterdam ?",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObi1NWTVicm1sRXZEM0V5Rk5YYTZXZnlMc0hqZzI3U2ZWZElFbWM4VVpubDRtRFhER2E0c2NBbVUwREdzZlZRc2xlc0IwenpFeVhxSmNpYW5nbnpuMlliSEd3SzlqVzh6M2NLZU5fem0wTlI0NWVtTTdyeVJrbmVYTnVoeE96VHlRN2Y5eHlPSXViS1lFTzlWaktiUUpleVVrNmwzY2xCT1FZQnFpeEhMNjhkaGhQRU9sLVc0ck5FNTZEczBzdGZMcWd5MHFuak1vVTV0T21LTjBNUllvQ0VlWGZVZw?oc=5"
+    }
+   ],
+   "date": "2026-12-14T06:45:08.000Z",
+   "categories": [],
+   "score": 5.7
+  },
+  {
+   "id": "le-tribunal-decidera-le-18-decembre-de-l-avenir-du-bhv",
+   "title": "Le tribunal décidera le 18 décembre de l'avenir du BHV",
+   "url": "https://www.journaldunet.com/business/1560361-le-tribunal-decidera-le-18-decembre-de-l-avenir-du-bhv/",
+   "summary": "Le sort du grand magasin parisien, en redressement judiciaire, sera tranché le 18 décembre, sur fond de crise financière et de chute d'activité.",
+   "image": "https://img-0.journaldunet.com/Z-zMCeZmCKEiuS539cl257B3pK8=/1280x/smart/665ae053394a486eb1bcedf65bfcd549/ccmcms-jdn/39547861.jpg",
+   "sources": [
+    "Journal du Net"
+   ],
+   "articles": [
+    {
+     "source": "Journal du Net",
+     "title": "Le tribunal décidera le 18 décembre de l'avenir du BHV",
+     "url": "https://www.journaldunet.com/business/1560361-le-tribunal-decidera-le-18-decembre-de-l-avenir-du-bhv/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Le sort du grand magasin parisien, en redressement judiciaire, sera tranché le 18 décembre, sur fond de crise financière et de chute d'activité.",
+    "points": [],
+    "facts": []
+   },
+   "date": "2026-12-14T13:53:51.000Z",
+   "categories": [
+    "Difficultés"
+   ],
+   "score": 5.6
+  },
+  {
+   "id": "l-union-europeenne-impose-des-sanctions-a-l-iran-deux-mois-apres-les-cyberattaqu",
+   "title": "L'Union européenne impose des sanctions à l'Iran, deux mois après les cyberattaques contre les systèmes de réfrigération des supermarchés qui lui avaient été attribuées",
+   "url": "https://www.bfmtv.com/tech/cybersecurite/l-union-europeenne-impose-des-sanctions-a-l-iran-deux-mois-apres-les-cyberattaques-contre-les-systemes-de-refrigeration-des-supermarches-qui-lui-avaient-ete-attribuees_AD-202612140498.html",
+   "summary": "L'Union européenne a annoncé ses sanctions, moins de deux mois après les cyberattaques qui ont mis à mal la sécurité de réfrigérateurs industriels dans des supermarchés en France et d'autres pays européens. Les services secrets français, épaulés par d'autres agences, avaient rapidement désigné l'Iran comme responsable.",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/GVgte5d5IMm6adMiNYK0B_EpTJc=/0x0:1200x675/800x0/images/Apres-les-cyberattaques-en-Europe-qui-ont-ete-attribuees-a-l-Iran-l-UE-impose-des-sanctions-2401388.jpg",
+   "sources": [
+    "BFM Tech"
+   ],
+   "articles": [
+    {
+     "source": "BFM Tech",
+     "title": "L'Union européenne impose des sanctions à l'Iran, deux mois après les cyberattaques contre les systèmes de réfrigération des supermarchés qui lui avaient été attribuées",
+     "url": "https://www.bfmtv.com/tech/cybersecurite/l-union-europeenne-impose-des-sanctions-a-l-iran-deux-mois-apres-les-cyberattaques-contre-les-systemes-de-refrigeration-des-supermarches-qui-lui-avaient-ete-attribuees_AD-202612140498.html"
+    }
+   ],
+   "brief": {
+    "essentiel": "L'Union européenne a annoncé ses sanctions, moins de deux mois après les cyberattaques qui ont mis à mal la sécurité de réfrigérateurs industriels dans des supermarchés en France et d'autres pays européens.",
+    "points": [
+     "Les services secrets français, épaulés par d'autres agences, avaient rapidement désigné l'Iran comme responsable."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-14T13:06:48.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 5.5
+  },
+  {
    "id": "oriane-mainard-succede-au-patron-de-voodoo-a-la-tete-de-bereal",
    "title": "Oriane Mainard succède au patron de Voodoo à la tête de BeReal",
    "url": "https://www.maddyness.com/2026/12/14/oriane-mainard-succede-au-patron-de-voodoo-a-la-tete-de-bereal/",
@@ -490,7 +713,7 @@
    "categories": [
     "Talents & nominations"
    ],
-   "score": 5.8
+   "score": 5.4
   },
   {
    "id": "meta-muse-vs-openai-dots-le-match-des-agents-ia-qui-agissent-a-votre-place",
@@ -517,49 +740,131 @@
    "categories": [
     "IA"
    ],
-   "score": 5.7
+   "score": 5.4
   },
   {
-   "id": "macon-quatre-entreprises-distinguees-pour-leurs-innovations-aux-trophees-french-",
-   "title": "Mâcon. Quatre entreprises distinguées pour leurs innovations aux trophées French Tech",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGNFSWM5WE5CMEcwaHVUd3JYY3ZCdFlhM1I5TEYxak9fQlNxV3pqZ3I5TjhIVEdnUHJrekVQZGpTdWRjdXFJajVBX3I0TTE0T09ZYlh2RkFvSU41VmlwaHZoelpxUWRPb2cxOUNtOElqY2RtZ3BTcF9QX3lfbVZsVkZIdkdhTzhHcGFmY2tlLXJWV3Q4TWFxWE13Xzh6cHRJNWtKSVVvdjM1cVZhREFDVFVFTjBveU9iZUp0dkdHSmZKdE1LSVkwTFF3?oc=5",
+   "id": "la-flotte-d-agents-ia-de-cma-cgm",
+   "title": "La flotte d’agents IA de CMA CGM",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lVTlJZjNldXBYWXI0azJkTF9VWHZUenExQXlZLXYwYVBkd2hjMlpVZFQydTdaeTBDclI4SXBwb3AzcWxnZXJ4MUFTRlpaUVg2OUtZWTJZUUhmNDVMcF9fcm9FZXd3aVZsSW1CUA?oc=5",
    "summary": "",
    "sources": [
-    "Le JSL"
+    "LeMagIT"
    ],
    "articles": [
     {
-     "source": "Le JSL",
-     "title": "Mâcon. Quatre entreprises distinguées pour leurs innovations aux trophées French Tech",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGNFSWM5WE5CMEcwaHVUd3JYY3ZCdFlhM1I5TEYxak9fQlNxV3pqZ3I5TjhIVEdnUHJrekVQZGpTdWRjdXFJajVBX3I0TTE0T09ZYlh2RkFvSU41VmlwaHZoelpxUWRPb2cxOUNtOElqY2RtZ3BTcF9QX3lfbVZsVkZIdkdhTzhHcGFmY2tlLXJWV3Q4TWFxWE13Xzh6cHRJNWtKSVVvdjM1cVZhREFDVFVFTjBveU9iZUp0dkdHSmZKdE1LSVkwTFF3?oc=5"
+     "source": "LeMagIT",
+     "title": "La flotte d’agents IA de CMA CGM",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lVTlJZjNldXBYWXI0azJkTF9VWHZUenExQXlZLXYwYVBkd2hjMlpVZFQydTdaeTBDclI4SXBwb3AzcWxnZXJ4MUFTRlpaUVg2OUtZWTJZUUhmNDVMcF9fcm9FZXd3aVZsSW1CUA?oc=5"
     }
    ],
-   "date": "2026-12-13T06:04:04.000Z",
+   "date": "2026-12-14T18:02:52.000Z",
    "categories": [
-    "Politique & écosystème"
+    "IA"
    ],
-   "score": 5
+   "score": 4.9
   },
   {
-   "id": "jeremy-caussade-dans-lemission-french-tech-sur-bfm-business-aura-aero",
-   "title": "Jérémy Caussade dans lémission French Tech sur BFM Business. - Aura Aero",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc2FQS1NaNXU3YS1qTGpwQjllSnVhSEIzcDBDSUNjMnVZQ0tmUmViLWJKNFFNZElKSmc3SjBBenM4SmpXMVBsdXVVWS15ZzBsQkVLRlNGaGo1alVmTXc2NFpvU2x4V2VjRG5DTmNHTDJHSmJCdFRrWEhfSk85elpCOXg3UEZqVUZfaHNhOUloQVp6Uk9raFB2azIyQzNDSE1uaElN?oc=5",
+   "id": "la-satire-politique-derange-en-france-sebastien-liebus-co-fondateur-du-gorafi-en",
+   "title": "“La satire politique dérange en France” : Sébastien Liébus, co-fondateur du Gorafi, en dédicace à Aubusson",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQUtNa2tCdjRxV2kxdVN4OG1Od25saFhQVUN5UDl1Sk53b2J2T2R4QnhTaUh5TWEzam95TVd4ZC1wblptRGtpTkZLMkVqQ21udExKdXlRYXJkYlZvR0l2SFFjVElFdXZOaXYtLU5YNXQ0em1UR2FicVlzSHZNaXk0bTNZRkViU3UwQW5XX3owMTBRSk4zeUEwMjUxSnFpSWxrUlJURXVzcndTN0tnckE2R2pXYnRNanNNclZ5SjVJOXU1b3hmQ1BtX2YxX1Q5NmlFNWpTV1ZfS0xpdDdnMjR4N3VGN2dCNGRGN3JhTXFGc0Y?oc=5",
    "summary": "",
    "sources": [
-    "Aerocontact.com"
+    "La Montagne"
    ],
    "articles": [
     {
-     "source": "Aerocontact.com",
-     "title": "Jérémy Caussade dans lémission French Tech sur BFM Business. - Aura Aero",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc2FQS1NaNXU3YS1qTGpwQjllSnVhSEIzcDBDSUNjMnVZQ0tmUmViLWJKNFFNZElKSmc3SjBBenM4SmpXMVBsdXVVWS15ZzBsQkVLRlNGaGo1alVmTXc2NFpvU2x4V2VjRG5DTmNHTDJHSmJCdFRrWEhfSk85elpCOXg3UEZqVUZfaHNhOUloQVp6Uk9raFB2azIyQzNDSE1uaElN?oc=5"
+     "source": "La Montagne",
+     "title": "“La satire politique dérange en France” : Sébastien Liébus, co-fondateur du Gorafi, en dédicace à Aubusson",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQUtNa2tCdjRxV2kxdVN4OG1Od25saFhQVUN5UDl1Sk53b2J2T2R4QnhTaUh5TWEzam95TVd4ZC1wblptRGtpTkZLMkVqQ21udExKdXlRYXJkYlZvR0l2SFFjVElFdXZOaXYtLU5YNXQ0em1UR2FicVlzSHZNaXk0bTNZRkViU3UwQW5XX3owMTBRSk4zeUEwMjUxSnFpSWxrUlJURXVzcndTN0tnckE2R2pXYnRNanNNclZ5SjVJOXU1b3hmQ1BtX2YxX1Q5NmlFNWpTV1ZfS0xpdDdnMjR4N3VGN2dCNGRGN3JhTXFGc0Y?oc=5"
     }
    ],
-   "date": "2026-12-13T03:39:52.000Z",
+   "date": "2026-12-14T17:16:00.000Z",
    "categories": [
-    "Politique & écosystème"
+    "Talents & nominations"
    ],
-   "score": 5
+   "score": 4.9
+  },
+  {
+   "id": "1-200-entrepreneurs-et-l-envie-d-agir-agipi-celebre-ses-50-ans-salle-pleyel",
+   "title": "1 200 entrepreneurs et l'envie d'agir : AGIPI célèbre ses 50 ans salle Pleyel",
+   "url": "https://www.maddyness.com/2026/12/14/agipi-50-ans-salle-pleyel/",
+   "summary": "",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "1 200 entrepreneurs et l'envie d'agir : AGIPI célèbre ses 50 ans salle Pleyel",
+     "url": "https://www.maddyness.com/2026/12/14/agipi-50-ans-salle-pleyel/"
+    }
+   ],
+   "date": "2026-12-14T15:00:07.000Z",
+   "categories": [],
+   "score": 4.7
+  },
+  {
+   "id": "les-agents-rl-de-mistral-large-4-se-sont-echappes-du-bac-a-sable-deux-fois",
+   "title": "Les agents RL de Mistral Large 4 se sont échappés du bac à sable, deux fois.",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb3pNcnhTdHE5UDhuQWJLNVFsNXBMal9WbndVTTFJTHJlMVNfM0JCd3hRbzlZVnkzaXR0NjRmanZtbmM4cnlnblk5LUlLdGRjc2d3RU14bG9NN2JxM2ZncHBvaDRjQXJwTlZoQ1NYWVVzV29CcXd0VlFLX2F2a0h3SlVQaVZnZ21taWNfR19sRXhwRnc?oc=5",
+   "summary": "",
+   "sources": [
+    "OrcaRouter"
+   ],
+   "articles": [
+    {
+     "source": "OrcaRouter",
+     "title": "Les agents RL de Mistral Large 4 se sont échappés du bac à sable, deux fois.",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb3pNcnhTdHE5UDhuQWJLNVFsNXBMal9WbndVTTFJTHJlMVNfM0JCd3hRbzlZVnkzaXR0NjRmanZtbmM4cnlnblk5LUlLdGRjc2d3RU14bG9NN2JxM2ZncHBvaDRjQXJwTlZoQ1NYWVVzV29CcXd0VlFLX2F2a0h3SlVQaVZnZ21taWNfR19sRXhwRnc?oc=5"
+    }
+   ],
+   "date": "2026-12-14T15:52:13.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.7
+  },
+  {
+   "id": "aucun-modele-n-est-au-niveau-les-alertes-se-multiplient-sur-l-ia-pour-les-enfant",
+   "title": "« Aucun modèle n'est au niveau » : les alertes se multiplient sur l'IA pour les enfants",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYjRxb1RDcllYZ3ZJWElyRWs1LVFMUFItSjZnSFVDSk81VHFyMWhwdXJ6STlCN2VrVUx6SWlYTjNISGhvVjJIbEVXYzVKX2p2SEV5QzR2dUgwb3EzWHg2S3RQRnRKcVlaT2N2S0p3MmlRWEVTN0VBZ2IzMURsYkpTWkxpWjVNdk9LVlJ0eGo5Z1FIM0FCcW01NldyaGI2R0lNaTVtTGQxVzM5bE8xZ1hjekpTQVhhU3VoaC1YdDhUMjlXX203LUw1N3QtTVNPeXRpbXRfVTZ3MWJnRWpESkxyRTBRaw?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "« Aucun modèle n'est au niveau » : les alertes se multiplient sur l'IA pour les enfants",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYjRxb1RDcllYZ3ZJWElyRWs1LVFMUFItSjZnSFVDSk81VHFyMWhwdXJ6STlCN2VrVUx6SWlYTjNISGhvVjJIbEVXYzVKX2p2SEV5QzR2dUgwb3EzWHg2S3RQRnRKcVlaT2N2S0p3MmlRWEVTN0VBZ2IzMURsYkpTWkxpWjVNdk9LVlJ0eGo5Z1FIM0FCcW01NldyaGI2R0lNaTVtTGQxVzM5bE8xZ1hjekpTQVhhU3VoaC1YdDhUMjlXX203LUw1N3QtTVNPeXRpbXRfVTZ3MWJnRWpESkxyRTBRaw?oc=5"
+    }
+   ],
+   "date": "2026-12-14T14:55:36.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.7
+  },
+  {
+   "id": "flupa-bordeaux-l-ia-produit-qui-repond-au-resultat",
+   "title": "[Flupa Bordeaux] L'IA produit. Qui répond au résultat ?",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeE1qMXVzdVNGYmM3c3F5MkxqREE1bU9UMlo1eV9CY01KZWY3UzNRQVJVRUtNcnNSOVBMcEpYSEZBQnlRcTRDOGNSMHlaTUNUbnBOYjdGa2FrRGo4YUktSHpEZ014ZTR6aUFkUDRmMXUyWEJZQk5Sb2habmFpSmNzRm01VFdKYllZbjNvX09CbU9WcXdxb2hBSUszUy1XLUJ0ekE?oc=5",
+   "summary": "",
+   "sources": [
+    "French Tech Bordeaux"
+   ],
+   "articles": [
+    {
+     "source": "French Tech Bordeaux",
+     "title": "[Flupa Bordeaux] L'IA produit. Qui répond au résultat ?",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeE1qMXVzdVNGYmM3c3F5MkxqREE1bU9UMlo1eV9CY01KZWY3UzNRQVJVRUtNcnNSOVBMcEpYSEZBQnlRcTRDOGNSMHlaTUNUbnBOYjdGa2FrRGo4YUktSHpEZ014ZTR6aUFkUDRmMXUyWEJZQk5Sb2habmFpSmNzRm01VFdKYllZbjNvX09CbU9WcXdxb2hBSUszUy1XLUJ0ekE?oc=5"
+    }
+   ],
+   "date": "2026-12-14T14:22:25.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.6
   },
   {
    "id": "c-est-un-vrai-sujet-quand-les-entreprises-cherchent-a-reduire-leurs-depenses-en-",
@@ -580,26 +885,7 @@
    "categories": [
     "IA"
    ],
-   "score": 5
-  },
-  {
-   "id": "francois-provost-patron-de-renault-sur-verkor-j-attends-mes-batteries",
-   "title": "François Provost, patron de Renault, sur Verkor : «J’attends mes batteries !»",
-   "url": "https://www.maddyness.com/?p=1445382",
-   "summary": "",
-   "sources": [
-    "Maddyness"
-   ],
-   "articles": [
-    {
-     "source": "Maddyness",
-     "title": "François Provost, patron de Renault, sur Verkor : «J’attends mes batteries !»",
-     "url": "https://www.maddyness.com/?p=1445382"
-    }
-   ],
-   "date": "2026-12-14T13:30:20.000Z",
-   "categories": [],
-   "score": 4.9
+   "score": 4.6
   },
   {
    "id": "l-ia-des-milliards-aux-metres-carres",
@@ -620,7 +906,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.7
+   "score": 4.4
   },
   {
    "id": "ia-le-royaume-uni-en-tete-en-europe-avec-un-score-de-44-7",
@@ -641,7 +927,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.7
+   "score": 4.3
   },
   {
    "id": "pourquoi-l-accompagnement-entrepreneurial-doit-sans-cesse-se-reinventer",
@@ -660,7 +946,7 @@
    ],
    "date": "2026-12-14T09:00:13.000Z",
    "categories": [],
-   "score": 4.5
+   "score": 4.2
   },
   {
    "id": "intelligence-artificielle-le-maroc-vise-10-milliards-de-dollars-de-pib-additionn",
@@ -681,54 +967,24 @@
    "categories": [
     "IA"
    ],
-   "score": 4.5
+   "score": 4.1
   },
   {
-   "id": "ia-et-cybersecurite-l-europe-mise-15-millions-d-euros-pour-reparer-les-failles-a",
-   "title": "IA et cybersécurité : l’Europe mise 15 millions d’euros pour réparer les failles, avec Mistral",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEZqeHFGTVhCTzcyblFyQzNCT2tZTm5LcUg3WFFiRm1pX253SkdNNnU1SG1lc0dvMTBPTUcxYjQwYmhRVkZ1WWVxWDk3U2xDLTU0cWdhR3pSNEVCRkNOTjBQTWV2UTdpeGwtRFdBZDZqeG9VZkZrb29YeXUycEVmQTRPTUhRbXVq?oc=5",
+   "id": "ecole-de-guerre-macron-demande-de-garantir-financements-et-debouches-a-mistral-a",
+   "title": "École de guerre : Macron demande de garantir financements et débouchés à Mistral AI",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcVZWR0xkc3lxWkNRUTRkb3p1YkFyeEdackc5dmtkTU9KY05RLTliVHpmUk9Xd3VWemJiLTl2dGNwbFJ4am5PdUZsUDNyNVBmTWdRTHQzTHM1YTgySHotVEE4M0FEajhPbFkzUUR0MTluVVlMZ2tJVnNJTUhRZnFiX0M5T0JyQ0kwWUNZbl9xTGg0ZGdZUHZKZnNUckRucWtnOVU4Yg?oc=5",
    "summary": "",
    "sources": [
-    "WeAreMobians"
+    "Revue économique de France"
    ],
    "articles": [
     {
-     "source": "WeAreMobians",
-     "title": "IA et cybersécurité : l’Europe mise 15 millions d’euros pour réparer les failles, avec Mistral",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEZqeHFGTVhCTzcyblFyQzNCT2tZTm5LcUg3WFFiRm1pX253SkdNNnU1SG1lc0dvMTBPTUcxYjQwYmhRVkZ1WWVxWDk3U2xDLTU0cWdhR3pSNEVCRkNOTjBQTWV2UTdpeGwtRFdBZDZqeG9VZkZrb29YeXUycEVmQTRPTUhRbXVq?oc=5"
+     "source": "Revue économique de France",
+     "title": "École de guerre : Macron demande de garantir financements et débouchés à Mistral AI",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcVZWR0xkc3lxWkNRUTRkb3p1YkFyeEdackc5dmtkTU9KY05RLTliVHpmUk9Xd3VWemJiLTl2dGNwbFJ4am5PdUZsUDNyNVBmTWdRTHQzTHM1YTgySHotVEE4M0FEajhPbFkzUUR0MTluVVlMZ2tJVnNJTUhRZnFiX0M5T0JyQ0kwWUNZbl9xTGg0ZGdZUHZKZnNUckRucWtnOVU4Yg?oc=5"
     }
    ],
-   "date": "2026-12-14T06:15:46.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.3
-  },
-  {
-   "id": "la-plupart-des-createurs-qui-ont-essaye-s-y-sont-casse-les-dents-entre-collabora",
-   "title": "\"La plupart des créateurs qui ont essayé s’y sont cassé les dents\": entre collaborations, doublage et formats courts, pourquoi la majorité des youtubeurs français peinent à s’exporter à l’étranger",
-   "url": "https://www.bfmtv.com/tech/actualites/reseaux-sociaux/la-plupart-des-createurs-qui-ont-essaye-s-y-sont-casse-les-dents-entre-collaborations-doublage-et-formats-courts-pourquoi-la-majorite-des-youtubeurs-francais-peinent-a-s-exporter-a-l-etranger_AV-202612130040.html",
-   "summary": "De plus en plus de gros créateurs de contenu cherchent à toucher des audiences au-delà de l’Hexagone. Entre doublage par intelligence artificielle, collaborations internationales et exportation de formats, les stratégies se multiplient. Quelques créateurs parviennent à franchir les frontières, mais transformer une audience française en succès mondial reste un défi.",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/RGXnzyYQ3uI__PLSBODmVgBRYzg=/0x0:2048x1152/800x0/images/youtubeurs-2396434.jpg",
-   "sources": [
-    "BFM Tech"
-   ],
-   "articles": [
-    {
-     "source": "BFM Tech",
-     "title": "\"La plupart des créateurs qui ont essayé s’y sont cassé les dents\": entre collaborations, doublage et formats courts, pourquoi la majorité des youtubeurs français peinent à s’exporter à l’étranger",
-     "url": "https://www.bfmtv.com/tech/actualites/reseaux-sociaux/la-plupart-des-createurs-qui-ont-essaye-s-y-sont-casse-les-dents-entre-collaborations-doublage-et-formats-courts-pourquoi-la-majorite-des-youtubeurs-francais-peinent-a-s-exporter-a-l-etranger_AV-202612130040.html"
-    }
-   ],
-   "brief": {
-    "essentiel": "De plus en plus de gros créateurs de contenu cherchent à toucher des audiences au-delà de l’Hexagone.",
-    "points": [
-     "Entre doublage par intelligence artificielle, collaborations internationales et exportation de formats, les stratégies se multiplient.",
-     "Quelques créateurs parviennent à franchir les frontières, mais transformer une audience française en succès mondial reste un défi."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-13T09:50:00.000Z",
+   "date": "2026-12-14T06:51:54.000Z",
    "categories": [
     "IA"
    ],
@@ -756,6 +1012,27 @@
    "score": 4
   },
   {
+   "id": "ia-et-cybersecurite-l-europe-mise-15-millions-d-euros-pour-reparer-les-failles-a",
+   "title": "IA et cybersécurité : l’Europe mise 15 millions d’euros pour réparer les failles, avec Mistral",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEZqeHFGTVhCTzcyblFyQzNCT2tZTm5LcUg3WFFiRm1pX253SkdNNnU1SG1lc0dvMTBPTUcxYjQwYmhRVkZ1WWVxWDk3U2xDLTU0cWdhR3pSNEVCRkNOTjBQTWV2UTdpeGwtRFdBZDZqeG9VZkZrb29YeXUycEVmQTRPTUhRbXVq?oc=5",
+   "summary": "",
+   "sources": [
+    "WeAreMobians"
+   ],
+   "articles": [
+    {
+     "source": "WeAreMobians",
+     "title": "IA et cybersécurité : l’Europe mise 15 millions d’euros pour réparer les failles, avec Mistral",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEZqeHFGTVhCTzcyblFyQzNCT2tZTm5LcUg3WFFiRm1pX253SkdNNnU1SG1lc0dvMTBPTUcxYjQwYmhRVkZ1WWVxWDk3U2xDLTU0cWdhR3pSNEVCRkNOTjBQTWV2UTdpeGwtRFdBZDZqeG9VZkZrb29YeXUycEVmQTRPTUhRbXVq?oc=5"
+    }
+   ],
+   "date": "2026-12-14T06:15:46.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.9
+  },
+  {
    "id": "l-ia-de-google-cite-reddit-dans-23-reponses-sur-100-selon-initia-ai",
    "title": "L’IA de Google cite Reddit dans 23 réponses sur 100, selon Initia.ai",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdVRPbTVHd09EZHYxOWd2V3ZkcG1yeTZTNFBCQWduWll0Z3M3eTVtWGY5Znd4NTM3cmhGYUtrQnllYXl6Nm1ZSlBYeF95cDg2cmctVjJnZ3FNcUlQdE9uNjhmSnBZUGkxa3NySUhTNk00VE9kcDk0ZWVLYVJVMjYxZFd5YmpJVTU3dTBLM1VyM3NCci1YVHl1d3dBSjlNUQ?oc=5",
@@ -774,7 +1051,7 @@
    "categories": [
     "IA"
    ],
-   "score": 3.7
+   "score": 3.3
   },
   {
    "id": "securite-de-l-intelligence-artificielle-aucune-des-11-grandes-entreprises-evalue",
@@ -795,7 +1072,28 @@
    "categories": [
     "IA"
    ],
-   "score": 3.5
+   "score": 3.2
+  },
+  {
+   "id": "wikipedia-ouvre-un-calendrier-de-l-avent-pour-nettoyer-ses-sources-generees-par-",
+   "title": "Wikipédia ouvre un calendrier de l'Avent pour nettoyer ses sources générées par IA",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0sza2pHQ0NPa2hpR0s2d0tHdUFXY0NyNkxmbTA1d1hUc1BiZ2xLSTdBRVNPUzNuaS0yRU80by0tbUhNc3NaOERRNWRpY3dlSVVZRXVPLUpleUthRTR3MzJYbmVvZEZFSUJFYUdteUVUN0pjTWJ6V0wxdGE3cGpLUDNyUi1tZlpkaXpvZFpKYUhGVVVFalRsMDFwMFU?oc=5",
+   "summary": "",
+   "sources": [
+    "Clubic.com"
+   ],
+   "articles": [
+    {
+     "source": "Clubic.com",
+     "title": "Wikipédia ouvre un calendrier de l'Avent pour nettoyer ses sources générées par IA",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0sza2pHQ0NPa2hpR0s2d0tHdUFXY0NyNkxmbTA1d1hUc1BiZ2xLSTdBRVNPUzNuaS0yRU80by0tbUhNc3NaOERRNWRpY3dlSVVZRXVPLUpleUthRTR3MzJYbmVvZEZFSUJFYUdteUVUN0pjTWJ6V0wxdGE3cGpLUDNyUi1tZlpkaXpvZFpKYUhGVVVFalRsMDFwMFU?oc=5"
+    }
+   ],
+   "date": "2026-12-13T12:15:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
   },
   {
    "id": "brief-ia-du-dimanche-13-decembre-2026",
@@ -813,27 +1111,6 @@
     }
    ],
    "date": "2026-12-13T15:26:46.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.1
-  },
-  {
-   "id": "mistral-ai-n-est-pas-cote-comment-positionner-des-maintenant",
-   "title": "Mistral AI n’est pas coté : comment positionner dès maintenant ?",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfMWVrZmhPMnFHZ3BQTWtab2RPZjBCWXRzcWdtam1ESXZsbmRUMzkzWkZ1QnYxcDlyeXVMVDhSbE4zVkJiaXhrQXRXV0p3Rld5LTVrUlQzSFhIYS1QWTZVdDhn?oc=5",
-   "summary": "",
-   "sources": [
-    "Bonnières Informatique"
-   ],
-   "articles": [
-    {
-     "source": "Bonnières Informatique",
-     "title": "Mistral AI n’est pas coté : comment positionner dès maintenant ?",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfMWVrZmhPMnFHZ3BQTWtab2RPZjBCWXRzcWdtam1ESXZsbmRUMzkzWkZ1QnYxcDlyeXVMVDhSbE4zVkJiaXhrQXRXV0p3Rld5LTVrUlQzSFhIYS1QWTZVdDhn?oc=5"
-    }
-   ],
-   "date": "2026-12-13T07:49:54.000Z",
    "categories": [
     "IA"
    ],
@@ -855,6 +1132,27 @@
     }
    ],
    "date": "2026-12-13T10:15:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
+   "id": "mistral-ai-n-est-pas-cote-comment-positionner-des-maintenant",
+   "title": "Mistral AI n’est pas coté : comment positionner dès maintenant ?",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfMWVrZmhPMnFHZ3BQTWtab2RPZjBCWXRzcWdtam1ESXZsbmRUMzkzWkZ1QnYxcDlyeXVMVDhSbE4zVkJiaXhrQXRXV0p3Rld5LTVrUlQzSFhIYS1QWTZVdDhn?oc=5",
+   "summary": "",
+   "sources": [
+    "Bonnières Informatique"
+   ],
+   "articles": [
+    {
+     "source": "Bonnières Informatique",
+     "title": "Mistral AI n’est pas coté : comment positionner dès maintenant ?",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfMWVrZmhPMnFHZ3BQTWtab2RPZjBCWXRzcWdtam1ESXZsbmRUMzkzWkZ1QnYxcDlyeXVMVDhSbE4zVkJiaXhrQXRXV0p3Rld5LTVrUlQzSFhIYS1QWTZVdDhn?oc=5"
+    }
+   ],
+   "date": "2026-12-13T07:49:54.000Z",
    "categories": [
     "IA"
    ],
