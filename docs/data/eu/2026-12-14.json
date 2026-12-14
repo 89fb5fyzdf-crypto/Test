@@ -1,11 +1,11 @@
 {
  "date": "2026-12-14",
- "generatedAt": "2026-12-14T18:54:19.003Z",
+ "generatedAt": "2026-12-14T21:34:25.831Z",
  "windowHours": 36,
  "counts": {
-  "articles": 25,
-  "raw": 46,
-  "media": 16
+  "articles": 27,
+  "raw": 56,
+  "media": 17
  },
  "scope": "eu",
  "lang": "en",
@@ -33,7 +33,7 @@
   {
    "source": "Google News · European startup raises Series",
    "ok": true,
-   "items": 32
+   "items": 36
   },
   {
    "source": "Google News · European unicorn valuation",
@@ -43,7 +43,7 @@
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 49
+   "items": 54
   },
   {
    "source": "Sifted",
@@ -52,8 +52,8 @@
   },
   {
    "source": "Tech.eu",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 20
   },
   {
    "source": "Tech.eu (via Google News)",
@@ -73,13 +73,14 @@
  ],
  "items": [
   {
-   "id": "monzo-raises-500m-at-9-4bn-valuation",
-   "title": "Monzo raises $500m at $9.4bn valuation",
-   "url": "https://sifted.eu/articles/monzo-funding-round-500/",
-   "summary": "",
+   "id": "monzo-s-valuation-jumps-to-9-4b-as-it-raises-500m",
+   "title": "Monzo’s valuation jumps to $9.4B as it raises $500M",
+   "url": "https://tech.eu/2026/12/14/monzos-valuation-jumps-to-94bn-as-it-raises-500m/",
+   "summary": "Monzo, the UK digital bank, today said it had raised a near $500m funding round at a $9.4bn valuation, marking a valuation increase of over 60 per cent on its last public valuaton.The funding round, a...",
+   "image": "https://cdn.tech.eu/uploads/2025/06/monzo-641.png",
    "sources": [
-    "Sifted",
     "Tech.eu",
+    "Sifted",
     "www.trendingtopics.eu",
     "EU-Startups",
     "Bloomberg",
@@ -87,14 +88,14 @@
    ],
    "articles": [
     {
+     "source": "Tech.eu",
+     "title": "Monzo’s valuation jumps to $9.4B as it raises $500M",
+     "url": "https://tech.eu/2026/12/14/monzos-valuation-jumps-to-94bn-as-it-raises-500m/"
+    },
+    {
      "source": "Sifted",
      "title": "Monzo raises $500m at $9.4bn valuation",
      "url": "https://sifted.eu/articles/monzo-funding-round-500/"
-    },
-    {
-     "source": "Tech.eu",
-     "title": "Monzo’s valuation jumps to $9.4B as it raises $500M",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNWROTlpmMWs2eXBFaDFPWTdWVGJ2Vm1scmRWakM5TXVNMFBGdUFPT2d4UVNJY2tVMEhjbldyUXloUV9wbzN4dFJhdlBUOE9lcEVlOVRtMTFwT2h5N2M4b2dwc3ZiVFVVWV9NXzFrTWs0dVFqS3BUdVAwb0lTcnRiR19R?oc=5"
     },
     {
      "source": "www.trendingtopics.eu",
@@ -117,34 +118,156 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLURNbFBuTWhYZDhCMF9tNE04X1NPelpHWXhheEN4d19zMmRpNnVVOFVKZjduaDhXUnFxZzJrRlYtZ0pGbHlMaVVjQjY2bk0xSEI4R1FRQnlmZTUwTXBvZnpTT3FTYTVUNUxRdWRySS1ZZlVZUHBvd3ZFUTVYMUhncGM2MmRrOGJRWTRvLWhYZGprdw?oc=5"
     }
    ],
+   "brief": {
+    "essentiel": "Monzo , the UK digital bank, today said it had raised a near $500m funding round at a $9.4bn valuation, marking a valuation increase of over 60 per cent on its last public valuaton.",
+    "points": [
+     "The $9.4bn valuation marks a more than 60 per cent increase on the $5.7bn valuation Monzo secured in an employee secondary share sale in 2024.",
+     "As an alternative to the fundraise, it had been reported Monzo had also been exploring selling a stake to a private equity firm following the collapse of talks for Monzo to be acquired by Brazilian banking giant Nubank in a deal worth as much as £10bn.",
+     "The funding round, a mixture of primary investment and the purchase of existing shares, was led by new investor DE Shaw Ventures, the venture arm of the US fund management giant, with participation from another new investor, Amex Ventures, the corporate venture capital arm of American Express.",
+     "The digital bank, which has 17m customers, said it would use the funds to invest in its home market of the UK and support its European expansion, as it looks to move into more international markets beyond Ireland and Spain, which it has recently launched into."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "$500M"
+     },
+     {
+      "key": "investors",
+      "value": "new investor DE Shaw Ventures"
+     }
+    ]
+   },
    "date": "2026-12-14T11:27:36.000Z",
    "categories": [
     "Funding",
     "Unicorns & scale-ups"
    ],
-   "score": 33.7
+   "score": 33.5
   },
   {
-   "id": "theker-backer-kibo-ventures-closes-150m-fund",
-   "title": "Theker backer Kibo Ventures closes €150M fund",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc0VWRjN4OEx1M1FTZFhBa2R6aVN1MlVmZE05a3BQZkNmYlhQRkxYZ2ZqM1FFT2twY1lYdlFRRWVDTVNfNFIyXzBzdDd1WkdNMHRBa2R2Z3d4MlFOOXNQNDE1dWgwRXYxcFA0cFFBNGVGOWZ4bkY4YWsxTTg4ZXU0bg?oc=5",
-   "summary": "",
+   "id": "european-tech-weekly-recap-more-than-75-tech-funding-deals-worth-over-1-6b",
+   "title": "European tech weekly recap: More than 75 tech funding deals worth over €1.6B",
+   "url": "https://tech.eu/2026/12/14/european-tech-weekly-recap-more-than-75-tech-funding-deals-worth-over-eur16b/",
+   "summary": "Last week, we tracked more than 75 tech funding deals worth over €1.6 billion and over 10 exits, M&A transactions, rumours, and related news stories across Europe.📊 The top three industries that r...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/featured-image-13122026-744.png",
    "sources": [
     "Tech.eu"
    ],
    "articles": [
     {
      "source": "Tech.eu",
-     "title": "Theker backer Kibo Ventures closes €150M fund",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc0VWRjN4OEx1M1FTZFhBa2R6aVN1MlVmZE05a3BQZkNmYlhQRkxYZ2ZqM1FFT2twY1lYdlFRRWVDTVNfNFIyXzBzdDd1WkdNMHRBa2R2Z3d4MlFOOXNQNDE1dWgwRXYxcFA0cFFBNGVGOWZ4bkY4YWsxTTg4ZXU0bg?oc=5"
+     "title": "European tech weekly recap: More than 75 tech funding deals worth over €1.6B",
+     "url": "https://tech.eu/2026/12/14/european-tech-weekly-recap-more-than-75-tech-funding-deals-worth-over-eur16b/"
     }
    ],
-   "date": "2026-12-14T12:20:01.000Z",
+   "brief": {
+    "essentiel": "Last week, we tracked more than 75 tech funding deals worth over €1.6 billion and over 10 exits, M&A transactions, rumours, and related news stories across Europe. 📊 The top three industries that raised the most were healthtech (€301 million), cleantech (€276.7 million), and software (€259.7 million).",
+    "points": [
+     "Now, let's get you up to speed on everything that happened last week."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "€1.6 billion"
+     },
+     {
+      "key": "round",
+      "value": "Series C"
+     }
+    ]
+   },
+   "date": "2026-12-14T09:00:00.000Z",
+   "categories": [
+    "Funding",
+    "M&A & IPOs"
+   ],
+   "score": 24
+  },
+  {
+   "id": "theker-backer-kibo-ventures-closes-150m-fund",
+   "title": "Theker backer Kibo Ventures closes €150M fund",
+   "url": "https://tech.eu/2026/12/14/theker-backer-kibo-ventures-closes-eur150m-fund/",
+   "summary": "Madrid-based VC Kibo Ventures has closed a €150m fund, its largest to date, it announced today.The VC, founded in 2012, is an early-stage tech investor and has backed the likes of Barcelona-based robo...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/kibo-1-220.png",
+   "sources": [
+    "Tech.eu",
+    "n24.com.tr"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Theker backer Kibo Ventures closes €150M fund",
+     "url": "https://tech.eu/2026/12/14/theker-backer-kibo-ventures-closes-eur150m-fund/"
+    },
+    {
+     "source": "n24.com.tr",
+     "title": "Kibo Ventures Closes €150M Fund to Back European Tech Startups",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkd3clhhRFNNQkt0Zmx6Z08xcHVTUVo5b19OZDFYZmFWSEhEbWlaclBCSkNaRjFLbGMyQnRqb3JuQlNRTV9DSENjUGJ4cFVGek1sRm5xcmd3elVGTWFiSFFFSl9fc0Z1NTdEQ3plT0F2R202U3JzdkFRZ2NHNlMza0pHWHk5a3JIbmxSVVJfR2MxaDQ?oc=5"
+    }
+   ],
+   "brief": {
+    "essentiel": "Madrid-based VC Kibo Ventures has closed a €150m fund, its largest to date, it announced today.",
+    "points": [
+     "Kibo has previously raised funds of €43m, €71m and €120m.",
+     "The VC typically leads or co-leads funding rounds, investing between €2 and €6m.",
+     "The VC, founded in 2012, is an early-stage tech investor and has backed the likes of Barcelona-based robotics startup Theker and global payments firm Flywire.",
+     "The VC has already deployed around 20 per cent of the new fund, including an investment in Theker, whose seed round Kibo led."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "€150M"
+     },
+     {
+      "key": "round",
+      "value": "Seed"
+     }
+    ]
+   },
+   "date": "2026-12-14T12:15:00.000Z",
    "categories": [
     "Funding",
     "Policy & ecosystem"
    ],
-   "score": 17.5
+   "score": 21
+  },
+  {
+   "id": "znext-acquires-stemdo-to-bridge-europe-s-geographic-digital-skills-divide",
+   "title": "ZNEXT acquires STEMDO to bridge Europe’s geographic digital skills divide",
+   "url": "https://tech.eu/2026/12/14/znext-acquires-stemdo-to-bridge-europes-geographic-digital-skills-divide/",
+   "summary": "ZNEXT, a €60 million platform launched in 2025 by Italian publishing group Zanichelli Holding to build and acquire high-growth technology companies, has acquired a majority stake in Stemdo, an Andalus...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-50-36.png",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "ZNEXT acquires STEMDO to bridge Europe’s geographic digital skills divide",
+     "url": "https://tech.eu/2026/12/14/znext-acquires-stemdo-to-bridge-europes-geographic-digital-skills-divide/"
+    }
+   ],
+   "brief": {
+    "essentiel": "The deal includes a €3.3 million capital increase to fund STEMDO’s international expansion.",
+    "points": [
+     "STEMDO is its first deal in Spain and follows the acquisitions of Factanza Media and Compendium, both closed in 2026.",
+     "For ZNEXT, the deal brings together two lines of development.",
+     "The first is geographic, as it turns the presence the platform has built in Spain over the course of 2026 into a direct entry into the local ecosystem.",
+     "This is how we want to keep growing, through acquisitions chosen one by one, patient capital and a commitment that doesn't end at signing.” Founded in Huelva in 2022, STEMDO has built a Talent-as-a-Service model to solve a paradox."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "€60 million"
+     }
+    ]
+   },
+   "date": "2026-12-14T13:59:11.000Z",
+   "categories": [
+    "Funding",
+    "M&A & IPOs"
+   ],
+   "score": 17.4
   },
   {
    "id": "esa-s-estonia-space-incubator-lifts-grant-to-80k-after-127m-raised",
@@ -165,13 +288,14 @@
    "categories": [
     "Funding"
    ],
-   "score": 14.2
+   "score": 14
   },
   {
    "id": "nala-bets-on-uk-payments-market-with-mon-remit-acquisition",
    "title": "NALA bets on UK payments market with Mon Remit acquisition",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMWowSFV6YjlkZXE3dDFzZE1LRzI1WXJPaG9LQVM0VUQxbHFjWWdlVG9HTTVuQlE0dVhqdW1nTG45ZVp6MG1vWk9fYnEzc0w4ZngwT1JBVi0tUjM4dmFjWVpvQjFmbi11SGRzWVdpWlF0a25DRS1UMXEyU3M0b01YSDNYZzVaS3Z0aV92VkZvWQ?oc=5",
-   "summary": "",
+   "url": "https://tech.eu/2026/12/14/nala-bets-on-uk-payments-market-with-mon-remit-acquisition/",
+   "summary": "NALA, the cross-border payments company behind the NALA app and Rafiki, its B2B payouts infrastructure, today announced that it has acquired Mon Remit, a London-based payment institution authorised...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-47-691.png",
    "sources": [
     "Tech.eu",
     "- Disrupt Africa"
@@ -180,7 +304,7 @@
     {
      "source": "Tech.eu",
      "title": "NALA bets on UK payments market with Mon Remit acquisition",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMWowSFV6YjlkZXE3dDFzZE1LRzI1WXJPaG9LQVM0VUQxbHFjWWdlVG9HTTVuQlE0dVhqdW1nTG45ZVp6MG1vWk9fYnEzc0w4ZngwT1JBVi0tUjM4dmFjWVpvQjFmbi11SGRzWVdpWlF0a25DRS1UMXEyU3M0b01YSDNYZzVaS3Z0aV92VkZvWQ?oc=5"
+     "url": "https://tech.eu/2026/12/14/nala-bets-on-uk-payments-market-with-mon-remit-acquisition/"
     },
     {
      "source": "- Disrupt Africa",
@@ -188,11 +312,21 @@
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd2NSUF9DZ0Z4V0hDcFBuY0lOeWpEMHRpWHg2OXFaU3dXck95eG1oSUp0U0ZDcGF3LW9WZGpWcWlHeFcwRHhKSFJYM2lRYXUzOEVjX3RRRjVSbWUyMERITTlCb3BSUUxiTVBRSHdhajZuRFA3WjF6RWJiYXZlX3BRX3FNa3M0NEpmLUtaQjlTN2hBeENOOGVPclVubG05dFdI?oc=5"
     }
    ],
-   "date": "2026-12-14T12:20:03.000Z",
+   "brief": {
+    "essentiel": "NALA , the cross-border payments company behind the NALA app and Rafiki , its B2B payouts infrastructure, today announced that it has acquired Mon Remit , a London-based payment institution authorised by the Financial Conduct Authority (FCA).",
+    "points": [
+     "With Mon Remit, NALA now holds licences and approvals from 17 central banks across the US, the UK, Asia and Africa.",
+     "NALA has raised more than $60 million from US investors, including a Series A led by Acrew Capital, and in May 2026 secured a credit facility of up to $50 million.",
+     "NALA was founded by Tanzanian entrepreneur Benjamin Fernandes and backed by Y Combinator.",
+     "It launched its app in the UK in 2022 to help people send money to their families across Africa, then built Rafiki so global businesses could pay out in local currency across Africa and Asia via fiat or stablecoins."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-14T12:18:08.000Z",
    "categories": [
     "M&A & IPOs"
    ],
-   "score": 11.5
+   "score": 11.2
   },
   {
    "id": "hellobill-emerges-from-stealth-with-3-5m-for-ai-agent-that-manages-household-bil",
@@ -234,13 +368,14 @@
     "Funding",
     "AI"
    ],
-   "score": 11
+   "score": 10.7
   },
   {
    "id": "pulposemi-raises-10-5m-to-cut-power-delivery-losses-in-ai-data-centres-by-over-5",
    "title": "PulpoSemi raises $10.5M to cut power-delivery losses in AI data centres by over 50%",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOXVRS0RGMlBLQjlGa1Qydi1vd1pLTEpQal84c201S2pkOUF0cjJ0U0EtR3NrNlFEMFZIMFo5OGwtYkl2TEY5b3I1NGNaZkpNcWZYR1pwcVlOQW9yNFRxOE5XdHVoNUREREEzQW5nMDZCNTlhTDU0STllbWNVaU9hYzB3ZTg0Q3FJa1BMZnBRR1JFdExrQ2ZRSTBaUEJUWkdWZWpaUjU4LU5FNjIz?oc=5",
-   "summary": "",
+   "url": "https://tech.eu/2026/12/14/pulposemi-raises-105m-to-cut-power-delivery-losses-in-ai-data-centres-by-over-50/",
+   "summary": "Irish semiconductor company PulpoSemi,which develops chiplet technology to improve power delivery in AI processors,has raised $10.5 million in a funding round led by transatlantic venturecapital firm ...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/pulposemi-featured-5.png",
    "sources": [
     "Tech.eu"
    ],
@@ -248,36 +383,34 @@
     {
      "source": "Tech.eu",
      "title": "PulpoSemi raises $10.5M to cut power-delivery losses in AI data centres by over 50%",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOXVRS0RGMlBLQjlGa1Qydi1vd1pLTEpQal84c201S2pkOUF0cjJ0U0EtR3NrNlFEMFZIMFo5OGwtYkl2TEY5b3I1NGNaZkpNcWZYR1pwcVlOQW9yNFRxOE5XdHVoNUREREEzQW5nMDZCNTlhTDU0STllbWNVaU9hYzB3ZTg0Q3FJa1BMZnBRR1JFdExrQ2ZRSTBaUEJUWkdWZWpaUjU4LU5FNjIz?oc=5"
+     "url": "https://tech.eu/2026/12/14/pulposemi-raises-105m-to-cut-power-delivery-losses-in-ai-data-centres-by-over-50/"
     }
    ],
-   "date": "2026-12-14T08:00:59.000Z",
+   "brief": {
+    "essentiel": "As AI's growing demand for computing power puts increasing pressure on the systems that deliver electricity to processors, efficient power delivery has become a critical challenge for the semiconductor industry.",
+    "points": [
+     "Electricity passes through multiple stages of conversion and distribution before reaching the processor, resulting in energy losses that generate heat, increase cooling requirements and raise operating costs.",
+     "In conventional chip architectures, much of the power-conversion circuitry sits outside the processor package.",
+     "The technology could reduce power-delivery losses in AI data centres by more than 50 per cent.",
+     "PulpoSemi addresses this challenge through silicon-integrated magnetic devices and novel power-conversion architectures that bring voltage regulation directly into the processor package."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "$10.5M"
+     },
+     {
+      "key": "investors",
+      "value": "transatlantic venture capital firm ArcTern Ventures"
+     }
+    ]
+   },
+   "date": "2026-12-14T08:00:00.000Z",
    "categories": [
     "Funding",
     "AI"
    ],
-   "score": 10.2
-  },
-  {
-   "id": "znext-acquires-stemdo-to-bridge-europe-s-geographic-digital-skills-divide",
-   "title": "ZNEXT acquires STEMDO to bridge Europe’s geographic digital skills divide",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcmhaYWlaSGFrUTl2M2lYd18xREQ2WWc2UWxjWGt0SjdINUJ3RXBiZmNQeDdzaV9NR0FwM3d3R3RiWHJPdHQyczVJd29Hd0Y5NHZvZWRJWkNTcWhUOUlBZHlLRlVGdGw3b2NnbFpkR3BfUkpRUVBWelhZWlpUQ1JBdXFvTXQ4X1NaaUZhY1BCRUFIOS1KeEc5WjBkSW1mZU1SS3c?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "ZNEXT acquires STEMDO to bridge Europe’s geographic digital skills divide",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcmhaYWlaSGFrUTl2M2lYd18xREQ2WWc2UWxjWGt0SjdINUJ3RXBiZmNQeDdzaV9NR0FwM3d3R3RiWHJPdHQyczVJd29Hd0Y5NHZvZWRJWkNTcWhUOUlBZHlLRlVGdGw3b2NnbFpkR3BfUkpRUVBWelhZWlpUQ1JBdXFvTXQ4X1NaaUZhY1BCRUFIOS1KeEc5WjBkSW1mZU1SS3c?oc=5"
-    }
-   ],
-   "date": "2026-12-14T13:59:39.000Z",
-   "categories": [
-    "M&A & IPOs"
-   ],
-   "score": 9.6
+   "score": 10
   },
   {
    "id": "munich-s-breathment-raises-1-2-million-in-seed-funding-for-ai-powered-lung-rehab",
@@ -299,12 +432,54 @@
     "Funding",
     "AI"
    ],
-   "score": 9.5
+   "score": 9.3
+  },
+  {
+   "id": "10-european-startups-that-raised-40m-early-stage-rounds-in-2026",
+   "title": "10 European startups that raised $40M+ early-stage rounds in 2026",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZzRUV3oxSk5RTzJjN05ZYWlBNmVPQVp0NzVMOG9YQTlfS1lQVFA1OG9BcUdLWHVqSWJDUGFEUUI1ZlNOM09Td0ZOWVhzc19JRU9QcWF0Z09SNEFqWWdHRzdLVFBGWUV4X0FlY1FhOE0xdzVrckgwNHdOdmNEY21STmVRXzBPVVdIWEZobkJZUy1Id24yX0lv?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech Funding News"
+   ],
+   "articles": [
+    {
+     "source": "Tech Funding News",
+     "title": "10 European startups that raised $40M+ early-stage rounds in 2026",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZzRUV3oxSk5RTzJjN05ZYWlBNmVPQVp0NzVMOG9YQTlfS1lQVFA1OG9BcUdLWHVqSWJDUGFEUUI1ZlNOM09Td0ZOWVhzc19JRU9QcWF0Z09SNEFqWWdHRzdLVFBGWUV4X0FlY1FhOE0xdzVrckgwNHdOdmNEY21STmVRXzBPVVdIWEZobkJZUy1Id24yX0lv?oc=5"
+    }
+   ],
+   "date": "2026-12-14T06:35:27.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 8.8
+  },
+  {
+   "id": "european-startup-funding-5-of-10-40m-rounds-confirmed",
+   "title": "European Startup Funding: 5 of 10 $40M Rounds Confirmed",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT2w4R0FFQ2lWX1ZINUxwcXpadFplLXlxUngxcUdYNTdGamVja3BfQURyTklhU2lfaU9ycnZJYnBKN2hlRXhacFdMNnlKY3VQMmQ0dzN5Zm9yRXAyV19MeUlpUElQWU04YkRya0Y4UjM0R1ZlcU1PTFFubFhYVjJLT2ZMUXUyd0h6Q0Q5Tg?oc=5",
+   "summary": "",
+   "sources": [
+    "shattered.io"
+   ],
+   "articles": [
+    {
+     "source": "shattered.io",
+     "title": "European Startup Funding: 5 of 10 $40M Rounds Confirmed",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT2w4R0FFQ2lWX1ZINUxwcXpadFplLXlxUngxcUdYNTdGamVja3BfQURyTklhU2lfaU9ycnZJYnBKN2hlRXhacFdMNnlKY3VQMmQ0dzN5Zm9yRXAyV19MeUlpUElQWU04YkRya0Y4UjM0R1ZlcU1PTFFubFhYVjJLT2ZMUXUyd0h6Q0Q5Tg?oc=5"
+    }
+   ],
+   "date": "2026-12-14T06:50:02.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 8.8
   },
   {
    "id": "healthtech-compliance-startup-assuric-raises-2m-seed-round",
    "title": "Healthtech compliance startup Assuric raises £2m seed round",
-   "url": "https://www.uktech.news/news/healthtech-compliance-startup-assuric-raises-2m-seed-round-20261214",
+   "url": "https://www.uktech.news/tech-hubs/london/healthtech-compliance-startup-assuric-raises-2m-seed-round-20261214",
    "summary": "London-based Assuric has raised £2m in a seed round led by Eka Ventures to expand its compliance platform for healthcare organisations and the companies that sell software to them. Founders Capital, Proximo Ventures and a group of angel investors also took part. Founded in 2024 by Dr Paul Jewell and Matt Jennings, Assuric describes itself […]",
    "image": "https://www.uktech.news/wp-content/uploads/2026/12/assuric-team-1.webp",
    "sources": [
@@ -314,7 +489,7 @@
     {
      "source": "UKTN",
      "title": "Healthtech compliance startup Assuric raises £2m seed round",
-     "url": "https://www.uktech.news/news/healthtech-compliance-startup-assuric-raises-2m-seed-round-20261214"
+     "url": "https://www.uktech.news/tech-hubs/london/healthtech-compliance-startup-assuric-raises-2m-seed-round-20261214"
     }
    ],
    "brief": {
@@ -344,7 +519,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 9
+   "score": 8.7
   },
   {
    "id": "oxford-medical-products-raises-14m-to-bring-drug-free-weight-loss-pill-to-market",
@@ -389,49 +564,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 9
-  },
-  {
-   "id": "10-european-startups-that-raised-40m-early-stage-rounds-in-2026",
-   "title": "10 European startups that raised $40M+ early-stage rounds in 2026",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZzRUV3oxSk5RTzJjN05ZYWlBNmVPQVp0NzVMOG9YQTlfS1lQVFA1OG9BcUdLWHVqSWJDUGFEUUI1ZlNOM09Td0ZOWVhzc19JRU9QcWF0Z09SNEFqWWdHRzdLVFBGWUV4X0FlY1FhOE0xdzVrckgwNHdOdmNEY21STmVRXzBPVVdIWEZobkJZUy1Id24yX0lv?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech Funding News"
-   ],
-   "articles": [
-    {
-     "source": "Tech Funding News",
-     "title": "10 European startups that raised $40M+ early-stage rounds in 2026",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZzRUV3oxSk5RTzJjN05ZYWlBNmVPQVp0NzVMOG9YQTlfS1lQVFA1OG9BcUdLWHVqSWJDUGFEUUI1ZlNOM09Td0ZOWVhzc19JRU9QcWF0Z09SNEFqWWdHRzdLVFBGWUV4X0FlY1FhOE0xdzVrckgwNHdOdmNEY21STmVRXzBPVVdIWEZobkJZUy1Id24yX0lv?oc=5"
-    }
-   ],
-   "date": "2026-12-14T06:35:27.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 9
-  },
-  {
-   "id": "european-startup-funding-5-of-10-40m-rounds-confirmed",
-   "title": "European Startup Funding: 5 of 10 $40M Rounds Confirmed",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT2w4R0FFQ2lWX1ZINUxwcXpadFplLXlxUngxcUdYNTdGamVja3BfQURyTklhU2lfaU9ycnZJYnBKN2hlRXhacFdMNnlKY3VQMmQ0dzN5Zm9yRXAyV19MeUlpUElQWU04YkRya0Y4UjM0R1ZlcU1PTFFubFhYVjJLT2ZMUXUyd0h6Q0Q5Tg?oc=5",
-   "summary": "",
-   "sources": [
-    "shattered.io"
-   ],
-   "articles": [
-    {
-     "source": "shattered.io",
-     "title": "European Startup Funding: 5 of 10 $40M Rounds Confirmed",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT2w4R0FFQ2lWX1ZINUxwcXpadFplLXlxUngxcUdYNTdGamVja3BfQURyTklhU2lfaU9ycnZJYnBKN2hlRXhacFdMNnlKY3VQMmQ0dzN5Zm9yRXAyV19MeUlpUElQWU04YkRya0Y4UjM0R1ZlcU1PTFFubFhYVjJLT2ZMUXUyd0h6Q0Q5Tg?oc=5"
-    }
-   ],
-   "date": "2026-12-14T06:50:02.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 9
+   "score": 8.7
   },
   {
    "id": "europe-s-share-of-creator-economy-funding-rounds-rises-to-29-this-year-report-fi",
@@ -452,7 +585,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 7.5
+   "score": 7.3
   },
   {
    "id": "british-business-bank-makes-first-defence-builder-bet-with-10m-in-gallos",
@@ -473,7 +606,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 7.4
+   "score": 7.2
   },
   {
    "id": "with-eu-inc-europe-wants-to-make-life-easier-for-businesses",
@@ -500,7 +633,7 @@
    "categories": [
     "Policy & ecosystem"
    ],
-   "score": 7.3
+   "score": 7.1
   },
   {
    "id": "amsterdam-s-carbonx-secures-1-million-to-build-independent-supply-chains-for-bat",
@@ -521,7 +654,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 7.3
+   "score": 7.1
   },
   {
    "id": "europe-s-next-tech-champions-are-here-who-will-find-fund-and-buy-from-them",
@@ -542,7 +675,7 @@
    "categories": [
     "Policy & ecosystem"
    ],
-   "score": 7
+   "score": 6.8
   },
   {
    "id": "planqc-led-team-wins-nearly-16-77-million-uk-govt-contract-to-push-fault-toleran",
@@ -563,7 +696,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 7
+   "score": 6.8
   },
   {
    "id": "opinion-why-europe-s-exit-drought-demands-a-structural-reset-in-2027",
@@ -584,7 +717,7 @@
    "categories": [
     "M&A & IPOs"
    ],
-   "score": 6.9
+   "score": 6.7
   },
   {
    "id": "zephyrus-raises-nis-301-million-through-series-a-bond-expansion-to-support-europ",
@@ -605,7 +738,39 @@
    "categories": [
     "Funding"
    ],
-   "score": 6.9
+   "score": 6.6
+  },
+  {
+   "id": "building-a-women-s-health-startup-first-convince-your-bank-you-re-not-an-adult-e",
+   "title": "Building a women's health startup? First, convince your bank you're not an adult entertainment business",
+   "url": "https://tech.eu/2026/12/14/building-a-womens-health-startup-first-convince-your-bank-youre-not-an-adult-entertainment-business/",
+   "summary": "Most articles about femtech focus on the lack of VC funding. But many female-founded businesses face structural disadvantages long before they even approach investors. Imagine founding a women's healt...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-33-402.png",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Building a women's health startup? First, convince your bank you're not an adult entertainment business",
+     "url": "https://tech.eu/2026/12/14/building-a-womens-health-startup-first-convince-your-bank-youre-not-an-adult-entertainment-business/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Most articles about femtech focus on the lack of VC funding.",
+    "points": [
+     "But many female-founded businesses face structural disadvantages long before they even approach investors.",
+     "Imagine founding a women's health startup only to discover that, because your business addresses vaginal, reproductive or sexual health or menopause or pregnancy, you cannot open a bank account, accept card payments or secure business insurance.",
+     "And when you try to sell your products on an e-commerce platform or app store, they reject them as adult content.",
+     "In March 2025, six women's health startups filed formal complaints with the European Commission, invoking the Digital Services Act to challenge discriminatory content moderation practices."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-14T09:00:00.000Z",
+   "categories": [
+    "Policy & ecosystem"
+   ],
+   "score": 6
   },
   {
    "id": "eu-funded-eu-scale-project-simplifying-early-stage-investment-across-europe",
@@ -626,26 +791,37 @@
    "categories": [
     "Policy & ecosystem"
    ],
-   "score": 5.6
+   "score": 5.4
   },
   {
-   "id": "european-tech-weekly-recap-more-than-75-tech-funding-deals-worth-over-1-6b",
-   "title": "European tech weekly recap: More than 75 tech funding deals worth over €1.6B",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlJ5ekpOcERHZW9Zb3FWY1FtekkyUHA5LVdHQUhfTThFT2dGZFFDQVhMcjZSWGRHMm5iSW95TlQ3eE1ub2YyMU5qNEFuTzJRSHByajYxM0hUV0ZEOUdMenV2NkNHaU05Q2FEU2JzcnM5UDJteXVRcm93UVpZclBodWRtN19yb2owTnBWR0Z3Yl9YWUhkOGZmMDRfRUxHT0ZYU2pPVEswSQ?oc=5",
-   "summary": "",
+   "id": "meet-q5d-the-british-robotics-startup-selling-to-the-us-army-before-its-own-mili",
+   "title": "Meet Q5D: The British robotics startup selling to the US Army before its own military",
+   "url": "https://tech.eu/2026/12/14/meet-q5d-the-british-robotics-startup-selling-to-the-us-army-before-its-own-military/",
+   "summary": "European defencetech investment is skyrocketing as the continent rushes towards strategic autonomy. Yet a stark procurement paradox has emerged: for some European deeptech startups, securing the US mi...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-48-337.png",
    "sources": [
     "Tech.eu"
    ],
    "articles": [
     {
      "source": "Tech.eu",
-     "title": "European tech weekly recap: More than 75 tech funding deals worth over €1.6B",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlJ5ekpOcERHZW9Zb3FWY1FtekkyUHA5LVdHQUhfTThFT2dGZFFDQVhMcjZSWGRHMm5iSW95TlQ3eE1ub2YyMU5qNEFuTzJRSHByajYxM0hUV0ZEOUdMenV2NkNHaU05Q2FEU2JzcnM5UDJteXVRcm93UVpZclBodWRtN19yb2owTnBWR0Z3Yl9YWUhkOGZmMDRfRUxHT0ZYU2pPVEswSQ?oc=5"
+     "title": "Meet Q5D: The British robotics startup selling to the US Army before its own military",
+     "url": "https://tech.eu/2026/12/14/meet-q5d-the-british-robotics-startup-selling-to-the-us-army-before-its-own-military/"
     }
    ],
-   "date": "2026-12-14T09:00:55.000Z",
+   "brief": {
+    "essentiel": "European defencetech investment is skyrocketing as the continent rushes towards strategic autonomy.",
+    "points": [
+     "Yet a stark procurement paradox has emerged: for some European deeptech startups, securing the US military as a customer is easier than securing their own governments.",
+     "UK-based robotics and automation startup Q5D Technologies secured a deal to supply advanced manufacturing systems to the US Army, enabling the automated production of electrical wiring for drones and the maintenance and repair of existing military equipment.",
+     "I sat down with Q5D CEO Stephen Bennington to learn more.",
+     "Automating the last mile of electrical manufacturing From washing machines and cars to aircraft and industrial equipment, electrical wiring is fundamental to manufacturing."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-14T13:39:00.000Z",
    "categories": [],
-   "score": 5.2
+   "score": 5.3
   },
   {
    "id": "european-investors-generosity-should-start-at-home",
@@ -664,7 +840,7 @@
    ],
    "date": "2026-12-14T05:00:45.000Z",
    "categories": [],
-   "score": 4.8
+   "score": 4.6
   },
   {
    "id": "humanoid-startups-to-watch-according-to-investors",
@@ -683,7 +859,7 @@
    ],
    "date": "2026-12-14T05:00:43.000Z",
    "categories": [],
-   "score": 3.8
+   "score": 3.6
   },
   {
    "id": "dawn-capital-a-saaspocalypse-victim-or-a-warning-for-mid-stage-vcs",
@@ -702,7 +878,7 @@
    ],
    "date": "2026-12-14T05:00:18.000Z",
    "categories": [],
-   "score": 3.8
+   "score": 3.6
   }
  ]
 }
