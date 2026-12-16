@@ -1,11 +1,11 @@
 {
  "date": "2026-12-16",
- "generatedAt": "2026-12-16T09:23:21.296Z",
+ "generatedAt": "2026-12-16T13:29:03.305Z",
  "windowHours": 36,
  "counts": {
-  "articles": 43,
-  "raw": 109,
-  "media": 34
+  "articles": 45,
+  "raw": 116,
+  "media": 37
  },
  "scope": "fr",
  "lang": "fr",
@@ -28,7 +28,7 @@
   {
    "source": "Google News · \"French Tech\"",
    "ok": true,
-   "items": 11
+   "items": 12
   },
   {
    "source": "Google News · Bpifrance startup",
@@ -43,7 +43,7 @@
   {
    "source": "Google News · Mistral AI",
    "ok": true,
-   "items": 51
+   "items": 50
   },
   {
    "source": "Google News · startup française levée de fonds",
@@ -102,13 +102,14 @@
     "Maddyness",
     "Journal du Net",
     "Brief IA",
+    "Le Monde Informatique",
+    "L'Usine Digitale",
     "JDN",
     "https://www.leconseilpatrimoine.fr/",
-    "Le Monde Informatique",
+    "Le Revenu",
     "lefilia.fr",
     "BFM",
     "Le Figaro",
-    "TradingView",
     "Revue économique de France",
     "Next.ink"
    ],
@@ -129,6 +130,16 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcEZCNXdkUlZ4dU1SZEJPOEhHMkFhdzQxTmFHdG40WHBGVjEyd3A3cnh4TWt0OV9XekIzbHBiOVQxdnFVa2lyOVhSaXhHNzhGYy1iOUx5WEFmN3Azc3VzUVpiTTZXd3k0TWttODJVb3hzSFZhemRhYkFDblpoTkh4dGdJbDF5elJFblExUjhGcTUxSElKV1E?oc=5"
     },
     {
+     "source": "Le Monde Informatique",
+     "title": "Mistral AI emprunte 229 M€ pour renforcer ses infrastructures de calcul en France",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZnlZSWNUY203anBkLVJiY2dRMkxZNmpGbW13WmM3elRLMWcwOEtXWjYyTXRnRzhQeEduWEdmZTVDdndka3FVaF9MSUNZVjZsak9ldmtrYnkyRjJzd0RReXZFV21lejZnOTF3SnBXTnR2cUJIUUFSSEdaUTlqdjViTHhiaTdyMmVqMl9vMkd1Z3Y5eEd4ZnAtMDh3a2VyNVpPSkFHcThnZC1IQlJIQVBzTElKME5zYzFLOHNYVWhNdDVyQ1Qz?oc=5"
+    },
+    {
+     "source": "L'Usine Digitale",
+     "title": "Mistral AI, grand bénéficiaire du soutien de l’État, emprunte 229 millions d’euros pour financer l’infrastructure souveraine de demain",
+     "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQYUJfNlN2WXFMdFgzeEh5d3Iweld0VTFGZlhjRzFCVDdrTHVtZFozbzlXbE5fS2hMdnNPSHRNNnMyb1dQY24wR2JQN3ZJcWV6YmFVeWVIU1AySVVuQnAwbXprLWVnUXIwRUdycF9ncTJxTHRKT2dLUkw0SUdVTlJCb3RvTERSQUdkU1NFdWpLbnNRS2RRanVDUFFQRVRWVWxtY2FRWHc1SUpkZnNTalNnQXdvZ0NLOTVNZzd4WnNXUmxVUTEzQ2REM3FEaDlONkFqSW5NSjR2cFh0a0o1a0RLSlQ1UEZHVGxuei1GdE9yMS1QcFBTUDJ5SC05ajZBaTUyaC0zRVFWcl9kamNHQkJhLUozc19zZmZRTndUOXl0Mnl6akpnVTQzMzdOMTZCS3NpYjFiNVJTNnM5RUsxd3hjOHY5MEFPTkhLa3plOQ?oc=5"
+    },
+    {
      "source": "JDN",
      "title": "Mistral AI annonce un financement de 229 millions d'euros avec le soutien de l'Etat français",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOFo5SXJHRTRWclBSdXR3YzZvcTJ4RHJ3TEJaWVplUzBwZVFOSTRoNXh5OFRvc2JlYXlmQVNmUmdDT0dCVXBjUWUxNzVTTEcwN1ZSelN1aDBGZFNZb1E4Tm84LTczeU5MZHlRRmtWaVdaMHNYSThqZ1haY3VyOVNDSmEyU2pSSWExZGpCak9vMjJpLVdnM0pjaDhuX3Y1RWI1S2RxRzNFdlRuU2ZsMkc1TWQ1QkxVLXFuU2lzTFl0NWZuZEpvQ25ZN3Z0bUhUZjRCYnI2SkNqSXZ0ak1NTDZMWGJhV2xXQ3MxQkhxcQ?oc=5"
@@ -139,9 +150,9 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQnhrZ25BU29xWTExM1lYTDZ5Uk1JYzVvY2V0clJJbkxFV0VCWUJlamxOV3JmSVdqV1ktMXFYcXRpcVpleDJvMjZjTlFzUXI5Z3lSbEhNMkNnTmY1MHpnUjJPeGkzSUQ1Um96eDhUdzZwYUQ4RjdTb2NJd0FBbVV5QlhSeTNZb0VTVXhTanpPZnRPM1JxVzlKSi1ackMydGhETkFN?oc=5"
     },
     {
-     "source": "Le Monde Informatique",
-     "title": "Mistral AI emprunte 229 M€ pour étendre ses capacités de calcul aux Ulis",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWpoLWwyV29hdExoS2I2MW81WVlLM2w4MnRjR3dSMjRnT3FVanlIRlo3dmtJNDdCLWJKN29pamxtaDl0NlFqZ0FYcGxKd2hMYkxadTlrRElRcWtsTVduWFc3U3lRdHN3cDlRenRwQ0xWOTAwM3ZwV1BSb01SUno5Qk9DbURFcjNKOXhhbEN5YU02TnRGdU01Vlh0QU1nY2xRYU5VNWpEa2Rad0RmWTd0S2ZtdWZWV0FE?oc=5"
+     "source": "Le Revenu",
+     "title": "Mistral : 229 millions d’euros de dette pour Les Ulis, la moitié garantie par l’État",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcjhpNU1wNjVNc2JrRnhnQTNQYk9fMEswQk9vaW83YTdzUjFTTHVLcnlPY0hLRElGMURuSE51ajYweTlJVVluNDZpZlJKTlE2Rmk3YXdwRDlnZlJWeHI0ZlNhUEIyVnNWNm9CamdUN3VtMjc3MGVkaVJhN1h6Y2ozR1JOZldNUldQQ3ZmY1IwTTA0MUtXYjJ0Z0pLVWNkS3JpZkhYUmZoUzNtN09ZNGUwdGlqN29GQ2hYbi1jV3lvTV9ackk3eUVfNjZaWFRiVVEtUnYzclRpb3lMYlpW?oc=5"
     },
     {
      "source": "lefilia.fr",
@@ -157,11 +168,6 @@
      "source": "Le Figaro",
      "title": "Mistral annonce un financement de 229 millions d'euros pour une de ses infrastructures de calcul",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPejh0ZWNIQ3ctcWVMWmJ3WWYzMGROSzVtZm81UUVPdi1jdnUwLXhYaThKOV8zeHhydUVzYV9zamlwX3ZqOThKNktKYXR5dlN1bHNBR3c2MGFTd25adXBpVHdRbGVsVk02Q2dMNkd6Ym5PWklYQUJZMnVhV3hZaURWUEw0d05VZHpxMXZHT1hIbmliWkswYlNsQnk3Z0NyYWkwSlZQYU9mSVlDUEpQOVdXU2xFOVdNV3NzT1M4U24yZmJZcEM2VTU3dXFUTWxfSF9sREhORWVB?oc=5"
-    },
-    {
-     "source": "TradingView",
-     "title": "AI startup Mistral receives France guarantee for €229 million infrastructure loan",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTmc0Vk03S00wYi1QUTdHd0RMSlRDdUNpOEthX2lZRWNwM1VadFFOaVNMVUdKZndpMk1LdkItWkxuU3E0NkVudFB6blEzYldFY2hFQ0NNWGlfYWhOM0RRQkYyS1ZJUjEyeUJLV1Rzdm5fa1FwalZuUjZLZWVrYjZ1OHJJWTJSUW9iUVR0eWs0WEQxSmhEeW9uR3ZvbklFcnpkYlhXVFVpOU5mdWhGRDBEeGliMXdYZ3ZDZzZGeldudWxFbHZDdjdZRi1FamJoMXB3VFQtUkliXy1RbUpFSnhjTTVfWQ?oc=5"
     },
     {
      "source": "Revue économique de France",
@@ -191,6 +197,94 @@
     "Politique & écosystème"
    ],
    "score": 29.8
+  },
+  {
+   "id": "avec-183-millions-d-euros-et-le-soutien-de-bpifrance-bootstrap-europe-mise-sur-l",
+   "title": "Avec 183 millions d’euros et le soutien de Bpifrance, BOOTSTRAP EUROPE mise sur la dette pour financer la deeptech européenne",
+   "url": "https://www.frenchweb.fr/avec-183-millions-d-euros-et-le-soutien-de-bpifrance-bootstrap-europe-mise-sur-la-dette-pour-financer-la-deeptech-europeenne/900000119?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "summary": "Accès réservé — consultez les conditions sur FrenchWeb Bpifrance rejoint le Fonds européen d’investissement et l’allemand KfW Capital parmi les souscripteurs du quatrième fonds de BOOTSTRAP EUROPE. La société de gestion, qui prévoit de financer 30 à 40 entreprises technologiques européennes, entend répondre aux besoins croissants de capitaux dans les semi-conducteurs, la robotique et l’informatiqu",
+   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/48c59de5860ac2b63ccfcc15277f92cdf206b69e38c41ee581e39cb29422c805.webp",
+   "sources": [
+    "FrenchWeb",
+    "FrenchWeb.fr",
+    "J'aime les Startups"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "Avec 183 millions d’euros et le soutien de Bpifrance, BOOTSTRAP EUROPE mise sur la dette pour financer la deeptech européenne",
+     "url": "https://www.frenchweb.fr/avec-183-millions-d-euros-et-le-soutien-de-bpifrance-bootstrap-europe-mise-sur-la-dette-pour-financer-la-deeptech-europeenne/900000119?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+    },
+    {
+     "source": "FrenchWeb.fr",
+     "title": "Avec 183 millions d’euros et le soutien de Bpifrance, BOOTSTRAP EUROPE mise sur la dette pour financer la deeptech européenne",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdzdkTmJXRDduclRncnlpZkNrbXF5N055aUttOFVWSEUwQVFfRWFKN0JzdUZIOUdEWnNTNTBDQ09vbWtnRTJBZDYzUGptOEpXZk5ZZjlCTVdtcVlFdzdGWGRaZDA4NHBfOXMzWTZzQUNicUNPRU9kZnhUZkdBaWZTZGYxeXJYaFd6WGxCWER6dlZoQ0YydjNNMFpRdUd0MVpEX2lILW9tOG5zZUNhQ1JpLTQ4MlN0enFqa3ZoaGlWLTVSaUlWNU1HQmtKR1pfbUdXSmdOWkhjc0RJdWY4Tnl6MS1wVkFsZkktOFlYREV5UWM?oc=5"
+    },
+    {
+     "source": "J'aime les Startups",
+     "title": "Bootstrap Europe lève 183 millions d’euros pour son Fonds IV de crédit croissance",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNjRRcHU0b09pTUtCdWZmQmhQbkFTZThhQWZXMzFvWE5vTmpQSGljS1FFLUQybjVLYTEzdGZJWTZtUW0yVFFzeVBVVjY4OVVsS1ZNUFd3RjhyRDBqanhVS3lhWWM4VHRlcXUyVUEyaUc1RFdXd0Z6VTZEVFVzMkhzWVBxS1RmTklVSUZYdnY5WFM1Zw?oc=5"
+    }
+   ],
+   "brief": {
+    "essentiel": "Accès réservé — consultez les conditions sur FrenchWeb Bpifrance rejoint le Fonds européen d’investissement et l’allemand KfW Capital parmi les souscripteurs du quatrième fonds de BOOTSTRAP EUROPE.",
+    "points": [
+     "La société de gestion, qui prévoit de financer 30 à 40 entreprises technologiques européennes, entend répondre aux besoins croissants de capitaux dans les semi-conducteurs, la robotique et l’informatiqu"
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "183 millions d’euros"
+     }
+    ]
+   },
+   "date": "2026-12-15T09:40:37.000Z",
+   "categories": [
+    "Levées de fonds",
+    "Politique & écosystème",
+    "Talents & nominations"
+   ],
+   "score": 19.7
+  },
+  {
+   "id": "rodolphe-saade-et-sa-famille-entrent-au-capital-de-doctolib",
+   "title": "Rodolphe Saadé et sa famille entrent au capital de DOCTOLIB",
+   "url": "https://www.frenchweb.fr/breaking-news/rodolphe-saade-et-sa-famille-entrent-au-capital-de-doctolib/f074e3dc-63dd-4f9e-aa3f-339ce6628370?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+   "summary": "Rodolphe Saadé et sa famille entrent au capital de DOCTOLIB",
+   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
+   "sources": [
+    "FrenchWeb",
+    "Maddyness",
+    "GBV Dillenburg",
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "Rodolphe Saadé et sa famille entrent au capital de DOCTOLIB",
+     "url": "https://www.frenchweb.fr/breaking-news/rodolphe-saade-et-sa-famille-entrent-au-capital-de-doctolib/f074e3dc-63dd-4f9e-aa3f-339ce6628370?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
+    },
+    {
+     "source": "Maddyness",
+     "title": "Le milliardaire Rodolphe Saadé entre au capital de Doctolib",
+     "url": "https://www.maddyness.com/2026/12/15/le-milliardaire-rodolphe-saade-entre-au-capital-de-doctolib/"
+    },
+    {
+     "source": "GBV Dillenburg",
+     "title": "Doctolib : Rodolphe Saadé entre au capital",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNUVWREVydG1rZEp0dWRRZzktS1h5U1pGYVZuc2pIcTJncmpBeHBhTHAwYTZOYzRMZWhFdTlxMkM1aUFUcjU4ZVBOZThGTl9IcVBIVlJoWHFtUG5rLWNKU2J3YzMtZFFlT09TZUhvem9COXE2LWFsY1o0LVA2allBcw?oc=5"
+    },
+    {
+     "source": "Les Echos",
+     "title": "La famille Saadé (CMA-CGM) entre au capital de Doctolib",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc3NiTTJELTYwRl81REdRMS1xSElINGhMdlR0UFpaNFdDTW4zXzdZVzVEODJwN0xRVUZITzVqeGc3YkxYVFZKR0JPWE9rS3NJWThSTlRONnIta3Y5VGZ4RjdHNXBHSkEtRy1Beml6T0h4Z0FHblJlZ2dXbVFKNlg5WUEySHVDUTAxWE9ueVlHODk0ajdSek1zemRheUo5NlJTM0E?oc=5"
+    }
+   ],
+   "date": "2026-12-15T09:11:50.000Z",
+   "categories": [
+    "Levées de fonds"
+   ],
+   "score": 16.1
   },
   {
    "id": "levee-de-fonds-jei-cir-et-taux-reduit-d-is-ce-qu-il-faut-controler-avant-de-sign",
@@ -227,7 +321,7 @@
     "Levées de fonds",
     "Politique & écosystème"
    ],
-   "score": 14.8
+   "score": 14.4
   },
   {
    "id": "avec-skydive-openai-permet-de-piloter-son-mac-a-la-voix-depuis-chatgpt",
@@ -239,7 +333,7 @@
     "FrenchWeb",
     "Tinynews",
     "Linformatique.org",
-    "Unite.AI"
+    "BlogNT"
    ],
    "articles": [
     {
@@ -258,50 +352,16 @@
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNEJvbFhuWWJfSHJCMW9WVnU1RU0wNmVMWGJ3Sl9JWUpROWQ5NWhWRXdXLVV6VXlrT0gwV2VZVl9pMWZmekRyZkkteVNWbkVVNF9GVXE1aXktVmFhMENEQWdneHJ4TkhZNUUyU19NUHFMdHk1SlBNVGl6Um9xWWRndTVQUQ?oc=5"
     },
     {
-     "source": "Unite.AI",
-     "title": "NVIDIA lance Nemotron 3.5 Decision pour structurer les choix des agents",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOai1ZVkJtUjVhR3JDTTB2RF9oWUZ3bktBd0V4VDl1U1JpTklfUWJqVDJ1N0w1aDczVVh5ZnVZbXotTUNZM01UUUFvaFlpTDZObnBsYzBnY3VtN1p6RkZJLVVBMWZuT1Vtc1pnMW9LYUNrT01iV3ZwVGRleW51WW8yZllCRUwzZnpjOGh4S3NETEI0dlEzckE?oc=5"
+     "source": "BlogNT",
+     "title": "Nemotron 3.5 Decision : Nvidia défie Jev en poids ouverts",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONWdaTTFnS1ZKemVWdWdtUWNnMDhaOExDMU55eXJVb1JJeUJqSUxVd0xBTldyNFRiVkwzaXIxakYxXzVVWHdla2lhQlN0VVlhRHJwMmV1N3RYNGoyNDBxdER2WUdsREtVd2RDLTNqb3NqRmk4b19HRElxNk5DSXNBMzlhY2dkcU9maUtzaEVxeW9xS1R4eUdHQQ?oc=5"
     }
    ],
    "date": "2026-12-15T04:59:05.000Z",
    "categories": [
     "IA"
    ],
-   "score": 14.7
-  },
-  {
-   "id": "rodolphe-saade-et-sa-famille-entrent-au-capital-de-doctolib",
-   "title": "Rodolphe Saadé et sa famille entrent au capital de DOCTOLIB",
-   "url": "https://www.frenchweb.fr/breaking-news/rodolphe-saade-et-sa-famille-entrent-au-capital-de-doctolib/f074e3dc-63dd-4f9e-aa3f-339ce6628370?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "summary": "Rodolphe Saadé et sa famille entrent au capital de DOCTOLIB",
-   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
-   "sources": [
-    "FrenchWeb",
-    "Maddyness",
-    "GBV Dillenburg"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "Rodolphe Saadé et sa famille entrent au capital de DOCTOLIB",
-     "url": "https://www.frenchweb.fr/breaking-news/rodolphe-saade-et-sa-famille-entrent-au-capital-de-doctolib/f074e3dc-63dd-4f9e-aa3f-339ce6628370?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
-    },
-    {
-     "source": "Maddyness",
-     "title": "Le milliardaire Rodolphe Saadé entre au capital de Doctolib",
-     "url": "https://www.maddyness.com/2026/12/15/le-milliardaire-rodolphe-saade-entre-au-capital-de-doctolib/"
-    },
-    {
-     "source": "GBV Dillenburg",
-     "title": "Doctolib : Rodolphe Saadé entre au capital",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNUVWREVydG1rZEp0dWRRZzktS1h5U1pGYVZuc2pIcTJncmpBeHBhTHAwYTZOYzRMZWhFdTlxMkM1aUFUcjU4ZVBOZThGTl9IcVBIVlJoWHFtUG5rLWNKU2J3YzMtZFFlT09TZUhvem9COXE2LWFsY1o0LVA2allBcw?oc=5"
-    }
-   ],
-   "date": "2026-12-15T09:22:09.000Z",
-   "categories": [
-    "Levées de fonds"
-   ],
-   "score": 13.4
+   "score": 14.2
   },
   {
    "id": "calcore-leve-31-millions-d-euros-pour-mettre-des-data-centers-en-service-en-deux",
@@ -330,79 +390,7 @@
     "Levées de fonds",
     "IA"
    ],
-   "score": 13.2
-  },
-  {
-   "id": "pourquoi-360learning-rachete-simbel-cinq-ans-apres-avoir-leve-200-millions-de-do",
-   "title": "Pourquoi 360LEARNING rachète SIMBEL, cinq ans après avoir levé 200 millions de dollars",
-   "url": "https://www.frenchweb.fr/pourquoi-360learning-rachete-simbel-cinq-ans-apres-avoir-leve-200-millions-de-dollars/900000120?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Accès réservé — consultez les conditions sur FrenchWeb Après avoir investi dans l'automatisation des parcours pédagogiques et la cartographie des compétences, 360LEARNING s'attaque à la gestion administrative et financière de la formation professionnelle. Une nouvelle acquisition qui rapproche l'éditeur français des directions financières de ses clients et le place en concurrence avec certains de ",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/2260fbde37de5131847714423a4a5a40dd61f7b9291418c225f1cc277b5796c1.webp",
-   "sources": [
-    "FrenchWeb",
-    "Maddyness"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "Pourquoi 360LEARNING rachète SIMBEL, cinq ans après avoir levé 200 millions de dollars",
-     "url": "https://www.frenchweb.fr/pourquoi-360learning-rachete-simbel-cinq-ans-apres-avoir-leve-200-millions-de-dollars/900000120?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-    },
-    {
-     "source": "Maddyness",
-     "title": "Après les rachats de Looop et d’eLamp, 360Learning met la main sur Simbel",
-     "url": "https://www.maddyness.com/2026/12/15/apres-les-rachats-de-looop-et-delamp-360learning-met-la-main-sur-simbel/"
-    }
-   ],
-   "brief": {
-    "essentiel": "Accès réservé — consultez les conditions sur FrenchWeb Après avoir investi dans l'automatisation des parcours pédagogiques et la cartographie des compétences, 360LEARNING s'attaque à la gestion administrative et financière de la formation professionnelle.",
-    "points": [
-     "Une nouvelle acquisition qui rapproche l'éditeur français des directions financières de ses clients et le place en concurrence avec certains de"
-    ],
-    "facts": []
-   },
-   "date": "2026-12-15T07:00:44.000Z",
-   "categories": [
-    "Rachats & IPO",
-    "Politique & écosystème"
-   ],
    "score": 13
-  },
-  {
-   "id": "avec-183-millions-d-euros-et-le-soutien-de-bpifrance-bootstrap-europe-mise-sur-l",
-   "title": "Avec 183 millions d’euros et le soutien de Bpifrance, BOOTSTRAP EUROPE mise sur la dette pour financer la deeptech européenne",
-   "url": "https://www.frenchweb.fr/avec-183-millions-d-euros-et-le-soutien-de-bpifrance-bootstrap-europe-mise-sur-la-dette-pour-financer-la-deeptech-europeenne/900000119?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Accès réservé — consultez les conditions sur FrenchWeb Bpifrance rejoint le Fonds européen d’investissement et l’allemand KfW Capital parmi les souscripteurs du quatrième fonds de BOOTSTRAP EUROPE. La société de gestion, qui prévoit de financer 30 à 40 entreprises technologiques européennes, entend répondre aux besoins croissants de capitaux dans les semi-conducteurs, la robotique et l’informatiqu",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/48c59de5860ac2b63ccfcc15277f92cdf206b69e38c41ee581e39cb29422c805.webp",
-   "sources": [
-    "FrenchWeb",
-    "FrenchWeb.fr"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "Avec 183 millions d’euros et le soutien de Bpifrance, BOOTSTRAP EUROPE mise sur la dette pour financer la deeptech européenne",
-     "url": "https://www.frenchweb.fr/avec-183-millions-d-euros-et-le-soutien-de-bpifrance-bootstrap-europe-mise-sur-la-dette-pour-financer-la-deeptech-europeenne/900000119?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-    },
-    {
-     "source": "FrenchWeb.fr",
-     "title": "Avec 183 millions d’euros et le soutien de Bpifrance, BOOTSTRAP EUROPE mise sur la dette pour financer la deeptech européenne",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdzdkTmJXRDduclRncnlpZkNrbXF5N055aUttOFVWSEUwQVFfRWFKN0JzdUZIOUdEWnNTNTBDQ09vbWtnRTJBZDYzUGptOEpXZk5ZZjlCTVdtcVlFdzdGWGRaZDA4NHBfOXMzWTZzQUNicUNPRU9kZnhUZkdBaWZTZGYxeXJYaFd6WGxCWER6dlZoQ0YydjNNMFpRdUd0MVpEX2lILW9tOG5zZUNhQ1JpLTQ4MlN0enFqa3ZoaGlWLTVSaUlWNU1HQmtKR1pfbUdXSmdOWkhjc0RJdWY4Tnl6MS1wVkFsZkktOFlYREV5UWM?oc=5"
-    }
-   ],
-   "brief": {
-    "essentiel": "Accès réservé — consultez les conditions sur FrenchWeb Bpifrance rejoint le Fonds européen d’investissement et l’allemand KfW Capital parmi les souscripteurs du quatrième fonds de BOOTSTRAP EUROPE.",
-    "points": [
-     "La société de gestion, qui prévoit de financer 30 à 40 entreprises technologiques européennes, entend répondre aux besoins croissants de capitaux dans les semi-conducteurs, la robotique et l’informatiqu"
-    ],
-    "facts": []
-   },
-   "date": "2026-12-15T09:40:37.000Z",
-   "categories": [
-    "Politique & écosystème",
-    "Talents & nominations"
-   ],
-   "score": 11
   },
   {
    "id": "french-tech-biocodex-annonce-l-acquisition-du-spasfon-16-12",
@@ -424,7 +412,7 @@
     "Rachats & IPO",
     "Politique & écosystème"
    ],
-   "score": 10.8
+   "score": 10.5
   },
   {
    "id": "resoil-rachete-sysfarm-et-prend-position-sur-550-000-hectares-de-donnees-agricol",
@@ -462,6 +450,36 @@
    "score": 10
   },
   {
+   "id": "pourquoi-360learning-rachete-simbel-cinq-ans-apres-avoir-leve-200-millions-de-do",
+   "title": "Pourquoi 360LEARNING rachète SIMBEL, cinq ans après avoir levé 200 millions de dollars",
+   "url": "https://www.frenchweb.fr/pourquoi-360learning-rachete-simbel-cinq-ans-apres-avoir-leve-200-millions-de-dollars/900000120?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "summary": "Accès réservé — consultez les conditions sur FrenchWeb Après avoir investi dans l'automatisation des parcours pédagogiques et la cartographie des compétences, 360LEARNING s'attaque à la gestion administrative et financière de la formation professionnelle. Une nouvelle acquisition qui rapproche l'éditeur français des directions financières de ses clients et le place en concurrence avec certains de ",
+   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/2260fbde37de5131847714423a4a5a40dd61f7b9291418c225f1cc277b5796c1.webp",
+   "sources": [
+    "FrenchWeb"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "Pourquoi 360LEARNING rachète SIMBEL, cinq ans après avoir levé 200 millions de dollars",
+     "url": "https://www.frenchweb.fr/pourquoi-360learning-rachete-simbel-cinq-ans-apres-avoir-leve-200-millions-de-dollars/900000120?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+    }
+   ],
+   "brief": {
+    "essentiel": "Accès réservé — consultez les conditions sur FrenchWeb Après avoir investi dans l'automatisation des parcours pédagogiques et la cartographie des compétences, 360LEARNING s'attaque à la gestion administrative et financière de la formation professionnelle.",
+    "points": [
+     "Une nouvelle acquisition qui rapproche l'éditeur français des directions financières de ses clients et le place en concurrence avec certains de"
+    ],
+    "facts": []
+   },
+   "date": "2026-12-15T09:51:45.000Z",
+   "categories": [
+    "Rachats & IPO",
+    "Politique & écosystème"
+   ],
+   "score": 10
+  },
+  {
    "id": "je-veux-voir-ces-start-up-rejoindre-le-next-40-120-vitrine-des-plus-belles-reuss",
    "title": "« Je veux voir ces start-up rejoindre le Next 40/120, vitrine des plus belles réussites de la tech » : Julie Huguet, directrice de la Mission French Tech",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMEREcEJQdl92R3NUaVhHSldRYjBjRzI0TUNhLXFiVi1IcmRkc01lN3VEQldGVzJvY0pYMWc5a1V6UUoyNmhTOFg2MHl3aTdXLW03OFNNYTZUYkJKLS10NTZvQjk0SVhyaU1ibjUxTzBrYzdpNkZKR3R2MDBUWDNnT2tfejVPZzJxeC0tVU5idkhMTF92WkQ2LWxITTJMSEhZUEY4LVNzMEhqQWMtUE04eDc0RGhiNmM4dElWdDRvZFJ6MzZaYmhYZ0dnc3hiZ0s5QWVwcVRRZktxM0E?oc=5",
@@ -481,7 +499,28 @@
     "Licornes & scale-ups",
     "Politique & écosystème"
    ],
-   "score": 8.6
+   "score": 8.2
+  },
+  {
+   "id": "qubit-liquidee-iktos-en-redressement-judiciaire-les-techbio-francaises-sous-tens",
+   "title": "Qubit liquidée, Iktos en redressement judiciaire : les techbio françaises sous tensions",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVVFrcExiNGRxX25idUFGcHB2ZUFtYVVtOEVnam41T2JWazl1ZXlybjRNS3lQZUZrbXdMSjF1TEZWWjg3Nm04OTF2MDd0dEdVMktlSXpscTNvMVJtYmpOMXNnaVJlSHg2c1hMWE8xZzZPVmkwT0pWVXI1LXZEMW9lYm1fRGtXWVpjY2hjallnSU81eWNvYkJxV25FZklNTkY0R3RSWFRIcEs5MUk2UjNEUE5PRWwwZEtQeE5sSVMwRFFUYnF6MkFsNkpIT08yTy1JMHc?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Qubit liquidée, Iktos en redressement judiciaire : les techbio françaises sous tensions",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVVFrcExiNGRxX25idUFGcHB2ZUFtYVVtOEVnam41T2JWazl1ZXlybjRNS3lQZUZrbXdMSjF1TEZWWjg3Nm04OTF2MDd0dEdVMktlSXpscTNvMVJtYmpOMXNnaVJlSHg2c1hMWE8xZzZPVmkwT0pWVXI1LXZEMW9lYm1fRGtXWVpjY2hjallnSU81eWNvYkJxV25FZklNTkY0R3RSWFRIcEs5MUk2UjNEUE5PRWwwZEtQeE5sSVMwRFFUYnF6MkFsNkpIT08yTy1JMHc?oc=5"
+    }
+   ],
+   "date": "2026-12-16T11:39:51.000Z",
+   "categories": [
+    "Difficultés"
+   ],
+   "score": 7.8
   },
   {
    "id": "comment-l-essor-des-agents-ia-personnels-bouleverse-le-commerce-en-ligne-en-fran",
@@ -502,28 +541,28 @@
    "categories": [
     "IA"
    ],
-   "score": 7.8
+   "score": 7.4
   },
   {
-   "id": "sandflow-le-petit-francais-qui-voulait-devenir-le-roi-de-l-ia-pour-la-modelisati",
-   "title": "Sandflow, le petit français qui voulait devenir le roi de l'IA pour la modélisation 3D",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcmxZRm5oNGNraW4xanFWY1V1RUh3ZEVNOUhiTmpFWnBxZFJYbjZHV1o2UUlsTGRQd0cwYkt4Nm92anU0V24xbkZYQTRuRHVSZ3M3MWo2LVpKaTUxOC05dGNZRXphLXp0Z2o4M0x2em5XRUhXWGhBX09CaTh6OFo1QXpKR2VEc3ZEZDkyUFl6WmxyUWVGRnhtYmVoY0psOGpRSUV3WGpPV015Q3pJSXY5MWFxQ1J6ZlVZVjRmUnJac2h5NEg3SExuN1JEM0dMeHhya2ZFVHpCX29LY1IyS3AtTVJzX1lJUFE1WEE?oc=5",
+   "id": "jeremy-caussade-dans-lemission-french-tech-sur-bfm-business-aura-aero",
+   "title": "Jérémy Caussade dans lémission French Tech sur BFM Business. - Aura Aero",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc2FQS1NaNXU3YS1qTGpwQjllSnVhSEIzcDBDSUNjMnVZQ0tmUmViLWJKNFFNZElKSmc3SjBBenM4SmpXMVBsdXVVWS15ZzBsQkVLRlNGaGo1alVmTXc2NFpvU2x4V2VjRG5DTmNHTDJHSmJCdFRrWEhfSk85elpCOXg3UEZqVUZfaHNhOUloQVp6Uk9raFB2azIyQzNDSE1uaElN?oc=5",
    "summary": "",
    "sources": [
-    "Les Echos"
+    "Aerocontact.com"
    ],
    "articles": [
     {
-     "source": "Les Echos",
-     "title": "Sandflow, le petit français qui voulait devenir le roi de l'IA pour la modélisation 3D",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcmxZRm5oNGNraW4xanFWY1V1RUh3ZEVNOUhiTmpFWnBxZFJYbjZHV1o2UUlsTGRQd0cwYkt4Nm92anU0V24xbkZYQTRuRHVSZ3M3MWo2LVpKaTUxOC05dGNZRXphLXp0Z2o4M0x2em5XRUhXWGhBX09CaTh6OFo1QXpKR2VEc3ZEZDkyUFl6WmxyUWVGRnhtYmVoY0psOGpRSUV3WGpPV015Q3pJSXY5MWFxQ1J6ZlVZVjRmUnJac2h5NEg3SExuN1JEM0dMeHhya2ZFVHpCX29LY1IyS3AtTVJzX1lJUFE1WEE?oc=5"
+     "source": "Aerocontact.com",
+     "title": "Jérémy Caussade dans lémission French Tech sur BFM Business. - Aura Aero",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc2FQS1NaNXU3YS1qTGpwQjllSnVhSEIzcDBDSUNjMnVZQ0tmUmViLWJKNFFNZElKSmc3SjBBenM4SmpXMVBsdXVVWS15ZzBsQkVLRlNGaGo1alVmTXc2NFpvU2x4V2VjRG5DTmNHTDJHSmJCdFRrWEhfSk85elpCOXg3UEZqVUZfaHNhOUloQVp6Uk9raFB2azIyQzNDSE1uaElN?oc=5"
     }
    ],
-   "date": "2026-12-15T12:00:08.000Z",
+   "date": "2026-12-16T12:08:23.000Z",
    "categories": [
-    "IA"
+    "Politique & écosystème"
    ],
-   "score": 6.2
+   "score": 6.9
   },
   {
    "id": "nw-obtient-plus-de-225-m-pour-deployer-400-batteries-de-stockage-en-france-et-en",
@@ -547,6 +586,27 @@
    "score": 6
   },
   {
+   "id": "sandflow-le-petit-francais-qui-voulait-devenir-le-roi-de-l-ia-pour-la-modelisati",
+   "title": "Sandflow, le petit français qui voulait devenir le roi de l'IA pour la modélisation 3D",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcmxZRm5oNGNraW4xanFWY1V1RUh3ZEVNOUhiTmpFWnBxZFJYbjZHV1o2UUlsTGRQd0cwYkt4Nm92anU0V24xbkZYQTRuRHVSZ3M3MWo2LVpKaTUxOC05dGNZRXphLXp0Z2o4M0x2em5XRUhXWGhBX09CaTh6OFo1QXpKR2VEc3ZEZDkyUFl6WmxyUWVGRnhtYmVoY0psOGpRSUV3WGpPV015Q3pJSXY5MWFxQ1J6ZlVZVjRmUnJac2h5NEg3SExuN1JEM0dMeHhya2ZFVHpCX29LY1IyS3AtTVJzX1lJUFE1WEE?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Sandflow, le petit français qui voulait devenir le roi de l'IA pour la modélisation 3D",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcmxZRm5oNGNraW4xanFWY1V1RUh3ZEVNOUhiTmpFWnBxZFJYbjZHV1o2UUlsTGRQd0cwYkt4Nm92anU0V24xbkZYQTRuRHVSZ3M3MWo2LVpKaTUxOC05dGNZRXphLXp0Z2o4M0x2em5XRUhXWGhBX09CaTh6OFo1QXpKR2VEc3ZEZDkyUFl6WmxyUWVGRnhtYmVoY0psOGpRSUV3WGpPV015Q3pJSXY5MWFxQ1J6ZlVZVjRmUnJac2h5NEg3SExuN1JEM0dMeHhya2ZFVHpCX29LY1IyS3AtTVJzX1lJUFE1WEE?oc=5"
+    }
+   ],
+   "date": "2026-12-15T12:00:08.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 6
+  },
+  {
    "id": "herault-tassadit-quivy-french-tech-mediterranee-passe-au-shaker-a-id",
    "title": "Hérault - Tassadit Quivy (French Tech Méditerranée) passe au Shaker à ID",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUJEdU9nbHRYTmhlX2thUzhCRTV5UTczTjl2SEVSUU1yWlZVOW5CajRiR1hmQTdWWUFWdVg5RDV5QmZMdGtSb3FhU0JqV0t3YUhMN1pmSUd5UVFTYnc1WUI3V1A1TDB6aHdfLU9FUHNUdi1JTTZya09GSjU3aWw3Z2ZEQ2xiWjFkakp2MGZrV2dSVTZ5RXV6Nldn?oc=5",
@@ -565,7 +625,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 5.5
+   "score": 5.1
   },
   {
    "id": "nea-dirige-le-financement-de-180-millions-d-all-purpose",
@@ -585,48 +645,6 @@
    "date": "2026-12-15T14:07:25.000Z",
    "categories": [
     "Levées de fonds"
-   ],
-   "score": 5.4
-  },
-  {
-   "id": "premiere-edition-du-french-tech-day-lille-un-engagement-pour-la-prod",
-   "title": "Première édition du French Tech Day Lille : un engagement pour la prod ...",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXRxdm1zMHA4bGdERGtDZkdhdzV2eXZibFRJWklBOEZPaFdfUko5d3dONGZTNVpyV1BJbzVHb203WXZWWUFLbDloZ3pyY296S1RfdjFrMm1VM1REMU5sWTZqSko2TnhzTWEtR3RIeFlzd0VvOF9UZVg1RVpYSFBoc19TbzMzak92VTZua2xTdjA1TmkyNllOdFBuenZMT0haMFYxdlFWc3Y0Z3QzOTVv?oc=5",
-   "summary": "",
-   "sources": [
-    "La Gazette France"
-   ],
-   "articles": [
-    {
-     "source": "La Gazette France",
-     "title": "Première édition du French Tech Day Lille : un engagement pour la prod ...",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXRxdm1zMHA4bGdERGtDZkdhdzV2eXZibFRJWklBOEZPaFdfUko5d3dONGZTNVpyV1BJbzVHb203WXZWWUFLbDloZ3pyY296S1RfdjFrMm1VM1REMU5sWTZqSko2TnhzTWEtR3RIeFlzd0VvOF9UZVg1RVpYSFBoc19TbzMzak92VTZua2xTdjA1TmkyNllOdFBuenZMT0haMFYxdlFWc3Y0Z3QzOTVv?oc=5"
-    }
-   ],
-   "date": "2026-12-15T11:09:15.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
-   "score": 5.1
-  },
-  {
-   "id": "region-french-tech-nova-un-nouveau-programme-pour-aider-les-start-up-a-grandir",
-   "title": "Région. French Tech Nova : un nouveau programme pour aider les start-up à grandir",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTW1YNzduYUl0d0M1SU9pZHhzZmlZekxYZG9mdVMwdUQwUDA1NGxHYnFGYmhhMGJKT1lsVFRSSl93aFh5UTlTRV9BbmNDUXh4Y0Zwem5PTHNNRzIyQTc4T2VxbWRrUjBmLS04SkpjdjFWek1fdnFyZWJfWHZpckVNdm5vTlNlMFdlbmROa0FCMDQ3V0xZenU3MVZhRl9sbTFjRk5TMGo3WlltdHBwZUFpdG5zeDFvaW9jSlE?oc=5",
-   "summary": "",
-   "sources": [
-    "Le Dauphiné Libéré"
-   ],
-   "articles": [
-    {
-     "source": "Le Dauphiné Libéré",
-     "title": "Région. French Tech Nova : un nouveau programme pour aider les start-up à grandir",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTW1YNzduYUl0d0M1SU9pZHhzZmlZekxYZG9mdVMwdUQwUDA1NGxHYnFGYmhhMGJKT1lsVFRSSl93aFh5UTlTRV9BbmNDUXh4Y0Zwem5PTHNNRzIyQTc4T2VxbWRrUjBmLS04SkpjdjFWek1fdnFyZWJfWHZpckVNdm5vTlNlMFdlbmROa0FCMDQ3V0xZenU3MVZhRl9sbTFjRk5TMGo3WlltdHBwZUFpdG5zeDFvaW9jSlE?oc=5"
-    }
-   ],
-   "date": "2026-12-15T05:20:29.000Z",
-   "categories": [
-    "Politique & écosystème"
    ],
    "score": 5.1
   },
@@ -648,6 +666,48 @@
    "date": "2026-12-15T08:00:37.000Z",
    "categories": [
     "IA"
+   ],
+   "score": 5
+  },
+  {
+   "id": "premiere-edition-du-french-tech-day-lille-un-engagement-pour-la-prod",
+   "title": "Première édition du French Tech Day Lille : un engagement pour la prod ...",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXRxdm1zMHA4bGdERGtDZkdhdzV2eXZibFRJWklBOEZPaFdfUko5d3dONGZTNVpyV1BJbzVHb203WXZWWUFLbDloZ3pyY296S1RfdjFrMm1VM1REMU5sWTZqSko2TnhzTWEtR3RIeFlzd0VvOF9UZVg1RVpYSFBoc19TbzMzak92VTZua2xTdjA1TmkyNllOdFBuenZMT0haMFYxdlFWc3Y0Z3QzOTVv?oc=5",
+   "summary": "",
+   "sources": [
+    "La Gazette France"
+   ],
+   "articles": [
+    {
+     "source": "La Gazette France",
+     "title": "Première édition du French Tech Day Lille : un engagement pour la prod ...",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXRxdm1zMHA4bGdERGtDZkdhdzV2eXZibFRJWklBOEZPaFdfUko5d3dONGZTNVpyV1BJbzVHb203WXZWWUFLbDloZ3pyY296S1RfdjFrMm1VM1REMU5sWTZqSko2TnhzTWEtR3RIeFlzd0VvOF9UZVg1RVpYSFBoc19TbzMzak92VTZua2xTdjA1TmkyNllOdFBuenZMT0haMFYxdlFWc3Y0Z3QzOTVv?oc=5"
+    }
+   ],
+   "date": "2026-12-15T11:09:15.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 5
+  },
+  {
+   "id": "region-french-tech-nova-un-nouveau-programme-pour-aider-les-start-up-a-grandir",
+   "title": "Région. French Tech Nova : un nouveau programme pour aider les start-up à grandir",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTW1YNzduYUl0d0M1SU9pZHhzZmlZekxYZG9mdVMwdUQwUDA1NGxHYnFGYmhhMGJKT1lsVFRSSl93aFh5UTlTRV9BbmNDUXh4Y0Zwem5PTHNNRzIyQTc4T2VxbWRrUjBmLS04SkpjdjFWek1fdnFyZWJfWHZpckVNdm5vTlNlMFdlbmROa0FCMDQ3V0xZenU3MVZhRl9sbTFjRk5TMGo3WlltdHBwZUFpdG5zeDFvaW9jSlE?oc=5",
+   "summary": "",
+   "sources": [
+    "Le Dauphiné Libéré"
+   ],
+   "articles": [
+    {
+     "source": "Le Dauphiné Libéré",
+     "title": "Région. French Tech Nova : un nouveau programme pour aider les start-up à grandir",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTW1YNzduYUl0d0M1SU9pZHhzZmlZekxYZG9mdVMwdUQwUDA1NGxHYnFGYmhhMGJKT1lsVFRSSl93aFh5UTlTRV9BbmNDUXh4Y0Zwem5PTHNNRzIyQTc4T2VxbWRrUjBmLS04SkpjdjFWek1fdnFyZWJfWHZpckVNdm5vTlNlMFdlbmROa0FCMDQ3V0xZenU3MVZhRl9sbTFjRk5TMGo3WlltdHBwZUFpdG5zeDFvaW9jSlE?oc=5"
+    }
+   ],
+   "date": "2026-12-15T05:20:29.000Z",
+   "categories": [
+    "Politique & écosystème"
    ],
    "score": 5
   },
@@ -681,6 +741,46 @@
    "score": 5
   },
   {
+   "id": "fdj-united-et-sopht-quand-un-grand-groupe-mise-sur-une-startup-pour-decarboner-s",
+   "title": "FDJ UNITED et Sopht : quand un grand groupe mise sur une startup pour décarboner son informatique",
+   "url": "https://www.maddyness.com/2026/12/16/fdj-united-sopht-decarboner-informatique/",
+   "summary": "",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "FDJ UNITED et Sopht : quand un grand groupe mise sur une startup pour décarboner son informatique",
+     "url": "https://www.maddyness.com/2026/12/16/fdj-united-sopht-decarboner-informatique/"
+    }
+   ],
+   "date": "2026-12-16T10:00:02.000Z",
+   "categories": [],
+   "score": 4.7
+  },
+  {
+   "id": "airbus-signale-65-failles-prioritaires-une-hausse-liee-a-l-ia",
+   "title": "Airbus signale 65 failles prioritaires, une hausse liée à l'IA",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSDFKYVVCcXhKZnRrbHgyS1RSb1JPTDV3QkNPNElHQW9BRVQ5NU8zdV9uU0dGSHRRZ3Q2aHBtTkdrdGlTRHI5dUxWZkQ4NVhhRjJOM1VWcWxqd3lwZk1sU2xaWkpxRjVScXZ6NXJBRTNXQjE3Ui1kNm1vd1QwcUZGT0VDQlNfUDdXanp5Z19tbXBRVDNnejg0?oc=5",
+   "summary": "",
+   "sources": [
+    "Brief IA"
+   ],
+   "articles": [
+    {
+     "source": "Brief IA",
+     "title": "Airbus signale 65 failles prioritaires, une hausse liée à l'IA",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSDFKYVVCcXhKZnRrbHgyS1RSb1JPTDV3QkNPNElHQW9BRVQ5NU8zdV9uU0dGSHRRZ3Q2aHBtTkdrdGlTRHI5dUxWZkQ4NVhhRjJOM1VWcWxqd3lwZk1sU2xaWkpxRjVScXZ6NXJBRTNXQjE3Ui1kNm1vd1QwcUZGT0VDQlNfUDdXanp5Z19tbXBRVDNnejg0?oc=5"
+    }
+   ],
+   "date": "2026-12-16T10:09:02.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.7
+  },
+  {
    "id": "feminiser-la-tech-ne-suffit-pas-encore-faut-il-permettre-aux-femmes-d-y-construi",
    "title": "Féminiser la tech ne suffit pas : encore faut-il permettre aux femmes d’y construire leur carrière",
    "url": "https://www.maddyness.com/2026/12/16/femmes-tech-evolution-carriere-entreprises/",
@@ -697,7 +797,7 @@
    ],
    "date": "2026-12-16T08:00:37.000Z",
    "categories": [],
-   "score": 4.9
+   "score": 4.5
   },
   {
    "id": "partenariat-avec-mistral-ai-centres-de-donnees-contenus-haineux-en-ligne-quelle-",
@@ -718,7 +818,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.9
+   "score": 4.5
   },
   {
    "id": "londres-veut-garder-la-main-sur-l-ia-frontiere-a-coups-de-bonnes-pratiques-volon",
@@ -739,7 +839,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.8
+   "score": 4.5
   },
   {
    "id": "intelligence-artificielle-le-francais-uplike-lance-une-nouvelle-version-de-chatb",
@@ -760,7 +860,26 @@
    "categories": [
     "IA"
    ],
-   "score": 4.8
+   "score": 4.5
+  },
+  {
+   "id": "levees-de-fonds-pourquoi-les-investisseurs-scrutent-de-plus-pres-le-risque-cyber",
+   "title": "Levées de fonds : pourquoi les investisseurs scrutent de plus près le risque cyber",
+   "url": "https://www.maddyness.com/2026/12/16/levees-de-fonds-pourquoi-les-investisseurs-scrutent-de-plus-pres-le-risque-cyber/",
+   "summary": "",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "Levées de fonds : pourquoi les investisseurs scrutent de plus près le risque cyber",
+     "url": "https://www.maddyness.com/2026/12/16/levees-de-fonds-pourquoi-les-investisseurs-scrutent-de-plus-pres-le-risque-cyber/"
+    }
+   ],
+   "date": "2026-12-16T06:00:48.000Z",
+   "categories": [],
+   "score": 4.4
   },
   {
    "id": "impression-en-entreprise-comment-reprendre-la-main-sur-un-poste-de-depenses-sous",
@@ -780,26 +899,7 @@
    ],
    "date": "2026-12-16T06:47:36.000Z",
    "categories": [],
-   "score": 4.8
-  },
-  {
-   "id": "levees-de-fonds-pourquoi-les-investisseurs-scrutent-de-plus-pres-le-risque-cyber",
-   "title": "Levées de fonds : pourquoi les investisseurs scrutent de plus près le risque cyber",
-   "url": "https://www.maddyness.com/2026/12/16/levees-de-fonds-pourquoi-les-investisseurs-scrutent-de-plus-pres-le-risque-cyber/",
-   "summary": "",
-   "sources": [
-    "Maddyness"
-   ],
-   "articles": [
-    {
-     "source": "Maddyness",
-     "title": "Levées de fonds : pourquoi les investisseurs scrutent de plus près le risque cyber",
-     "url": "https://www.maddyness.com/2026/12/16/levees-de-fonds-pourquoi-les-investisseurs-scrutent-de-plus-pres-le-risque-cyber/"
-    }
-   ],
-   "date": "2026-12-16T06:00:48.000Z",
-   "categories": [],
-   "score": 4.7
+   "score": 4.4
   },
   {
    "id": "mistral-ai-et-l-acces-a-l-ia-generative-avec-des-modeles-ouverts",
@@ -820,7 +920,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.6
+   "score": 4.3
   },
   {
    "id": "interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-emmanuel-macron-aura-une-de",
@@ -849,48 +949,6 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 4.4
-  },
-  {
-   "id": "utilisation-de-l-intelligence-artificielle-en-france-49-des-francais-y-ont-eu-re",
-   "title": "Utilisation de l’intelligence artificielle en France : 49 % des Français y ont eu recours en 2026",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbll4YlFDaFpQN20xV1lBSFZ2c2xzM0lLb09NY3Zwb0JUalppTG9QRzNtNzJYMjR3c1M4aVBWanFCcF9xaGlCdjY4WndhUm1tT3hfM1Y5M2V5V0RMSTRIZzlNOXBEY2pIWjVneWJYUkVEQXZucnBwbmQxYVc4QUtta2h2TVZocUxTWngtQjhKVXVRRzdFTWZ1bmRYWUFpbDFiSncySHJXaTB3a0V5ak5iN2V1STd4MmtPWU5J?oc=5",
-   "summary": "",
-   "sources": [
-    "EmarketerZ"
-   ],
-   "articles": [
-    {
-     "source": "EmarketerZ",
-     "title": "Utilisation de l’intelligence artificielle en France : 49 % des Français y ont eu recours en 2026",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbll4YlFDaFpQN20xV1lBSFZ2c2xzM0lLb09NY3Zwb0JUalppTG9QRzNtNzJYMjR3c1M4aVBWanFCcF9xaGlCdjY4WndhUm1tT3hfM1Y5M2V5V0RMSTRIZzlNOXBEY2pIWjVneWJYUkVEQXZucnBwbmQxYVc4QUtta2h2TVZocUxTWngtQjhKVXVRRzdFTWZ1bmRYWUFpbDFiSncySHJXaTB3a0V5ak5iN2V1STd4MmtPWU5J?oc=5"
-    }
-   ],
-   "date": "2026-12-15T13:33:04.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.3
-  },
-  {
-   "id": "l-europe-se-trompe-t-elle-de-souverainete-numerique",
-   "title": "L'Europe se trompe-t-elle de souveraineté numérique?",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdXBiZjRDNzVGYjhJS1NteXlPNUxQUkxJSjcxbl9LRFdwT1FDelVOandOMzJIYTYzVDlCV0lpeFNJVTZ4Q29MdXVnanNQNnFNeUVKZGxmLXpwSElpWVBvOHpZRXp0X1pzMG5JOUw5dTZQakpNVDB0WmtOSTBCYTZjekw3V3ctek1uNDE0M3RxcFI1R0lRYmtvbm9FcHE?oc=5",
-   "summary": "",
-   "sources": [
-    "allnews.ch"
-   ],
-   "articles": [
-    {
-     "source": "allnews.ch",
-     "title": "L'Europe se trompe-t-elle de souveraineté numérique?",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdXBiZjRDNzVGYjhJS1NteXlPNUxQUkxJSjcxbl9LRFdwT1FDelVOandOMzJIYTYzVDlCV0lpeFNJVTZ4Q29MdXVnanNQNnFNeUVKZGxmLXpwSElpWVBvOHpZRXp0X1pzMG5JOUw5dTZQakpNVDB0WmtOSTBCYTZjekw3V3ctek1uNDE0M3RxcFI1R0lRYmtvbm9FcHE?oc=5"
-    }
-   ],
-   "date": "2026-12-15T06:00:00.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
    "score": 4
   },
   {
@@ -915,6 +973,48 @@
    "score": 4
   },
   {
+   "id": "l-europe-se-trompe-t-elle-de-souverainete-numerique",
+   "title": "L'Europe se trompe-t-elle de souveraineté numérique?",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdXBiZjRDNzVGYjhJS1NteXlPNUxQUkxJSjcxbl9LRFdwT1FDelVOandOMzJIYTYzVDlCV0lpeFNJVTZ4Q29MdXVnanNQNnFNeUVKZGxmLXpwSElpWVBvOHpZRXp0X1pzMG5JOUw5dTZQakpNVDB0WmtOSTBCYTZjekw3V3ctek1uNDE0M3RxcFI1R0lRYmtvbm9FcHE?oc=5",
+   "summary": "",
+   "sources": [
+    "allnews.ch"
+   ],
+   "articles": [
+    {
+     "source": "allnews.ch",
+     "title": "L'Europe se trompe-t-elle de souveraineté numérique?",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdXBiZjRDNzVGYjhJS1NteXlPNUxQUkxJSjcxbl9LRFdwT1FDelVOandOMzJIYTYzVDlCV0lpeFNJVTZ4Q29MdXVnanNQNnFNeUVKZGxmLXpwSElpWVBvOHpZRXp0X1pzMG5JOUw5dTZQakpNVDB0WmtOSTBCYTZjekw3V3ctek1uNDE0M3RxcFI1R0lRYmtvbm9FcHE?oc=5"
+    }
+   ],
+   "date": "2026-12-15T06:00:00.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 4
+  },
+  {
+   "id": "utilisation-de-l-intelligence-artificielle-en-france-49-des-francais-y-ont-eu-re",
+   "title": "Utilisation de l’intelligence artificielle en France : 49 % des Français y ont eu recours en 2026",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbll4YlFDaFpQN20xV1lBSFZ2c2xzM0lLb09NY3Zwb0JUalppTG9QRzNtNzJYMjR3c1M4aVBWanFCcF9xaGlCdjY4WndhUm1tT3hfM1Y5M2V5V0RMSTRIZzlNOXBEY2pIWjVneWJYUkVEQXZucnBwbmQxYVc4QUtta2h2TVZocUxTWngtQjhKVXVRRzdFTWZ1bmRYWUFpbDFiSncySHJXaTB3a0V5ak5iN2V1STd4MmtPWU5J?oc=5",
+   "summary": "",
+   "sources": [
+    "EmarketerZ"
+   ],
+   "articles": [
+    {
+     "source": "EmarketerZ",
+     "title": "Utilisation de l’intelligence artificielle en France : 49 % des Français y ont eu recours en 2026",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbll4YlFDaFpQN20xV1lBSFZ2c2xzM0lLb09NY3Zwb0JUalppTG9QRzNtNzJYMjR3c1M4aVBWanFCcF9xaGlCdjY4WndhUm1tT3hfM1Y5M2V5V0RMSTRIZzlNOXBEY2pIWjVneWJYUkVEQXZucnBwbmQxYVc4QUtta2h2TVZocUxTWngtQjhKVXVRRzdFTWZ1bmRYWUFpbDFiSncySHJXaTB3a0V5ak5iN2V1STd4MmtPWU5J?oc=5"
+    }
+   ],
+   "date": "2026-12-15T13:33:04.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4
+  },
+  {
    "id": "proton-lance-lumo-code-un-agent-ia-open-source-pour-developpeurs",
    "title": "Proton lance Lumo Code, un agent IA open source pour développeurs",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYWNKTmRJZHNMbFhzOVRBUllBUEx6aVRfdDBYNzFZcERBS2pFdlpGUkNQUUpybkRhMDVfN3FieVM5dHJxVF95QlA2cWJUcXdFOC0xRzZZb2RnN3dmTnFVbXhGclJfYlF5RkgxYTAtWWRyY3lsY0dhcHBCN2d6M252WW45QWp6NEVzLWVxVkpWcWNfdVpDVGRMNF9nUzh2Mk4xZ1U4TWhzdkhhb1k?oc=5",
@@ -933,7 +1033,7 @@
    "categories": [
     "IA"
    ],
-   "score": 3.9
+   "score": 3.5
   },
   {
    "id": "qui-veut-etre-mon-associe-l-emission-de-m6-revient-en-janvier-2027-avec-marc-sim",
@@ -952,7 +1052,7 @@
    ],
    "date": "2026-12-15T17:59:11.000Z",
    "categories": [],
-   "score": 3.7
+   "score": 3.4
   },
   {
    "id": "ia-open-source-installer-une-intelligence-artificielle-offline",
@@ -973,49 +1073,7 @@
    "categories": [
     "IA"
    ],
-   "score": 3.7
-  },
-  {
-   "id": "qui-controle-l-acces-des-agents-ia-aux-utilisateurs",
-   "title": "Qui contrôle l'accès des agents IA aux utilisateurs ?",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EN2NFSmROVkNBQ21INlVoQmN1RWdLQ3BoU2dHQXBLZDYyYWIxbzdTQ1lJRmJfY3NfakhtaUt6bzY4SHd0dTdBc3lkMnlWamc1UXNGRHJyZmhGSU1sYjljdHFGUWtMdw?oc=5",
-   "summary": "",
-   "sources": [
-    "lefilia.fr"
-   ],
-   "articles": [
-    {
-     "source": "lefilia.fr",
-     "title": "Qui contrôle l'accès des agents IA aux utilisateurs ?",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EN2NFSmROVkNBQ21INlVoQmN1RWdLQ3BoU2dHQXBLZDYyYWIxbzdTQ1lJRmJfY3NfakhtaUt6bzY4SHd0dTdBc3lkMnlWamc1UXNGRHJyZmhGSU1sYjljdHFGUWtMdw?oc=5"
-    }
-   ],
-   "date": "2026-12-15T17:00:18.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.6
-  },
-  {
-   "id": "installer-un-modele-mistral-en-local-sur-pc-avec-ollama",
-   "title": "Installer un modèle Mistral en local sur PC avec Ollama",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtelZ4RERJbE1Lb01oMXpGQlpXWlR5Ui03VnBRdC1ZWWdidVIxVlIxRDZwUjB2T0oyNDhMcW1fNS1hUS1HMHBWSmw0Qk9zSVZPSFk4QUZtVUNNNENiQkdRVk5yYlVRY04zM0wzcXY0VnE5dFdxeU5NcUVyUQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Linformatique.org"
-   ],
-   "articles": [
-    {
-     "source": "Linformatique.org",
-     "title": "Installer un modèle Mistral en local sur PC avec Ollama",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtelZ4RERJbE1Lb01oMXpGQlpXWlR5Ui03VnBRdC1ZWWdidVIxVlIxRDZwUjB2T0oyNDhMcW1fNS1hUS1HMHBWSmw0Qk9zSVZPSFk4QUZtVUNNNENiQkdRVk5yYlVRY04zM0wzcXY0VnE5dFdxeU5NcUVyUQ?oc=5"
-    }
-   ],
-   "date": "2026-12-15T11:23:14.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.2
+   "score": 3.4
   },
   {
    "id": "alan-pigment-skello-les-fintechs-mieux-financees-en-2026",
@@ -1034,7 +1092,47 @@
    ],
    "date": "2026-12-15T10:53:20.000Z",
    "categories": [],
-   "score": 3.1
+   "score": 3
+  },
+  {
+   "id": "le-conseil-n-est-pas-mort-au-contraire-il-tient-peut-etre-la-plus-grande-opportu",
+   "title": "Le conseil n'est pas mort ! Au contraire, il tient peut-être la plus grande opportunité de son histoire",
+   "url": "https://www.maddyness.com/2026/12/15/le-conseil-nest-pas-mort-au-contraire-il-tient-peut-etre-la-plus-grande-opportunite-de-son-histoire/",
+   "summary": "",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "Le conseil n'est pas mort ! Au contraire, il tient peut-être la plus grande opportunité de son histoire",
+     "url": "https://www.maddyness.com/2026/12/15/le-conseil-nest-pas-mort-au-contraire-il-tient-peut-etre-la-plus-grande-opportunite-de-son-histoire/"
+    }
+   ],
+   "date": "2026-12-15T07:55:47.000Z",
+   "categories": [],
+   "score": 3
+  },
+  {
+   "id": "eclairion-va-construire-un-data-enter-ia-de-700-mw-sur-le-site-ynsect-a-poulainv",
+   "title": "Eclairion va construire un data enter IA de 700 MW sur le site Ÿnsect à Poulainville",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYXhCU3AxY25xQy1zVzVsMjVVREFIc1k1RVMta0duWjVNbHZkWDJFUHFZN3hLZVZ1Vk1pa3doTnBwOG95SzVPQW1aQkd3WkpnSWVSb25zV01BS1Q2OVhwR0Q5Tkd5dE8zc0p5SS0yMTNHYm1VVk1Pd2lZUnJlaVhxeVVEbFNJQlF1aUZ6UnozUzlRNHVUajhoYXJCazZJVDNQT1RGdw?oc=5",
+   "summary": "",
+   "sources": [
+    "DCmag"
+   ],
+   "articles": [
+    {
+     "source": "DCmag",
+     "title": "Eclairion va construire un data enter IA de 700 MW sur le site Ÿnsect à Poulainville",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYXhCU3AxY25xQy1zVzVsMjVVREFIc1k1RVMta0duWjVNbHZkWDJFUHFZN3hLZVZ1Vk1pa3doTnBwOG95SzVPQW1aQkd3WkpnSWVSb25zV01BS1Q2OVhwR0Q5Tkd5dE8zc0p5SS0yMTNHYm1VVk1Pd2lZUnJlaVhxeVVEbFNJQlF1aUZ6UnozUzlRNHVUajhoYXJCazZJVDNQT1RGdw?oc=5"
+    }
+   ],
+   "date": "2026-12-15T08:30:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
   },
   {
    "id": "utiliser-mistral-ai-le-chat-gratuitement-et-couper-le-pistage",
@@ -1055,7 +1153,7 @@
    "categories": [
     "IA"
    ],
-   "score": 3.1
+   "score": 3
   },
   {
    "id": "deepseek-v4-1-flash-progresse-dans-la-programmation-et-l-ia-agentique",
@@ -1076,25 +1174,27 @@
    "categories": [
     "IA"
    ],
-   "score": 3.1
+   "score": 3
   },
   {
-   "id": "le-conseil-n-est-pas-mort-au-contraire-il-tient-peut-etre-la-plus-grande-opportu",
-   "title": "Le conseil n'est pas mort ! Au contraire, il tient peut-être la plus grande opportunité de son histoire",
-   "url": "https://www.maddyness.com/2026/12/15/le-conseil-nest-pas-mort-au-contraire-il-tient-peut-etre-la-plus-grande-opportunite-de-son-histoire/",
+   "id": "installer-un-modele-mistral-en-local-sur-pc-avec-ollama",
+   "title": "Installer un modèle Mistral en local sur PC avec Ollama",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtelZ4RERJbE1Lb01oMXpGQlpXWlR5Ui03VnBRdC1ZWWdidVIxVlIxRDZwUjB2T0oyNDhMcW1fNS1hUS1HMHBWSmw0Qk9zSVZPSFk4QUZtVUNNNENiQkdRVk5yYlVRY04zM0wzcXY0VnE5dFdxeU5NcUVyUQ?oc=5",
    "summary": "",
    "sources": [
-    "Maddyness"
+    "Linformatique.org"
    ],
    "articles": [
     {
-     "source": "Maddyness",
-     "title": "Le conseil n'est pas mort ! Au contraire, il tient peut-être la plus grande opportunité de son histoire",
-     "url": "https://www.maddyness.com/2026/12/15/le-conseil-nest-pas-mort-au-contraire-il-tient-peut-etre-la-plus-grande-opportunite-de-son-histoire/"
+     "source": "Linformatique.org",
+     "title": "Installer un modèle Mistral en local sur PC avec Ollama",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtelZ4RERJbE1Lb01oMXpGQlpXWlR5Ui03VnBRdC1ZWWdidVIxVlIxRDZwUjB2T0oyNDhMcW1fNS1hUS1HMHBWSmw0Qk9zSVZPSFk4QUZtVUNNNENiQkdRVk5yYlVRY04zM0wzcXY0VnE5dFdxeU5NcUVyUQ?oc=5"
     }
    ],
-   "date": "2026-12-15T07:55:47.000Z",
-   "categories": [],
+   "date": "2026-12-15T11:23:14.000Z",
+   "categories": [
+    "IA"
+   ],
    "score": 3
   },
   {
@@ -1134,48 +1234,6 @@
     }
    ],
    "date": "2026-12-15T03:43:49.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3
-  },
-  {
-   "id": "cybersecurite-et-agents-l-inesia-alerte-sur-les-risques-de-l-ia",
-   "title": "Cybersécurité et agents : l’INESIA alerte sur les risques de l’IA",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS0UwYzRLWXJCOE1TZUViT0M3UFMyQVQ0bEN2UlNXcW4waF9XM19sWVNpSFFKRUVDLUVFS1gzb1l4ajk0OFVMWTZjejFPZk1Eb1lURFhEbUVJR1BnYkoxZC03MVFMb0J3TUl6anZTT0FsTnZMYlQ5MHN5LXlhY3lnaDhNN2Y5dUFCWkRNekhVa3pSVV9EckUzTFdzamhHVUluM29QVVRpamVpdw?oc=5",
-   "summary": "",
-   "sources": [
-    "Dosya Haber"
-   ],
-   "articles": [
-    {
-     "source": "Dosya Haber",
-     "title": "Cybersécurité et agents : l’INESIA alerte sur les risques de l’IA",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS0UwYzRLWXJCOE1TZUViT0M3UFMyQVQ0bEN2UlNXcW4waF9XM19sWVNpSFFKRUVDLUVFS1gzb1l4ajk0OFVMWTZjejFPZk1Eb1lURFhEbUVJR1BnYkoxZC03MVFMb0J3TUl6anZTT0FsTnZMYlQ5MHN5LXlhY3lnaDhNN2Y5dUFCWkRNekhVa3pSVV9EckUzTFdzamhHVUluM29QVVRpamVpdw?oc=5"
-    }
-   ],
-   "date": "2026-12-14T23:24:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3
-  },
-  {
-   "id": "eclairion-va-construire-un-data-enter-ia-de-700-mw-sur-le-site-ynsect-a-poulainv",
-   "title": "Eclairion va construire un data enter IA de 700 MW sur le site Ÿnsect à Poulainville",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYXhCU3AxY25xQy1zVzVsMjVVREFIc1k1RVMta0duWjVNbHZkWDJFUHFZN3hLZVZ1Vk1pa3doTnBwOG95SzVPQW1aQkd3WkpnSWVSb25zV01BS1Q2OVhwR0Q5Tkd5dE8zc0p5SS0yMTNHYm1VVk1Pd2lZUnJlaVhxeVVEbFNJQlF1aUZ6UnozUzlRNHVUajhoYXJCazZJVDNQT1RGdw?oc=5",
-   "summary": "",
-   "sources": [
-    "DCmag"
-   ],
-   "articles": [
-    {
-     "source": "DCmag",
-     "title": "Eclairion va construire un data enter IA de 700 MW sur le site Ÿnsect à Poulainville",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYXhCU3AxY25xQy1zVzVsMjVVREFIc1k1RVMta0duWjVNbHZkWDJFUHFZN3hLZVZ1Vk1pa3doTnBwOG95SzVPQW1aQkd3WkpnSWVSb25zV01BS1Q2OVhwR0Q5Tkd5dE8zc0p5SS0yMTNHYm1VVk1Pd2lZUnJlaVhxeVVEbFNJQlF1aUZ6UnozUzlRNHVUajhoYXJCazZJVDNQT1RGdw?oc=5"
-    }
-   ],
-   "date": "2026-12-15T08:30:00.000Z",
    "categories": [
     "IA"
    ],
