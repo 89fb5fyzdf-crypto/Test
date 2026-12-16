@@ -1,10 +1,10 @@
 {
  "date": "2026-12-16",
- "generatedAt": "2026-12-16T13:29:09.322Z",
+ "generatedAt": "2026-12-16T17:59:51.116Z",
  "windowHours": 36,
  "counts": {
-  "articles": 42,
-  "raw": 66,
+  "articles": 41,
+  "raw": 68,
   "media": 10
  },
  "scope": "eu",
@@ -12,8 +12,8 @@
  "sources": [
   {
    "source": "City AM",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "items": 8
   },
   {
    "source": "EU-Startups",
@@ -38,12 +38,12 @@
   {
    "source": "Google News · European unicorn valuation",
    "ok": true,
-   "items": 8
+   "items": 9
   },
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 62
+   "items": 61
   },
   {
    "source": "Sifted",
@@ -58,7 +58,7 @@
   {
    "source": "Tech.eu (via Google News)",
    "ok": true,
-   "items": 25
+   "items": 23
   },
   {
    "source": "TechCrunch Europe",
@@ -72,6 +72,29 @@
   }
  ],
  "items": [
+  {
+   "id": "once-worth-2-1-billion-berlin-logistics-unicorn-forto-files-for-insolvency",
+   "title": "Once Worth $2.1 Billion, Berlin Logistics Unicorn Forto Files for Insolvency",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02ZnVhRVdwUUNFdElJdUR6Y09zOFZOWW5IeHlDbmhTU0JwQXFKWXFydEh2dmotM3diS21TdnQyVnMxVDBSeW9sTmkzVmp1Y2tGaXlILVdLVlgyOG52a19Yb2tPWGNZWlItcW5JcW1ZUlBjQUU?oc=5",
+   "summary": "",
+   "sources": [
+    "www.trendingtopics.eu"
+   ],
+   "articles": [
+    {
+     "source": "www.trendingtopics.eu",
+     "title": "Once Worth $2.1 Billion, Berlin Logistics Unicorn Forto Files for Insolvency",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02ZnVhRVdwUUNFdElJdUR6Y09zOFZOWW5IeHlDbmhTU0JwQXFKWXFydEh2dmotM3diS21TdnQyVnMxVDBSeW9sTmkzVmp1Y2tGaXlILVdLVlgyOG52a19Yb2tPWGNZWlItcW5JcW1ZUlBjQUU?oc=5"
+    }
+   ],
+   "date": "2026-12-16T17:21:03.000Z",
+   "categories": [
+    "Funding",
+    "Unicorns & scale-ups",
+    "Trouble"
+   ],
+   "score": 23.9
+  },
   {
    "id": "inside-the-british-business-bank-s-2-5bn-a-year-investment-push-as-it-becomes-uk",
    "title": "Inside the British Business Bank’s £2.5bn-a-year investment push as it becomes UK tech’s top growth investor",
@@ -98,7 +121,7 @@
     "Funding",
     "People"
    ],
-   "score": 23.8
+   "score": 23.4
   },
   {
    "id": "bootstrap-europe-tops-400m-across-two-investment-strategies-as-fund-iv-reaches-1",
@@ -123,6 +146,27 @@
    "score": 19
   },
   {
+   "id": "stan-boland-s-fractile-and-cambridge-cluster-star-in-24-7bn-uk-startup-haul",
+   "title": "Stan Boland's Fractile and Cambridge Cluster star in £24.7bn UK startup haul",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONlhLYXVjN01hQVNpNzFLVFNIVy05UkhtN3pDb09kc2V0VEkyN2kzZzJsSFh5N0VoWWdyOXpXaDVoTFdyaDJXUjZiaHNuTThGTU9WN3F0RWVxMUU2aF84V2kzY0s3X1VEVzhRNkIxQ1VFX3YzSlk0RFFlcmttdUF0X29pWDhEazZRNVg1ZHFrN1FmLUFlTl91UHNaNjdidFFfUU9wUEh3aUdTUzdPRG5iODFvd2s?oc=5",
+   "summary": "",
+   "sources": [
+    "Business Weekly"
+   ],
+   "articles": [
+    {
+     "source": "Business Weekly",
+     "title": "Stan Boland's Fractile and Cambridge Cluster star in £24.7bn UK startup haul",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONlhLYXVjN01hQVNpNzFLVFNIVy05UkhtN3pDb09kc2V0VEkyN2kzZzJsSFh5N0VoWWdyOXpXaDVoTFdyaDJXUjZiaHNuTThGTU9WN3F0RWVxMUU2aF84V2kzY0s3X1VEVzhRNkIxQ1VFX3YzSlk0RFFlcmttdUF0X29pWDhEazZRNVg1ZHFrN1FmLUFlTl91UHNaNjdidFFfUU9wUEh3aUdTUzdPRG5iODFvd2s?oc=5"
+    }
+   ],
+   "date": "2026-12-15T08:00:00.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 17
+  },
+  {
    "id": "austria-s-ai-startups-raise-nearly-100-million-in-2026",
    "title": "Austria’s AI Startups Raise Nearly €100 Million in 2026",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwT2RhTUZxbzRFQ0FoQzFTYjJWbVowSUxyekt6NzFNUTJaVW1rdDNtWDFSN0JrVGdNYzhsU2xZX0tEMkNNZFN4NTlCcl9kem82OHFJb0pvb1FqeVFBRkFaNjRJT1NnOXFpQzluVEJyVFNaZw?oc=5",
@@ -142,34 +186,62 @@
     "Funding",
     "AI"
    ],
-   "score": 16.8
+   "score": 16.4
   },
   {
-   "id": "yonder-raises-50m-in-equity-and-debt-to-fuel-european-expansion",
-   "title": "Yonder raises $50M in equity and debt to fuel European expansion",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVNlT1RHZVdGMTNjcmU4MHplSmxELVAtU3hPd2o5ZTI1aXd4VUNHS3daWXcyaEJMYXE1NFpraG5xODdfeVhST1NUWTQ4SEJLb21NSzVnVEw0QktuSUxnb1ZJMTJuZWpNSDB0NDZ2dXdNSEJwaGZaYUR3VTR3bDJGWkFCT3ZoSVFaUWVSTGE2QTQ2TF93X0E?oc=5",
-   "summary": "",
+   "id": "credit-card-fintech-yonder-raises-38m-in-fresh-funding-round-as-it-eyes-internat",
+   "title": "Credit card fintech Yonder raises £38m in fresh funding round as it eyes international expansion",
+   "url": "https://sifted.eu/articles/credit-card-fintech-yonder-raises-38m-in-fresh-funding-round-as-it-eyes-international-expansion/",
+   "summary": "London-based startup closes latest funding round after recent Netherlands launch.",
+   "image": "https://images.sifted.eu/cdn-cgi/image/width=1200,quality=75,fit=cover,format=auto/wp-content/uploads/2026/03/24104810/yonder-team.jpg",
    "sources": [
-    "Tech.eu",
-    "Finextra Research"
+    "Sifted",
+    "Tech.eu"
    ],
    "articles": [
+    {
+     "source": "Sifted",
+     "title": "Credit card fintech Yonder raises £38m in fresh funding round as it eyes international expansion",
+     "url": "https://sifted.eu/articles/credit-card-fintech-yonder-raises-38m-in-fresh-funding-round-as-it-eyes-international-expansion/"
+    },
     {
      "source": "Tech.eu",
      "title": "Yonder raises $50M in equity and debt to fuel European expansion",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVNlT1RHZVdGMTNjcmU4MHplSmxELVAtU3hPd2o5ZTI1aXd4VUNHS3daWXcyaEJMYXE1NFpraG5xODdfeVhST1NUWTQ4SEJLb21NSzVnVEw0QktuSUxnb1ZJMTJuZWpNSDB0NDZ2dXdNSEJwaGZaYUR3VTR3bDJGWkFCT3ZoSVFaUWVSTGE2QTQ2TF93X0E?oc=5"
-    },
-    {
-     "source": "Finextra Research",
-     "title": "Rewards challenger Yonder raises funds for European push",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWXZmd29xaThwWmdlanpZMi1PNUhCdENKOFZaTTVrR1QtWkNXeXZJbHdwTEVJdFJIcUVHSXNGTEoxS3QtSmd4bXdtUnNkNnhvRU5wSzVvYlFBOGQ3Y0FYaEVtTHRYU3p4V0Z4YTVpQVpFaGRwbndRYThYZXZ6clktYnBLNWVKOFJRbjhpeXBvMkQyaGFDMTdzYzZCeVJrRkxy?oc=5"
     }
    ],
-   "date": "2026-12-16T00:01:00.000Z",
+   "date": "2026-12-16T08:09:09.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 15.6
+   "score": 15.7
+  },
+  {
+   "id": "qphox-powers-up-quantum-connectivity-with-25m-series-a",
+   "title": "QphoX powers up quantum connectivity with €25M Series A",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWUkxcDRHTUxzdEpfZXo3eXJGN3BEUGFXVUxqbDBzdXlSQXRCSEhJQlFyUEo0cjVsTzNwWWt6bEtFdWljdlZPZEh5LThNS1UtTF9jaHZEaHdleFJ4RXRBNEtrTDA2cmlibzBEenVNbUhlVk9oZTBIUzZPYkRBMlE4SURzeXI5eklaczhSQkxn?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu",
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "QphoX powers up quantum connectivity with €25M Series A",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWUkxcDRHTUxzdEpfZXo3eXJGN3BEUGFXVUxqbDBzdXlSQXRCSEhJQlFyUEo0cjVsTzNwWWt6bEtFdWljdlZPZEh5LThNS1UtTF9jaHZEaHdleFJ4RXRBNEtrTDA2cmlibzBEenVNbUhlVk9oZTBIUzZPYkRBMlE4SURzeXI5eklaczhSQkxn?oc=5"
+    },
+    {
+     "source": "EU-Startups",
+     "title": "Dutch DeepTech startup QphoX raises €25 million to connect the quantum computers of tomorrow",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLVNYNG9Xc05iSDAwdHZDVlhGVzlUNm9YVkpXWGdRZ1NkbkF1R2JOZWluYkVlUVJLZ0Z2TDlmQXNzUXF5cmttTTNHSVlhcUdOMzBPRU4yZTZQb0FTOW9Gb1IzZThpeWdtb1N5N0wtUE5fcnZrTWMyM0hwQVRicEFCUEtFdVkxdVJhZHZXZHFDeVJmc1ZsQmdHTUpGRlFfN1M0bnFQaWpkY1QxYjZWeVprc1lEblh5VWdPWnRQVlVjMzJiUzlYdEhiTQ?oc=5"
+    }
+   ],
+   "date": "2026-12-16T13:00:09.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 13.6
   },
   {
    "id": "doctario-lands-915-000-pre-seed-to-automate-private-hospital-billing",
@@ -197,7 +269,7 @@
     "Funding",
     "AI"
    ],
-   "score": 13.8
+   "score": 13.4
   },
   {
    "id": "ai-clearing-lands-32m-series-b-after-near-sevenfold-us-revenue-growth",
@@ -214,40 +286,12 @@
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMVdjOEV3QnprUVhRRGZWVmEzalVRNkJ6V0V6RERVUEY4bFpFYUFmckNLNFJQQWcyX0VfTnpfNU9HZVYyanR1OHJkREJzS0NaRzBtZjBhbExqVkFzd2NIYmJXSFBIWVhkTEVETXctRElIODlzQkJLeWZBSE54b3RqY1BxQlpXaXZuRGhlQzVvbnZTel9URXhYLVJmdWRvQQ?oc=5"
     }
    ],
-   "date": "2026-12-16T11:31:16.000Z",
+   "date": "2026-12-16T11:34:49.000Z",
    "categories": [
     "Funding",
     "AI"
    ],
-   "score": 12.8
-  },
-  {
-   "id": "madrid-s-zinco-raises-23-28-million-in-series-a-funding-to-expand-ai-powered-pro",
-   "title": "Madrid’s Zinco raises €23.28 million in Series A funding to expand AI-powered professional services for European SMEs",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmVsNk9IUU03akhWbVNmZk03MnZoZm9lTkduTlhuVTRNNFhCb01QWlE0anB6djdQQ2tBSDJFWnFGY1Z3aG45c0ZtSGdjMVdSWXEzRnkxdDJNb1BVQ1Q0RXhFalo3ZjVYaDFMdC1QX0czbi1EVXdKX1FTVndHQ282V2hZWTVrcC15a0dGYnFFd0l3RUlxcmMyWW85NFdEb1EtZUJvM2VFdllCdHFlTVhsUGd5US0yM0tsc3FfWWtaTjQ3WS1KOVdUTlRfUVF6aDk4V1FCMmRJREt2SHNvZkFBZnBBaE5uVy0t?oc=5",
-   "summary": "",
-   "sources": [
-    "EU-Startups",
-    "Dealroom"
-   ],
-   "articles": [
-    {
-     "source": "EU-Startups",
-     "title": "Madrid’s Zinco raises €23.28 million in Series A funding to expand AI-powered professional services for European SMEs",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmVsNk9IUU03akhWbVNmZk03MnZoZm9lTkduTlhuVTRNNFhCb01QWlE0anB6djdQQ2tBSDJFWnFGY1Z3aG45c0ZtSGdjMVdSWXEzRnkxdDJNb1BVQ1Q0RXhFalo3ZjVYaDFMdC1QX0czbi1EVXdKX1FTVndHQ282V2hZWTVrcC15a0dGYnFFd0l3RUlxcmMyWW85NFdEb1EtZUJvM2VFdllCdHFlTVhsUGd5US0yM0tsc3FfWWtaTjQ3WS1KOVdUTlRfUVF6aDk4V1FCMmRJREt2SHNvZkFBZnBBaE5uVy0t?oc=5"
-    },
-    {
-     "source": "Dealroom",
-     "title": "Spain's Zinco raises €23.28 million to roll up SME advisory firms with AI",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVk9Oa0tOVTU4NldoZXNITHNIalM5cWszZ0RlTlhhTFVtd1BTYTNmTjFaczhsdmV0aWJUYmVDWklBNGFXb2pueHJZT0wxYV9vSloxRDA4TnJNQjFQWnhvdlo4SUdFcC1qWUdMNVlHckFzeVdMcFp2NGpfS001VGw1LUNtZWJJMmllc2c2Y2xEOFpYVnNZRkdGc1VFU2ZCdkFUN3NITGk5Q1Zqdw?oc=5"
-    }
-   ],
-   "date": "2026-12-15T05:39:16.000Z",
-   "categories": [
-    "Funding",
-    "AI"
-   ],
-   "score": 12
+   "score": 12.5
   },
   {
    "id": "beo-powers-up-with-44m-to-cut-europe-s-industrial-electricity-costs",
@@ -264,31 +308,31 @@
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWFFVV3oyUG5PQ0hZRnhkZG1raEJsT00tSU1ZZjRfaWYyTGN2R0s5Unc3S2t4cjdWS2RuM0JUSnBvNTJITzg1MVdIeEpxV011VVNJOEFGMmhxdzFlT2k3dFM2SG9CU1JpUmRvUFZfQkt6eDVsN1NBV21JYTRIR19EUHNGZzFJRGtYQzZxcWoxQkJkeEc2c2dxZmNuLXQwZw?oc=5"
     }
    ],
-   "date": "2026-12-16T08:00:27.000Z",
+   "date": "2026-12-16T08:04:02.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 11.5
+   "score": 11.2
   },
   {
-   "id": "clean-slate-raises-9-3-million-as-british-government-funds-uk-trial",
-   "title": "Clean Slate raises $9.3 million as British government funds UK trial",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMXh5bFhSZWFVY01TdXpNdjJheUoyMXdDVzE5VU56TTVmbWZJMFRiWmFJcFFCSDBUWkZNcmxxWXFiMzlPN2Mzd3lXLWJmRjh3d1NFcjU3WUZfbngwUHQxX2F6ZGxEa3Z2bWZ4UThoOC1DV3RtbXBUMWdPOUtaZHBRUWZnOUpnOTNIMG00dWljWGxoMmduQW5YTzF3cGpUWTZoQUdrelBUMDRVT2tobTYxWHNfeTA4LTNTOXRkTmpjQ1lLU1ZNNnREeEZkcFZZd3loNkQxUlN1aEU?oc=5",
+   "id": "clean-slate-raises-5-97m-series-a-as-uk-funds-home-detox-trial",
+   "title": "Clean Slate raises $5.97M Series A as UK funds home-detox trial",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb0lHTk9jeWxYTUJwa2pyLXFXYUVnMXE2d1h3ckdXbG8xbmpHVTMwcV9mcEVDRUpIUkJLdktfczZkdGk4NDlwM0twZHFSeFBWRDllMkowUEo1QlFHdHdGU0FtbU9XdUl6dEZJakVnN29iM1lXTHE1UlJFLUxoOUJzN1ZTZ29peDJPSEFMYTZoaElWbVRkWElfTm5nY3E?oc=5",
    "summary": "",
    "sources": [
-    "Capital Brief",
-    "Dealroom"
+    "Dealroom",
+    "Capital Brief"
    ],
    "articles": [
-    {
-     "source": "Capital Brief",
-     "title": "Clean Slate raises $9.3 million as British government funds UK trial",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMXh5bFhSZWFVY01TdXpNdjJheUoyMXdDVzE5VU56TTVmbWZJMFRiWmFJcFFCSDBUWkZNcmxxWXFiMzlPN2Mzd3lXLWJmRjh3d1NFcjU3WUZfbngwUHQxX2F6ZGxEa3Z2bWZ4UThoOC1DV3RtbXBUMWdPOUtaZHBRUWZnOUpnOTNIMG00dWljWGxoMmduQW5YTzF3cGpUWTZoQUdrelBUMDRVT2tobTYxWHNfeTA4LTNTOXRkTmpjQ1lLU1ZNNnREeEZkcFZZd3loNkQxUlN1aEU?oc=5"
-    },
     {
      "source": "Dealroom",
      "title": "Clean Slate raises $5.97M Series A as UK funds home-detox trial",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb0lHTk9jeWxYTUJwa2pyLXFXYUVnMXE2d1h3ckdXbG8xbmpHVTMwcV9mcEVDRUpIUkJLdktfczZkdGk4NDlwM0twZHFSeFBWRDllMkowUEo1QlFHdHdGU0FtbU9XdUl6dEZJakVnN29iM1lXTHE1UlJFLUxoOUJzN1ZTZ29peDJPSEFMYTZoaElWbVRkWElfTm5nY3E?oc=5"
+    },
+    {
+     "source": "Capital Brief",
+     "title": "Clean Slate raises $9.3 million as British government funds UK trial",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMXh5bFhSZWFVY01TdXpNdjJheUoyMXdDVzE5VU56TTVmbWZJMFRiWmFJcFFCSDBUWkZNcmxxWXFiMzlPN2Mzd3lXLWJmRjh3d1NFcjU3WUZfbngwUHQxX2F6ZGxEa3Z2bWZ4UThoOC1DV3RtbXBUMWdPOUtaZHBRUWZnOUpnOTNIMG00dWljWGxoMmduQW5YTzF3cGpUWTZoQUdrelBUMDRVT2tobTYxWHNfeTA4LTNTOXRkTmpjQ1lLU1ZNNnREeEZkcFZZd3loNkQxUlN1aEU?oc=5"
     }
    ],
    "date": "2026-12-16T07:00:00.000Z",
@@ -296,28 +340,7 @@
     "Funding",
     "Policy & ecosystem"
    ],
-   "score": 11.5
-  },
-  {
-   "id": "qphox-powers-up-quantum-connectivity-with-25m-series-a",
-   "title": "QphoX powers up quantum connectivity with €25M Series A",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWUkxcDRHTUxzdEpfZXo3eXJGN3BEUGFXVUxqbDBzdXlSQXRCSEhJQlFyUEo0cjVsTzNwWWt6bEtFdWljdlZPZEh5LThNS1UtTF9jaHZEaHdleFJ4RXRBNEtrTDA2cmlibzBEenVNbUhlVk9oZTBIUzZPYkRBMlE4SURzeXI5eklaczhSQkxn?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "QphoX powers up quantum connectivity with €25M Series A",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWUkxcDRHTUxzdEpfZXo3eXJGN3BEUGFXVUxqbDBzdXlSQXRCSEhJQlFyUEo0cjVsTzNwWWt6bEtFdWljdlZPZEh5LThNS1UtTF9jaHZEaHdleFJ4RXRBNEtrTDA2cmlibzBEenVNbUhlVk9oZTBIUzZPYkRBMlE4SURzeXI5eklaczhSQkxn?oc=5"
-    }
-   ],
-   "date": "2026-12-16T13:00:09.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 11
+   "score": 11.1
   },
   {
    "id": "memstera-raises-2-5m-to-tackle-ai-s-memory-bottleneck-with-photonic-memory",
@@ -339,7 +362,7 @@
     "Funding",
     "AI"
    ],
-   "score": 10.9
+   "score": 10.5
   },
   {
    "id": "metari-raises-2-1m-to-recover-critical-metals-from-e-waste",
@@ -366,7 +389,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 10.2
+   "score": 10
   },
   {
    "id": "italy-s-proximity-capital-secures-40-million-to-back-b2b-software-startups-built",
@@ -388,7 +411,7 @@
     "Funding",
     "AI"
    ],
-   "score": 10.2
+   "score": 10
   },
   {
    "id": "italian-fintech-sibill-raises-25-6-million-for-ai-accounting",
@@ -396,11 +419,11 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KQkxWaWRSdDdjY1VRcXIxMnRUTXFQUjJ3VVJfNWtCdUpmZFFybUlxT09mRVRXYzRjOXNZdEROa3NyU0lzWEg5Ylh1MVhhUjhHWEV6V1JUcFJaMTR2N3drRS1KZW12dVJybmw4?oc=5",
    "summary": "",
    "sources": [
-    "www.trendingtopics.eu"
+    "Trending Topics"
    ],
    "articles": [
     {
-     "source": "www.trendingtopics.eu",
+     "source": "Trending Topics",
      "title": "Italian Fintech Sibill Raises €25.6 Million for AI Accounting",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KQkxWaWRSdDdjY1VRcXIxMnRUTXFQUjJ3VVJfNWtCdUpmZFFybUlxT09mRVRXYzRjOXNZdEROa3NyU0lzWEg5Ylh1MVhhUjhHWEV6V1JUcFJaMTR2N3drRS1KZW12dVJybmw4?oc=5"
     }
@@ -431,7 +454,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 9.6
+   "score": 9.2
   },
   {
    "id": "amorphous-raises-2-3m-to-analyse-hospital-patient-data-using-ai",
@@ -478,6 +501,27 @@
    "score": 9
   },
   {
+   "id": "spacex-alum-raises-10m-pre-seed-to-launch-low-cost-missions-to-mars",
+   "title": "SpaceX alum raises $10m pre-seed to launch low-cost missions to Mars",
+   "url": "https://sifted.eu/articles/lore-space-spacex-alum-pre-seed-round/",
+   "summary": "",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "SpaceX alum raises $10m pre-seed to launch low-cost missions to Mars",
+     "url": "https://sifted.eu/articles/lore-space-spacex-alum-pre-seed-round/"
+    }
+   ],
+   "date": "2026-12-16T15:53:23.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 8.8
+  },
+  {
    "id": "klarna-agrees-to-pay-16m-over-misleading-protection-allegations",
    "title": "Klarna agrees to pay $16M over misleading protection allegations",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUE5OTVOMVFBNmdfUDlXdEI5MGJxTnRnYWhIcTMySWJPUm9IbDUtaUJlRllFQk5yN3VyQ19FaVNTQjZUbXF3VmtOLU1rQ09LckQ1THlyQ0JfOS1JWFN0TWN4ZlVqX3NadkhCU1pZNEdqOUkyZXBKNGljX0VHME82Qm5iamZpa3VvcjJZYmwwNkFxdw?oc=5",
@@ -492,11 +536,11 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUE5OTVOMVFBNmdfUDlXdEI5MGJxTnRnYWhIcTMySWJPUm9IbDUtaUJlRllFQk5yN3VyQ19FaVNTQjZUbXF3VmtOLU1rQ09LckQ1THlyQ0JfOS1JWFN0TWN4ZlVqX3NadkhCU1pZNEdqOUkyZXBKNGljX0VHME82Qm5iamZpa3VvcjJZYmwwNkFxdw?oc=5"
     }
    ],
-   "date": "2026-12-16T10:50:03.000Z",
+   "date": "2026-12-16T10:54:43.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 8.8
+   "score": 8.4
   },
   {
    "id": "skaiy-raises-2-4m-to-make-renewable-energy-more-predictable",
@@ -513,11 +557,11 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd0F6S25DU0ZUUDNwMDlOWEt0ZmxtTjNRNDB3LTBxRUZ6R25MMWtnS0xqSDZfMlE0Z1pRMWthTURHWXRUOElwanhpUjlyZVByRzc1SzhwSG9zbUIzNTFCOVZHRDVmV25tSC1BYkJ3eHlXWGF5Q3d3aEFPb1lzWlVYalZIVkpzdTNjWkRuX09zeVF2QQ?oc=5"
     }
    ],
-   "date": "2026-12-16T09:51:27.000Z",
+   "date": "2026-12-16T09:54:27.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 8.7
+   "score": 8.3
   },
   {
    "id": "morpheus-logistik-takes-flight-with-10-4m-financing-package",
@@ -534,11 +578,11 @@
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVDV6MTFjdURMbmRsMnFJX1FjeVNMUU10ZGpmRGFsMHZvRXBzYjFSQzFEdGFoZGFibEpaUS00dkREc19FMjNwalhCRmJwVXV3VWJ6ZGJZbVUxMTdiNUhTREY1d042bTd4VXRkU1oxaG1Nb1RPZmV4Q0lMMjhheUUxTTEta3ZoV1RrZUR0S0hzSEJWSGM?oc=5"
     }
    ],
-   "date": "2026-12-16T09:00:37.000Z",
+   "date": "2026-12-16T09:04:05.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 8.6
+   "score": 8.3
   },
   {
    "id": "efficiency-over-scale-how-european-ai-startups-are-rethinking-sovereignty",
@@ -611,6 +655,27 @@
    "score": 8
   },
   {
+   "id": "amsterdam-s-godutch-raises-over-12-million-in-series-a-including-over-5-million-",
+   "title": "Amsterdam’s GoDutch raises over €12 million in Series A, including over €5 million crowdfunded in 24 hours",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORVc3bXhwbXY4bU05cG1hVlo4MEktdVFiMFNLLWhxUU96QjhRSW05NFpPTFlTeHM2R1U0X2ZVNzdHUEYzaXkzRFZvVUVhaWNfRkg5ZktvdEtkNURyNjV5cW81M1ZwVjRDNW5NUzJJbUR0VmEzRnBTaUh0aXY4TzAxdWgzUktqNm5uWlYtei1jS21hQ3NzelNmVk85YzNwNWR6dmNWUXVyZDdCNUQ5M3lOaWxiNGp2Qm1WVDFwV0dpc2hVVjhFeFdESjFDN19iUlJQN2lVdlVuR20?oc=5",
+   "summary": "",
+   "sources": [
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
+     "title": "Amsterdam’s GoDutch raises over €12 million in Series A, including over €5 million crowdfunded in 24 hours",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORVc3bXhwbXY4bU05cG1hVlo4MEktdVFiMFNLLWhxUU96QjhRSW05NFpPTFlTeHM2R1U0X2ZVNzdHUEYzaXkzRFZvVUVhaWNfRkg5ZktvdEtkNURyNjV5cW81M1ZwVjRDNW5NUzJJbUR0VmEzRnBTaUh0aXY4TzAxdWgzUktqNm5uWlYtei1jS21hQ3NzelNmVk85YzNwNWR6dmNWUXVyZDdCNUQ5M3lOaWxiNGp2Qm1WVDFwV0dpc2hVVjhFeFdESjFDN19iUlJQN2lVdlVuR20?oc=5"
+    }
+   ],
+   "date": "2026-12-16T12:35:53.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 7.6
+  },
+  {
    "id": "top-10-europe-s-biggest-funding-rounds-of-2026",
    "title": "Top 10: Europe’s biggest funding rounds of 2026",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVE0xbUJBSU56Nkh1ZkZJYll5eGJvdGtXVkNZbE51SVRPMDN4aXJPQVdpYUlEZS1ISmRKMUx1OVAzVzNiN0p2N1BMbTVBbklYcjRjODZQZmF6cXhlM2hqOER6cUx5WWl6Y2pKUkZKd1NldldmM2NFRUtoY2g0Mi1Qc3Qxekw1VTJHR3c?oc=5",
@@ -629,7 +694,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 7.8
+   "score": 7.4
   },
   {
    "id": "10-uk-startups-that-raised-the-biggest-seed-rounds-of-2026-from-1-1b-to-10m",
@@ -650,29 +715,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 7.5
-  },
-  {
-   "id": "unicorns-lithuania-takes-board-seat-in-new-eu-startup-group",
-   "title": "Unicorns Lithuania takes board seat in new EU startup group",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUkxxTmRSY2N2V25vQU5PX2ItX2ZyZGxyMnh2eWVDQk1CZmJyR0JvenFIME45WTVYdlljSEtXdVRabHY3LVc5NnNvRmJYVjFUNmowSlNhQUNjQXJqUkVybGZhZGRzaFRNM0ZtS2FCWGNvSVk5VllJMUNoZE5GY1lZa2taa1N4NVJ1RUhrdklMQTc3SjdUaWJ2UA?oc=5",
-   "summary": "",
-   "sources": [
-    "Dealroom"
-   ],
-   "articles": [
-    {
-     "source": "Dealroom",
-     "title": "Unicorns Lithuania takes board seat in new EU startup group",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUkxxTmRSY2N2V25vQU5PX2ItX2ZyZGxyMnh2eWVDQk1CZmJyR0JvenFIME45WTVYdlljSEtXdVRabHY3LVc5NnNvRmJYVjFUNmowSlNhQUNjQXJqUkVybGZhZGRzaFRNM0ZtS2FCWGNvSVk5VllJMUNoZE5GY1lZa2taa1N4NVJ1RUhrdklMQTc3SjdUaWJ2UA?oc=5"
-    }
-   ],
-   "date": "2026-12-15T10:02:25.000Z",
-   "categories": [
-    "Unicorns & scale-ups",
-    "Policy & ecosystem"
-   ],
-   "score": 7
+   "score": 7.2
   },
   {
    "id": "bmw-i-ventures-and-move-capital-co-lead-assemblean-s-17-5m-series-a",
@@ -738,6 +781,28 @@
    "score": 7
   },
   {
+   "id": "unicorns-lithuania-takes-board-seat-in-new-eu-startup-group",
+   "title": "Unicorns Lithuania takes board seat in new EU startup group",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUkxxTmRSY2N2V25vQU5PX2ItX2ZyZGxyMnh2eWVDQk1CZmJyR0JvenFIME45WTVYdlljSEtXdVRabHY3LVc5NnNvRmJYVjFUNmowSlNhQUNjQXJqUkVybGZhZGRzaFRNM0ZtS2FCWGNvSVk5VllJMUNoZE5GY1lZa2taa1N4NVJ1RUhrdklMQTc3SjdUaWJ2UA?oc=5",
+   "summary": "",
+   "sources": [
+    "Dealroom"
+   ],
+   "articles": [
+    {
+     "source": "Dealroom",
+     "title": "Unicorns Lithuania takes board seat in new EU startup group",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUkxxTmRSY2N2V25vQU5PX2ItX2ZyZGxyMnh2eWVDQk1CZmJyR0JvenFIME45WTVYdlljSEtXdVRabHY3LVc5NnNvRmJYVjFUNmowSlNhQUNjQXJqUkVybGZhZGRzaFRNM0ZtS2FCWGNvSVk5VllJMUNoZE5GY1lZa2taa1N4NVJ1RUhrdklMQTc3SjdUaWJ2UA?oc=5"
+    }
+   ],
+   "date": "2026-12-15T10:02:25.000Z",
+   "categories": [
+    "Unicorns & scale-ups",
+    "Policy & ecosystem"
+   ],
+   "score": 7
+  },
+  {
    "id": "german-unicorn-1komma5-takes-legal-action-against-brussels-over-alleged-discrimi",
    "title": "German unicorn 1KOMMA5° takes legal action against Brussels over alleged discrimination to decentralised solutions",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYnR0TnZCSzNfNFdCdE5GVjhZT0JFOUQzNWRRYTR1bW5SaWNQZ3NIc1dZejNXeFJrTFdveWp0ZWVyRVdrTW8weWJmOURoMlI2VURUeXNuMGJOdEFzaFdRZXkxUEhPRzJ2Rmpmc3BGVWpSMHRwYzZobGdJQWdrMnF6YVVZNzh0V0JOalRRNzZkUXZweDU1VDg0eHhLekxPZnFfZFFTUzViZXktOS1DN3dsTkNNMDhIU3RSU0s1REU3ck45emtUQTZoR1dDN2xqWkVXYzd6dTR6T2tRcDlKeGRpX3VfbDV4NFlEVjE4?oc=5",
@@ -781,27 +846,6 @@
    "score": 6
   },
   {
-   "id": "powerdot-raises-up-to-eur458-million-to-expand-buy-european-ev-charging-rivals",
-   "title": "Powerdot raises up to EUR458 million to expand, buy European EV charging rivals",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWWtUXzhJZ0loWktQaVNYUUVScEpXTlVOaV94NTZXX0FJdUE3UkM0NUpSZ1licVVtcU5HdS1oSW44eU85WVZsMVdtOEV3WFdpQjlmX01JRUY3Z2NXQWFKQnNqWG1PNGx3dFdPZlc0ZHppRU9RazBENkEwYVl6eUdMVUhKOTFIeXVldldFekNmQUhfZW5lcnUxQVM0Vmx4Ym1VeXJTclVqeTN5UDZzd012S18wUFVjNG93bXZrcmFIWkF1cTJxbFd2bEs4bw?oc=5",
-   "summary": "",
-   "sources": [
-    "marketscreener.com"
-   ],
-   "articles": [
-    {
-     "source": "marketscreener.com",
-     "title": "Powerdot raises up to EUR458 million to expand, buy European EV charging rivals",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWWtUXzhJZ0loWktQaVNYUUVScEpXTlVOaV94NTZXX0FJdUE3UkM0NUpSZ1licVVtcU5HdS1oSW44eU85WVZsMVdtOEV3WFdpQjlmX01JRUY3Z2NXQWFKQnNqWG1PNGx3dFdPZlc0ZHppRU9RazBENkEwYVl6eUdMVUhKOTFIeXVldldFekNmQUhfZW5lcnUxQVM0Vmx4Ym1VeXJTclVqeTN5UDZzd012S18wUFVjNG93bXZrcmFIWkF1cTJxbFd2bEs4bw?oc=5"
-    }
-   ],
-   "date": "2026-12-15T08:03:10.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 6
-  },
-  {
    "id": "skillmatics-raises-600-crore-led-by-premji-invest-to-expand-in-india-the-us-and-",
    "title": "Skillmatics Raises ₹600 Crore Led by Premji Invest to Expand in India, the US and the UK",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYlZDcG5STkQ3ZW1xejJaNDg1MlZLbldhZVd3UmpiWXkyOGRwRTlOSlRwNEVHcTNxSjNueWlVZWdIUEJjYlYtSUNPa1BsVzU3N0lneDdNbHdxYXJxSzR0UFVuM3BDRXJnZFU3TlYyUkJraGxQdzRCd0lRcG9IZWxEc3BfcnJ1Sm5CbnhDaF9qNmNqZVEyT05F?oc=5",
@@ -821,44 +865,6 @@
     "Funding"
    ],
    "score": 6
-  },
-  {
-   "id": "the-deepmind-ethos-reshaping-london-s-tech-scene",
-   "title": "The DeepMind ethos reshaping London's tech scene",
-   "url": "https://sifted.eu/articles/deepmind-ethos-alumni-london-startups/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "The DeepMind ethos reshaping London's tech scene",
-     "url": "https://sifted.eu/articles/deepmind-ethos-alumni-london-startups/"
-    }
-   ],
-   "date": "2026-12-16T05:00:37.000Z",
-   "categories": [],
-   "score": 5.3
-  },
-  {
-   "id": "the-corporates-that-made-their-first-bets-on-european-tech-in-2026",
-   "title": "The corporates that made their first bets on European tech in 2026",
-   "url": "https://sifted.eu/articles/the-corporates-that-made-their-first-bets-on-european-tech-in-2026/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "The corporates that made their first bets on European tech in 2026",
-     "url": "https://sifted.eu/articles/the-corporates-that-made-their-first-bets-on-european-tech-in-2026/"
-    }
-   ],
-   "date": "2026-12-16T05:00:29.000Z",
-   "categories": [],
-   "score": 5.3
   },
   {
    "id": "artificial-intelligence-category",
@@ -882,6 +888,44 @@
    "score": 5
   },
   {
+   "id": "the-deepmind-ethos-reshaping-london-s-tech-scene",
+   "title": "The DeepMind ethos reshaping London's tech scene",
+   "url": "https://sifted.eu/articles/deepmind-ethos-alumni-london-startups/",
+   "summary": "",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "The DeepMind ethos reshaping London's tech scene",
+     "url": "https://sifted.eu/articles/deepmind-ethos-alumni-london-startups/"
+    }
+   ],
+   "date": "2026-12-16T05:00:37.000Z",
+   "categories": [],
+   "score": 4.9
+  },
+  {
+   "id": "the-corporates-that-made-their-first-bets-on-european-tech-in-2026",
+   "title": "The corporates that made their first bets on European tech in 2026",
+   "url": "https://sifted.eu/articles/the-corporates-that-made-their-first-bets-on-european-tech-in-2026/",
+   "summary": "",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "The corporates that made their first bets on European tech in 2026",
+     "url": "https://sifted.eu/articles/the-corporates-that-made-their-first-bets-on-european-tech-in-2026/"
+    }
+   ],
+   "date": "2026-12-16T05:00:29.000Z",
+   "categories": [],
+   "score": 4.9
+  },
+  {
    "id": "the-hidden-cost-of-deciding-fast-why-leaders-misread-their-own-pressure",
    "title": "The hidden cost of deciding fast: why leaders misread their own pressure",
    "url": "https://sifted.eu/articles/hidden-cost-of-deciding-fast-brnd/",
@@ -898,7 +942,7 @@
    ],
    "date": "2026-12-16T11:11:39.000Z",
    "categories": [],
-   "score": 4.8
+   "score": 4.4
   },
   {
    "id": "the-2027-burn-list-claude-dependency-ever-younger-founders-and-doom-mongering-bi",
@@ -917,64 +961,7 @@
    ],
    "date": "2026-12-16T10:40:07.000Z",
    "categories": [],
-   "score": 4.8
-  },
-  {
-   "id": "europe-s-most-active-healthtech-investors-of-2026",
-   "title": "Europe’s most active healthtech investors of 2026",
-   "url": "https://sifted.eu/articles/europe-most-active-healthtech-investors-of-2026/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "Europe’s most active healthtech investors of 2026",
-     "url": "https://sifted.eu/articles/europe-most-active-healthtech-investors-of-2026/"
-    }
-   ],
-   "date": "2026-12-15T05:00:00.000Z",
-   "categories": [],
-   "score": 4.3
-  },
-  {
-   "id": "the-investors-getting-into-europe-s-fastest-growing-emerging-startups",
-   "title": "The investors getting into Europe's fastest-growing emerging startups",
-   "url": "https://sifted.eu/articles/future-50-europe-2026-investors/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "The investors getting into Europe's fastest-growing emerging startups",
-     "url": "https://sifted.eu/articles/future-50-europe-2026-investors/"
-    }
-   ],
-   "date": "2026-12-15T05:00:40.000Z",
-   "categories": [],
-   "score": 4.2
-  },
-  {
-   "id": "europe-s-50-most-in-demand-startups-with-tech-jobseekers-in-q4",
-   "title": "Europe's 50 most in-demand startups with tech jobseekers in Q4",
-   "url": "https://sifted.eu/articles/europes-most-wanted-50-q4/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "Europe's 50 most in-demand startups with tech jobseekers in Q4",
-     "url": "https://sifted.eu/articles/europes-most-wanted-50-q4/"
-    }
-   ],
-   "date": "2026-12-15T05:00:16.000Z",
-   "categories": [],
-   "score": 4
+   "score": 4.4
   },
   {
    "id": "what-does-the-digital-euro-mean-for-fintech",
