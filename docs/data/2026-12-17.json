@@ -1,11 +1,11 @@
 {
  "date": "2026-12-17",
- "generatedAt": "2026-12-17T17:59:51.709Z",
+ "generatedAt": "2026-12-17T21:05:47.472Z",
  "windowHours": 36,
  "counts": {
-  "articles": 51,
-  "raw": 136,
-  "media": 42
+  "articles": 43,
+  "raw": 139,
+  "media": 39
  },
  "scope": "fr",
  "lang": "fr",
@@ -28,7 +28,7 @@
   {
    "source": "Google News · \"French Tech\"",
    "ok": true,
-   "items": 17
+   "items": 15
   },
   {
    "source": "Google News · Bpifrance startup",
@@ -38,22 +38,22 @@
   {
    "source": "Google News · licorne française",
    "ok": true,
-   "items": 10
+   "items": 9
   },
   {
    "source": "Google News · Mistral AI",
    "ok": true,
-   "items": 61
+   "items": 68
   },
   {
    "source": "Google News · startup française levée de fonds",
    "ok": true,
-   "items": 10
+   "items": 9
   },
   {
    "source": "Google News · Station F",
    "ok": true,
-   "items": 10
+   "items": 8
   },
   {
    "source": "Journal du Net",
@@ -103,10 +103,9 @@
     "Maddyness",
     "Les Echos",
     "Siècle Digital",
-    "L'Agefi",
-    "Économie Matin",
     "La Réclame",
-    "FrenchWeb.fr"
+    "L'Agefi",
+    "Économie Matin"
    ],
    "articles": [
     {
@@ -121,13 +120,18 @@
     },
     {
      "source": "Les Echos",
-     "title": "Publicité en ligne : Criteo, ancienne icône de la French Tech, rachetée pour 1,5 milliard de dollars",
+     "title": "Publicité en ligne : Criteo, l'ancienne icône de la French Tech, rachetée pour 1,5 milliard de dollars",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPblM1V2hoamF2b1dmeTllblFrWmFkbVpIeFpacmRBUTNhYk91SDhHVlJOMzNfR2hIRDJvVGtYWTUycXRkYjFySVhyVC1raGtJWU9GaHpPbnRjdjkya25LcTd3QUhJNXg2b1dvUGp0MElvSy1tYU5QeWpuelBKaWt6QTNHN0s0RTR6aUhNZ2JXcFhaOTM1LVp0ZS1RdzBMcEpRRWxRR0FVcHBiTlZxdlhhRUVxRF8wT05PWUtDeUhnM2J2dnljazdSblpoeWotcVcxUlBNRnI3LS1hSFBXbDlxbzlCZw?oc=5"
     },
     {
      "source": "Siècle Digital",
      "title": "Fleuron français de la publicité en ligne, Criteo s’apprête à passer sous pavillon américain pour 1,5 milliard de dollars",
      "url": "https://siecledigital.fr/2026/12/17/criteo-ancien-fleuron-de-la-french-tech-va-passer-sous-pavillon-americain-pour-15-milliard-de-dollars/"
+    },
+    {
+     "source": "La Réclame",
+     "title": "AppLovin veut s’offrir Criteo pour 1,5 milliard de dollars",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CdE15UHA0cVZoUGRhcjY3VFAtY1JWRllFODZ1Q0p5TzN3ZVZ2T2dWVHdMQVhZTXp0aTR3Y1lkS2oxWjZ3aEFGb3JLZS0zd3p6REdXbEdvbVVGRVlHODRn?oc=5"
     },
     {
      "source": "L'Agefi",
@@ -138,16 +142,6 @@
      "source": "Économie Matin",
      "title": "French Tech : AppLovin propose 1,4 milliard d’euros pour racheter Criteo",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxZWFrOU1abURyNm4waEhLaENEaFhPc1B3WnRLQTF4RFpPN2p4Z1BWc01aYkg0bkFRdkNCVC1zMlFtZHNlSlhSUGVneDU2ZHJ2WGtpbjBQMldNQ1BKZzZfZWdhcGJWTnIwaEUybDNURkI?oc=5"
-    },
-    {
-     "source": "La Réclame",
-     "title": "AppLovin veut s’offrir Criteo pour 1,5 milliard de dollars",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CdE15UHA0cVZoUGRhcjY3VFAtY1JWRllFODZ1Q0p5TzN3ZVZ2T2dWVHdMQVhZTXp0aTR3Y1lkS2oxWjZ3aEFGb3JLZS0zd3p6REdXbEdvbVVGRVlHODRn?oc=5"
-    },
-    {
-     "source": "FrenchWeb.fr",
-     "title": "CRITEO fait l’objet d’une offre de rachat de 1,27 milliard d’euros par APPLOVIN",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWllzM0tKdVhDQzlpZ3lTUkw4blZ6RWhyaUhNUFFDb3kwbFEyc3NkekdDbHFuT1gycXhrTzltVUk4TzFDNXhaNkxSbTZZbDgxOG4xdW8xdXE4eHZRbzdUa1FYTVZoT2VCcmZ1MWZrWmY4NGhVVndmRE9jVjlJc3dSNVhEVndnZENfVm1JRUlySjNreC1HQWFLOG9rRzNXbGZ5NE53MjdUS0tmRWM4R1NHRjBleF8tTHo5LUx1eHZiLU5peUdHX2twMG5QbGVTR29vNURjRVoyQ0xQb3VReTVVRVQwZE5WUG52dE5F?oc=5"
     }
    ],
    "brief": {
@@ -163,7 +157,7 @@
     "Rachats & IPO",
     "Politique & écosystème"
    ],
-   "score": 27.8
+   "score": 27.5
   },
   {
    "id": "mistral-ai-finance-son-centre-de-calcul-comment-la-start-up-combine-capital-dett",
@@ -173,10 +167,8 @@
    "sources": [
     "Bpifrance",
     "Presse-citron",
-    "L'Usine Digitale",
-    "JDN",
     "Le Monde Informatique",
-    "https://www.leconseilpatrimoine.fr/",
+    "L'Usine Digitale",
     "Brief IA",
     "Tinynews",
     "BFM",
@@ -194,24 +186,14 @@
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWWVyX3k1dGlkdzdBMTBTZ1Z3NEVlM3VvOXBGYV95UjhwU1JMV25GeUxjY0hKZGMyTHhEMV9PZTR0eTliX2pmWmFiTXg0WEw4ZnBkZVNPY2tiN1BRT2hXQW13T0hTcDlVVXY3N01YVnB4dVhuR0JxcVZPaTFCRnU0NUhxUDRNbWhFOGZvQWQ2WHZIMy1IZEpTYnFDOXc?oc=5"
     },
     {
-     "source": "L'Usine Digitale",
-     "title": "Mistral AI, grand bénéficiaire du soutien de l’État, emprunte 229 millions d’euros pour financer l’infrastructure souveraine de demain",
-     "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQYUJfNlN2WXFMdFgzeEh5d3Iweld0VTFGZlhjRzFCVDdrTHVtZFozbzlXbE5fS2hMdnNPSHRNNnMyb1dQY24wR2JQN3ZJcWV6YmFVeWVIU1AySVVuQnAwbXprLWVnUXIwRUdycF9ncTJxTHRKT2dLUkw0SUdVTlJCb3RvTERSQUdkU1NFdWpLbnNRS2RRanVDUFFQRVRWVWxtY2FRWHc1SUpkZnNTalNnQXdvZ0NLOTVNZzd4WnNXUmxVUTEzQ2REM3FEaDlONkFqSW5NSjR2cFh0a0o1a0RLSlQ1UEZHVGxuei1GdE9yMS1QcFBTUDJ5SC05ajZBaTUyaC0zRVFWcl9kamNHQkJhLUozc19zZmZRTndUOXl0Mnl6akpnVTQzMzdOMTZCS3NpYjFiNVJTNnM5RUsxd3hjOHY5MEFPTkhLa3plOQ?oc=5"
-    },
-    {
-     "source": "JDN",
-     "title": "Mistral AI annonce un financement de 229 millions d'euros avec le soutien de l'Etat français",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOFo5SXJHRTRWclBSdXR3YzZvcTJ4RHJ3TEJaWVplUzBwZVFOSTRoNXh5OFRvc2JlYXlmQVNmUmdDT0dCVXBjUWUxNzVTTEcwN1ZSelN1aDBGZFNZb1E4Tm84LTczeU5MZHlRRmtWaVdaMHNYSThqZ1haY3VyOVNDSmEyU2pSSWExZGpCak9vMjJpLVdnM0pjaDhuX3Y1RWI1S2RxRzNFdlRuU2ZsMkc1TWQ1QkxVLXFuU2lzTFl0NWZuZEpvQ25ZN3Z0bUhUZjRCYnI2SkNqSXZ0ak1NTDZMWGJhV2xXQ3MxQkhxcQ?oc=5"
-    },
-    {
      "source": "Le Monde Informatique",
      "title": "Mistral AI emprunte 229 M€ pour renforcer ses infrastructures de calcul en France",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZnlZSWNUY203anBkLVJiY2dRMkxZNmpGbW13WmM3elRLMWcwOEtXWjYyTXRnRzhQeEduWEdmZTVDdndka3FVaF9MSUNZVjZsak9ldmtrYnkyRjJzd0RReXZFV21lejZnOTF3SnBXTnR2cUJIUUFSSEdaUTlqdjViTHhiaTdyMmVqMl9vMkd1Z3Y5eEd4ZnAtMDh3a2VyNVpPSkFHcThnZC1IQlJIQVBzTElKME5zYzFLOHNYVWhNdDVyQ1Qz?oc=5"
     },
     {
-     "source": "https://www.leconseilpatrimoine.fr/",
-     "title": "Mistral AI : 229 M€ pour son infrastructure de calcul",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQnhrZ25BU29xWTExM1lYTDZ5Uk1JYzVvY2V0clJJbkxFV0VCWUJlamxOV3JmSVdqV1ktMXFYcXRpcVpleDJvMjZjTlFzUXI5Z3lSbEhNMkNnTmY1MHpnUjJPeGkzSUQ1Um96eDhUdzZwYUQ4RjdTb2NJd0FBbVV5QlhSeTNZb0VTVXhTanpPZnRPM1JxVzlKSi1ackMydGhETkFN?oc=5"
+     "source": "L'Usine Digitale",
+     "title": "Mistral AI, grand bénéficiaire du soutien de l’État, emprunte 229 millions d’euros pour financer l’infrastructure souveraine de demain",
+     "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQYUJfNlN2WXFMdFgzeEh5d3Iweld0VTFGZlhjRzFCVDdrTHVtZFozbzlXbE5fS2hMdnNPSHRNNnMyb1dQY24wR2JQN3ZJcWV6YmFVeWVIU1AySVVuQnAwbXprLWVnUXIwRUdycF9ncTJxTHRKT2dLUkw0SUdVTlJCb3RvTERSQUdkU1NFdWpLbnNRS2RRanVDUFFQRVRWVWxtY2FRWHc1SUpkZnNTalNnQXdvZ0NLOTVNZzd4WnNXUmxVUTEzQ2REM3FEaDlONkFqSW5NSjR2cFh0a0o1a0RLSlQ1UEZHVGxuei1GdE9yMS1QcFBTUDJ5SC05ajZBaTUyaC0zRVFWcl9kamNHQkJhLUozc19zZmZRTndUOXl0Mnl6akpnVTQzMzdOMTZCS3NpYjFiNVJTNnM5RUsxd3hjOHY5MEFPTkhLa3plOQ?oc=5"
     },
     {
      "source": "Brief IA",
@@ -234,38 +216,52 @@
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcjhpNU1wNjVNc2JrRnhnQTNQYk9fMEswQk9vaW83YTdzUjFTTHVLcnlPY0hLRElGMURuSE51ajYweTlJVVluNDZpZlJKTlE2Rmk3YXdwRDlnZlJWeHI0ZlNhUEIyVnNWNm9CamdUN3VtMjc3MGVkaVJhN1h6Y2ozR1JOZldNUldQQ3ZmY1IwTTA0MUtXYjJ0Z0pLVWNkS3JpZkhYUmZoUzNtN09ZNGUwdGlqN29GQ2hYbi1jV3lvTV9ackk3eUVfNjZaWFRiVVEtUnYzclRpb3lMYlpW?oc=5"
     }
    ],
-   "date": "2026-12-16T06:47:26.000Z",
+   "date": "2026-12-16T09:52:00.000Z",
    "categories": [
     "Levées de fonds",
     "IA",
     "Politique & écosystème"
    ],
-   "score": 27.2
+   "score": 27
   },
   {
-   "id": "quelques-semaines-apres-mistral-large-4-mistral-ai-lance-deux-nouveaux-modeles-d",
-   "title": "Quelques semaines après « Mistral Large 4 », Mistral AI lance deux nouveaux modèles d’IA baptisés « NemoChonk »",
+   "id": "la-francaise-mistral-ai-lance-deux-nouveaux-modeles-d-ia-baptises-nemochonk-quel",
+   "title": "La Française Mistral AI lance deux nouveaux modèles d’IA baptisés « NemoChonk », quelques semaines après la sortie de « Mistral Large 4 »",
    "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQWHdfVk1JRERGM29xd1ZJYzhVWldGRjg4aG5rOVJTRm1vLVR2Q3QtWUFyYnNDNGNOTGpKa284bjF3bmtnd1I0VGo4ZldJdHU2WHgwOV9sMHUwaWVUdmZvLU5EUC1ZSEZUTVVTRlNWSm9aOHA1TkQ1Rk1kVHhrUzRmRWx4ek50R0RjeWZlaXhaYnBpOXdmYmR6cms0a3ZtMXVSdG50cm5lUEZXa0hKZHpvVzdIYUlabDU2SjF6WDlmMERHY1lRZ0lKQlExbHltTy1kWkVRRXY5bFc0MU9tWkQ0cnBWeVNMQUJoWHNBa1FjdktnYmhmb3NKZ3pYMm1BQXZZcE9PLUU4aHJDS3FfVGVhSFE5OEUydEpKdmxHRlhQbVhiS2lneTNEY3FB?oc=5",
    "summary": "",
    "sources": [
     "Ouest-France",
     "Numerama",
+    "Les Echos",
+    "Brief IA",
     "Unite.AI",
-    "Le Monde Informatique",
     "OrcaRouter",
-    "Clubic.com",
+    "Le Monde Informatique",
+    "Pasquale Pillitteri",
+    "Presse-citron",
+    "KarloBag.eu",
     "Dosya Haber"
    ],
    "articles": [
     {
      "source": "Ouest-France",
-     "title": "Quelques semaines après « Mistral Large 4 », Mistral AI lance deux nouveaux modèles d’IA baptisés « NemoChonk »",
+     "title": "La Française Mistral AI lance deux nouveaux modèles d’IA baptisés « NemoChonk », quelques semaines après la sortie de « Mistral Large 4 »",
      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQWHdfVk1JRERGM29xd1ZJYzhVWldGRjg4aG5rOVJTRm1vLVR2Q3QtWUFyYnNDNGNOTGpKa284bjF3bmtnd1I0VGo4ZldJdHU2WHgwOV9sMHUwaWVUdmZvLU5EUC1ZSEZUTVVTRlNWSm9aOHA1TkQ1Rk1kVHhrUzRmRWx4ek50R0RjeWZlaXhaYnBpOXdmYmR6cms0a3ZtMXVSdG50cm5lUEZXa0hKZHpvVzdIYUlabDU2SjF6WDlmMERHY1lRZ0lKQlExbHltTy1kWkVRRXY5bFc0MU9tWkQ0cnBWeVNMQUJoWHNBa1FjdktnYmhmb3NKZ3pYMm1BQXZZcE9PLUU4aHJDS3FfVGVhSFE5OEUydEpKdmxHRlhQbVhiS2lneTNEY3FB?oc=5"
     },
     {
      "source": "Numerama",
-     "title": "Mistral publie deux nouveaux modèles d'IA en torrent : 258 Go et 63 Go à télécharger",
+     "title": "Mistral 5 : deux nouveaux modèles de 422 milliards et 95 milliards de paramètres sont disponibles",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM1FXMHZ4UEo3MDgtUzlzdFc0NVE5MlZGbmNIalJTcDJfbm0zclk3bFlEOFh2UlpTVjlSVkUxeVRFYjNONXdlUnJqaFloQWFhTDN5UmZ5eWZWYTd6Q2VtOWtHbHFJMXZhRGlwTUdGVVN1WkttZ01xN204Ym9qQ0Fha2o1QTFOejFlYVd1MmVNcmlqTzBWMGtlZy1SM2trNG8ybzBsRTBQMWpwekpRNEZEMVU5dFNyRmJkZXRUQ0pIVlN2UQ?oc=5"
+    },
+    {
+     "source": "Les Echos",
+     "title": "Mistral dévoile deux nouveaux modèles d'IA en partenariat avec Nvidia",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVHQ0c3NnNTAwSjdBLXF6TUFYZTYzbDNKQ1BZaEpDa3Y3R1hpUEp2MGxOSWVlbXRFY3dRSnJoTGZqV21UZzI0OVp3ZTZTdEtKTlZoUE8zRVF4SVRIV3hmUlp0VzNjNnhDdC1WbW1nR0NJTWpETmZ0bjY2R1E4RkU3ZklzbXdycjJZaVZaSWJaYmdFVUZQVExZdUI1aUh5WXVFRjk2aTZFUm54R2cxQmFFQTBiX0NWdzNvV2FjWjF3?oc=5"
+    },
+    {
+     "source": "Brief IA",
+     "title": "Mistral AI lance Nano et Flash en prévisualisation",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR2UyaGV1ck5IajRNMzh1akVmVmZiM29zaEowcnY3NC1MUmt6dEhKMThDdjlqdjhFeE9xVWc1YXZiMTNjbC1IZnZqMkVEaEFqUzdGa2s0d0lGeHhvS1RhLTJucjZmbnRRZ1ZCRlBaMXVGOWVwX3luUU12bmpBRU9WSVBNNjFHa0dP?oc=5"
     },
     {
      "source": "Unite.AI",
@@ -273,19 +269,29 @@
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU2lTalZ5LUhXMFJDaUF0aUQzbi1rRkxkcXBZQzExMUM3S19aZ3FhSjlPTVpTT2JmMkxvUjFvci1yZ0V0MTlPVGxWYVI0LWdXMnJ6TlpLYWFiTVJxUERiTWVUdmw2Rm02NFVZZWEwbHUxeF9CRlNlcDFZVzM0YmRtNTRmOHlTMThnRzZJeG4zUzBaZEtCU0JLaTZ2SQ?oc=5"
     },
     {
+     "source": "OrcaRouter",
+     "title": "Mistral 5 Flash officiel : 40 indépendant pour les poids ouverts",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4NjNLQ0x0cldFdjN1eldsOFdXNFIzMmN3bzRER1dPLUhqZ2poMFhnMjlESmdQNVphVWxjNFp0OXlrQjIzN0hIVmVocWRXX0owUi1MVGxtc1VBS3lreG5GMFBlR1JDcGN1aGlRN3RUMXBueTBEWlJQemtBa2E?oc=5"
+    },
+    {
      "source": "Le Monde Informatique",
      "title": "Microsoft Copilot s'ouvre à Mistral Large 4 et étend l'accès à Grok",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUU9Qb24teVB1aHNHWE9CcWR2OVdzQ2lxWmN2U0N1WFQ0R3pvZXBTRk5BN1kzeEFmMVhEc0ItbHlvRkZSVzBIWEd4TTB6bnJEZXhROVh3SHVVZUNGZi1UR291YXZzeWVSWWN6TC1zcVdzRnZtQnBINlhSMVFheHRmSmtHeTF4cm14dUdhQmV0eEF0LV95VGZGZkRqMWpKdXdlVUJMUmVrOXFKS3M3bUtIOE40TQ?oc=5"
     },
     {
-     "source": "OrcaRouter",
-     "title": "Mistral 5 Nano : poids ouverts de 95B sur API et en torrent",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8ydW92bjlXUjkxRXdHQV9lT1VBMUtjQ1VKcGVXcUJ2TWZyRXBnVFRudUJ6VTBHZ2ZEM1AxZGRKNEpNMC1JSGZ0Vzk3bklvSFhoVVNMUUN0c1hvZXU0SHVoZWJwNm4waGJKcHVFY1l5MW80X3M2U3U3TGFqMDRsUQ?oc=5"
+     "source": "Pasquale Pillitteri",
+     "title": "Mistral dévoile NemoChonk, Mistral 5 Flash et Nano en open weights",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcUlFU25xTm9BTHhISWc0QVlDUFRFMDNMSlJHVHY1Y3N3UDd0X3F3SG91SWN1dDBSRGJzODBnLU9ma2dCMF9RanB2eHRHSmZzcnhBVkVLLVZXWWhlM2VtVUVpZWxnZ1VDNUNKQVV0aGtRcnlWek9wQ0hQWExheVdiUjNWWWZZclhScDhYOGFLc2s5Y2VT?oc=5"
     },
     {
-     "source": "Clubic.com",
-     "title": "Mistral lâche deux modèles d'IA en torrent : 63 et 258 Go, et il vous faudra une sacrée machine",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYW5tQXVaQ0M4Ql9LSXRPb2tBdzVHY01qWXZYM2pYTHJMQXlkQjU2V2FPQnpkNXM2SzktUldmc21zaTdiWEVMWWNwZzAtY2luVzZFY0FpbFJ0LWZwWUlCYXFVM2pLV1pkamF5cW9IeVNmOHB3dWpiRmxQR2dESEZyVlFkTm9SRXprTzJIX1UwZ05zbkxWaWtOZEtyUXpHTU9fUDdjT3Q5OU05cFo3RWRpcmo0ZHhHZlBpZlU1cjJJdEFtYkpFWHJaZGxTUDZoZVhDSmRv?oc=5"
+     "source": "Presse-citron",
+     "title": "Oubliez DeepSeek et GLM : Mistral relance la France dans la course à l'intelligence artificielle avec Mistral 5 Flash et Mistral 5 Nano",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdnJfUzFTRjNhV080cUY2QmdVcUFRTFM0X05fNFV3MGt6VVV4bi14ZmJxcko3QWRreml3aFZEVDBtRWF4NExnZjZDenhCeFVObmpCNU1VeVlzYkVqTG9sQzZKZ21VMjhaaWZmbXRVUEVGaC1DTHdaZjhJck5ZeEtKRkp1dmZSZDVNZVZwMUZfV3htdWNFRVlveUNWQm9BZw?oc=5"
+    },
+    {
+     "source": "KarloBag.eu",
+     "title": "Mistral Nano et Flash 5 : prix et capacités des modèles IA",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZjVJaHNudFFmYUFGQWJpWFJTamlDaFpObEtFSm5Tc3RCU1lIb1lNLWRVRWV2akIxWkVEZVNLM0dTVTFfMGxHVEJpX1N4TUktU3h2TEJ2YUdnR0pNOENSUHRMNlhZT2pmcFZDVUV2YW80ZnI4NDd6WFRnZWNrYWVVWTFZZFJZNktmVEMwODBUQ2pDLUk5c09MTV94WmE3ZkQwTXRYRERSYTVzVGRfQmJXekd0WWtLeWpHcWFSTlhB?oc=5"
     },
     {
      "source": "Dosya Haber",
@@ -297,44 +303,7 @@
    "categories": [
     "IA"
    ],
-   "score": 20
-  },
-  {
-   "id": "levee-de-fonds-jei-cir-et-taux-reduit-d-is-ce-qu-il-faut-controler-avant-de-sign",
-   "title": "Levée de fonds : JEI, CIR et taux réduit d’IS, ce qu’il faut contrôler avant de signer",
-   "url": "https://www.frenchweb.fr/levee-de-fonds-jei-cir-et-taux-reduit-d-is-ce-qu-il-faut-controler-avant-de-signer/900000121?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Une levée de fonds se prépare aussi dans les comptes. Le statut de JEI et le taux réduit d’IS (impôt sur les sociétés) tiennent en partie à la composition du capital, que l’opération modifie, et le crédit d’impôt recherche se défend sur pièces. Voici les points à vérifier avant de signer, d’après les règles en vigueur en 2026.",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/3aa6a927ea682e430b1136abf2c78ec8188d2c77cf5d0181d33919a7bbec8b93.png",
-   "sources": [
-    "FrenchWeb",
-    "FrenchWeb.fr"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "Levée de fonds : JEI, CIR et taux réduit d’IS, ce qu’il faut contrôler avant de signer",
-     "url": "https://www.frenchweb.fr/levee-de-fonds-jei-cir-et-taux-reduit-d-is-ce-qu-il-faut-controler-avant-de-signer/900000121?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-    },
-    {
-     "source": "FrenchWeb.fr",
-     "title": "Levée de fonds : JEI, CIR et taux réduit d’IS, ce qu’il faut contrôler avant de signer",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNclJhYTRmbmpxNXFtc1JnM0c5d2RqY3FLUFpnNGNRQ2dOeDRIanpkNmdERHNmUkhWTkh1OThxRTRlVjhDZGp5M1BnRkJNaElsSUJNVW9OYzB6OTNPNHYtaDd1anFsb0hRWEl2a3NDM3JTa0MxQmRwN2NTcHhsM0NXQkx6aG5aTThCNWFXZTlRVEtkOUVNcDh3QkF1WV95M1NDUE1aLWpmN3BKSWN5Vk5IY24wVVpwV3ph?oc=5"
-    }
-   ],
-   "brief": {
-    "essentiel": "Une levée de fonds se prépare aussi dans les comptes.",
-    "points": [
-     "Le statut de JEI et le taux réduit d’IS (impôt sur les sociétés) tiennent en partie à la composition du capital, que l’opération modifie, et le crédit d’impôt recherche se défend sur pièces.",
-     "Voici les points à vérifier avant de signer, d’après les règles en vigueur en 2026."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-16T06:36:43.000Z",
-   "categories": [
-    "Levées de fonds",
-    "Politique & écosystème"
-   ],
-   "score": 13
+   "score": 21
   },
   {
    "id": "french-tech-alasuite-l-ia-locale-qui-veut-renforcer-la-souverainete-des-hopitaux",
@@ -356,29 +325,29 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 10.1
+   "score": 9.8
   },
   {
-   "id": "french-tech-biocodex-annonce-l-acquisition-du-spasfon-16-12",
-   "title": "French Tech : Biocodex annonce l'acquisition du Spasfon - 16/12",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONk96aEUwRnFlSDB1bENPZ2VLWFhSZm9YTFdJUXVuNXRxYWVyYVJHTE5ObVBiYUQ3UVNYWElCb1NfZlFPVGxGQUNGVUxzekZMQm5Nel9nQTBTQV9uYjBzY3V2bC1ZWEwtaU5UTHJBZWhXc0hmdlRIRlQyaHZxX0hPUHBOM09PLS01VU9KZkhoUXBtamoxMGZoMzBKV1VjR3R5Nk9ablFHaURhaktobnRiM281X2VJcmtuTkE?oc=5",
+   "id": "cumbaya-leve-1-5-million-d-euros-pour-deployer-son-ia-de-reservation-de-voyages-",
+   "title": "Cumbaya lève 1,5 million d'euros pour déployer son IA de réservation de voyages en Europe",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN0hSZGFlcTVTN0xsellMRFN5UWs3QUVBNGpta1Uxem90aGZ0RHpjTVR4cmZvaVhYd0FHejVYblQ4QnY2YWN4WHR4SDBWUVJWR3RsOFVtV016NGVhSzFhdElWTm16M2FyVFpwNHpkaGR6Y1A0OFR4ZlUzS0dFdkh5SldxdWhTN3RyRDBkRnFIU2dHbERsSGN4eTlvZmNXSFpka0YtSGxWS0lrSUlfbmNwdGlqbDF2aHR5Y2dNRzhXVnZsLUx5V1JEckxrSzZaNDJYMU9waU00VG9DZw?oc=5",
    "summary": "",
    "sources": [
-    "Orange Actualités"
+    "Travolution"
    ],
    "articles": [
     {
-     "source": "Orange Actualités",
-     "title": "French Tech : Biocodex annonce l'acquisition du Spasfon - 16/12",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONk96aEUwRnFlSDB1bENPZ2VLWFhSZm9YTFdJUXVuNXRxYWVyYVJHTE5ObVBiYUQ3UVNYWElCb1NfZlFPVGxGQUNGVUxzekZMQm5Nel9nQTBTQV9uYjBzY3V2bC1ZWEwtaU5UTHJBZWhXc0hmdlRIRlQyaHZxX0hPUHBOM09PLS01VU9KZkhoUXBtamoxMGZoMzBKV1VjR3R5Nk9ablFHaURhaktobnRiM281X2VJcmtuTkE?oc=5"
+     "source": "Travolution",
+     "title": "Cumbaya lève 1,5 million d'euros pour déployer son IA de réservation de voyages en Europe",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN0hSZGFlcTVTN0xsellMRFN5UWs3QUVBNGpta1Uxem90aGZ0RHpjTVR4cmZvaVhYd0FHejVYblQ4QnY2YWN4WHR4SDBWUVJWR3RsOFVtV016NGVhSzFhdElWTm16M2FyVFpwNHpkaGR6Y1A0OFR4ZlUzS0dFdkh5SldxdWhTN3RyRDBkRnFIU2dHbERsSGN4eTlvZmNXSFpka0YtSGxWS0lrSUlfbmNwdGlqbDF2aHR5Y2dNRzhXVnZsLUx5V1JEckxrSzZaNDJYMU9waU00VG9DZw?oc=5"
     }
    ],
-   "date": "2026-12-16T07:34:53.000Z",
+   "date": "2026-12-17T15:58:44.000Z",
    "categories": [
-    "Rachats & IPO",
-    "Politique & écosystème"
+    "Levées de fonds",
+    "IA"
    ],
-   "score": 9
+   "score": 8.6
   },
   {
    "id": "apres-le-rachat-de-son-rival-suedois-greenly-s-empare-d-un-specialiste-britanniq",
@@ -400,63 +369,7 @@
    "categories": [
     "Rachats & IPO"
    ],
-   "score": 8.7
-  },
-  {
-   "id": "cumbaya-leve-1-5-million-d-euros-pour-deployer-son-ia-de-reservation-de-voyages-",
-   "title": "Cumbaya lève 1,5 million d'euros pour déployer son IA de réservation de voyages en Europe",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN0hSZGFlcTVTN0xsellMRFN5UWs3QUVBNGpta1Uxem90aGZ0RHpjTVR4cmZvaVhYd0FHejVYblQ4QnY2YWN4WHR4SDBWUVJWR3RsOFVtV016NGVhSzFhdElWTm16M2FyVFpwNHpkaGR6Y1A0OFR4ZlUzS0dFdkh5SldxdWhTN3RyRDBkRnFIU2dHbERsSGN4eTlvZmNXSFpka0YtSGxWS0lrSUlfbmNwdGlqbDF2aHR5Y2dNRzhXVnZsLUx5V1JEckxrSzZaNDJYMU9waU00VG9DZw?oc=5",
-   "summary": "",
-   "sources": [
-    "Travolution"
-   ],
-   "articles": [
-    {
-     "source": "Travolution",
-     "title": "Cumbaya lève 1,5 million d'euros pour déployer son IA de réservation de voyages en Europe",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN0hSZGFlcTVTN0xsellMRFN5UWs3QUVBNGpta1Uxem90aGZ0RHpjTVR4cmZvaVhYd0FHejVYblQ4QnY2YWN4WHR4SDBWUVJWR3RsOFVtV016NGVhSzFhdElWTm16M2FyVFpwNHpkaGR6Y1A0OFR4ZlUzS0dFdkh5SldxdWhTN3RyRDBkRnFIU2dHbERsSGN4eTlvZmNXSFpka0YtSGxWS0lrSUlfbmNwdGlqbDF2aHR5Y2dNRzhXVnZsLUx5V1JEckxrSzZaNDJYMU9waU00VG9DZw?oc=5"
-    }
-   ],
-   "date": "2026-12-17T14:41:45.000Z",
-   "categories": [
-    "Levées de fonds",
-    "IA"
-   ],
-   "score": 8.7
-  },
-  {
-   "id": "export-2027-comment-la-tech-francaise-peut-choisir-ses-marches",
-   "title": "Export 2027, comment la tech française peut choisir ses marchés",
-   "url": "https://www.frenchweb.fr/export-2027-comment-la-tech-francaise-peut-choisir-ses-marches/900000125?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Où engager ses moyens quand plusieurs pays paraissent prometteurs ? Pour les PME et ETI de la tech, la réponse dépend autant des conditions d’accès au marché que du potentiel de la demande. Business France fait évoluer ses agendas sectoriels en Boussoles Export pour aider les entreprises à faire ce choix avant de bâtir leur programme de prospection.",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/560f788ebb0caf5cf564ee39793a28401aceec5e5a5b52637fa6e725363d48c3.png",
-   "sources": [
-    "FrenchWeb",
-    "FrenchWeb.fr"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "Export 2027, comment la tech française peut choisir ses marchés",
-     "url": "https://www.frenchweb.fr/export-2027-comment-la-tech-francaise-peut-choisir-ses-marches/900000125?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-    },
-    {
-     "source": "FrenchWeb.fr",
-     "title": "Export 2027, comment la tech française peut choisir ses marchés",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVXVhMDhCc0lGV0pVeFpOd1p4aXVnTnZxaVk0T3Z1NXpQRmxJcU0tQzlqVUVISkVIdWJCNGo3cDh5cURreWZ4d3h5Ty1IME5ndDNseExlcXFYdW9YSUF3RU1La2VIWHBkT3U0dTVnVGZzSFRpRDNnY3JBNlBsS0w0cmk4eWVEZXUzQXVjcmNxZGNlb2l3LVdwdVQtdEhVQQ?oc=5"
-    }
-   ],
-   "brief": {
-    "essentiel": "Où engager ses moyens quand plusieurs pays paraissent prometteurs ?",
-    "points": [
-     "Pour les PME et ETI de la tech, la réponse dépend autant des conditions d’accès au marché que du potentiel de la demande.",
-     "Business France fait évoluer ses agendas sectoriels en Boussoles Export pour aider les entreprises à faire ce choix avant de bâtir leur programme de prospection."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-17T12:56:59.000Z",
-   "categories": [],
-   "score": 8.6
+   "score": 8.4
   },
   {
    "id": "exclusif-french-tech-une-demande-d-agrement-chez-alan-nouvel-investissement-de-p",
@@ -477,7 +390,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 8.3
+   "score": 8
   },
   {
    "id": "defense-succession-en-vue-a-la-tete-d-eurenco-dernier-fabricant-francais-de-poud",
@@ -501,53 +414,31 @@
    "score": 8
   },
   {
-   "id": "l-evenement-france-ia-souveraine-de-pendragon-a-safran-ai-sur-la-piste-des-algor",
-   "title": "L'Événement France IA souveraine : de Pendragon à Safran.AI, sur la piste des algorithmes YOLO",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS0ZpWGZITjZNSlFrdXg3eFprQTM2S2VubFVNaTVPM2VROFZnUHdFZmRRTFZaTk5uRUYweVdNLUh0VnVzLWY4bXJYbzNUQ1Mwb0JqM1FxcHlLcUc2ai00Tnc2d0ZIMmhLZ0g1UFZwcTZnejRPeS1lT29uUWhLdVY1N3dFUXdRWmtGQ3RUSHp2VWRqelRxYUVodUhYM3V0V0RoYlBieU5UMUZrazBjVmlXY3J1Q1pXajRTZFI2ZVBPWnlGaWV2akJJSE54VFBkT09vdzYybFYxamtMUE5uSGc?oc=5",
+   "id": "mistral-lache-deux-modeles-d-ia-en-torrent-63-et-258-go-et-il-vous-faudra-une-sa",
+   "title": "Mistral lâche deux modèles d'IA en torrent : 63 et 258 Go, et il vous faudra une sacrée machine",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYW5tQXVaQ0M4Ql9LSXRPb2tBdzVHY01qWXZYM2pYTHJMQXlkQjU2V2FPQnpkNXM2SzktUldmc21zaTdiWEVMWWNwZzAtY2luVzZFY0FpbFJ0LWZwWUlCYXFVM2pLV1pkamF5cW9IeVNmOHB3dWpiRmxQR2dESEZyVlFkTm9SRXprTzJIX1UwZ05zbkxWaWtOZEtyUXpHTU9fUDdjT3Q5OU05cFo3RWRpcmo0ZHhHZlBpZlU1cjJJdEFtYkpFWHJaZGxTUDZoZVhDSmRv?oc=5",
    "summary": "",
    "sources": [
-    "Intelligence Online"
+    "Clubic.com",
+    "lebigdata.fr"
    ],
    "articles": [
     {
-     "source": "Intelligence Online",
-     "title": "L'Événement France IA souveraine : de Pendragon à Safran.AI, sur la piste des algorithmes YOLO",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS0ZpWGZITjZNSlFrdXg3eFprQTM2S2VubFVNaTVPM2VROFZnUHdFZmRRTFZaTk5uRUYweVdNLUh0VnVzLWY4bXJYbzNUQ1Mwb0JqM1FxcHlLcUc2ai00Tnc2d0ZIMmhLZ0g1UFZwcTZnejRPeS1lT29uUWhLdVY1N3dFUXdRWmtGQ3RUSHp2VWRqelRxYUVodUhYM3V0V0RoYlBieU5UMUZrazBjVmlXY3J1Q1pXajRTZFI2ZVBPWnlGaWV2akJJSE54VFBkT09vdzYybFYxamtMUE5uSGc?oc=5"
-    }
-   ],
-   "date": "2026-12-17T04:00:00.000Z",
-   "categories": [
-    "IA",
-    "Politique & écosystème"
-   ],
-   "score": 7.8
-  },
-  {
-   "id": "eqt-ouvre-scaleup-europe-aux-particuliers",
-   "title": "EQT ouvre Scaleup Europe aux particuliers",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaGUxSEhHczNxZTRBMTN4RlJlVk5fcTZoZVhKaVlSUTNjMDRUeXlEZ3VkSXNpbU9VNjdpN2pMdG0tc1ViaGhjYi12NXIyMFFrbTlodU45S0dyUzN4SXhLMnpFQ2F1b0JQY3IzUEpmYm9TSUlFZ09SYWpjdk9pQWZMNFdMRTlOazd3N051VHloTHZrcUVseER6akV1dWt2UQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Les Echos",
-    "allnews.ch"
-   ],
-   "articles": [
-    {
-     "source": "Les Echos",
-     "title": "EQT ouvre Scaleup Europe aux particuliers",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaGUxSEhHczNxZTRBMTN4RlJlVk5fcTZoZVhKaVlSUTNjMDRUeXlEZ3VkSXNpbU9VNjdpN2pMdG0tc1ViaGhjYi12NXIyMFFrbTlodU45S0dyUzN4SXhLMnpFQ2F1b0JQY3IzUEpmYm9TSUlFZ09SYWpjdk9pQWZMNFdMRTlOazd3N051VHloTHZrcUVseER6akV1dWt2UQ?oc=5"
+     "source": "Clubic.com",
+     "title": "Mistral lâche deux modèles d'IA en torrent : 63 et 258 Go, et il vous faudra une sacrée machine",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYW5tQXVaQ0M4Ql9LSXRPb2tBdzVHY01qWXZYM2pYTHJMQXlkQjU2V2FPQnpkNXM2SzktUldmc21zaTdiWEVMWWNwZzAtY2luVzZFY0FpbFJ0LWZwWUlCYXFVM2pLV1pkamF5cW9IeVNmOHB3dWpiRmxQR2dESEZyVlFkTm9SRXprTzJIX1UwZ05zbkxWaWtOZEtyUXpHTU9fUDdjT3Q5OU05cFo3RWRpcmo0ZHhHZlBpZlU1cjJJdEFtYkpFWHJaZGxTUDZoZVhDSmRv?oc=5"
     },
     {
-     "source": "allnews.ch",
-     "title": "EQT lance un nouveau fonds",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPNFV4eTNUcHozYjJZYUprWFpQS09FLW1uM2FKV1c5T0dWWmx2YVN4NjJGcTRwdlRmTWk2UExMNVRmUENIcXdWOHZFOFl4bUllMU9kN0tia2dRR2FacndSakJqWFJGc0I5ZW9pc042ckdXdTB1?oc=5"
+     "source": "lebigdata.fr",
+     "title": "Mistral lâche deux IA géantes sur BitTorrent, dont une de 258 Go !",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeTlIbHItQ1dFMmlma3BiWi1MQklHWlJ3dDltNTBGTEVmdjR5cVFMNi1zdTN1RmdlLXl4SjU1eG1hdGtmMEk1dkZ3dDhJeGZSdlNKcnN5RGE3MHFYUVBVQy1PU05DblNZOWJoQzJKeG9TOGhYWVRRcWRZYVZKV01fdEk0UFM3LVBhWVozdG1OQURFUQ?oc=5"
     }
    ],
-   "date": "2026-12-16T08:06:08.000Z",
+   "date": "2026-12-17T16:22:00.000Z",
    "categories": [
-    "Licornes & scale-ups"
+    "IA"
    ],
-   "score": 7
+   "score": 7.8
   },
   {
    "id": "presidentielle-en-france-il-ne-manque-pas-de-logements-ou-d-infrastructures-il-m",
@@ -571,26 +462,46 @@
    "score": 7
   },
   {
-   "id": "capital-risque-l-ia-fait-le-tri-l-humain-garde-le-pari",
-   "title": "Capital-risque : l’IA fait le tri, l’humain garde le pari",
-   "url": "https://www.maddyness.com/2026/12/17/capital-risque-ia-fonds-sopra-steria-ventures-elaia/",
-   "summary": "Socheat Chhay (Sopra Steria Ventures) et Alexis Frentz (Elaia) racontent ce que l’IA a changé dans le travail des fonds, et ce qu’elle ne remplace pas.",
-   "image": "https://www.maddyness.com/app/uploads/2026/12/Illus-V5-14.png",
+   "id": "kime-leve-5-8-millions-d-euros-et-si-les-marques-devaient-desormais-seduire-chat",
+   "title": "KIME lève 5,8 millions d’euros : et si les marques devaient désormais séduire ChatGPT autant que Google ?",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUGRHX0Nxdlg3bXVnVnR2TEVrbUdHR1g3N0FKVlpIS1paQTgxczdPQVFIYU82NEJkTkVxX1BMLTRqcl9rb1Z1RGU3QzBYcGMxRjRSenp1T2x0V1pRQjZyZzZtalh1di1IaHRRSUsxcWZ0Z3NyRTJmMGJIVnM2a0JHMTVMOVhzWFh5TFBhT2NZckpSZVFXTVJNZ2E0YlhncVU4eEgyOHlWd1I?oc=5",
+   "summary": "",
    "sources": [
-    "Maddyness"
+    "https://www.leconseilpatrimoine.fr/"
    ],
    "articles": [
     {
-     "source": "Maddyness",
-     "title": "Capital-risque : l’IA fait le tri, l’humain garde le pari",
-     "url": "https://www.maddyness.com/2026/12/17/capital-risque-ia-fonds-sopra-steria-ventures-elaia/"
+     "source": "https://www.leconseilpatrimoine.fr/",
+     "title": "KIME lève 5,8 millions d’euros : et si les marques devaient désormais séduire ChatGPT autant que Google ?",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUGRHX0Nxdlg3bXVnVnR2TEVrbUdHR1g3N0FKVlpIS1paQTgxczdPQVFIYU82NEJkTkVxX1BMLTRqcl9rb1Z1RGU3QzBYcGMxRjRSenp1T2x0V1pRQjZyZzZtalh1di1IaHRRSUsxcWZ0Z3NyRTJmMGJIVnM2a0JHMTVMOVhzWFh5TFBhT2NZckpSZVFXTVJNZ2E0YlhncVU4eEgyOHlWd1I?oc=5"
     }
    ],
-   "date": "2026-12-17T09:00:12.000Z",
+   "date": "2026-12-17T17:15:02.000Z",
    "categories": [
-    "IA"
+    "Levées de fonds"
    ],
-   "score": 6.3
+   "score": 6.7
+  },
+  {
+   "id": "herault-tassadit-quivy-french-tech-mediterranee-passe-au-shaker-a-id",
+   "title": "Hérault - Tassadit Quivy (French Tech Méditerranée) passe au Shaker à ID",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUJEdU9nbHRYTmhlX2thUzhCRTV5UTczTjl2SEVSUU1yWlZVOW5CajRiR1hmQTdWWUFWdVg5RDV5QmZMdGtSb3FhU0JqV0t3YUhMN1pmSUd5UVFTYnc1WUI3V1A1TDB6aHdfLU9FUHNUdi1JTTZya09GSjU3aWw3Z2ZEQ2xiWjFkakp2MGZrV2dSVTZ5RXV6Nldn?oc=5",
+   "summary": "",
+   "sources": [
+    "La Lettre M"
+   ],
+   "articles": [
+    {
+     "source": "La Lettre M",
+     "title": "Hérault - Tassadit Quivy (French Tech Méditerranée) passe au Shaker à ID",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUJEdU9nbHRYTmhlX2thUzhCRTV5UTczTjl2SEVSUU1yWlZVOW5CajRiR1hmQTdWWUFWdVg5RDV5QmZMdGtSb3FhU0JqV0t3YUhMN1pmSUd5UVFTYnc1WUI3V1A1TDB6aHdfLU9FUHNUdi1JTTZya09GSjU3aWw3Z2ZEQ2xiWjFkakp2MGZrV2dSVTZ5RXV6Nldn?oc=5"
+    }
+   ],
+   "date": "2026-12-17T10:54:57.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 6.2
   },
   {
    "id": "presidentielle-2027-la-french-tech-se-prepare-a-l-apres-macron",
@@ -611,7 +522,29 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6.3
+   "score": 6.1
+  },
+  {
+   "id": "capital-risque-l-ia-fait-le-tri-l-humain-garde-le-pari",
+   "title": "Capital-risque : l’IA fait le tri, l’humain garde le pari",
+   "url": "https://www.maddyness.com/2026/12/17/capital-risque-ia-fonds-sopra-steria-ventures-elaia/",
+   "summary": "Socheat Chhay (Sopra Steria Ventures) et Alexis Frentz (Elaia) racontent ce que l’IA a changé dans le travail des fonds, et ce qu’elle ne remplace pas.",
+   "image": "https://www.maddyness.com/app/uploads/2026/12/Illus-V5-14.png",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "Capital-risque : l’IA fait le tri, l’humain garde le pari",
+     "url": "https://www.maddyness.com/2026/12/17/capital-risque-ia-fonds-sopra-steria-ventures-elaia/"
+    }
+   ],
+   "date": "2026-12-17T09:00:12.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 6
   },
   {
    "id": "lore-space-leve-8-5-millions-d-euros-pour-preparer-mars-1",
@@ -632,7 +565,7 @@
    "categories": [
     "Levées de fonds"
    ],
-   "score": 6.3
+   "score": 6
   },
   {
    "id": "entreprendre-en-un-an-le-programme-qui-vous-embarque-a-station-f",
@@ -653,49 +586,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6.3
-  },
-  {
-   "id": "66-des-salaries-qui-utilisent-l-ia-disent-s-y-etre-deja-fies-sans-verifier-votre",
-   "title": "66 % des salariés qui utilisent l’IA disent s’y être déjà fiés sans vérifier. Votre taux d’adoption ne le montre pas.",
-   "url": "https://www.maddyness.com/2026/12/17/competence-ia-entreprise-adoption-fiabilite/",
-   "summary": "",
-   "sources": [
-    "Maddyness"
-   ],
-   "articles": [
-    {
-     "source": "Maddyness",
-     "title": "66 % des salariés qui utilisent l’IA disent s’y être déjà fiés sans vérifier. Votre taux d’adoption ne le montre pas.",
-     "url": "https://www.maddyness.com/2026/12/17/competence-ia-entreprise-adoption-fiabilite/"
-    }
-   ],
-   "date": "2026-12-17T08:00:50.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 6.2
-  },
-  {
-   "id": "french-tech-otrera-vise-un-premier-reacteur-en-service-vers-2033-17-12",
-   "title": "French Tech : Otrera vise un premier réacteur en service vers 2033 - 17/12",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcDZLWThuSXlDS01mdmMzYWRfY2VSMFUtQUs3RDdMWlJiRFI2cVlrV1oxUWc0cEQyeUhnQ2ZSQS1VS3dIVkxjUUxmcXlqdkZwWTFGR0FnakFHZjFUWFVfREFISHNEQTdoQmRPbzRVVEZ0cDVjQ0NKUlVpTUFMWFo0V1hCbkNZdFVVd1Z3U3Y0dEFBcnFTNG9iek96UzZqbnFFSnBPeVBVNW92eWZ2di1iUEFJYXViaERIMlZndVJ1NW5LT2tScUdCYQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Orange Actualités"
-   ],
-   "articles": [
-    {
-     "source": "Orange Actualités",
-     "title": "French Tech : Otrera vise un premier réacteur en service vers 2033 - 17/12",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcDZLWThuSXlDS01mdmMzYWRfY2VSMFUtQUs3RDdMWlJiRFI2cVlrV1oxUWc0cEQyeUhnQ2ZSQS1VS3dIVkxjUUxmcXlqdkZwWTFGR0FnakFHZjFUWFVfREFISHNEQTdoQmRPbzRVVEZ0cDVjQ0NKUlVpTUFMWFo0V1hCbkNZdFVVd1Z3U3Y0dEFBcnFTNG9iek96UzZqbnFFSnBPeVBVNW92eWZ2di1iUEFJYXViaERIMlZndVJ1NW5LT2tScUdCYQ?oc=5"
-    }
-   ],
-   "date": "2026-12-17T07:42:56.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
-   "score": 6.1
+   "score": 6
   },
   {
    "id": "qubit-liquidee-iktos-en-redressement-judiciaire-les-techbio-francaises-sous-tens",
@@ -719,25 +610,46 @@
    "score": 6
   },
   {
-   "id": "comment-l-essor-des-agents-ia-personnels-bouleverse-le-commerce-en-ligne-en-fran",
-   "title": "Comment l'essor des agents IA personnels bouleverse le commerce en ligne en France",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQUFSV0lZUnJEWkJfTk5BSG5jUmJkNU1oOHVwX09YOS1CZWZlaXRMR3J0SldpYktSR3ktWTNPemhJLUFVS0ZfV01iS2w2cnNyY1NZSFdXdjI2R0J1bnZRM2VmZzZLX1dGRzVQMExHQmFUWGRiUmhFVzFFUHVWRXU1NG9UcHhjcGMxQlprQUNSbHhKb2N4WjdPdmo2V0hrbXpBdXM2UlhMdnRvRUMzWFdkcFpKYWoyQmc4b3pzRlBrbXlUVEFBcXd2Z3QyWGVyNThxZVJESm9rOS1PLTRyWi1LNFNWekFpQQ?oc=5",
+   "id": "66-des-salaries-qui-utilisent-l-ia-disent-s-y-etre-deja-fies-sans-verifier-votre",
+   "title": "66 % des salariés qui utilisent l’IA disent s’y être déjà fiés sans vérifier. Votre taux d’adoption ne le montre pas.",
+   "url": "https://www.maddyness.com/2026/12/17/competence-ia-entreprise-adoption-fiabilite/",
    "summary": "",
    "sources": [
-    "Les Echos"
+    "Maddyness"
    ],
    "articles": [
     {
-     "source": "Les Echos",
-     "title": "Comment l'essor des agents IA personnels bouleverse le commerce en ligne en France",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQUFSV0lZUnJEWkJfTk5BSG5jUmJkNU1oOHVwX09YOS1CZWZlaXRMR3J0SldpYktSR3ktWTNPemhJLUFVS0ZfV01iS2w2cnNyY1NZSFdXdjI2R0J1bnZRM2VmZzZLX1dGRzVQMExHQmFUWGRiUmhFVzFFUHVWRXU1NG9UcHhjcGMxQlprQUNSbHhKb2N4WjdPdmo2V0hrbXpBdXM2UlhMdnRvRUMzWFdkcFpKYWoyQmc4b3pzRlBrbXlUVEFBcXd2Z3QyWGVyNThxZVJESm9rOS1PLTRyWi1LNFNWekFpQQ?oc=5"
+     "source": "Maddyness",
+     "title": "66 % des salariés qui utilisent l’IA disent s’y être déjà fiés sans vérifier. Votre taux d’adoption ne le montre pas.",
+     "url": "https://www.maddyness.com/2026/12/17/competence-ia-entreprise-adoption-fiabilite/"
     }
    ],
-   "date": "2026-12-16T06:31:02.000Z",
+   "date": "2026-12-17T08:00:50.000Z",
    "categories": [
     "IA"
    ],
-   "score": 6
+   "score": 5.9
+  },
+  {
+   "id": "french-tech-otrera-vise-un-premier-reacteur-en-service-vers-2033-17-12",
+   "title": "French Tech : Otrera vise un premier réacteur en service vers 2033 - 17/12",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcDZLWThuSXlDS01mdmMzYWRfY2VSMFUtQUs3RDdMWlJiRFI2cVlrV1oxUWc0cEQyeUhnQ2ZSQS1VS3dIVkxjUUxmcXlqdkZwWTFGR0FnakFHZjFUWFVfREFISHNEQTdoQmRPbzRVVEZ0cDVjQ0NKUlVpTUFMWFo0V1hCbkNZdFVVd1Z3U3Y0dEFBcnFTNG9iek96UzZqbnFFSnBPeVBVNW92eWZ2di1iUEFJYXViaERIMlZndVJ1NW5LT2tScUdCYQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Orange Actualités"
+   ],
+   "articles": [
+    {
+     "source": "Orange Actualités",
+     "title": "French Tech : Otrera vise un premier réacteur en service vers 2033 - 17/12",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcDZLWThuSXlDS01mdmMzYWRfY2VSMFUtQUs3RDdMWlJiRFI2cVlrV1oxUWc0cEQyeUhnQ2ZSQS1VS3dIVkxjUUxmcXlqdkZwWTFGR0FnakFHZjFUWFVfREFISHNEQTdoQmRPbzRVVEZ0cDVjQ0NKUlVpTUFMWFo0V1hCbkNZdFVVd1Z3U3Y0dEFBcnFTNG9iek96UzZqbnFFSnBPeVBVNW92eWZ2di1iUEFJYXViaERIMlZndVJ1NW5LT2tScUdCYQ?oc=5"
+    }
+   ],
+   "date": "2026-12-17T07:42:56.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 5.9
   },
   {
    "id": "ils-sont-sur-le-palier-prets-a-partir-ces-entrepreneurs-de-la-tech-qui-envisagen",
@@ -758,27 +670,34 @@
    "categories": [
     "Talents & nominations"
    ],
-   "score": 5.9
+   "score": 5.7
   },
   {
-   "id": "herault-tassadit-quivy-french-tech-mediterranee-passe-au-shaker-a-id",
-   "title": "Hérault - Tassadit Quivy (French Tech Méditerranée) passe au Shaker à ID",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUJEdU9nbHRYTmhlX2thUzhCRTV5UTczTjl2SEVSUU1yWlZVOW5CajRiR1hmQTdWWUFWdVg5RDV5QmZMdGtSb3FhU0JqV0t3YUhMN1pmSUd5UVFTYnc1WUI3V1A1TDB6aHdfLU9FUHNUdi1JTTZya09GSjU3aWw3Z2ZEQ2xiWjFkakp2MGZrV2dSVTZ5RXV6Nldn?oc=5",
-   "summary": "",
+   "id": "export-2027-comment-la-tech-francaise-peut-choisir-ses-marches",
+   "title": "Export 2027, comment la tech française peut choisir ses marchés",
+   "url": "https://www.frenchweb.fr/export-2027-comment-la-tech-francaise-peut-choisir-ses-marches/900000125?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "summary": "Où engager ses moyens quand plusieurs pays paraissent prometteurs ? Pour les PME et ETI de la tech, la réponse dépend autant des conditions d’accès au marché que du potentiel de la demande. Business France fait évoluer ses agendas sectoriels en Boussoles Export pour aider les entreprises à faire ce choix avant de bâtir leur programme de prospection.",
+   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/560f788ebb0caf5cf564ee39793a28401aceec5e5a5b52637fa6e725363d48c3.png",
    "sources": [
-    "La Lettre M"
+    "FrenchWeb"
    ],
    "articles": [
     {
-     "source": "La Lettre M",
-     "title": "Hérault - Tassadit Quivy (French Tech Méditerranée) passe au Shaker à ID",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUJEdU9nbHRYTmhlX2thUzhCRTV5UTczTjl2SEVSUU1yWlZVOW5CajRiR1hmQTdWWUFWdVg5RDV5QmZMdGtSb3FhU0JqV0t3YUhMN1pmSUd5UVFTYnc1WUI3V1A1TDB6aHdfLU9FUHNUdi1JTTZya09GSjU3aWw3Z2ZEQ2xiWjFkakp2MGZrV2dSVTZ5RXV6Nldn?oc=5"
+     "source": "FrenchWeb",
+     "title": "Export 2027, comment la tech française peut choisir ses marchés",
+     "url": "https://www.frenchweb.fr/export-2027-comment-la-tech-francaise-peut-choisir-ses-marches/900000125?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
     }
    ],
-   "date": "2026-12-16T21:26:56.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
+   "brief": {
+    "essentiel": "Où engager ses moyens quand plusieurs pays paraissent prometteurs ?",
+    "points": [
+     "Pour les PME et ETI de la tech, la réponse dépend autant des conditions d’accès au marché que du potentiel de la demande.",
+     "Business France fait évoluer ses agendas sectoriels en Boussoles Export pour aider les entreprises à faire ce choix avant de bâtir leur programme de prospection."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-17T12:56:59.000Z",
+   "categories": [],
    "score": 5.3
   },
   {
@@ -845,69 +764,6 @@
    "score": 5
   },
   {
-   "id": "etat-et-industrie-la-souverainete-ne-se-marchande-pas",
-   "title": "Etat et industrie : la souveraineté ne se marchande pas",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRHY3MXVabHBWZVpURlZEY2lFbkt5ZlRYM3ZPaXZkWlRIeHBWSndTSWFzV3FMM2tJSUswaWVid2V3U0l4MG8yVjZPbUFGT2o1WWxNOGU0eXFFcUpLLVhnUVlkdkt5LVZCQ3oxNFdOUlFWMGNNRncyazJacHBraGVTaFh6VFU4a2ZXYUYxNjVET2NTSllRVmlUcVBvdGhyNEtNWnpOck9CNWp3LU8yTjZV?oc=5",
-   "summary": "",
-   "sources": [
-    "FrontPopulaire.fr"
-   ],
-   "articles": [
-    {
-     "source": "FrontPopulaire.fr",
-     "title": "Etat et industrie : la souveraineté ne se marchande pas",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRHY3MXVabHBWZVpURlZEY2lFbkt5ZlRYM3ZPaXZkWlRIeHBWSndTSWFzV3FMM2tJSUswaWVid2V3U0l4MG8yVjZPbUFGT2o1WWxNOGU0eXFFcUpLLVhnUVlkdkt5LVZCQ3oxNFdOUlFWMGNNRncyazJacHBraGVTaFh6VFU4a2ZXYUYxNjVET2NTSllRVmlUcVBvdGhyNEtNWnpOck9CNWp3LU8yTjZV?oc=5"
-    }
-   ],
-   "date": "2026-12-17T05:26:47.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
-   "score": 5
-  },
-  {
-   "id": "mistral-5-0-flash-vs-glm-5-5-glm-5-4-est-le-vrai-test",
-   "title": "Mistral 5.0 Flash vs GLM 5.5 : GLM 5.4 est le vrai test",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZUEZKZmdsd3Y2ZlhEZUNZY01keldUWF9vT1VDUlJPQXVBeGl0dDNEc1BiMk5DdEUwZ2JDV1JnVDJZNmFmX3habEZRdnBXT0FZbloyNHdMWTM4eVVSUXhvTHNGZUJtTXMxZkZQN3F3NA?oc=5",
-   "summary": "",
-   "sources": [
-    "OrcaRouter"
-   ],
-   "articles": [
-    {
-     "source": "OrcaRouter",
-     "title": "Mistral 5.0 Flash vs GLM 5.5 : GLM 5.4 est le vrai test",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZUEZKZmdsd3Y2ZlhEZUNZY01keldUWF9vT1VDUlJPQXVBeGl0dDNEc1BiMk5DdEUwZ2JDV1JnVDJZNmFmX3habEZRdnBXT0FZbloyNHdMWTM4eVVSUXhvTHNGZUJtTXMxZkZQN3F3NA?oc=5"
-    }
-   ],
-   "date": "2026-12-17T17:40:40.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 5
-  },
-  {
-   "id": "mistral-5-0-flash-vs-claude-opus-5-5-le-prix-contre-la-preuve",
-   "title": "Mistral 5.0 Flash vs Claude Opus 5.5 : le prix contre la preuve",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YWFVjYWhFTlAtMWdONmhaeVdNdVVscTBmNndrYlZ2ejZQVnMzRUszVGZGSXhFN1AtSHBNUEpPVzZSOXN4ZF9yQlpncndUWHZ1VG9YODFNVGIzUW9qYUpPQmExNURVbl9yZkVSYjRCQXFSMW1qelFEbzdB?oc=5",
-   "summary": "",
-   "sources": [
-    "OrcaRouter"
-   ],
-   "articles": [
-    {
-     "source": "OrcaRouter",
-     "title": "Mistral 5.0 Flash vs Claude Opus 5.5 : le prix contre la preuve",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YWFVjYWhFTlAtMWdONmhaeVdNdVVscTBmNndrYlZ2ejZQVnMzRUszVGZGSXhFN1AtSHBNUEpPVzZSOXN4ZF9yQlpncndUWHZ1VG9YODFNVGIzUW9qYUpPQmExNURVbl9yZkVSYjRCQXFSMW1qelFEbzdB?oc=5"
-    }
-   ],
-   "date": "2026-12-17T16:41:29.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 5
-  },
-  {
    "id": "pyrenees-orientales-une-levee-de-fonds-de-10-2-millions-d-euros-pour-la-start-up",
    "title": "Pyrénées-Orientales : une levée de fonds de 10,2 millions d’euros pour la start-up Korben",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQbE9MMExhTVhCcUJXQVhSVmlSa0RLUnNxRFhSZW12Z2Y4Z3dOa0ppUnFUT05wYkdreHZwZGtfeXAteEZIeXlTdUVuR2tUdXFlTFNjcVRIVk55WllnOWt5X3RhTDczcHFtc2Juc1lLeVBwVXBfODU0OWljRkt0ZnI3WVI3OUVCUjZOSlkwLWdBSElUNmpXWVU3N3M5NG1hVlBLQ3gzdWdZbGtUV2M5dzVrQWdkNkJKczlrZ1FkXzQzcExjcUpiTGgybE5TRlRqMWNCZDFlSldYTEpJb2VkUnRnakNiX2w3SF9pVEtCMmZ6cEZvckZ0cXVKWEhlZ2MzRHZVZi1WcVItUTE?oc=5",
@@ -959,25 +815,46 @@
    "score": 5
   },
   {
-   "id": "ia-locale-sans-abonnement-mistral-et-nvidia-lachent-nemochonk-sur-bittorrent",
-   "title": "IA locale sans abonnement : Mistral et Nvidia lâchent NemoChonk sur BitTorrent",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOEpqR3M2MnZiM1diRDFjUHg2aFFodWRsOGQ5Uk1jY1pKeFBYZGtyUEFmTmZldkVpc1JPbXpBdWZ6bU80bzFoTGJRTHNKVFhuNGxRSmg1VUtiWEtDTzRTeklSajF6dHJmWllhb3AxM3ZIVFhGT1VaRnY4cDNZMFRHeUl1V3hvaV8yT2FGSHlYVl91S2x6UnJIRml5aGFwRTFJMVBBMkpfRGF1eXdQd01tYXVBOFFhcHFWQlliVTNfUlBGYVljSmQ0QlZqa3hwVU5qTG5tVG1yVmVXZUV5aGVPQURsMA?oc=5",
+   "id": "etat-et-industrie-la-souverainete-ne-se-marchande-pas",
+   "title": "Etat et industrie : la souveraineté ne se marchande pas",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRHY3MXVabHBWZVpURlZEY2lFbkt5ZlRYM3ZPaXZkWlRIeHBWSndTSWFzV3FMM2tJSUswaWVid2V3U0l4MG8yVjZPbUFGT2o1WWxNOGU0eXFFcUpLLVhnUVlkdkt5LVZCQ3oxNFdOUlFWMGNNRncyazJacHBraGVTaFh6VFU4a2ZXYUYxNjVET2NTSllRVmlUcVBvdGhyNEtNWnpOck9CNWp3LU8yTjZV?oc=5",
    "summary": "",
    "sources": [
-    "Frandroid"
+    "FrontPopulaire.fr"
    ],
    "articles": [
     {
-     "source": "Frandroid",
-     "title": "IA locale sans abonnement : Mistral et Nvidia lâchent NemoChonk sur BitTorrent",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOEpqR3M2MnZiM1diRDFjUHg2aFFodWRsOGQ5Uk1jY1pKeFBYZGtyUEFmTmZldkVpc1JPbXpBdWZ6bU80bzFoTGJRTHNKVFhuNGxRSmg1VUtiWEtDTzRTeklSajF6dHJmWllhb3AxM3ZIVFhGT1VaRnY4cDNZMFRHeUl1V3hvaV8yT2FGSHlYVl91S2x6UnJIRml5aGFwRTFJMVBBMkpfRGF1eXdQd01tYXVBOFFhcHFWQlliVTNfUlBGYVljSmQ0QlZqa3hwVU5qTG5tVG1yVmVXZUV5aGVPQURsMA?oc=5"
+     "source": "FrontPopulaire.fr",
+     "title": "Etat et industrie : la souveraineté ne se marchande pas",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRHY3MXVabHBWZVpURlZEY2lFbkt5ZlRYM3ZPaXZkWlRIeHBWSndTSWFzV3FMM2tJSUswaWVid2V3U0l4MG8yVjZPbUFGT2o1WWxNOGU0eXFFcUpLLVhnUVlkdkt5LVZCQ3oxNFdOUlFWMGNNRncyazJacHBraGVTaFh6VFU4a2ZXYUYxNjVET2NTSllRVmlUcVBvdGhyNEtNWnpOck9CNWp3LU8yTjZV?oc=5"
     }
    ],
-   "date": "2026-12-17T16:40:50.000Z",
+   "date": "2026-12-17T05:26:47.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 4.7
+  },
+  {
+   "id": "mistral-5-nano-vs-lfm2-5-2-6b-base-modele-de-chat-ou-modele-de-base",
+   "title": "Mistral 5 Nano vs LFM2.5 2.6B Base : modèle de chat ou modèle de base ?",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01ODJ4N09pblF6cG04c3Q4R3Ffc1JKM3R4M2hjdFZ5RWZab1dCNXlqamw1MVdqOS1KVV9jRXJQNGRyZUxhRXFjN2pKLTh4OTRFbG9remdnY0tvN2tUZXpEZHdfODAybXd0ZzN4VWZXNXNzeGNVZXVJ?oc=5",
+   "summary": "",
+   "sources": [
+    "OrcaRouter"
+   ],
+   "articles": [
+    {
+     "source": "OrcaRouter",
+     "title": "Mistral 5 Nano vs LFM2.5 2.6B Base : modèle de chat ou modèle de base ?",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01ODJ4N09pblF6cG04c3Q4R3Ffc1JKM3R4M2hjdFZ5RWZab1dCNXlqamw1MVdqOS1KVV9jRXJQNGRyZUxhRXFjN2pKLTh4OTRFbG9remdnY0tvN2tUZXpEZHdfODAybXd0ZzN4VWZXNXNzeGNVZXVJ?oc=5"
+    }
+   ],
+   "date": "2026-12-17T17:01:47.000Z",
    "categories": [
     "IA"
    ],
-   "score": 4.9
+   "score": 4.7
   },
   {
    "id": "mistral-5-nano-vs-lfm3-1-7b-base-8-contre-12-par-mois",
@@ -998,135 +875,70 @@
    "categories": [
     "IA"
    ],
-   "score": 4.9
+   "score": 4.7
   },
   {
-   "id": "joe-ai-decouvrez-les-coulisses-de-la-startup",
-   "title": "JOE AI : découvrez les coulisses de la startup",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jTUZKTW1WRFV4dnpWc0tQaEtBU1VBMnhucEFLWUZOQzZWc0tmNFQyU0dId1hGVjEyNk5XUHpGZTBQQkNFaXo1dmdIVDlxS3VlM0hxYkU4NkhBLTZhYWdNeGh3dVlpTUZQTy1B?oc=5",
+   "id": "mistral-5-nano-vs-qwen3-8-27b-16-fois-moins-cher-non-prouve",
+   "title": "Mistral 5 Nano vs Qwen3.8-27B : 16 fois moins cher, non prouvé",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oQTNEdk5MR01iUU5nVGZ3dVVPNmtsLXlJY09ZMFVwM3pwalA2RnVidTFwdWRiLUE4Z2pTdi1mczNSUzFhWjJwV05MMlpZdW1oTTFmYWpBZF95Z2dRVFJQaEhYbXE4S3VBbUZzbQ?oc=5",
    "summary": "",
    "sources": [
-    "J'aime les Startups"
+    "OrcaRouter"
    ],
    "articles": [
     {
-     "source": "J'aime les Startups",
-     "title": "JOE AI : découvrez les coulisses de la startup",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jTUZKTW1WRFV4dnpWc0tQaEtBU1VBMnhucEFLWUZOQzZWc0tmNFQyU0dId1hGVjEyNk5XUHpGZTBQQkNFaXo1dmdIVDlxS3VlM0hxYkU4NkhBLTZhYWdNeGh3dVlpTUZQTy1B?oc=5"
+     "source": "OrcaRouter",
+     "title": "Mistral 5 Nano vs Qwen3.8-27B : 16 fois moins cher, non prouvé",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oQTNEdk5MR01iUU5nVGZ3dVVPNmtsLXlJY09ZMFVwM3pwalA2RnVidTFwdWRiLUE4Z2pTdi1mczNSUzFhWjJwV05MMlpZdW1oTTFmYWpBZF95Z2dRVFJQaEhYbXE4S3VBbUZzbQ?oc=5"
     }
    ],
-   "date": "2026-12-17T15:00:38.000Z",
+   "date": "2026-12-17T17:00:52.000Z",
    "categories": [
     "IA"
    ],
-   "score": 4.8
+   "score": 4.7
   },
   {
-   "id": "avec-le-soutien-de-kima-et-motier-ventures-une-ancienne-de-spacex-veut-industria",
-   "title": "Avec le soutien de KIMA et MOTIER VENTURES, une ancienne de SPACEX veut industrialiser l’exploration du système solaire",
-   "url": "https://www.frenchweb.fr/avec-le-soutien-de-kima-et-motier-ventures-une-ancienne-de-spacex-veut-industrialiser-l-exploration-du-systeme-solaire/900000124?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Accès réservé — consultez les conditions sur FrenchWeb Soutenue par KIMA et MOTIER VENTURES, LORE SPACE veut facturer le transport vers Mars au kilogramme et le retour des données au gigaoctet.",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/0a8d89ba85e13b8c3c269ed1d35f0e298f6d39e1d4f7db960c70ebc3c412284b.webp",
-   "sources": [
-    "FrenchWeb"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "Avec le soutien de KIMA et MOTIER VENTURES, une ancienne de SPACEX veut industrialiser l’exploration du système solaire",
-     "url": "https://www.frenchweb.fr/avec-le-soutien-de-kima-et-motier-ventures-une-ancienne-de-spacex-veut-industrialiser-l-exploration-du-systeme-solaire/900000124?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-    }
-   ],
-   "brief": {
-    "essentiel": "Accès réservé — consultez les conditions sur FrenchWeb Soutenue par KIMA et MOTIER VENTURES, LORE SPACE veut facturer le transport vers Mars au kilogramme et le retour des données au gigaoctet.",
-    "points": [],
-    "facts": []
-   },
-   "date": "2026-12-17T09:06:03.000Z",
-   "categories": [],
-   "score": 4.3
-  },
-  {
-   "id": "avec-startups-for-europe-la-tech-europeenne-veut-unifier-ses-forces-pour-peser-d",
-   "title": "Avec «Startups for Europe», la tech européenne veut unifier ses forces pour peser dans les débats à Bruxelles",
-   "url": "https://www.maddyness.com/2026/12/17/avec-startups-for-europe-la-tech-europeenne-veut-unifier-ses-forces-pour-peser-dans-les-debats-a-bruxelles/",
+   "id": "mistral-5-nano-vs-minicpm5-2b-un-moe-de-95b-face-au-leader-de-la-categorie-2b",
+   "title": "Mistral 5 Nano vs MiniCPM5 2B : un MoE de 95B face au leader de la catégorie 2B",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zNXY2UGlKTDlNNTlRVEE4dUhwU2hNWmdrdWZLdmRFclJMa29DNWFlZll6SFhadnhiV3psVGZYalQ0dll0TjJ3N0ZCYjV1M0plWWhTdXl1YjhveFkwajJxWjhGTHB4X0x4VElKNUlYSXU?oc=5",
    "summary": "",
    "sources": [
-    "Maddyness"
+    "OrcaRouter"
    ],
    "articles": [
     {
-     "source": "Maddyness",
-     "title": "Avec «Startups for Europe», la tech européenne veut unifier ses forces pour peser dans les débats à Bruxelles",
-     "url": "https://www.maddyness.com/2026/12/17/avec-startups-for-europe-la-tech-europeenne-veut-unifier-ses-forces-pour-peser-dans-les-debats-a-bruxelles/"
+     "source": "OrcaRouter",
+     "title": "Mistral 5 Nano vs MiniCPM5 2B : un MoE de 95B face au leader de la catégorie 2B",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zNXY2UGlKTDlNNTlRVEE4dUhwU2hNWmdrdWZLdmRFclJMa29DNWFlZll6SFhadnhiV3psVGZYalQ0dll0TjJ3N0ZCYjV1M0plWWhTdXl1YjhveFkwajJxWjhGTHB4X0x4VElKNUlYSXU?oc=5"
     }
    ],
-   "date": "2026-12-17T07:00:54.000Z",
-   "categories": [],
-   "score": 4.2
-  },
-  {
-   "id": "assurance-face-a-l-essor-de-l-ia-la-start-up-talent-safe-parie-sur-le-futur-du-t",
-   "title": "Assurance : face à l'essor de l'IA, la start-up Talent Safe parie sur le « futur du travail »",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTl9UYkNFSGllV1ZyM2I0bjduNGxUY25fS1pSdFAyaTdpZGpiX3pPREFPdzJDYm5KZDduYkNxdnh2RDl4dy1WbHRyMWQydVZ4YTdrcU1qcm1rV0FJOUY1SFZKRm1yZC0yUUc5LXhVUU4tanRZRkZRbFJSRnB1Sk50U3R4UTVPaTJTU2xIQlNDWTBORWpKOUZIbTZBcW9TYzFtWFF0MFVVczdjNDhzNWp5ZE8xNUE4Qmlhd0JrdVFGTk5VLWZfVFJPa2V5Y25uSTNWSHFWbWtfMkFSVUREZDdzenZIcXdvV2c?oc=5",
-   "summary": "",
-   "sources": [
-    "Les Echos"
-   ],
-   "articles": [
-    {
-     "source": "Les Echos",
-     "title": "Assurance : face à l'essor de l'IA, la start-up Talent Safe parie sur le « futur du travail »",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTl9UYkNFSGllV1ZyM2I0bjduNGxUY25fS1pSdFAyaTdpZGpiX3pPREFPdzJDYm5KZDduYkNxdnh2RDl4dy1WbHRyMWQydVZ4YTdrcU1qcm1rV0FJOUY1SFZKRm1yZC0yUUc5LXhVUU4tanRZRkZRbFJSRnB1Sk50U3R4UTVPaTJTU2xIQlNDWTBORWpKOUZIbTZBcW9TYzFtWFF0MFVVczdjNDhzNWp5ZE8xNUE4Qmlhd0JrdVFGTk5VLWZfVFJPa2V5Y25uSTNWSHFWbWtfMkFSVUREZDdzenZIcXdvV2c?oc=5"
-    }
-   ],
-   "date": "2026-12-17T08:20:05.000Z",
+   "date": "2026-12-17T17:04:30.000Z",
    "categories": [
     "IA"
    ],
-   "score": 4.2
+   "score": 4.7
   },
   {
-   "id": "il-accroche-une-immense-licorne-gonflable-sur-le-toit-de-sa-voiture-pour-aller-a",
-   "title": "Il accroche une immense licorne gonflable sur le toit de sa voiture pour aller à la plage, les gendarmes l'arrêtent et lui infligent 68 euros d'amende",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOMm5hWnBybG5USlUzLXVWZnlYaVhOc045Y1l5OEFtNExrTFJtQWtmb0U5WnVaR05MZi1GQ0ZiVjF6aUZNdldYN1Aza1RpZXFXdkhLQ2dMcjNFTmNkSndCWTNWcTlkRGowSmt6Mk5uamNTeHVYMnhKZkVvclBZUVNmMEstTDI0WjhmbnhlOEdIYlJ0OURjamM3RFJqN203dWVROFhLYTI5dEFXMWpUVXV1UGl5UFdBcHFRbVNKdkdXY25vNkdVQUI0U3FwaE40LUo4cDY4aVM1eF80NTMxR05oYlZ4dzZ1ZDZxZm5pR0p3a1pBQnBLZDlBLWt4N1o5TTdNUldVVzJuaEgyRWVGc1RzV1lVZE5hOTJI?oc=5",
+   "id": "mistral-5-est-enfin-disponible-et-peut-tourner-sur-des-pc-gratuitement-voici-ses",
+   "title": "Mistral 5 est enfin disponible et peut tourner sur des PC gratuitement : voici ses performances",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOEpqR3M2MnZiM1diRDFjUHg2aFFodWRsOGQ5Uk1jY1pKeFBYZGtyUEFmTmZldkVpc1JPbXpBdWZ6bU80bzFoTGJRTHNKVFhuNGxRSmg1VUtiWEtDTzRTeklSajF6dHJmWllhb3AxM3ZIVFhGT1VaRnY4cDNZMFRHeUl1V3hvaV8yT2FGSHlYVl91S2x6UnJIRml5aGFwRTFJMVBBMkpfRGF1eXdQd01tYXVBOFFhcHFWQlliVTNfUlBGYVljSmQ0QlZqa3hwVU5qTG5tVG1yVmVXZUV5aGVPQURsMA?oc=5",
    "summary": "",
    "sources": [
-    "melty.fr"
+    "Frandroid"
    ],
    "articles": [
     {
-     "source": "melty.fr",
-     "title": "Il accroche une immense licorne gonflable sur le toit de sa voiture pour aller à la plage, les gendarmes l'arrêtent et lui infligent 68 euros d'amende",
-     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOMm5hWnBybG5USlUzLXVWZnlYaVhOc045Y1l5OEFtNExrTFJtQWtmb0U5WnVaR05MZi1GQ0ZiVjF6aUZNdldYN1Aza1RpZXFXdkhLQ2dMcjNFTmNkSndCWTNWcTlkRGowSmt6Mk5uamNTeHVYMnhKZkVvclBZUVNmMEstTDI0WjhmbnhlOEdIYlJ0OURjamM3RFJqN203dWVROFhLYTI5dEFXMWpUVXV1UGl5UFdBcHFRbVNKdkdXY25vNkdVQUI0U3FwaE40LUo4cDY4aVM1eF80NTMxR05oYlZ4dzZ1ZDZxZm5pR0p3a1pBQnBLZDlBLWt4N1o5TTdNUldVVzJuaEgyRWVGc1RzV1lVZE5hOTJI?oc=5"
+     "source": "Frandroid",
+     "title": "Mistral 5 est enfin disponible et peut tourner sur des PC gratuitement : voici ses performances",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOEpqR3M2MnZiM1diRDFjUHg2aFFodWRsOGQ5Uk1jY1pKeFBYZGtyUEFmTmZldkVpc1JPbXpBdWZ6bU80bzFoTGJRTHNKVFhuNGxRSmg1VUtiWEtDTzRTeklSajF6dHJmWllhb3AxM3ZIVFhGT1VaRnY4cDNZMFRHeUl1V3hvaV8yT2FGSHlYVl91S2x6UnJIRml5aGFwRTFJMVBBMkpfRGF1eXdQd01tYXVBOFFhcHFWQlliVTNfUlBGYVljSmQ0QlZqa3hwVU5qTG5tVG1yVmVXZUV5aGVPQURsMA?oc=5"
     }
    ],
-   "date": "2026-12-16T20:00:42.000Z",
+   "date": "2026-12-17T15:27:00.000Z",
    "categories": [
-    "Licornes & scale-ups"
+    "IA"
    ],
-   "score": 4.2
-  },
-  {
-   "id": "lalie-la-licorne-a-la-comedie-st-michel-2027-billetterie",
-   "title": "Lalie la Licorne à la Comédie St-Michel 2027 | billetterie",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRkVZUV9ONTRqcXVGSTBha1hnb0x2Mm5sMVBSSnptVFE4dEZrWHg2WlBpNFR2d1d0b3JOR2tRRV9iQVliRUN1SUI1RWxRcWNsV0tFVi1YbkU4MUtIUXpwbW5IR0c4dkN3YkZyem5VeUFGUTBRSWx6aUxXOWEzMk9qcmFFRGVuelBHZ3YzeGZIbVN4V1ozQkpZakEzd1dmcGRkTXdIVg?oc=5",
-   "summary": "",
-   "sources": [
-    "jds.fr"
-   ],
-   "articles": [
-    {
-     "source": "jds.fr",
-     "title": "Lalie la Licorne à la Comédie St-Michel 2027 | billetterie",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRkVZUV9ONTRqcXVGSTBha1hnb0x2Mm5sMVBSSnptVFE4dEZrWHg2WlBpNFR2d1d0b3JOR2tRRV9iQVliRUN1SUI1RWxRcWNsV0tFVi1YbkU4MUtIUXpwbW5IR0c4dkN3YkZyem5VeUFGUTBRSWx6aUxXOWEzMk9qcmFFRGVuelBHZ3YzeGZIbVN4V1ozQkpZakEzd1dmcGRkTXdIVg?oc=5"
-    }
-   ],
-   "date": "2026-12-16T19:44:50.000Z",
-   "categories": [
-    "Licornes & scale-ups"
-   ],
-   "score": 4.1
+   "score": 4.5
   },
   {
    "id": "interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-emmanuel-macron-aura-une-de",
@@ -1158,21 +970,63 @@
    "score": 4
   },
   {
-   "id": "le-fabricant-de-drones-tekever-devient-la-nouvelle-licorne-du-portugal",
-   "title": "Le fabricant de drones Tekever devient la nouvelle licorne du Portugal",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRUpudW9zT0dkLVgtbTJROGFEZGRBUTlGTExCRmVBd1RLblp2MmFvbkp0Y25QUXhleGduZWJHSERlVjFDOGk3MVo3Zm1VZDBuWi1DVDhlTzZxYzVRZXllMGhDNkdMakI3eXBhWndyTTZYTGVkbWltWldSRkR0UFVYUDJaSUF4LUdiNmtqY1ptR0FxaDM1WFUxZ0xBUFhhWXVCbzB1X1gzeXBkcF9qWHdkcWRn?oc=5",
+   "id": "lalie-la-licorne-a-la-comedie-st-michel-2027-billetterie",
+   "title": "Lalie la Licorne à la Comédie St-Michel 2027 | billetterie",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRkVZUV9ONTRqcXVGSTBha1hnb0x2Mm5sMVBSSnptVFE4dEZrWHg2WlBpNFR2d1d0b3JOR2tRRV9iQVliRUN1SUI1RWxRcWNsV0tFVi1YbkU4MUtIUXpwbW5IR0c4dkN3YkZyem5VeUFGUTBRSWx6aUxXOWEzMk9qcmFFRGVuelBHZ3YzeGZIbVN4V1ozQkpZakEzd1dmcGRkTXdIVg?oc=5",
    "summary": "",
    "sources": [
-    "Portugal Resident"
+    "jds.fr"
    ],
    "articles": [
     {
-     "source": "Portugal Resident",
-     "title": "Le fabricant de drones Tekever devient la nouvelle licorne du Portugal",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRUpudW9zT0dkLVgtbTJROGFEZGRBUTlGTExCRmVBd1RLblp2MmFvbkp0Y25QUXhleGduZWJHSERlVjFDOGk3MVo3Zm1VZDBuWi1DVDhlTzZxYzVRZXllMGhDNkdMakI3eXBhWndyTTZYTGVkbWltWldSRkR0UFVYUDJaSUF4LUdiNmtqY1ptR0FxaDM1WFUxZ0xBUFhhWXVCbzB1X1gzeXBkcF9qWHdkcWRn?oc=5"
+     "source": "jds.fr",
+     "title": "Lalie la Licorne à la Comédie St-Michel 2027 | billetterie",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRkVZUV9ONTRqcXVGSTBha1hnb0x2Mm5sMVBSSnptVFE4dEZrWHg2WlBpNFR2d1d0b3JOR2tRRV9iQVliRUN1SUI1RWxRcWNsV0tFVi1YbkU4MUtIUXpwbW5IR0c4dkN3YkZyem5VeUFGUTBRSWx6aUxXOWEzMk9qcmFFRGVuelBHZ3YzeGZIbVN4V1ozQkpZakEzd1dmcGRkTXdIVg?oc=5"
     }
    ],
-   "date": "2026-12-16T13:44:13.000Z",
+   "date": "2026-12-16T19:44:50.000Z",
+   "categories": [
+    "Licornes & scale-ups"
+   ],
+   "score": 4
+  },
+  {
+   "id": "il-accroche-une-immense-licorne-gonflable-sur-le-toit-de-sa-voiture-pour-aller-a",
+   "title": "Il accroche une immense licorne gonflable sur le toit de sa voiture pour aller à la plage, les gendarmes l'arrêtent et lui infligent 68 euros d'amende",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOMm5hWnBybG5USlUzLXVWZnlYaVhOc045Y1l5OEFtNExrTFJtQWtmb0U5WnVaR05MZi1GQ0ZiVjF6aUZNdldYN1Aza1RpZXFXdkhLQ2dMcjNFTmNkSndCWTNWcTlkRGowSmt6Mk5uamNTeHVYMnhKZkVvclBZUVNmMEstTDI0WjhmbnhlOEdIYlJ0OURjamM3RFJqN203dWVROFhLYTI5dEFXMWpUVXV1UGl5UFdBcHFRbVNKdkdXY25vNkdVQUI0U3FwaE40LUo4cDY4aVM1eF80NTMxR05oYlZ4dzZ1ZDZxZm5pR0p3a1pBQnBLZDlBLWt4N1o5TTdNUldVVzJuaEgyRWVGc1RzV1lVZE5hOTJI?oc=5",
+   "summary": "",
+   "sources": [
+    "melty.fr"
+   ],
+   "articles": [
+    {
+     "source": "melty.fr",
+     "title": "Il accroche une immense licorne gonflable sur le toit de sa voiture pour aller à la plage, les gendarmes l'arrêtent et lui infligent 68 euros d'amende",
+     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOMm5hWnBybG5USlUzLXVWZnlYaVhOc045Y1l5OEFtNExrTFJtQWtmb0U5WnVaR05MZi1GQ0ZiVjF6aUZNdldYN1Aza1RpZXFXdkhLQ2dMcjNFTmNkSndCWTNWcTlkRGowSmt6Mk5uamNTeHVYMnhKZkVvclBZUVNmMEstTDI0WjhmbnhlOEdIYlJ0OURjamM3RFJqN203dWVROFhLYTI5dEFXMWpUVXV1UGl5UFdBcHFRbVNKdkdXY25vNkdVQUI0U3FwaE40LUo4cDY4aVM1eF80NTMxR05oYlZ4dzZ1ZDZxZm5pR0p3a1pBQnBLZDlBLWt4N1o5TTdNUldVVzJuaEgyRWVGc1RzV1lVZE5hOTJI?oc=5"
+    }
+   ],
+   "date": "2026-12-16T20:00:42.000Z",
+   "categories": [
+    "Licornes & scale-ups"
+   ],
+   "score": 4
+  },
+  {
+   "id": "eqt-ouvre-scaleup-europe-aux-particuliers",
+   "title": "EQT ouvre Scaleup Europe aux particuliers",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaGUxSEhHczNxZTRBMTN4RlJlVk5fcTZoZVhKaVlSUTNjMDRUeXlEZ3VkSXNpbU9VNjdpN2pMdG0tc1ViaGhjYi12NXIyMFFrbTlodU45S0dyUzN4SXhLMnpFQ2F1b0JQY3IzUEpmYm9TSUlFZ09SYWpjdk9pQWZMNFdMRTlOazd3N051VHloTHZrcUVseER6akV1dWt2UQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "EQT ouvre Scaleup Europe aux particuliers",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaGUxSEhHczNxZTRBMTN4RlJlVk5fcTZoZVhKaVlSUTNjMDRUeXlEZ3VkSXNpbU9VNjdpN2pMdG0tc1ViaGhjYi12NXIyMFFrbTlodU45S0dyUzN4SXhLMnpFQ2F1b0JQY3IzUEpmYm9TSUlFZ09SYWpjdk9pQWZMNFdMRTlOazd3N051VHloTHZrcUVseER6akV1dWt2UQ?oc=5"
+    }
+   ],
+   "date": "2026-12-16T16:26:42.000Z",
    "categories": [
     "Licornes & scale-ups"
    ],
@@ -1207,6 +1061,71 @@
     "Politique & écosystème"
    ],
    "score": 4
+  },
+  {
+   "id": "avec-le-soutien-de-kima-et-motier-ventures-une-ancienne-de-spacex-veut-industria",
+   "title": "Avec le soutien de KIMA et MOTIER VENTURES, une ancienne de SPACEX veut industrialiser l’exploration du système solaire",
+   "url": "https://www.frenchweb.fr/avec-le-soutien-de-kima-et-motier-ventures-une-ancienne-de-spacex-veut-industrialiser-l-exploration-du-systeme-solaire/900000124?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "summary": "Accès réservé — consultez les conditions sur FrenchWeb Soutenue par KIMA et MOTIER VENTURES, LORE SPACE veut facturer le transport vers Mars au kilogramme et le retour des données au gigaoctet.",
+   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/0a8d89ba85e13b8c3c269ed1d35f0e298f6d39e1d4f7db960c70ebc3c412284b.webp",
+   "sources": [
+    "FrenchWeb"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb",
+     "title": "Avec le soutien de KIMA et MOTIER VENTURES, une ancienne de SPACEX veut industrialiser l’exploration du système solaire",
+     "url": "https://www.frenchweb.fr/avec-le-soutien-de-kima-et-motier-ventures-une-ancienne-de-spacex-veut-industrialiser-l-exploration-du-systeme-solaire/900000124?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+    }
+   ],
+   "brief": {
+    "essentiel": "Accès réservé — consultez les conditions sur FrenchWeb Soutenue par KIMA et MOTIER VENTURES, LORE SPACE veut facturer le transport vers Mars au kilogramme et le retour des données au gigaoctet.",
+    "points": [],
+    "facts": []
+   },
+   "date": "2026-12-17T09:06:03.000Z",
+   "categories": [],
+   "score": 4
+  },
+  {
+   "id": "assurance-face-a-l-essor-de-l-ia-la-start-up-talent-safe-parie-sur-le-futur-du-t",
+   "title": "Assurance : face à l'essor de l'IA, la start-up Talent Safe parie sur le « futur du travail »",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTl9UYkNFSGllV1ZyM2I0bjduNGxUY25fS1pSdFAyaTdpZGpiX3pPREFPdzJDYm5KZDduYkNxdnh2RDl4dy1WbHRyMWQydVZ4YTdrcU1qcm1rV0FJOUY1SFZKRm1yZC0yUUc5LXhVUU4tanRZRkZRbFJSRnB1Sk50U3R4UTVPaTJTU2xIQlNDWTBORWpKOUZIbTZBcW9TYzFtWFF0MFVVczdjNDhzNWp5ZE8xNUE4Qmlhd0JrdVFGTk5VLWZfVFJPa2V5Y25uSTNWSHFWbWtfMkFSVUREZDdzenZIcXdvV2c?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Assurance : face à l'essor de l'IA, la start-up Talent Safe parie sur le « futur du travail »",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTl9UYkNFSGllV1ZyM2I0bjduNGxUY25fS1pSdFAyaTdpZGpiX3pPREFPdzJDYm5KZDduYkNxdnh2RDl4dy1WbHRyMWQydVZ4YTdrcU1qcm1rV0FJOUY1SFZKRm1yZC0yUUc5LXhVUU4tanRZRkZRbFJSRnB1Sk50U3R4UTVPaTJTU2xIQlNDWTBORWpKOUZIbTZBcW9TYzFtWFF0MFVVczdjNDhzNWp5ZE8xNUE4Qmlhd0JrdVFGTk5VLWZfVFJPa2V5Y25uSTNWSHFWbWtfMkFSVUREZDdzenZIcXdvV2c?oc=5"
+    }
+   ],
+   "date": "2026-12-17T08:20:05.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.9
+  },
+  {
+   "id": "avec-startups-for-europe-la-tech-europeenne-veut-unifier-ses-forces-pour-peser-d",
+   "title": "Avec «Startups for Europe», la tech européenne veut unifier ses forces pour peser dans les débats à Bruxelles",
+   "url": "https://www.maddyness.com/2026/12/17/avec-startups-for-europe-la-tech-europeenne-veut-unifier-ses-forces-pour-peser-dans-les-debats-a-bruxelles/",
+   "summary": "",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "Avec «Startups for Europe», la tech européenne veut unifier ses forces pour peser dans les débats à Bruxelles",
+     "url": "https://www.maddyness.com/2026/12/17/avec-startups-for-europe-la-tech-europeenne-veut-unifier-ses-forces-pour-peser-dans-les-debats-a-bruxelles/"
+    }
+   ],
+   "date": "2026-12-17T07:00:54.000Z",
+   "categories": [],
+   "score": 3.8
   },
   {
    "id": "sandflow-lance-dust-9b-son-modele-de-fondation-pour-la-3d",
@@ -1247,65 +1166,6 @@
    "score": 3
   },
   {
-   "id": "feminiser-la-tech-ne-suffit-pas-encore-faut-il-permettre-aux-femmes-d-y-construi",
-   "title": "Féminiser la tech ne suffit pas : encore faut-il permettre aux femmes d’y construire leur carrière",
-   "url": "https://www.maddyness.com/2026/12/16/femmes-tech-evolution-carriere-entreprises/",
-   "summary": "",
-   "sources": [
-    "Maddyness"
-   ],
-   "articles": [
-    {
-     "source": "Maddyness",
-     "title": "Féminiser la tech ne suffit pas : encore faut-il permettre aux femmes d’y construire leur carrière",
-     "url": "https://www.maddyness.com/2026/12/16/femmes-tech-evolution-carriere-entreprises/"
-    }
-   ],
-   "date": "2026-12-16T08:00:37.000Z",
-   "categories": [],
-   "score": 3
-  },
-  {
-   "id": "levees-de-fonds-pourquoi-les-investisseurs-scrutent-de-plus-pres-le-risque-cyber",
-   "title": "Levées de fonds : pourquoi les investisseurs scrutent de plus près le risque cyber",
-   "url": "https://www.maddyness.com/2026/12/16/levees-de-fonds-pourquoi-les-investisseurs-scrutent-de-plus-pres-le-risque-cyber/",
-   "summary": "",
-   "sources": [
-    "Maddyness"
-   ],
-   "articles": [
-    {
-     "source": "Maddyness",
-     "title": "Levées de fonds : pourquoi les investisseurs scrutent de plus près le risque cyber",
-     "url": "https://www.maddyness.com/2026/12/16/levees-de-fonds-pourquoi-les-investisseurs-scrutent-de-plus-pres-le-risque-cyber/"
-    }
-   ],
-   "date": "2026-12-16T06:00:48.000Z",
-   "categories": [],
-   "score": 3
-  },
-  {
-   "id": "partenariat-avec-mistral-ai-centres-de-donnees-contenus-haineux-en-ligne-quelle-",
-   "title": "Partenariat avec Mistral AI, centres de données, contenus haineux en ligne… quelle stratégie numérique pour Monaco dans les années à venir ?",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNUGNnSmx5Wk9weTZwUV94WG54UU1hV051WmZXUVBHOGhmam9wUkgxU0dZODFLelFUWGdjZUtzUnRFWTdGWjg0MFRwLWhkWnNvdmdjVS1XYnpiSHVrYTBqU0pNYlJzb0pySkhkd1FUY1RldXM0UHdUVi1VR3RpckZKUFdFcTU3Y2QxYzlVcnp6czdLOVVVTUtYVDg2SHN6UDdnbTRVWklmV1A2UnpzR0EwVlZmaGVSXy1RZ2dCTS10aUdrRXRpVkhiMUlCeHJRTlJoVGs5QzgwZk9wS2RfWjRKREkxSGpmM09xX2lSMmlQbUVlZlcwaE5TREFiZ2Nta0ZKaXRvWkFDNkFldTRQa0pqd2kyallnc0I2SlE?oc=5",
-   "summary": "",
-   "sources": [
-    "Nice-Matin"
-   ],
-   "articles": [
-    {
-     "source": "Nice-Matin",
-     "title": "Partenariat avec Mistral AI, centres de données, contenus haineux en ligne… quelle stratégie numérique pour Monaco dans les années à venir ?",
-     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNUGNnSmx5Wk9weTZwUV94WG54UU1hV051WmZXUVBHOGhmam9wUkgxU0dZODFLelFUWGdjZUtzUnRFWTdGWjg0MFRwLWhkWnNvdmdjVS1XYnpiSHVrYTBqU0pNYlJzb0pySkhkd1FUY1RldXM0UHdUVi1VR3RpckZKUFdFcTU3Y2QxYzlVcnp6czdLOVVVTUtYVDg2SHN6UDdnbTRVWklmV1A2UnpzR0EwVlZmaGVSXy1RZ2dCTS10aUdrRXRpVkhiMUlCeHJRTlJoVGs5QzgwZk9wS2RfWjRKREkxSGpmM09xX2lSMmlQbUVlZlcwaE5TREFiZ2Nta0ZKaXRvWkFDNkFldTRQa0pqd2kyallnc0I2SlE?oc=5"
-    }
-   ],
-   "date": "2026-12-16T07:41:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3
-  },
-  {
    "id": "airbus-signale-65-failles-prioritaires-une-hausse-liee-a-l-ia",
    "title": "Airbus signale 65 failles prioritaires, une hausse liée à l'IA",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSDFKYVVCcXhKZnRrbHgyS1RSb1JPTDV3QkNPNElHQW9BRVQ5NU8zdV9uU0dGSHRRZ3Q2aHBtTkdrdGlTRHI5dUxWZkQ4NVhhRjJOM1VWcWxqd3lwZk1sU2xaWkpxRjVScXZ6NXJBRTNXQjE3Ui1kNm1vd1QwcUZGT0VDQlNfUDdXanp5Z19tbXBRVDNnejg0?oc=5",
@@ -1324,47 +1184,6 @@
    "categories": [
     "IA"
    ],
-   "score": 3
-  },
-  {
-   "id": "londres-veut-garder-la-main-sur-l-ia-frontiere-a-coups-de-bonnes-pratiques-volon",
-   "title": "Londres veut garder la main sur l’IA frontière… à coups de bonnes pratiques volontaires",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNUNGcjdFVWl0bFJUWVVvbkV5U3NhU3dQdC1wSHBqZ1FvQlB1SDYyRmJoMDd1Skt5ZlZ3TVBIcFNZeXpZMDZrTDlaNy1QV2FKTHJ3QXo4OUdOMkxpZ2FtSlk5VVU4eXEyUUlCMjlWOUx4bnZZN0dUclFhaThwUFJWU3RQM2lGdw?oc=5",
-   "summary": "",
-   "sources": [
-    "ITforBusiness.fr"
-   ],
-   "articles": [
-    {
-     "source": "ITforBusiness.fr",
-     "title": "Londres veut garder la main sur l’IA frontière… à coups de bonnes pratiques volontaires",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNUNGcjdFVWl0bFJUWVVvbkV5U3NhU3dQdC1wSHBqZ1FvQlB1SDYyRmJoMDd1Skt5ZlZ3TVBIcFNZeXpZMDZrTDlaNy1QV2FKTHJ3QXo4OUdOMkxpZ2FtSlk5VVU4eXEyUUlCMjlWOUx4bnZZN0dUclFhaThwUFJWU3RQM2lGdw?oc=5"
-    }
-   ],
-   "date": "2026-12-16T07:01:49.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3
-  },
-  {
-   "id": "impression-en-entreprise-comment-reprendre-la-main-sur-un-poste-de-depenses-sous",
-   "title": "Impression en entreprise : comment reprendre la main sur un poste de dépenses sous-estimé ?",
-   "url": "https://www.frenchweb.fr/impression-en-entreprise-comment-reprendre-la-main-sur-un-poste-de-depenses-sous-estime/900000122?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/80f891b1fdbbf83e025332606478de7fd8f7c46b4e9b78cd809de38e61ca9eac.png",
-   "sources": [
-    "FrenchWeb"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "Impression en entreprise : comment reprendre la main sur un poste de dépenses sous-estimé ?",
-     "url": "https://www.frenchweb.fr/impression-en-entreprise-comment-reprendre-la-main-sur-un-poste-de-depenses-sous-estime/900000122?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-    }
-   ],
-   "date": "2026-12-16T06:47:36.000Z",
-   "categories": [],
    "score": 3
   }
  ]
