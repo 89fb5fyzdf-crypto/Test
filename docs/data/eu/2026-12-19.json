@@ -1,11 +1,11 @@
 {
  "date": "2026-12-19",
- "generatedAt": "2026-12-19T14:28:10.499Z",
+ "generatedAt": "2026-12-19T20:25:59.820Z",
  "windowHours": 36,
  "counts": {
   "articles": 16,
-  "raw": 37,
-  "media": 10
+  "raw": 38,
+  "media": 13
  },
  "scope": "eu",
  "lang": "en",
@@ -13,7 +13,7 @@
   {
    "source": "City AM",
    "ok": true,
-   "items": 2
+   "items": 1
   },
   {
    "source": "EU-Startups",
@@ -22,8 +22,8 @@
   },
   {
    "source": "Financial Times",
-   "ok": true,
-   "items": 3
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "source": "Google News · Europe scaleup mega round billion",
@@ -33,17 +33,17 @@
   {
    "source": "Google News · European startup raises Series",
    "ok": true,
-   "items": 33
+   "items": 44
   },
   {
    "source": "Google News · European unicorn valuation",
    "ok": true,
-   "items": 2
+   "items": 3
   },
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 47
+   "items": 44
   },
   {
    "source": "Sifted",
@@ -58,7 +58,7 @@
   {
    "source": "Tech.eu (via Google News)",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "source": "TechCrunch Europe",
@@ -78,21 +78,34 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXlqQ1doSkc3djhYbkxKWm0wczl4NUFzY1daSHBUNERVbkJ4NGJ2TC0xYnlUYmlOODJyMzRfWEZOUG9BX2NiQzBNSWFPODRHaXU2UGdqelNiZEJwTnpwdU5pRUhnMFdDV0JLbjZDdkh4aVptbC1MeW5nVlY2NTh0bUZSOGR1a2pqUXo0RzhXbTFSblFfcnRMX2FzRTY4RWJCR0JxbHZVcFJ6SXpZOXdxZDROcDkyM2d5VGc?oc=5",
    "summary": "",
    "sources": [
-    "Tech.eu"
+    "Tech.eu",
+    "Pulse 2.0",
+    "n24.com.tr"
    ],
    "articles": [
     {
      "source": "Tech.eu",
      "title": "Monzo bags $500M, 1KOMMA5° takes EU to court, and meet Europe's new startup-led lobbying group",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXlqQ1doSkc3djhYbkxKWm0wczl4NUFzY1daSHBUNERVbkJ4NGJ2TC0xYnlUYmlOODJyMzRfWEZOUG9BX2NiQzBNSWFPODRHaXU2UGdqelNiZEJwTnpwdU5pRUhnMFdDV0JLbjZDdkh4aVptbC1MeW5nVlY2NTh0bUZSOGR1a2pqUXo0RzhXbTFSblFfcnRMX2FzRTY4RWJCR0JxbHZVcFJ6SXpZOXdxZDROcDkyM2d5VGc?oc=5"
+    },
+    {
+     "source": "Pulse 2.0",
+     "title": "Monzo Raises $500 Million At $9.4 Billion Valuation To Scale Across Europe And The UK",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV3FDVEFrX2ZzUXVES2RuaWRDVjRMZ3FjaVlXR19oUXR3VjhmcV9POEFqd1I0YUhQaW52Z1pTV0JWeWlrUzgyc1RHWFZtUEJnblB2cjNzUzVnR0NyX1pDNDdaanRPc2NMemdwaVVmNjVaMnNydUZvVnVoaG84RGJaQlN5b3lOR1I0NGRQM3ROQ1h3RWsxSTFjWG9RcHhRemxicVprYld3?oc=5"
+    },
+    {
+     "source": "n24.com.tr",
+     "title": "Monzo Secures $500 Million as European Tech Funding Tops €1.8B",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHlOd2JNZUN1TUpjLXFjZ29KcnRKRmp2b3Ntb1VNVTd3cnJ5SDRHd0YtYjF1ZVR3cEh4ekFKblN0YkhEaFdkMmhwV3A0THItZ0tKd1dYQ212YktMOXppN3IxVHhiLW55MExFb0Fib0lCaGRqQXc5UVhfZEJNSDcteF9RTktuYjhmMUlmX3h0Vm1JQXhfSzdTeHp4dXc?oc=5"
     }
    ],
    "date": "2026-12-18T15:19:19.000Z",
    "categories": [
     "Funding",
+    "Unicorns & scale-ups",
     "Policy & ecosystem"
    ],
-   "score": 19.1
+   "score": 27.9
   },
   {
    "id": "munich-based-defencetech-startup-ats-to-be-acquired-by-australia-s-eos-in-50-mil",
@@ -201,27 +214,39 @@
    "score": 16
   },
   {
-   "id": "nelson-advisors-uk-v-europe-healthtech-medtech-digital-health-and-health-ai-fund",
-   "title": "Nelson Advisors: UK v Europe - HealthTech, MedTech, Digital Health and Health AI funding rounds, strategic partnerships and exits in 2026 compared",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZFlIMWZ3bVpZWXRoOUxROGlEZmh6WGFMNmVvbGpkaWxDcmZRNW5sTWJGWGIxWEhfdGVfVjJtSzc0b205UjlEdDItMnd0QTZVM3hEWk5vYTRMSWw3bTFLa2V1bXlmdWMzdkFJMnpvVDdxNGNhTVZLenhpbkQ0N0hPdUxkRDYxSXFXbmtsYk1nbUc0YWdhMTkwdU5Bek9ZdWNUZ2cweGZ2UVpOYW43WWh4MUtPRlQ0NkJmQ0k5T09GaV8wLUtkbUp5X1gwMTlENzNaeV9B?oc=5",
+   "id": "india-joins-eu-s-93-5-billion-horizon-europe-programme-from-january-1-what-it-me",
+   "title": "India joins EU's €93.5-billion Horizon Europe programme from January 1: What it means for Indian universi",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOdzVsZGdyVFgxM3BaVkJhcjFPUHVlOXhVcUgzQktpQmlfRkpwajFPbmlvdWhMMGJkWkdPdi1mdzMwbXhhTXNJQjU1Nm9NU012TnRBTktuSXdNUFR1bHVGNUFOb0Z5eWljZVlBZm84anhqTEdtTzcxUUJwV2NIYVF3alp2ZmFEcmJHWjBSX3FyRE1CWnhzY2F4QTVUVlYtdUZuS21tbUtLUDlnRlpDZVdKNTFxalltcEQ4eFFjMjdOS2pXMEJKNmhLeDRSN2x6bmc1Q08yX0lWSFN2d3RvV1g2cWJRYmQ3XzVwZHVlb1gtS1FoVXJMSm1YeHhBa2JMWDRMazhRdHo5TlBJVUh3THRtbzNEeVlyQVJoOHRTVVRnVlZ2cEZMZTN0amp5bDdwOEhPdWFteEVXTUZiYXU3ZXfSAcMCQVVfeXFMTlRMRGF2Z2JjRXBHRmVPTjdURE16MnZPSEN0UExydWRDaDNXY1VwcjIwSGtkdkZ4TF8tVjdXTF9waGJGZjQ4Q3d2WTlhMFQ5c3VXNFBoQTNHN3FTSnZ3bHUteG5TWmI0SHM1MS1uMVgxZVFiYkRVVl9BRmxRRTJySVMxS1FLcERaRHVXRGprd3E5bDc2YWh4VE9zT01YNjVYeFRoQ0EweVF1LThIUFBrdUQ5cHl4ZXVybFRIemxmRU8zMkxXWWFLamw3QWMxUHl4R0FUdEg0eHRXT2cwSW1IaW1mbUtpa2g5cDlCTk1BTVljRU53d1pSYWlPY3pzZVRFNDhTSk40SzFYa3R0QmFoSDJhemZKVG5FYTRnb1NxQlpEcHB5X3ZxRDdwMU1fakExYXFTb1o1Zmctb0FfWEdOSmhpTXM?oc=5",
    "summary": "",
    "sources": [
-    "https://www.healthcare.digital/"
+    "The Times of India",
+    "NewsBytes",
+    "Indian Startup News"
    ],
    "articles": [
     {
-     "source": "https://www.healthcare.digital/",
-     "title": "Nelson Advisors: UK v Europe - HealthTech, MedTech, Digital Health and Health AI funding rounds, strategic partnerships and exits in 2026 compared",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZFlIMWZ3bVpZWXRoOUxROGlEZmh6WGFMNmVvbGpkaWxDcmZRNW5sTWJGWGIxWEhfdGVfVjJtSzc0b205UjlEdDItMnd0QTZVM3hEWk5vYTRMSWw3bTFLa2V1bXlmdWMzdkFJMnpvVDdxNGNhTVZLenhpbkQ0N0hPdUxkRDYxSXFXbmtsYk1nbUc0YWdhMTkwdU5Bek9ZdWNUZ2cweGZ2UVpOYW43WWh4MUtPRlQ0NkJmQ0k5T09GaV8wLUtkbUp5X1gwMTlENzNaeV9B?oc=5"
+     "source": "The Times of India",
+     "title": "India joins EU's €93.5-billion Horizon Europe programme from January 1: What it means for Indian universi",
+     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOdzVsZGdyVFgxM3BaVkJhcjFPUHVlOXhVcUgzQktpQmlfRkpwajFPbmlvdWhMMGJkWkdPdi1mdzMwbXhhTXNJQjU1Nm9NU012TnRBTktuSXdNUFR1bHVGNUFOb0Z5eWljZVlBZm84anhqTEdtTzcxUUJwV2NIYVF3alp2ZmFEcmJHWjBSX3FyRE1CWnhzY2F4QTVUVlYtdUZuS21tbUtLUDlnRlpDZVdKNTFxalltcEQ4eFFjMjdOS2pXMEJKNmhLeDRSN2x6bmc1Q08yX0lWSFN2d3RvV1g2cWJRYmQ3XzVwZHVlb1gtS1FoVXJMSm1YeHhBa2JMWDRMazhRdHo5TlBJVUh3THRtbzNEeVlyQVJoOHRTVVRnVlZ2cEZMZTN0amp5bDdwOEhPdWFteEVXTUZiYXU3ZXfSAcMCQVVfeXFMTlRMRGF2Z2JjRXBHRmVPTjdURE16MnZPSEN0UExydWRDaDNXY1VwcjIwSGtkdkZ4TF8tVjdXTF9waGJGZjQ4Q3d2WTlhMFQ5c3VXNFBoQTNHN3FTSnZ3bHUteG5TWmI0SHM1MS1uMVgxZVFiYkRVVl9BRmxRRTJySVMxS1FLcERaRHVXRGprd3E5bDc2YWh4VE9zT01YNjVYeFRoQ0EweVF1LThIUFBrdUQ5cHl4ZXVybFRIemxmRU8zMkxXWWFLamw3QWMxUHl4R0FUdEg0eHRXT2cwSW1IaW1mbUtpa2g5cDlCTk1BTVljRU53d1pSYWlPY3pzZVRFNDhTSk40SzFYa3R0QmFoSDJhemZKVG5FYTRnb1NxQlpEcHB5X3ZxRDdwMU1fakExYXFTb1o1Zmctb0FfWEdOSmhpTXM?oc=5"
+    },
+    {
+     "source": "NewsBytes",
+     "title": "India expected to join EU's Horizon Europe program in 2027",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPal91X2hjTWtQOUhFZTlRcmxKaE8zUTR4aXFKZ2E3RGdIU2hBNzhzZ1A3ZVF5Mk9CSlNwNDd3VGYtcFVsN2tLN0pXMS1SanpDdmMxT2xYX0lCZm1LdURXX1phQlJQMmNlVThUczJoYmRDWFRBdm96M3M1QksxbDRLa0NvbUZwMU5LZjRkVHJHUGR5aG85NVQtOHB1WDhELXBpQ1NWZENPSQ?oc=5"
+    },
+    {
+     "source": "Indian Startup News",
+     "title": "Indian toy brand Skillmatics raises Rs 600 crore to push deeper into the US, India and the UK",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWFItU3lTdHdaVWZaRXdYd2N6QmY4enBtOV9ua1RXWGNqaHU0X21PcHBhTFp1SjB5S3U5SW5qZjMzNGtfM0xvcjZ4aDI2eHlkYUVGcGFnR3kxN0VNVWRWYlRMbE9GbTBxNVhrckRjQkhZX1BVUy1xYV9ya2VxS29CNXlaWmlNWjZhR0ZkYVZUUFNjeFZfOFh2U2VzLXU5MUw4N21XU2R0M2w0T1JUR3NiN1pOV3pabndRcUVPSXpmSlNfRFhEaVdOc3JyamprM1B2VnMzbjFn0gHWAUFVX3lxTE9YUi1TeVN0d1pVZlpFd1h3Y3pCZjh6cG05X25rVFdYY2podTRfbU9wcGFMWnVKMHlLdTlJbmpmMzM0a18zTG9yNnhoMjZ4eWRhRUZwYWdHeTE3RU1VZFZiVExsT0ZtMHE1WGtyRGNCSFlfUFVTLXFhX3JrZXFLb0I1eVpaaU1aNmFHRmRhVlRQU2N4Vl84WHZTZXMtdTkxTDg3bVdTZHQzbDRPUlRHc2I3Wk5Xelpud1FxRU9JemZKU19EWERpV05zcnJqamszUHZWczNuMWc?oc=5"
     }
    ],
-   "date": "2026-12-18T06:29:12.000Z",
+   "date": "2026-12-19T05:15:00.000Z",
    "categories": [
     "Funding",
-    "M&A & IPOs",
-    "AI"
+    "Policy & ecosystem",
+    "People"
    ],
-   "score": 12
+   "score": 14.3
   },
   {
    "id": "yield-lab-europe-secures-50-million-to-fund-agritech-startups",
@@ -302,27 +327,26 @@
     "Funding",
     "AI"
    ],
-   "score": 10.2
+   "score": 10
   },
   {
-   "id": "peter-thiel-s-founders-fund-backs-london-ai-start-up-vertical",
-   "title": "Peter Thiel’s Founders Fund backs London AI start-up Vertical",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeUtJVmgyalloMjRCVFpKbTZKY0oyS19Gb2t3YXowNklRZFBIZ2pDWlkxMGo1cXozOGxPVTNQQlY4Vm9WemctWHJhelR1V2dWSzRtM3ZXRXllOTdPV2EzbkdsWVNhbXpleUtXY0lhbklhTm9UbXpBaFVqX1E0VFNhOWNNbw?oc=5",
+   "id": "yonder-raises-38-6m-to-fund-european-expansion",
+   "title": "Yonder raises £38.6m to fund European expansion",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81cUgtUFN6NE9LNEZCNEQ5RDgwNlFBeTkzY1FPMmdlcERMcnRTcmVUOGZ6SDU2eUZQWkM2d2dpVmxaUW9PYkY2aVFYaWlsT0U5WlFIOGtHdElPcW9hYVhFNUFhSTRKZGdOS0RaZ0JSRnNZRTdwLW45c3hzYTJlaFU?oc=5",
    "summary": "",
    "sources": [
-    "Business Matters"
+    "FinTech Futures"
    ],
    "articles": [
     {
-     "source": "Business Matters",
-     "title": "Peter Thiel’s Founders Fund backs London AI start-up Vertical",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeUtJVmgyalloMjRCVFpKbTZKY0oyS19Gb2t3YXowNklRZFBIZ2pDWlkxMGo1cXozOGxPVTNQQlY4Vm9WemctWHJhelR1V2dWSzRtM3ZXRXllOTdPV2EzbkdsWVNhbXpleUtXY0lhbklhTm9UbXpBaFVqX1E0VFNhOWNNbw?oc=5"
+     "source": "FinTech Futures",
+     "title": "Yonder raises £38.6m to fund European expansion",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81cUgtUFN6NE9LNEZCNEQ5RDgwNlFBeTkzY1FPMmdlcERMcnRTcmVUOGZ6SDU2eUZQWkM2d2dpVmxaUW9PYkY2aVFYaWlsT0U5WlFIOGtHdElPcW9hYVhFNUFhSTRKZGdOS0RaZ0JSRnNZRTdwLW45c3hzYTJlaFU?oc=5"
     }
    ],
-   "date": "2026-12-18T08:08:05.000Z",
+   "date": "2026-12-18T11:23:47.000Z",
    "categories": [
     "Funding",
-    "AI",
     "Policy & ecosystem"
    ],
    "score": 10
@@ -363,7 +387,7 @@
     "Funding",
     "AI"
    ],
-   "score": 8.1
+   "score": 8
   },
   {
    "id": "uk-startup-raises-2-4-million-for-ai-powered-solar-forecasting",
@@ -386,27 +410,6 @@
     "AI"
    ],
    "score": 8
-  },
-  {
-   "id": "indian-toy-brand-skillmatics-raises-rs-600-crore-to-push-deeper-into-the-us-indi",
-   "title": "Indian toy brand Skillmatics raises Rs 600 crore to push deeper into the US, India and the UK",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWFItU3lTdHdaVWZaRXdYd2N6QmY4enBtOV9ua1RXWGNqaHU0X21PcHBhTFp1SjB5S3U5SW5qZjMzNGtfM0xvcjZ4aDI2eHlkYUVGcGFnR3kxN0VNVWRWYlRMbE9GbTBxNVhrckRjQkhZX1BVUy1xYV9ya2VxS29CNXlaWmlNWjZhR0ZkYVZUUFNjeFZfOFh2U2VzLXU5MUw4N21XU2R0M2w0T1JUR3NiN1pOV3pabndRcUVPSXpmSlNfRFhEaVdOc3JyamprM1B2VnMzbjFn0gHWAUFVX3lxTE9YUi1TeVN0d1pVZlpFd1h3Y3pCZjh6cG05X25rVFdYY2podTRfbU9wcGFMWnVKMHlLdTlJbmpmMzM0a18zTG9yNnhoMjZ4eWRhRUZwYWdHeTE3RU1VZFZiVExsT0ZtMHE1WGtyRGNCSFlfUFVTLXFhX3JrZXFLb0I1eVpaaU1aNmFHRmRhVlRQU2N4Vl84WHZTZXMtdTkxTDg3bVdTZHQzbDRPUlRHc2I3Wk5Xelpud1FxRU9JemZKU19EWERpV05zcnJqamszUHZWczNuMWc?oc=5",
-   "summary": "",
-   "sources": [
-    "Indian Startup News"
-   ],
-   "articles": [
-    {
-     "source": "Indian Startup News",
-     "title": "Indian toy brand Skillmatics raises Rs 600 crore to push deeper into the US, India and the UK",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWFItU3lTdHdaVWZaRXdYd2N6QmY4enBtOV9ua1RXWGNqaHU0X21PcHBhTFp1SjB5S3U5SW5qZjMzNGtfM0xvcjZ4aDI2eHlkYUVGcGFnR3kxN0VNVWRWYlRMbE9GbTBxNVhrckRjQkhZX1BVUy1xYV9ya2VxS29CNXlaWmlNWjZhR0ZkYVZUUFNjeFZfOFh2U2VzLXU5MUw4N21XU2R0M2w0T1JUR3NiN1pOV3pabndRcUVPSXpmSlNfRFhEaVdOc3JyamprM1B2VnMzbjFn0gHWAUFVX3lxTE9YUi1TeVN0d1pVZlpFd1h3Y3pCZjh6cG05X25rVFdYY2podTRfbU9wcGFMWnVKMHlLdTlJbmpmMzM0a18zTG9yNnhoMjZ4eWRhRUZwYWdHeTE3RU1VZFZiVExsT0ZtMHE1WGtyRGNCSFlfUFVTLXFhX3JrZXFLb0I1eVpaaU1aNmFHRmRhVlRQU2N4Vl84WHZTZXMtdTkxTDg3bVdTZHQzbDRPUlRHc2I3Wk5Xelpud1FxRU9JemZKU19EWERpV05zcnJqamszUHZWczNuMWc?oc=5"
-    }
-   ],
-   "date": "2026-12-19T12:20:41.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 7.8
   },
   {
    "id": "weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-th",
@@ -433,28 +436,28 @@
    "categories": [
     "Funding"
    ],
-   "score": 7.2
+   "score": 7
   },
   {
-   "id": "the-european-startups-which-became-unicorns-in-2026",
-   "title": "The European startups which became unicorns in 2026",
-   "url": "https://sifted.eu/articles/the-european-startups-which-became-unicorns-in-2026/",
+   "id": "eu-startups-tracks-wave-of-european-tech-venture-investments",
+   "title": "EU-Startups Tracks Wave of European Tech Venture Investments",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV3dUY3pPWmszM1kxYXN0aWZPQmpKMy0wbnpDeU1vLTI1MTJ3VmxPWFR3V0NZMGFkelV3Z2xCa25HcFVXMGRWS0QyZ3NTdmhrSGprRi1zS2pmcldNaG5QZGhvODVoemVMaXQzT1lPMHRxRVZXOWNfbFBQdTNXNVVadURqNGNUQTV4X1hmemRka2pYaVo0SHc?oc=5",
    "summary": "",
    "sources": [
-    "Sifted"
+    "n24.com.tr"
    ],
    "articles": [
     {
-     "source": "Sifted",
-     "title": "The European startups which became unicorns in 2026",
-     "url": "https://sifted.eu/articles/the-european-startups-which-became-unicorns-in-2026/"
+     "source": "n24.com.tr",
+     "title": "EU-Startups Tracks Wave of European Tech Venture Investments",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV3dUY3pPWmszM1kxYXN0aWZPQmpKMy0wbnpDeU1vLTI1MTJ3VmxPWFR3V0NZMGFkelV3Z2xCa25HcFVXMGRWS0QyZ3NTdmhrSGprRi1zS2pmcldNaG5QZGhvODVoemVMaXQzT1lPMHRxRVZXOWNfbFBQdTNXNVVadURqNGNUQTV4X1hmemRka2pYaVo0SHc?oc=5"
     }
    ],
-   "date": "2026-12-18T05:00:31.000Z",
+   "date": "2026-12-19T11:06:59.000Z",
    "categories": [
-    "Unicorns & scale-ups"
+    "Policy & ecosystem"
    ],
-   "score": 7
+   "score": 5.2
   },
   {
    "id": "opinion-europe-s-industrial-expertise-could-give-it-an-edge-in-physical-ai",
@@ -510,22 +513,45 @@
    "score": 5
   },
   {
-   "id": "europe-s-most-active-deeptech-investors-of-2026",
-   "title": "Europe’s most active deeptech investors of 2026",
-   "url": "https://sifted.eu/articles/europes-most-active-deeptech-investors-of-2026/",
+   "id": "raptor-2027-launches-in-16-european-cities-inviting-startups-and-smes-to-tackle-",
+   "title": "RAPTOR 2027 launches in 16 European cities, inviting startups and SMEs to tackle urban mobility challenges",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRVVjdTdHSl83NkpnSno2R0xCaEgzb1cxTW83czhjSDZTeHN3QnpMNzFoNWcxS2VPR2xEbjFFSy1BTGZGYU5jREpaM1g5b0YyamlvOWV4RnZjbEZQWG1jUFJWS0JMem40NGJjNXhHbFZaeV8wUE5HNnBsYmMtSDNURmotUGoxdDB2cTNqVE5EU0lpX21GUEVuRjVMUEJEX1VFVG4xX011bGwwM1luV0k1N1cyeWhKczVPa0dIdzJhZ19SVHl5b2pFUWVB?oc=5",
    "summary": "",
    "sources": [
-    "Sifted"
+    "eunewsletter.eu"
    ],
    "articles": [
     {
-     "source": "Sifted",
-     "title": "Europe’s most active deeptech investors of 2026",
-     "url": "https://sifted.eu/articles/europes-most-active-deeptech-investors-of-2026/"
+     "source": "eunewsletter.eu",
+     "title": "RAPTOR 2027 launches in 16 European cities, inviting startups and SMEs to tackle urban mobility challenges",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRVVjdTdHSl83NkpnSno2R0xCaEgzb1cxTW83czhjSDZTeHN3QnpMNzFoNWcxS2VPR2xEbjFFSy1BTGZGYU5jREpaM1g5b0YyamlvOWV4RnZjbEZQWG1jUFJWS0JMem40NGJjNXhHbFZaeV8wUE5HNnBsYmMtSDNURmotUGoxdDB2cTNqVE5EU0lpX21GUEVuRjVMUEJEX1VFVG4xX011bGwwM1luV0k1N1cyeWhKczVPa0dIdzJhZ19SVHl5b2pFUWVB?oc=5"
     }
    ],
-   "date": "2026-12-18T05:00:50.000Z",
-   "categories": [],
+   "date": "2026-12-18T14:54:35.000Z",
+   "categories": [
+    "Policy & ecosystem"
+   ],
+   "score": 4
+  },
+  {
+   "id": "european-commission-unveils-measures-to-boost-research-funding-and-green-startup",
+   "title": "European Commission unveils measures to boost research funding and green startups",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOEptaHhmNzBwZ0pvQnkwSHVZaTJCenZYWThVWks5UUFPQlczSUExSWZQUFVNM3JjdF9WYlYybXJPSlpxSWNGTmxaR2hiNDZ5aWZGUDZnd2JQWG5yeDhnRk5nNmRiY3NEV0cyQXBwV0lQc21lUENLX2lMLUhnMGZ4LVhVVF9qRjRqNGFCbmlDdWxSaFhsMF9BRUpGcGVCaTl2N1REcUw0ZVIzdWNiZUMxdi1VVQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Traders Union"
+   ],
+   "articles": [
+    {
+     "source": "Traders Union",
+     "title": "European Commission unveils measures to boost research funding and green startups",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOEptaHhmNzBwZ0pvQnkwSHVZaTJCenZYWThVWks5UUFPQlczSUExSWZQUFVNM3JjdF9WYlYybXJPSlpxSWNGTmxaR2hiNDZ5aWZGUDZnd2JQWG5yeDhnRk5nNmRiY3NEV0cyQXBwV0lQc21lUENLX2lMLUhnMGZ4LVhVVF9qRjRqNGFCbmlDdWxSaFhsMF9BRUpGcGVCaTl2N1REcUw0ZVIzdWNiZUMxdi1VVQ?oc=5"
+    }
+   ],
+   "date": "2026-12-18T16:27:01.000Z",
+   "categories": [
+    "Policy & ecosystem"
+   ],
    "score": 4
   }
  ]
