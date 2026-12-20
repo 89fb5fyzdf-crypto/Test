@@ -1,11 +1,11 @@
 {
  "date": "2026-12-20",
- "generatedAt": "2026-12-20T14:43:39.626Z",
+ "generatedAt": "2026-12-20T20:38:08.927Z",
  "windowHours": 36,
  "counts": {
-  "articles": 17,
-  "raw": 43,
-  "media": 18
+  "articles": 18,
+  "raw": 48,
+  "media": 21
  },
  "scope": "fr",
  "lang": "fr",
@@ -28,7 +28,7 @@
   {
    "source": "Google News · \"French Tech\"",
    "ok": true,
-   "items": 5
+   "items": 7
   },
   {
    "source": "Google News · Bpifrance startup",
@@ -38,22 +38,22 @@
   {
    "source": "Google News · licorne française",
    "ok": true,
-   "items": 3
+   "items": 2
   },
   {
    "source": "Google News · Mistral AI",
    "ok": true,
-   "items": 41
+   "items": 31
   },
   {
    "source": "Google News · startup française levée de fonds",
    "ok": true,
-   "items": 3
+   "items": 2
   },
   {
    "source": "Google News · Station F",
    "ok": true,
-   "items": 2
+   "items": 1
   },
   {
    "source": "Journal du Net",
@@ -68,7 +68,7 @@
   {
    "source": "Les Echos (start-up)",
    "ok": true,
-   "items": 100
+   "items": 74
   },
   {
    "source": "Maddyness",
@@ -112,7 +112,7 @@
     "Rachats & IPO",
     "Politique & écosystème"
    ],
-   "score": 12.4
+   "score": 11.9
   },
   {
    "id": "mistral-ai-lance-mistral-5-flash-et-nano-des-modeles-tailles-pour-la-cybersecuri",
@@ -145,7 +145,7 @@
    "categories": [
     "IA"
    ],
-   "score": 11.7
+   "score": 11.2
   },
   {
    "id": "ia-sante-defense-avec-plus-de-12-milliards-d-euros-leves-2026-est-une-annee-reco",
@@ -167,7 +167,60 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 8.4
+   "score": 7.9
+  },
+  {
+   "id": "le-plateau-de-saclay-est-il-vraiment-devenu-une-silicon-valley-a-la-francaise",
+   "title": "Le plateau de Saclay est-il vraiment devenu une «Silicon Valley» à la française ?",
+   "url": "https://www.maddyness.com/2026/12/20/le-plateau-de-saclay-est-il-vraiment-devenu-une-silicon-valley-a-la-francaise/",
+   "summary": "Avec la création de l'Université Paris-Saclay en 2020, la France est enfin apparue dans le top 20 des meilleures universités du monde.",
+   "image": "https://www.maddyness.com/app/uploads/2026/12/Ecole-Polytechnique-Saclay-1024x564.png",
+   "sources": [
+    "Maddyness",
+    "Yahoo Finance France"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "Le plateau de Saclay est-il vraiment devenu une «Silicon Valley» à la française ?",
+     "url": "https://www.maddyness.com/2026/12/20/le-plateau-de-saclay-est-il-vraiment-devenu-une-silicon-valley-a-la-francaise/"
+    },
+    {
+     "source": "Yahoo Finance France",
+     "title": "La \"Silicon Valley\" promue par Macron ne masque pas une recherche française fragilisée",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcy0xN0NEbjR1aHZ2bHE0VUR0aHB2VGpDQnhyWHR5OTRfLV9qdzNTU3I2U3I2X04wZFhMbFVPUkkySDA3by0zZ3FkMFZmSW5BMzJ2aUdMVUd0c1FSbnFMSEsxVDdpdGxOUUlVOFhuVjlpVGV3NGJmYlhfQ3ZSY3BrblBRc0hqLXF5enBJT2dDZw?oc=5"
+    }
+   ],
+   "date": "2026-12-19T09:13:17.000Z",
+   "categories": [],
+   "score": 7.8
+  },
+  {
+   "id": "mistral-5-widgets-claude-et-resolution-de-jepa-le-recap-tech-de-la-semaine",
+   "title": "Mistral 5, widgets Claude et résolution de JEPA – le récap tech de la semaine",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcm9MMFpCSFcyOWs5VWlNZ1lwNnJxVlYxaVM1dXBpa2IzdFFVY3oyWXBnVFNiVXhBTEN6a0dzS2ZjbUhQbzJMNS1wa1RCMTVQbmtCaVJVaEJiTWVPalZuVGNyUnF4TEViLXZLRW5mR2NzaVptY2wwVGVZeFl6eTlmdGZmOGxLZzNrcDdFeENiYVBFUldLbjN2cHF3WnVIa3VHUmI0bncxNFd2LVE0S05taE5FMG1PU2g1?oc=5",
+   "summary": "",
+   "sources": [
+    "Numerama",
+    "Dosya Haber"
+   ],
+   "articles": [
+    {
+     "source": "Numerama",
+     "title": "Mistral 5, widgets Claude et résolution de JEPA – le récap tech de la semaine",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcm9MMFpCSFcyOWs5VWlNZ1lwNnJxVlYxaVM1dXBpa2IzdFFVY3oyWXBnVFNiVXhBTEN6a0dzS2ZjbUhQbzJMNS1wa1RCMTVQbmtCaVJVaEJiTWVPalZuVGNyUnF4TEViLXZLRW5mR2NzaVptY2wwVGVZeFl6eTlmdGZmOGxLZzNrcDdFeENiYVBFUldLbjN2cHF3WnVIa3VHUmI0bncxNFd2LVE0S05taE5FMG1PU2g1?oc=5"
+    },
+    {
+     "source": "Dosya Haber",
+     "title": "Mistral 5, widgets Claude et débat autour de JEPA",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZk9OM2tqdkNTeUVJVTY5T1REalFIXy04MVdlT2NPN0dON0l4TkNwTmwwSVR5RVh5UTBXbTEyS0NDbE91TXVRUVY5Rl9neG9nVmV5R1JZZUhRUzJzZ1BrWUh4dzV6N1ZNejA1c0NrYWZDQzQ2ZjFKZm5UVDh5bm5vQnNBeUlwOHZ1X3pKRU1lTXRzVFh2S3c?oc=5"
+    }
+   ],
+   "date": "2026-12-20T10:40:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 7.3
   },
   {
    "id": "rachat-de-sfr-bouygues-telecom-free-et-orange-signent-et-prevoient-750-millions-",
@@ -197,47 +250,25 @@
    "score": 7
   },
   {
-   "id": "ai-nation-a-pornic-rejoint-le-reseau-select-partner-d-openai",
-   "title": "AI Nation à Pornic rejoint le réseau Select Partner d'OpenAI",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd09lazRIOWswNVY1cVlYUnhJcnVHeUZUV2tNdGNaT2xkbHZaRXhadDZoaVE3ZTlJQWhaUEtzLUFWT1RPcnc4MktrLUhjbENTTU1lcjE4TlltWXg2UDYtNTgya1NUdFNuTFNfTkY0YnFYSzg3bEhSaHFwSDBWZm5jb2hPZEJac082eDV2Yzl2blljZEFWMGU3cF9NN3c4UQ?oc=5",
+   "id": "face-a-l-explosion-des-attaques-cyber-liees-a-l-ia-ce-label-devenu-incontournabl",
+   "title": "Face à l’explosion des attaques cyber liées à l’IA, ce label devenu incontournable dans le cloud français",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNXzNTZWxHY2xSREthSGZsZ3ItUU1WdUhWREk3T2tDdVYtbW5pVDd1dVplS0hib1dvRDl1SkdXWjk1VXRSdTVLVkNVVUZUZUZJLWt0cnppVlNhRGhEZk5aR001MmFWTXZqZEJWb0dSbk1mOFlYRmw3bm52UGU1WWttTjRpNGxITDBwUGdPOER5S2k4RUwwYXhPMmIycDhldzV5eVl0T1hzT0J0Ri1QNl81azFWV1g1QUE2cVc0ajhEZ3VsMnBFZVR4WEVWYkxkWklDaHVqWkM0TlVKeXoxUWFJd3FydmQ4SjNmX3Nv?oc=5",
    "summary": "",
    "sources": [
-    "Presse Agence"
+    "Le Figaro"
    ],
    "articles": [
     {
-     "source": "Presse Agence",
-     "title": "AI Nation à Pornic rejoint le réseau Select Partner d'OpenAI",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd09lazRIOWswNVY1cVlYUnhJcnVHeUZUV2tNdGNaT2xkbHZaRXhadDZoaVE3ZTlJQWhaUEtzLUFWT1RPcnc4MktrLUhjbENTTU1lcjE4TlltWXg2UDYtNTgya1NUdFNuTFNfTkY0YnFYSzg3bEhSaHFwSDBWZm5jb2hPZEJac082eDV2Yzl2blljZEFWMGU3cF9NN3c4UQ?oc=5"
+     "source": "Le Figaro",
+     "title": "Face à l’explosion des attaques cyber liées à l’IA, ce label devenu incontournable dans le cloud français",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNXzNTZWxHY2xSREthSGZsZ3ItUU1WdUhWREk3T2tDdVYtbW5pVDd1dVplS0hib1dvRDl1SkdXWjk1VXRSdTVLVkNVVUZUZUZJLWt0cnppVlNhRGhEZk5aR001MmFWTXZqZEJWb0dSbk1mOFlYRmw3bm52UGU1WWttTjRpNGxITDBwUGdPOER5S2k4RUwwYXhPMmIycDhldzV5eVl0T1hzT0J0Ri1QNl81azFWV1g1QUE2cVc0ajhEZ3VsMnBFZVR4WEVWYkxkWklDaHVqWkM0TlVKeXoxUWFJd3FydmQ4SjNmX3Nv?oc=5"
     }
    ],
-   "date": "2026-12-20T04:00:00.000Z",
+   "date": "2026-12-20T19:54:26.000Z",
    "categories": [
-    "IA",
-    "Talents & nominations"
+    "IA"
    ],
-   "score": 5.1
-  },
-  {
-   "id": "jeremy-caussade-dans-lemission-french-tech-sur-bfm-business-aura-aero",
-   "title": "Jérémy Caussade dans lémission French Tech sur BFM Business. - Aura Aero",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc2FQS1NaNXU3YS1qTGpwQjllSnVhSEIzcDBDSUNjMnVZQ0tmUmViLWJKNFFNZElKSmc3SjBBenM4SmpXMVBsdXVVWS15ZzBsQkVLRlNGaGo1alVmTXc2NFpvU2x4V2VjRG5DTmNHTDJHSmJCdFRrWEhfSk85elpCOXg3UEZqVUZfaHNhOUloQVp6Uk9raFB2azIyQzNDSE1uaElN?oc=5",
-   "summary": "",
-   "sources": [
-    "Aerocontact.com"
-   ],
-   "articles": [
-    {
-     "source": "Aerocontact.com",
-     "title": "Jérémy Caussade dans lémission French Tech sur BFM Business. - Aura Aero",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc2FQS1NaNXU3YS1qTGpwQjllSnVhSEIzcDBDSUNjMnVZQ0tmUmViLWJKNFFNZElKSmc3SjBBenM4SmpXMVBsdXVVWS15ZzBsQkVLRlNGaGo1alVmTXc2NFpvU2x4V2VjRG5DTmNHTDJHSmJCdFRrWEhfSk85elpCOXg3UEZqVUZfaHNhOUloQVp6Uk9raFB2azIyQzNDSE1uaElN?oc=5"
-    }
-   ],
-   "date": "2026-12-19T06:37:44.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
-   "score": 5
+   "score": 5.9
   },
   {
    "id": "perplexity-for-engineering-un-agent-de-code-multimodele-et-des-machines-distante",
@@ -261,25 +292,68 @@
    "score": 5
   },
   {
-   "id": "mistral-5-widgets-claude-et-resolution-de-jepa-le-recap-tech-de-la-semaine",
-   "title": "Mistral 5, widgets Claude et résolution de JEPA – le récap tech de la semaine",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcm9MMFpCSFcyOWs5VWlNZ1lwNnJxVlYxaVM1dXBpa2IzdFFVY3oyWXBnVFNiVXhBTEN6a0dzS2ZjbUhQbzJMNS1wa1RCMTVQbmtCaVJVaEJiTWVPalZuVGNyUnF4TEViLXZLRW5mR2NzaVptY2wwVGVZeFl6eTlmdGZmOGxLZzNrcDdFeENiYVBFUldLbjN2cHF3WnVIa3VHUmI0bncxNFd2LVE0S05taE5FMG1PU2g1?oc=5",
+   "id": "face-a-la-chine-et-aux-etats-unis-mistral-joue-la-carte-de-l-efficacite",
+   "title": "Face à la Chine et aux États-Unis, Mistral joue la carte de l’efficacité",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVVNURWtTclRJd1VDYk9IQ3ZvTUYxcjhIbm1NbUdFM0ZKb293LTBlV0hLRDVOMlRrMUlCX0N4WXVnazBIVHdOTmxhVTBEd2VVT2NjYWdZd0s5Q3pPWTdlaWdiTEdRcDBvdmlhWGJ1OHZQdEMtemRxbm5xQ2huTV9sN21XMWVNZVVyUi05dVAzblpNY1FoUEd5cmxMUkpiVDZ6TTBUQw?oc=5",
    "summary": "",
    "sources": [
-    "Numerama"
+    "24matins"
    ],
    "articles": [
     {
-     "source": "Numerama",
-     "title": "Mistral 5, widgets Claude et résolution de JEPA – le récap tech de la semaine",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcm9MMFpCSFcyOWs5VWlNZ1lwNnJxVlYxaVM1dXBpa2IzdFFVY3oyWXBnVFNiVXhBTEN6a0dzS2ZjbUhQbzJMNS1wa1RCMTVQbmtCaVJVaEJiTWVPalZuVGNyUnF4TEViLXZLRW5mR2NzaVptY2wwVGVZeFl6eTlmdGZmOGxLZzNrcDdFeENiYVBFUldLbjN2cHF3WnVIa3VHUmI0bncxNFd2LVE0S05taE5FMG1PU2g1?oc=5"
+     "source": "24matins",
+     "title": "Face à la Chine et aux États-Unis, Mistral joue la carte de l’efficacité",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVVNURWtTclRJd1VDYk9IQ3ZvTUYxcjhIbm1NbUdFM0ZKb293LTBlV0hLRDVOMlRrMUlCX0N4WXVnazBIVHdOTmxhVTBEd2VVT2NjYWdZd0s5Q3pPWTdlaWdiTEdRcDBvdmlhWGJ1OHZQdEMtemRxbm5xQ2huTV9sN21XMWVNZVVyUi05dVAzblpNY1FoUEd5cmxMUkpiVDZ6TTBUQw?oc=5"
     }
    ],
-   "date": "2026-12-20T10:40:00.000Z",
+   "date": "2026-12-20T19:00:06.000Z",
    "categories": [
     "IA"
    ],
-   "score": 4.7
+   "score": 4.9
+  },
+  {
+   "id": "tech-ia-et-geopolitique-le-tournant-de-2026",
+   "title": "Tech, IA et géopolitique : le tournant de 2026",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTURZVnd0T1lCU0theko0VWJqU1dlLWRpQnV0WS03WnhtenNuMS1WNFI5d0J1bmJ6cm5uWS1ETm9sclh3MFZsUlF1ZGtxVFJ2VDZMay1yMTVNclNMSnp2OFI4TTFZcXRGWTQ1QzlsYVZBbFN2Vl9yMmJiVHFKeUhBRi1YQlBJa29TUWYwTUVEenJEYl91VFN4SlNB?oc=5",
+   "summary": "",
+   "sources": [
+    "l'Institut français des relations internationales (IFRI)"
+   ],
+   "articles": [
+    {
+     "source": "l'Institut français des relations internationales (IFRI)",
+     "title": "Tech, IA et géopolitique : le tournant de 2026",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTURZVnd0T1lCU0theko0VWJqU1dlLWRpQnV0WS03WnhtenNuMS1WNFI5d0J1bmJ6cm5uWS1ETm9sclh3MFZsUlF1ZGtxVFJ2VDZMay1yMTVNclNMSnp2OFI4TTFZcXRGWTQ1QzlsYVZBbFN2Vl9yMmJiVHFKeUhBRi1YQlBJa29TUWYwTUVEenJEYl91VFN4SlNB?oc=5"
+    }
+   ],
+   "date": "2026-12-20T15:31:33.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.6
+  },
+  {
+   "id": "ai-nation-a-pornic-rejoint-le-reseau-select-partner-d-openai",
+   "title": "AI Nation à Pornic rejoint le réseau Select Partner d'OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd09lazRIOWswNVY1cVlYUnhJcnVHeUZUV2tNdGNaT2xkbHZaRXhadDZoaVE3ZTlJQWhaUEtzLUFWT1RPcnc4MktrLUhjbENTTU1lcjE4TlltWXg2UDYtNTgya1NUdFNuTFNfTkY0YnFYSzg3bEhSaHFwSDBWZm5jb2hPZEJac082eDV2Yzl2blljZEFWMGU3cF9NN3c4UQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Presse Agence"
+   ],
+   "articles": [
+    {
+     "source": "Presse Agence",
+     "title": "AI Nation à Pornic rejoint le réseau Select Partner d'OpenAI",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd09lazRIOWswNVY1cVlYUnhJcnVHeUZUV2tNdGNaT2xkbHZaRXhadDZoaVE3ZTlJQWhaUEtzLUFWT1RPcnc4MktrLUhjbENTTU1lcjE4TlltWXg2UDYtNTgya1NUdFNuTFNfTkY0YnFYSzg3bEhSaHFwSDBWZm5jb2hPZEJac082eDV2Yzl2blljZEFWMGU3cF9NN3c4UQ?oc=5"
+    }
+   ],
+   "date": "2026-12-20T04:00:00.000Z",
+   "categories": [
+    "IA",
+    "Talents & nominations"
+   ],
+   "score": 4.6
   },
   {
    "id": "lalie-la-licorne-a-la-comedie-st-michel-2027-billetterie",
@@ -300,32 +374,28 @@
    "categories": [
     "Licornes & scale-ups"
    ],
-   "score": 4.3
+   "score": 4
   },
   {
-   "id": "jeux-avec-chatgpt-12-prompts-et-jeux-dans-le-chat",
-   "title": "Jeux avec ChatGPT : 12 prompts et jeux dans le chat",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83bWNvT0tPdTUwVEJrdGZTZDRGRFhwY3N6SG55M3F3WlNCclpoSkxuMWw5N0ZjZmRVVmduRVJSZGlpdjlVTFRoYlVpOXdVcWpxRHBn?oc=5",
+   "id": "mistral-crash-dynamics-crashtral-modele-de-base-physique",
+   "title": "Mistral Crash Dynamics (Crashtral) : modèle de base physique",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTEE2Qmdsa0VBd29kMWFQdUF3eE9FUmhBOVpSaWdsQXFrMi1mN2cycGJwc3pSeHdNNS1qMGxOek9FNW5TcU9VYnRrdlkwd0Jnd2NlQ2ZSUzB2cXBSVWJv?oc=5",
    "summary": "",
    "sources": [
-    "Fello AI",
-    "Foro3D"
+    "mistral.ai"
    ],
    "articles": [
     {
-     "source": "Fello AI",
-     "title": "Jeux avec ChatGPT : 12 prompts et jeux dans le chat",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83bWNvT0tPdTUwVEJrdGZTZDRGRFhwY3N6SG55M3F3WlNCclpoSkxuMWw5N0ZjZmRVVmduRVJSZGlpdjlVTFRoYlVpOXdVcWpxRHBn?oc=5"
-    },
-    {
-     "source": "Foro3D",
-     "title": "La Slovaquie offre ChatGPT Edu gratuit à plus de 65 000 enseignants",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ3ctcjZRdURmN1BPUU50WWlCZ1BCU2ZlRUpmSnI4bEMwaDdSVkVCeG95QWdGZXQ4RkUzRmRhR3FFOUZGWGx5RldVYjZkQVFqRzhfUTNYUTBaVFhJUzBEbjhHQXo3Mi1TX3g4S1FSdWVYR1dTelNtVnVGVEozOU0zQ2k5X1M4NWxFNXpZOWV1eGZsXzhfclRFdEd2Tmh2NVZkejFYdw?oc=5"
+     "source": "mistral.ai",
+     "title": "Mistral Crash Dynamics (Crashtral) : modèle de base physique",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTEE2Qmdsa0VBd29kMWFQdUF3eE9FUmhBOVpSaWdsQXFrMi1mN2cycGJwc3pSeHdNNS1qMGxOek9FNW5TcU9VYnRrdlkwd0Jnd2NlQ2ZSUzB2cXBSVWJv?oc=5"
     }
    ],
-   "date": "2026-12-19T03:21:09.000Z",
-   "categories": [],
-   "score": 4.3
+   "date": "2026-12-20T08:08:24.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4
   },
   {
    "id": "mistral-5-un-accord-exige-au-dela-de-1-milliard-de-dollars",
@@ -343,69 +413,6 @@
     }
    ],
    "date": "2026-12-19T20:13:04.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.5
-  },
-  {
-   "id": "heureux-les-co-fondateurs-de-la-start-up-de-cybersecurite-cyera-yotam-segev-et-t",
-   "title": "Heureux! Les co-fondateurs de la start-up de cybersécurité Cyera : Yotam Segev et Tamar Bar-Ilan.",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRnVmT3ZKN25YV0JfNDZHYjVORFpwQkFBeWJScTI2cW1QWVI3WVloR21BSlBlYlhWUDJrNGtlZXExcG55Z3VmSUJfcjB3dHhNaElqbmJhZW5MV0wza0Y4dldkdnd1a0dxWFMyM28tV29Fd01CdG9ES2dTRFp3VGN4ZDhWbU44dXNYd2d1VURETEdlQm5BSHRwZEhXMzhPbjBFM3NVSTZZVndvaFZxYlVsNUdETElHOEpIQzZDVENaVTBWenAteHZ5cGJR?oc=5",
-   "summary": "",
-   "sources": [
-    "IsraelValley"
-   ],
-   "articles": [
-    {
-     "source": "IsraelValley",
-     "title": "Heureux! Les co-fondateurs de la start-up de cybersécurité Cyera : Yotam Segev et Tamar Bar-Ilan.",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRnVmT3ZKN25YV0JfNDZHYjVORFpwQkFBeWJScTI2cW1QWVI3WVloR21BSlBlYlhWUDJrNGtlZXExcG55Z3VmSUJfcjB3dHhNaElqbmJhZW5MV0wza0Y4dldkdnd1a0dxWFMyM28tV29Fd01CdG9ES2dTRFp3VGN4ZDhWbU44dXNYd2d1VURETEdlQm5BSHRwZEhXMzhPbjBFM3NVSTZZVndvaFZxYlVsNUdETElHOEpIQzZDVENaVTBWenAteHZ5cGJR?oc=5"
-    }
-   ],
-   "date": "2026-12-20T06:43:32.000Z",
-   "categories": [
-    "Talents & nominations"
-   ],
-   "score": 3.3
-  },
-  {
-   "id": "manus-ai-prix-2026-gratuit-pro-team-et-credits",
-   "title": "Manus AI prix 2026 : gratuit, Pro, Team et crédits",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52YVNjMng0TldmVGVhYWZlaUpHS2FzNG5QdkZNci1ob2k1bjM3NUl4SS16VHU3RG4xSjNHNlhabXp1QlNvQXh6NEI0c2Z4QzhJ?oc=5",
-   "summary": "",
-   "sources": [
-    "Fello AI"
-   ],
-   "articles": [
-    {
-     "source": "Fello AI",
-     "title": "Manus AI prix 2026 : gratuit, Pro, Team et crédits",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52YVNjMng0TldmVGVhYWZlaUpHS2FzNG5QdkZNci1ob2k1bjM3NUl4SS16VHU3RG4xSjNHNlhabXp1QlNvQXh6NEI0c2Z4QzhJ?oc=5"
-    }
-   ],
-   "date": "2026-12-19T17:51:50.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.3
-  },
-  {
-   "id": "cachez-ce-roi-orchestration-agentic-flotte-cma-cgm-wiki-perce-adieu-saas-ia-au-t",
-   "title": "Cachez ce ROI - Orchestration agentic - Flotte CMA CGM - Wiki percé - Adieu SaaS - IA au travail - Mystère des tokens - IAnnée 5...",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qWGF4UnJzR0I4R3FRVnJQU3FMNXBqQUR4c1hlNk5kZWtKVEVGdmVHelh2ZVNaR1UwNlZMbW16T0dKTDd3OHk2Y0xnWmJwTW9HbF9TWWt0UUJkSmgyVWNEaWh1SFVPNTVCNldKd0V0UFlCb0t6ejZPcDBXM3Y?oc=5",
-   "summary": "",
-   "sources": [
-    "Secrets de Data"
-   ],
-   "articles": [
-    {
-     "source": "Secrets de Data",
-     "title": "Cachez ce ROI - Orchestration agentic - Flotte CMA CGM - Wiki percé - Adieu SaaS - IA au travail - Mystère des tokens - IAnnée 5...",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qWGF4UnJzR0I4R3FRVnJQU3FMNXBqQUR4c1hlNk5kZWtKVEVGdmVHelh2ZVNaR1UwNlZMbW16T0dKTDd3OHk2Y0xnWmJwTW9HbF9TWWt0UUJkSmgyVWNEaWh1SFVPNTVCNldKd0V0UFlCb0t6ejZPcDBXM3Y?oc=5"
-    }
-   ],
-   "date": "2026-12-19T07:01:23.000Z",
    "categories": [
     "IA"
    ],
@@ -433,27 +440,6 @@
    "score": 3
   },
   {
-   "id": "ia-et-droit-d-auteur-vers-une-taxe-sur-les-donnees-en-europe",
-   "title": "IA et droit d’auteur : vers une « taxe sur les données » en Europe ?",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLWpvTDNya2dnQVJsdEJ0VHB0WHd2SGI0UFVOWHBDTVItVkdyTXpNd00yMWZhNFlJbEo5MVUtMUhRUFE4T01TaVl5MlUweHhxS19UeERkMjU4QTZoQXY0WDI1X05KeTlXNXlnWFVEQ2dmRFNzYXl5enBaSnY3Z3ZyVTJyUUZIYW1hUXhuZTBpXzRkbTlVVGhKN0N3SHEwSzBaeXlFejNNbmNLSktyN05yR0JpWXF0Z0dpMEM0Q1lwNDhaVXVzbTdUVTV2RWtnY1hxdkFWbE9vSFFQS1pLWmRaRE5DWkFsYk9ZNlE?oc=5",
-   "summary": "",
-   "sources": [
-    "Legal 500"
-   ],
-   "articles": [
-    {
-     "source": "Legal 500",
-     "title": "IA et droit d’auteur : vers une « taxe sur les données » en Europe ?",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLWpvTDNya2dnQVJsdEJ0VHB0WHd2SGI0UFVOWHBDTVItVkdyTXpNd00yMWZhNFlJbEo5MVUtMUhRUFE4T01TaVl5MlUweHhxS19UeERkMjU4QTZoQXY0WDI1X05KeTlXNXlnWFVEQ2dmRFNzYXl5enBaSnY3Z3ZyVTJyUUZIYW1hUXhuZTBpXzRkbTlVVGhKN0N3SHEwSzBaeXlFejNNbmNLSktyN05yR0JpWXF0Z0dpMEM0Q1lwNDhaVXVzbTdUVTV2RWtnY1hxdkFWbE9vSFFQS1pLWmRaRE5DWkFsYk9ZNlE?oc=5"
-    }
-   ],
-   "date": "2026-12-19T07:33:05.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3
-  },
-  {
    "id": "aws-veut-rendre-la-creation-d-ia-aussi-simple-qu-un-site-web",
    "title": "AWS veut rendre la création d'IA aussi simple qu'un site web",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTVJraGpFRlpKUVlJVEw0eTZ2S2Z1d1l4Tm9jS3FpeHcwMV9LbVF5Y1pWR18wSE43U1dpcktER0lUQ051eV9tcU12ei1aQmhoNXpXSVE5QzhCd1VOQWZaWXhhdGZNMkY2YzRfQkFKRl9HTnFQNHlNWHdHc3J3cnZ5eGRNd0ZNX2ItY1REWVhXVGU1QncyMHc?oc=5",
@@ -473,6 +459,48 @@
     "IA"
    ],
    "score": 3
+  },
+  {
+   "id": "manus-ai-prix-2026-gratuit-pro-team-et-credits",
+   "title": "Manus AI prix 2026 : gratuit, Pro, Team et crédits",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52YVNjMng0TldmVGVhYWZlaUpHS2FzNG5QdkZNci1ob2k1bjM3NUl4SS16VHU3RG4xSjNHNlhabXp1QlNvQXh6NEI0c2Z4QzhJ?oc=5",
+   "summary": "",
+   "sources": [
+    "Fello AI"
+   ],
+   "articles": [
+    {
+     "source": "Fello AI",
+     "title": "Manus AI prix 2026 : gratuit, Pro, Team et crédits",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52YVNjMng0TldmVGVhYWZlaUpHS2FzNG5QdkZNci1ob2k1bjM3NUl4SS16VHU3RG4xSjNHNlhabXp1QlNvQXh6NEI0c2Z4QzhJ?oc=5"
+    }
+   ],
+   "date": "2026-12-19T17:51:50.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
+   "id": "heureux-les-co-fondateurs-de-la-start-up-de-cybersecurite-cyera-yotam-segev-et-t",
+   "title": "Heureux! Les co-fondateurs de la start-up de cybersécurité Cyera : Yotam Segev et Tamar Bar-Ilan.",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRnVmT3ZKN25YV0JfNDZHYjVORFpwQkFBeWJScTI2cW1QWVI3WVloR21BSlBlYlhWUDJrNGtlZXExcG55Z3VmSUJfcjB3dHhNaElqbmJhZW5MV0wza0Y4dldkdnd1a0dxWFMyM28tV29Fd01CdG9ES2dTRFp3VGN4ZDhWbU44dXNYd2d1VURETEdlQm5BSHRwZEhXMzhPbjBFM3NVSTZZVndvaFZxYlVsNUdETElHOEpIQzZDVENaVTBWenAteHZ5cGJR?oc=5",
+   "summary": "",
+   "sources": [
+    "IsraelValley"
+   ],
+   "articles": [
+    {
+     "source": "IsraelValley",
+     "title": "Heureux! Les co-fondateurs de la start-up de cybersécurité Cyera : Yotam Segev et Tamar Bar-Ilan.",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRnVmT3ZKN25YV0JfNDZHYjVORFpwQkFBeWJScTI2cW1QWVI3WVloR21BSlBlYlhWUDJrNGtlZXExcG55Z3VmSUJfcjB3dHhNaElqbmJhZW5MV0wza0Y4dldkdnd1a0dxWFMyM28tV29Fd01CdG9ES2dTRFp3VGN4ZDhWbU44dXNYd2d1VURETEdlQm5BSHRwZEhXMzhPbjBFM3NVSTZZVndvaFZxYlVsNUdETElHOEpIQzZDVENaVTBWenAteHZ5cGJR?oc=5"
+    }
+   ],
+   "date": "2026-12-20T06:43:32.000Z",
+   "categories": [
+    "Talents & nominations"
+   ],
+   "score": 2.8
   }
  ]
 }
