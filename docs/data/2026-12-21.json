@@ -1,0 +1,845 @@
+{
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T18:06:08.981Z",
+ "windowHours": 36,
+ "counts": {
+  "articles": 32,
+  "raw": 77,
+  "media": 29
+ },
+ "scope": "fr",
+ "lang": "fr",
+ "sources": [
+  {
+   "source": "BFM Tech",
+   "ok": true,
+   "items": 30
+  },
+  {
+   "source": "EU-Startups (France)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "source": "FrenchWeb",
+   "ok": true,
+   "items": 30
+  },
+  {
+   "source": "Google News · \"French Tech\"",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "source": "Google News · Bpifrance startup",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "source": "Google News · licorne française",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "source": "Google News · Mistral AI",
+   "ok": true,
+   "items": 54
+  },
+  {
+   "source": "Google News · startup française levée de fonds",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "source": "Google News · Station F",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "source": "Journal du Net",
+   "ok": true,
+   "items": 60
+  },
+  {
+   "source": "L'Usine Digitale",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "source": "Les Echos (start-up)",
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "source": "Maddyness",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "source": "Siècle Digital",
+   "ok": true,
+   "items": 20
+  },
+  {
+   "source": "Sifted",
+   "ok": true,
+   "items": 24
+  },
+  {
+   "source": "TechCrunch (France)",
+   "ok": true,
+   "items": 20
+  }
+ ],
+ "items": [
+  {
+   "id": "mistral-ai-n-a-pas-dit-son-dernier-mot-avec-mistral-5-flash-et-nano-il-fait-mieu",
+   "title": "Mistral AI n’a pas dit son dernier mot : Avec Mistral 5 Flash et Nano, il fait mieux qu’Amazon Ergo et toise DeepSeek V4.1 et Kimi K3.1",
+   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQTnk4ZDgtUjVGSTNkZUtmdV8wLWY2bTNjT295ZXBYal9xaWpsNG45amE0aXZlMkdfQVdKb3BrSGxUUWVyU0JxT3cwZ29FcUt4dlY1SXBFSnJ5dG9LMEJJaWpjOFpXNlAwX0JMd1hsVG9SeGRLUFQtdF9jdjNpUng4SkpvRDhDU0dQSkVzZ2pUejJTalNoQlBFTXN6STVDX0QyaHUwU0lXUDNQallUcVVYS1lIbWZ1cmxqeEFPaDJrSFlYanFxb3dWYU8tQWUxS3BoaTVIZHlUT0JmQlF4WGdEQ3FPVU1zNEhBM1dtUHp4NU9TYktPVlFEV0hOenlFcWJqMFpUS3BOQS1uaUUyRGJRd3dfN0RLZldRVjdNcEVMVnhqN0FwYmpmc0N2bWFwVkR6Rm5LQ3V2V2NZZDVkSUZFeXRoV1RNbktrQnhz?oc=5",
+   "summary": "",
+   "sources": [
+    "L'Usine Digitale",
+    "Numerama",
+    "L'Éclaireur Fnac",
+    "Frandroid",
+    "Brief IA",
+    "OrcaRouter",
+    "it social",
+    "Menow",
+    "Dosya Haber"
+   ],
+   "articles": [
+    {
+     "source": "L'Usine Digitale",
+     "title": "Mistral AI n’a pas dit son dernier mot : Avec Mistral 5 Flash et Nano, il fait mieux qu’Amazon Ergo et toise DeepSeek V4.1 et Kimi K3.1",
+     "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQTnk4ZDgtUjVGSTNkZUtmdV8wLWY2bTNjT295ZXBYal9xaWpsNG45amE0aXZlMkdfQVdKb3BrSGxUUWVyU0JxT3cwZ29FcUt4dlY1SXBFSnJ5dG9LMEJJaWpjOFpXNlAwX0JMd1hsVG9SeGRLUFQtdF9jdjNpUng4SkpvRDhDU0dQSkVzZ2pUejJTalNoQlBFTXN6STVDX0QyaHUwU0lXUDNQallUcVVYS1lIbWZ1cmxqeEFPaDJrSFlYanFxb3dWYU8tQWUxS3BoaTVIZHlUT0JmQlF4WGdEQ3FPVU1zNEhBM1dtUHp4NU9TYktPVlFEV0hOenlFcWJqMFpUS3BOQS1uaUUyRGJRd3dfN0RLZldRVjdNcEVMVnhqN0FwYmpmc0N2bWFwVkR6Rm5LQ3V2V2NZZDVkSUZFeXRoV1RNbktrQnhz?oc=5"
+    },
+    {
+     "source": "Numerama",
+     "title": "« Pas terrible pour rendre la pareille » : le patron de Mistral AI enfonce Anthropic, déjà menacé d'une hémorragie d'abonnés à Claude",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYnd3ZHo5VE9xeUN5YllNTkYzMjdLX3dneXpKUy1lUTNaeDlCNjNnWGhxejRCRzJvY0p6Nl9UVjU0ZU9jSHNjUzNwM0tZVWJfdWtwQjBQZnpveHI2SDdsc2JxUi1BaXdJb2JzTmtxblhzdVVBRnVleUdXanRNcUxZcVp2RkRVNlg5cFdFcF9yUVhua2ZDWmlHWlJOUFBEdHpPNk4zeUs5NktUSkp0WGs0UmZoMmw1M19VdmZnNGVzZkZHNk9KX2llbmF0bHQxa05uRVpWVE9IZmV2UzNrdENnTHh2YkYtb1Y1TEIzOW9EeFFfWlFQLWd5cjNmVQ?oc=5"
+    },
+    {
+     "source": "L'Éclaireur Fnac",
+     "title": "Mistral AI lance Mistral 5 Flash et Nano, des modèles taillés pour la cybersécurité",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN0V3a1FtaVdrNFBreFpsUjVTVTN0SDllMnduYjlhZ1BYVk9kTDR0MnBhak9LN3V1OHk1Z3pfMGhhLXZxWG1EYUNsV2p5OTFBNDF0RmFkcmNrU2w2Y1poWTdNcUdvb3h3bmtuTzZ6ak9EYll6a3oyTzgtdUNNZ0ZaZVVZeklCcHdlRTBEM01LOFd4bUx6ZUhRaEt0Wkxmc09EZU0tZ1ZKaG1qdHM2T2RqTjFIRDgyQlE2cEFuMHRsSXFsSjhJ?oc=5"
+    },
+    {
+     "source": "Frandroid",
+     "title": "On a testé Mistral 5 Nano sur un mini PC et dans le cloud : peut-on enfin se passer de ChatGPT et de Claude",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQR3gtNnBnbWpJd0U5d3AxOWF1RS13Z0lPeHE2dHRDV3pqT0VvSENpWnFsZWNYSlJzZkRHZXJRYi14TlhDQlotS2RaY1pIVUhVc0FLSFp0a1FWMUoyUXZXR0F1TXJvWVpwX3NGZHdKbXlmZU54NVNJQWhoZ0YycHNiYjlhRERyTjdYdXoyek5OQ1lqd3V4UF8zVV9xd0tzRlpfR3VLZVd5MGZsMDBveU9fQlJoNjZuQ19ZN3JzN1VUaUdTZjBrWWZZcHJ4d0Zwa0k4QUo3NDFkLTNJNHpmb01kQlpuZEZGbXVUbUNlZkZPcGZ4R29XRmRMS2FLVVV1RFZ1ZVhTQkZIXzZlUQ?oc=5"
+    },
+    {
+     "source": "Brief IA",
+     "title": "Mistral 5 Nano favorise le déploiement chez l’utilisateur",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOFBIdl9JZVVyTms0TDZscy1MdTNVM2hHNHhVbG16MWpqeVJCN0E3MldPUUNSYmxCUE5ZX280MDZjNmVteW9oRURCNTVjYzFUb3BjZ05zQkQ1M2U3N3dHM0Z1cnVIRkNJUUpsQVlRU2xfZVpJRkUzN3NXemhqUmd0VHgyWXljdEUwVXpFamxVREszZw?oc=5"
+    },
+    {
+     "source": "OrcaRouter",
+     "title": "Ling-3.2-flash vs Mistral 5 Flash : deux licences ouvertes",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zMldkZHZJdS1lOVNoSWMydUtaNlllT1NLam9qcTFucEhscnBCN3JMYVcySEtGNXVMckt6OFFkTm83SkxqSlE0VE13M05SaFJQaWlnMUJCbzdfOTlJQVQ3N002YVlCVk55VXViNk1BREF1ZHdKZVE?oc=5"
+    },
+    {
+     "source": "it social",
+     "title": "Mistral propose Mistral 5 Nano et Flash, deux modèles ouverts mis au point avec Nvidia",
+     "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPSlVZRDF5aElpN1NkZmtOMnJXYUxiOXA2MUxUdVFsemtyWThkdXpYeWtXanREVnhBX3QyWGluczFOazVjal83YmZIMnlDVG1MYXBnazROUHN2YmFKTmlJTzdmVGJMdGxVS09EalZlbVN2T21lMF8wdDdNYU1GQXgyeGUtck9qakNEU1JaNFZVTERXakpCbGhEY0p4QmVsU29TT2hDeURHREdpNnJUYkhJQTBXU3pkRzF1OEJrOUZwSjd1TEN2LXA4SzZtMnhDaFdtYTFYVkV1d2NSNm9zOTJmcF9zVHAzbm9XZDZ5dS1wQ1Z5TUxWUXVLN3dDWDIyNGpmdEJod29EWi1IUGcwelpOck93Vi1KRzFWVkl0V2tkMmUzZW9UVnN1cVZ1YUZTWFFKV0Jnb2YxZw?oc=5"
+    },
+    {
+     "source": "Menow",
+     "title": "Mistral 5 Nano et Flash sont disponibles : où essayer les deux IA françaises et à quel prix ?",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4VlJQVGVwWE8tMWFfZUsyZ3lfTHJHTTQ1YUtfcDVLR1N5TUMtNmNvbWZlNmJBMVRIWnZCMG9xbHFoMzRNMmdSOWQtZDZGRlJJNWR0MEhZTlR1UzFyR3l4YU1ReGFvaDRCT3o0QUlB?oc=5"
+    },
+    {
+     "source": "Dosya Haber",
+     "title": "Mistral 5, widgets Claude et débat autour de JEPA",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZk9OM2tqdkNTeUVJVTY5T1REalFIXy04MVdlT2NPN0dON0l4TkNwTmwwSVR5RVh5UTBXbTEyS0NDbE91TXVRUVY5Rl9neG9nVmV5R1JZZUhRUzJzZ1BrWUh4dzV6N1ZNejA1c0NrYWZDQzQ2ZjFKZm5UVDh5bm5vQnNBeUlwOHZ1X3pKRU1lTXRzVFh2S3c?oc=5"
+    }
+   ],
+   "date": "2026-12-20T10:40:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 20.9
+  },
+  {
+   "id": "32-5-des-fonds-leves-par-la-french-tech-en-2026-vont-a-mistral-ai-et-ami-labs",
+   "title": "32,5 % des fonds levés par la French Tech en 2026 vont à MISTRAL AI et AMI LABS",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNV1U3WlpVZkl5eGJyeU5uTEtZZ3V2bVZ2aFBacE1vcFUwSDA1ejVHQ2hnSTFxbWxVM1RGU3pvY1lJMkN2THc3d09XbGxxc0NBVzdpZ0sxblEzZEdTamdDY1U5aVBqb0MyaEc3a3otYzdrSnlRaTZBU2FwX1N6bWxpNnhEQzhZNUpUWDJtaUtPLW95VGpPWGduekZlSUloSW9ZOWlGdzEzMDN4UlVjVy1UYklNbWpMa1pzWHRvUjRvb2NVY2VXWmc2czNRbnVFLXhqLU03d1h0YXJqMy0yTTdKOQ?oc=5",
+   "summary": "",
+   "sources": [
+    "FrenchWeb.fr",
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "FrenchWeb.fr",
+     "title": "32,5 % des fonds levés par la French Tech en 2026 vont à MISTRAL AI et AMI LABS",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNV1U3WlpVZkl5eGJyeU5uTEtZZ3V2bVZ2aFBacE1vcFUwSDA1ejVHQ2hnSTFxbWxVM1RGU3pvY1lJMkN2THc3d09XbGxxc0NBVzdpZ0sxblEzZEdTamdDY1U5aVBqb0MyaEc3a3otYzdrSnlRaTZBU2FwX1N6bWxpNnhEQzhZNUpUWDJtaUtPLW95VGpPWGduekZlSUloSW9ZOWlGdzEzMDN4UlVjVy1UYklNbWpMa1pzWHRvUjRvb2NVY2VXWmc2czNRbnVFLXhqLU03d1h0YXJqMy0yTTdKOQ?oc=5"
+    },
+    {
+     "source": "Les Echos",
+     "title": "Levée d'AMI Labs, acquisitions de Mistral, licorne robotique… La folle année de l'IA dans la French Tech",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcktwa3pFbWhMY0V3czdLbW9pLU5XaDVlODRhUXJPb0VKbTZGZnJfT1JJYk1ueUhXTHVSRFBfdnRTc0x4TkVjSHdoSlNiNTBGTm9JOWtFLS10V2RZcWl1UWlfTHUzcU1TVjVLVk5UWmtYTVQxTjBEUElYeFlGMWd0ZEdySWctU250amFESlhUVnVHS3FhX2ZkUGJkZDlWemRvUFM2VHJvMktrX1EzR0N5SUFPTVR5Skg1U3h5VWJKZjBDRDNzTDJULXA4VG1EZjJkMUU1Y29SR3VkWk83Sy14U2hQVlpqUQ?oc=5"
+    }
+   ],
+   "date": "2026-12-21T00:06:37.000Z",
+   "categories": [
+    "Rachats & IPO",
+    "Licornes & scale-ups",
+    "IA",
+    "Politique & écosystème"
+   ],
+   "score": 18
+  },
+  {
+   "id": "mistral-quonto-alan-les-10-actualites-qui-ont-marque-la-french-tech-en-2026",
+   "title": "Mistral, Quonto, Alan… : les 10 actualités qui ont marqué la French Tech en 2026",
+   "url": "https://www.maddyness.com/2026/12/21/mistral-ai-hugging-face-alan-les-10-actualites-qui-ont-marque-la-french-tech-en-2026/",
+   "summary": "Levée de fonds records, acquisitions et échecs industriels : retour sur les 10 faits marquants de la French Tech en 2026.",
+   "image": "https://www.maddyness.com/app/uploads/2026/12/Collage-pop-rose-aux-trois-portraits-1024x576.png",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "Mistral, Quonto, Alan… : les 10 actualités qui ont marqué la French Tech en 2026",
+     "url": "https://www.maddyness.com/2026/12/21/mistral-ai-hugging-face-alan-les-10-actualites-qui-ont-marque-la-french-tech-en-2026/"
+    }
+   ],
+   "date": "2026-12-21T07:00:06.000Z",
+   "categories": [
+    "IA",
+    "Politique & écosystème"
+   ],
+   "score": 10.6
+  },
+  {
+   "id": "bras-de-fer-avec-apple-et-google-introduction-en-bourse-le-destin-mouvemente-de-",
+   "title": "Bras de fer avec Apple et Google, introduction en Bourse… le destin mouvementé de Criteo, ancienne icône de la French Tech",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNM0FSQ19NOTk0alBUR0VmcER6MkJLWFdQb3BTcHFEOXZFUzBDaXBCY0FyNHJjenZ0dVZqeTRNdU1hNWZoQzZVTzF4RjRkc2ItMFpEekg4Y2FiVmMwbkcwcjBuNmhpQWNfMmJyU3FWQ1ZTbGhRX1IzeWkyaUd1WUV3MWZEY3c1S2ZrdTQtTm1PQW1xZXlfU3pKLThQV2dvdHo3Yml3NVplNURjTU1YelJ6THlzNHcwX1ZkODVoYkF5bGRLankwWGxWSUNGYzY3VUlwVkJpREE3eDVfaGNpWGtielVXT2lrY3J5V2ZYcnppQmlCTkVLdnlNWjJwbFc1dGNYelE?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Bras de fer avec Apple et Google, introduction en Bourse… le destin mouvementé de Criteo, ancienne icône de la French Tech",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNM0FSQ19NOTk0alBUR0VmcER6MkJLWFdQb3BTcHFEOXZFUzBDaXBCY0FyNHJjenZ0dVZqeTRNdU1hNWZoQzZVTzF4RjRkc2ItMFpEekg4Y2FiVmMwbkcwcjBuNmhpQWNfMmJyU3FWQ1ZTbGhRX1IzeWkyaUd1WUV3MWZEY3c1S2ZrdTQtTm1PQW1xZXlfU3pKLThQV2dvdHo3Yml3NVplNURjTU1YelJ6THlzNHcwX1ZkODVoYkF5bGRLankwWGxWSUNGYzY3VUlwVkJpREE3eDVfaGNpWGtielVXT2lrY3J5V2ZYcnppQmlCTkVLdnlNWjJwbFc1dGNYelE?oc=5"
+    }
+   ],
+   "date": "2026-12-20T07:30:09.000Z",
+   "categories": [
+    "Rachats & IPO",
+    "Politique & écosystème"
+   ],
+   "score": 9
+  },
+  {
+   "id": "zd-tech-drones-autonomes-la-licorne-francaise-harmattan-ai-delocalise-au-maroc",
+   "title": "ZD Tech : Drones autonomes, la licorne française Harmattan AI délocalise au Maroc",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMHhTbGt3YTRQZXRmYjZqRmZwOV9EXzFiM0dxUWVyN3Nwb0VYM3dialU4VG1rQmJCZkNoTVZDZGt5RF9kNnB5WTFGTDNmQmFrMmJTWFR5N2s3VFlxOV9xamszaTNOd3pkMWJJLVhfM0IzNlZxUXRLMWhaN3N6cUNYNlpBdmxPZU1aTk8zM0hOdVJwSkNOYkJyOGNFeGs5N3VkWGFhM2d2MVcyX1dhNG5idmpnWVc0d2k2UTRuN2h3?oc=5",
+   "summary": "",
+   "sources": [
+    "ZDNET"
+   ],
+   "articles": [
+    {
+     "source": "ZDNET",
+     "title": "ZD Tech : Drones autonomes, la licorne française Harmattan AI délocalise au Maroc",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMHhTbGt3YTRQZXRmYjZqRmZwOV9EXzFiM0dxUWVyN3Nwb0VYM3dialU4VG1rQmJCZkNoTVZDZGt5RF9kNnB5WTFGTDNmQmFrMmJTWFR5N2s3VFlxOV9xamszaTNOd3pkMWJJLVhfM0IzNlZxUXRLMWhaN3N6cUNYNlpBdmxPZU1aTk8zM0hOdVJwSkNOYkJyOGNFeGs5N3VkWGFhM2d2MVcyX1dhNG5idmpnWVc0d2k2UTRuN2h3?oc=5"
+    }
+   ],
+   "date": "2026-12-21T06:30:02.000Z",
+   "categories": [
+    "Licornes & scale-ups",
+    "IA"
+   ],
+   "score": 8
+  },
+  {
+   "id": "ia-sante-defense-avec-plus-de-12-milliards-d-euros-leves-2026-est-une-annee-reco",
+   "title": "IA, santé, défense : avec plus de 12 milliards d'euros levés, 2026 est une année record pour la French Tech",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMVdlY0plLXAtOG41blRabDVqUHcwQlpmRmVUZE1xa0VZRmFKcXJHeTFiOC12d0ZVN2t3Q3RrekxlMldlWDdzZnlvOUNINXlNQnpXM2ZFUDBZVHpCc2RHdkMtdUQ2QXBUa013NjVvSGNjQXpfaC1fOThnSlhkWV9oVDFtTzIzZU1jRVNKTWJ5OXFuYmJ2cmQwbnNlWWZJdk5WOEplYmVmNXYyY2dCZHRQLTJHZXZiSlBYT1ZMdk0wVXpwTVRYV1AtdUR0SFR3bl9Rb2E1VE9UNU8?oc=5",
+   "summary": "",
+   "sources": [
+    "Europe 1"
+   ],
+   "articles": [
+    {
+     "source": "Europe 1",
+     "title": "IA, santé, défense : avec plus de 12 milliards d'euros levés, 2026 est une année record pour la French Tech",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMVdlY0plLXAtOG41blRabDVqUHcwQlpmRmVUZE1xa0VZRmFKcXJHeTFiOC12d0ZVN2t3Q3RrekxlMldlWDdzZnlvOUNINXlNQnpXM2ZFUDBZVHpCc2RHdkMtdUQ2QXBUa013NjVvSGNjQXpfaC1fOThnSlhkWV9oVDFtTzIzZU1jRVNKTWJ5OXFuYmJ2cmQwbnNlWWZJdk5WOEplYmVmNXYyY2dCZHRQLTJHZXZiSlBYT1ZMdk0wVXpwTVRYV1AtdUR0SFR3bl9Rb2E1VE9UNU8?oc=5"
+    }
+   ],
+   "date": "2026-12-20T07:11:00.000Z",
+   "categories": [
+    "IA",
+    "Politique & écosystème"
+   ],
+   "score": 7
+  },
+  {
+   "id": "voxtral-mini-tts-3-1-n-3-sur-les-voix-predefinies-n-10-sur-les-clones",
+   "title": "Voxtral Mini TTS 3.1 : n° 3 sur les voix prédéfinies, n° 10 sur les clones",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTRjJ1TWdQRmliTjNrVUVzTHZzQWRGQWpwZm5xUG5ZWFpDUjZ1TlJCa3FzTnYwTXlVTGxFWVdiX1R6MUFuYVhsTGRkdVF6QnZyVVQtSDcyV1BEVDZWQlZ5aEFQRUhjRkxEdmk4R3c3N2ZaV0dIOXR1MFVfNA?oc=5",
+   "summary": "",
+   "sources": [
+    "OrcaRouter"
+   ],
+   "articles": [
+    {
+     "source": "OrcaRouter",
+     "title": "Voxtral Mini TTS 3.1 : n° 3 sur les voix prédéfinies, n° 10 sur les clones",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTRjJ1TWdQRmliTjNrVUVzTHZzQWRGQWpwZm5xUG5ZWFpDUjZ1TlJCa3FzTnYwTXlVTGxFWVdiX1R6MUFuYVhsTGRkdVF6QnZyVVQtSDcyV1BEVDZWQlZ5aEFQRUhjRkxEdmk4R3c3N2ZaV0dIOXR1MFVfNA?oc=5"
+    }
+   ],
+   "date": "2026-12-21T16:39:53.000Z",
+   "categories": [
+    "Levées de fonds"
+   ],
+   "score": 6.9
+  },
+  {
+   "id": "le-senat-debranche-les-assistants-ia-des-boites-mail-des-elus",
+   "title": "Le Sénat débranche les assistants IA des boîtes mail des élus",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNmZBRkJ6WERUcVJSNTNfaWZMa0V0cWtUSXNyR0xiVVFRYzlKWmthWHlQNWUzWlhNUjBXUldIRlcyN1BCUEJ4cVg2TE9aN2RvbzlxZGtWRWZMazZhRVRmV0k0Sm5pTUF3dURJY0NpZkQtWnN5RkVLMW1taGNGM040Mmh1NlpydjFZU21fZjJaZ25SZmp2aGtFRWZMZEFoZ3ZuZWRLWFhHNXlMdDVLSldoeTk1dU51blRlSm9MZFRmTVptWG5DVjR4M2t2M0d1Zw?oc=5",
+   "summary": "",
+   "sources": [
+    "La Lettre"
+   ],
+   "articles": [
+    {
+     "source": "La Lettre",
+     "title": "Le Sénat débranche les assistants IA des boîtes mail des élus",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNmZBRkJ6WERUcVJSNTNfaWZMa0V0cWtUSXNyR0xiVVFRYzlKWmthWHlQNWUzWlhNUjBXUldIRlcyN1BCUEJ4cVg2TE9aN2RvbzlxZGtWRWZMazZhRVRmV0k0Sm5pTUF3dURJY0NpZkQtWnN5RkVLMW1taGNGM040Mmh1NlpydjFZU21fZjJaZ25SZmp2aGtFRWZMZEFoZ3ZuZWRLWFhHNXlMdDVLSldoeTk1dU51blRlSm9MZFRmTVptWG5DVjR4M2t2M0d1Zw?oc=5"
+    }
+   ],
+   "date": "2026-12-21T05:20:00.000Z",
+   "categories": [
+    "IA",
+    "Politique & écosystème"
+   ],
+   "score": 6.9
+  },
+  {
+   "id": "la-vague-d-acquisitions-du-secteur-technologique-africain-se-dirige-vers-un-test",
+   "title": "La vague d'acquisitions du secteur technologique africain se dirige vers un test de rentabilité en 2027.",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ18xV0w1cUM5WDh1Wjk5M1lPaXVQSXRqY1NDaUhSdnE3UHZxYWNIUkdEOXJOcXo1bkZPdXByWVNBNk4teC1CeG45d05wX0xabENCYXEyZUNIVnVKMkNVcHhSOWk1aDd0eG5TR1dqSWpReVkxbFdLMVRncjZtUDc4SV9rNlB4bzI2SEdWdEV1VHVvR0pwOFJCXw?oc=5",
+   "summary": "",
+   "sources": [
+    "TechCabal"
+   ],
+   "articles": [
+    {
+     "source": "TechCabal",
+     "title": "La vague d'acquisitions du secteur technologique africain se dirige vers un test de rentabilité en 2027.",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ18xV0w1cUM5WDh1Wjk5M1lPaXVQSXRqY1NDaUhSdnE3UHZxYWNIUkdEOXJOcXo1bkZPdXByWVNBNk4teC1CeG45d05wX0xabENCYXEyZUNIVnVKMkNVcHhSOWk1aDd0eG5TR1dqSWpReVkxbFdLMVRncjZtUDc4SV9rNlB4bzI2SEdWdEV1VHVvR0pwOFJCXw?oc=5"
+    }
+   ],
+   "date": "2026-12-21T08:50:23.000Z",
+   "categories": [
+    "Rachats & IPO"
+   ],
+   "score": 6.2
+  },
+  {
+   "id": "french-tech-alatyr-compte-assembler-en-orbite-des-data-centers-21-12",
+   "title": "French Tech : Alatyr compte assembler en orbite des data centers - 21/12",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOUZxMmNjZnMtWHoxWC12ZGdDTGc2MWdlOVkwUl91LS1sdk9URm1HV1VhbFpxQjNnOEE5MlZiSFNTTmdnZEFsZXlOdjVmSFRGeGwwTzh6TXdWWHRBYUN5NzJjdk1MS09rNmZXU2NXMHB2ekpmT09MQ2R1Vm8tRzVEbXhLNTE4NnBXN0RwV3pEb2tYTGZJRHF6X0xZTFFNVVlZR1UzTUp5LTBKQ3Roc3lRRkZOQ2doeU1MWkplbXUzNFY3UFkyekZaUFJ5Y05RRGJ0cUNIaVdDa1ZubkZvdjVDVnVaNDhZS0k1OU0w?oc=5",
+   "summary": "",
+   "sources": [
+    "BFM"
+   ],
+   "articles": [
+    {
+     "source": "BFM",
+     "title": "French Tech : Alatyr compte assembler en orbite des data centers - 21/12",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOUZxMmNjZnMtWHoxWC12ZGdDTGc2MWdlOVkwUl91LS1sdk9URm1HV1VhbFpxQjNnOEE5MlZiSFNTTmdnZEFsZXlOdjVmSFRGeGwwTzh6TXdWWHRBYUN5NzJjdk1MS09rNmZXU2NXMHB2ekpmT09MQ2R1Vm8tRzVEbXhLNTE4NnBXN0RwV3pEb2tYTGZJRHF6X0xZTFFNVVlZR1UzTUp5LTBKQ3Roc3lRRkZOQ2doeU1MWkplbXUzNFY3UFkyekZaUFJ5Y05RRGJ0cUNIaVdDa1ZubkZvdjVDVnVaNDhZS0k1OU0w?oc=5"
+    }
+   ],
+   "date": "2026-12-21T07:37:12.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 6.1
+  },
+  {
+   "id": "ca-nous-est-tombe-dessus-comme-ca-un-peu-partout-en-france-la-multiplication-des",
+   "title": "\"Ça nous est tombé dessus comme ça\": un peu partout en France, la multiplication des centres de données en France provoque une forte tension, entre craintes environnementales, économiques et manque de transparence",
+   "url": "https://www.bfmtv.com/tech/intelligence-artificielle/ca-nous-est-tombe-dessus-comme-ca-un-peu-partout-en-france-la-multiplication-des-centres-de-donnees-en-france-provoque-une-forte-tension-entre-craintes-environnementales-economiques-et-manque-de-transparence_AD-202612210274.html",
+   "summary": "Alors que l'Europe se met en ordre de marche pour ne pas rater le train de l'IA, la nécessité de construire des centres de données un peu partout pose de plus en plus de problèmes aux riverains, d'une part, mais aussi aux élus locaux. Des questions économiques et environnementales sont régulièrement soulevées.",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Ls6iTk0-D0wYbm_u6HkOa1HPihE=/4x49:1428x850/800x0/images/La-France-devrait-voir-son-nombre-de-centres-de-donnees-exploser-dans-les-annees-a-venir-2405396.jpg",
+   "sources": [
+    "BFM Tech"
+   ],
+   "articles": [
+    {
+     "source": "BFM Tech",
+     "title": "\"Ça nous est tombé dessus comme ça\": un peu partout en France, la multiplication des centres de données en France provoque une forte tension, entre craintes environnementales, économiques et manque de transparence",
+     "url": "https://www.bfmtv.com/tech/intelligence-artificielle/ca-nous-est-tombe-dessus-comme-ca-un-peu-partout-en-france-la-multiplication-des-centres-de-donnees-en-france-provoque-une-forte-tension-entre-craintes-environnementales-economiques-et-manque-de-transparence_AD-202612210274.html"
+    }
+   ],
+   "brief": {
+    "essentiel": "Alors que l'Europe se met en ordre de marche pour ne pas rater le train de l'IA, la nécessité de construire des centres de données un peu partout pose de plus en plus de problèmes aux riverains, d'une part, mais aussi aux élus locaux.",
+    "points": [
+     "Des questions économiques et environnementales sont régulièrement soulevées."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-21T09:59:01.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 5.3
+  },
+  {
+   "id": "cumul-aah-et-ass-en-2027-le-gouvernement-fait-marche-arriere-un-an-de-repit-pour",
+   "title": "Cumul AAH et ASS en 2027 : le gouvernement fait marche arrière, un an de répit pour 8 000 bénéficiaires",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVWR3OVBJSk1YREo3a0N4UDdOZFZ0Qnc2NHRmSkwtRUh3V0FMWmc4aGtXN1hOczBZQ29LeEZFLVNMdGdxVUZoV1RaTkRYQTRrUTVkLWkyT3JmMHFfTS1FLWFLbkVpVWYwaXBNQVhxMGN6RnhWM1V3Wmk0U2wzbTFQZGtNOG5RTjNBT2dDakUtalAtdW1qSWlWTUU0TEotOTdM?oc=5",
+   "summary": "",
+   "sources": [
+    "FranceTransactions.com"
+   ],
+   "articles": [
+    {
+     "source": "FranceTransactions.com",
+     "title": "Cumul AAH et ASS en 2027 : le gouvernement fait marche arrière, un an de répit pour 8 000 bénéficiaires",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVWR3OVBJSk1YREo3a0N4UDdOZFZ0Qnc2NHRmSkwtRUh3V0FMWmc4aGtXN1hOczBZQ29LeEZFLVNMdGdxVUZoV1RaTkRYQTRrUTVkLWkyT3JmMHFfTS1FLWFLbkVpVWYwaXBNQVhxMGN6RnhWM1V3Wmk0U2wzbTFQZGtNOG5RTjNBT2dDakUtalAtdW1qSWlWTUU0TEotOTdM?oc=5"
+    }
+   ],
+   "date": "2026-12-21T07:06:36.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 5.1
+  },
+  {
+   "id": "ia-75-du-capital-risque-capte-par-les-startups-europeennes",
+   "title": "IA : 75 % du capital-risque capté par les startups européennes",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbE94NXdidFl4MHdPWVVGMjFMeHE4cHdXX0dOd192a3hvaFpqOTJ4UXRUUFhFUGV5dkNuX21jenViNlYtal9wdEJHYnlqREhXbDZta2wtRWxsSEpzc3pyR0oxSHFzUW9yc2RoOGVlLS1zRjUweGZBSzFmRUh6N2h2NS1GOEoyY216M0phQW9HbmY4UGVzWHd0bDduRXpXSUwwTHdXeHExSFVMZXdiU3Y2SEFyRElSUERDQUhVSzBOOG5VWW1kd0JoZ0ljQTU0dVBaY3Bj?oc=5",
+   "summary": "",
+   "sources": [
+    "Presse Agence"
+   ],
+   "articles": [
+    {
+     "source": "Presse Agence",
+     "title": "IA : 75 % du capital-risque capté par les startups européennes",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbE94NXdidFl4MHdPWVVGMjFMeHE4cHdXX0dOd192a3hvaFpqOTJ4UXRUUFhFUGV5dkNuX21jenViNlYtal9wdEJHYnlqREhXbDZta2wtRWxsSEpzc3pyR0oxSHFzUW9yc2RoOGVlLS1zRjUweGZBSzFmRUh6N2h2NS1GOEoyY216M0phQW9HbmY4UGVzWHd0bDduRXpXSUwwTHdXeHExSFVMZXdiU3Y2SEFyRElSUERDQUhVSzBOOG5VWW1kd0JoZ0ljQTU0dVBaY3Bj?oc=5"
+    }
+   ],
+   "date": "2026-12-21T14:00:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.7
+  },
+  {
+   "id": "avec-muse-video-2-meta-repousse-les-limites-du-realisme-des-videos-generees-par-",
+   "title": "Avec Muse Video 2, Meta repousse les limites du réalisme des vidéos générées par IA",
+   "url": "https://siecledigital.fr/2026/12/21/avec-muse-video-2-meta-repousse-les-limites-du-realisme-des-videos-generees-par-ia/",
+   "summary": "Mark Zuckerberg vient de dévoiler les deux derniers modèles phares de Meta, Muse Video 2 et Muse Image 2. Des nouveautés qui permettent au groupe de repousser les limites du réalisme des vidéos générées par IA. Meta dévoile ses deux nouveaux modèles Muse Video 2 et Muse Image 2 Alors que la France vient d’infliger […]",
+   "image": "https://siecledigital.fr/wp-content/uploads/2026/12/6304353586-600x350.jpg",
+   "sources": [
+    "Siècle Digital"
+   ],
+   "articles": [
+    {
+     "source": "Siècle Digital",
+     "title": "Avec Muse Video 2, Meta repousse les limites du réalisme des vidéos générées par IA",
+     "url": "https://siecledigital.fr/2026/12/21/avec-muse-video-2-meta-repousse-les-limites-du-realisme-des-videos-generees-par-ia/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Mark Zuckerberg vient de dévoiler les deux derniers modèles phares de Meta, Muse Video 2 et Muse Image 2.",
+    "points": [
+     "Des nouveautés qui permettent au groupe de repousser les limites du réalisme des vidéos générées par IA."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-21T14:51:39.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.7
+  },
+  {
+   "id": "google-finance-neuf-laboratoires-pour-tester-des-idees-scientifiques-generees-pa",
+   "title": "Google finance neuf laboratoires pour tester des idées scientifiques générées par l’IA",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmZnQVhNYVlST3pYUGg2OHdRUzhCZ2p1cXNjXzFpdmV5aF9BZnlhemVRWWpxSTMwcC01MG1qTG1Rck9Na2dXSkRWdXpaZW1fc0swTGpTeThwZkk1Ukt3ZE1SNlZQLWY4NEI5QlliRlZPTko3ZWdMTW0waV9nSWRXVFlOOC1LX3gxdWE5eUk2T1pxYkFMOGJSTjcwNFF5Y0RyX3FRTTEyVGhKNzhVb3MxcFJ2MzFWbnRGV05NQkdKSmw?oc=5",
+   "summary": "",
+   "sources": [
+    "Dataconomy"
+   ],
+   "articles": [
+    {
+     "source": "Dataconomy",
+     "title": "Google finance neuf laboratoires pour tester des idées scientifiques générées par l’IA",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmZnQVhNYVlST3pYUGg2OHdRUzhCZ2p1cXNjXzFpdmV5aF9BZnlhemVRWWpxSTMwcC01MG1qTG1Rck9Na2dXSkRWdXpaZW1fc0swTGpTeThwZkk1Ukt3ZE1SNlZQLWY4NEI5QlliRlZPTko3ZWdMTW0waV9nSWRXVFlOOC1LX3gxdWE5eUk2T1pxYkFMOGJSTjcwNFF5Y0RyX3FRTTEyVGhKNzhVb3MxcFJ2MzFWbnRGV05NQkdKSmw?oc=5"
+    }
+   ],
+   "date": "2026-12-21T13:34:47.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.6
+  },
+  {
+   "id": "lalie-la-licorne-a-la-comedie-st-michel-2027-billetterie",
+   "title": "Lalie la Licorne à la Comédie St-Michel 2027 | billetterie",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRkVZUV9ONTRqcXVGSTBha1hnb0x2Mm5sMVBSSnptVFE4dEZrWHg2WlBpNFR2d1d0b3JOR2tRRV9iQVliRUN1SUI1RWxRcWNsV0tFVi1YbkU4MUtIUXpwbW5IR0c4dkN3YkZyem5VeUFGUTBRSWx6aUxXOWEzMk9qcmFFRGVuelBHZ3YzeGZIbVN4V1ozQkpZakEzd1dmcGRkTXdIVg?oc=5",
+   "summary": "",
+   "sources": [
+    "jds.fr"
+   ],
+   "articles": [
+    {
+     "source": "jds.fr",
+     "title": "Lalie la Licorne à la Comédie St-Michel 2027 | billetterie",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRkVZUV9ONTRqcXVGSTBha1hnb0x2Mm5sMVBSSnptVFE4dEZrWHg2WlBpNFR2d1d0b3JOR2tRRV9iQVliRUN1SUI1RWxRcWNsV0tFVi1YbkU4MUtIUXpwbW5IR0c4dkN3YkZyem5VeUFGUTBRSWx6aUxXOWEzMk9qcmFFRGVuelBHZ3YzeGZIbVN4V1ozQkpZakEzd1dmcGRkTXdIVg?oc=5"
+    }
+   ],
+   "date": "2026-12-21T00:26:12.000Z",
+   "categories": [
+    "Licornes & scale-ups"
+   ],
+   "score": 4.5
+  },
+  {
+   "id": "mobius-pay-classe-10-jeunes-milliardaires-de-l-ia",
+   "title": "Mobius Pay classe 10 jeunes milliardaires de l'IA",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcklfYkV1TjFQdWVSY2dtcjJRVnZsYzBSaTlkdnNLMEJXbFRFNUJnbnAxRWVONlo4ZWw3MzNwZVVMQ2tkNWptRWp6Tl94TDVQa1p4eWQwTG9yNHQ2Rk5Ubk43YUd1MVBGbE15bkppbkMxTmlqdDA4YjdPYV9LeXNCSDFncGlUaUU?oc=5",
+   "summary": "",
+   "sources": [
+    "Brief IA"
+   ],
+   "articles": [
+    {
+     "source": "Brief IA",
+     "title": "Mobius Pay classe 10 jeunes milliardaires de l'IA",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcklfYkV1TjFQdWVSY2dtcjJRVnZsYzBSaTlkdnNLMEJXbFRFNUJnbnAxRWVONlo4ZWw3MzNwZVVMQ2tkNWptRWp6Tl94TDVQa1p4eWQwTG9yNHQ2Rk5Ubk43YUd1MVBGbE15bkppbkMxTmlqdDA4YjdPYV9LeXNCSDFncGlUaUU?oc=5"
+    }
+   ],
+   "date": "2026-12-21T11:09:17.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.4
+  },
+  {
+   "id": "0-32-ml-d-eau-par-question-a-chatgpt-d-ou-vient-le-faux-chiffre-de-la-consommati",
+   "title": "0,32 ml d'eau par question à ChatGPT : d'où vient le faux chiffre de la consommation d'eau des IA",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObFhmdWNyM2YxbHQzTk5ISFhvOUVzUkRjcC1EaEZFandrdUNSS211Y0pBQlo1ZzJPRkw4YWh3bkZpRklVOVN0OTR0Z2pZWlJVZlJuXzhMVmZBUml2OG56SGZwYndBbDZTQnV0eXZjS3hZY2tKWWNfam91RDlaTllab3ZISEtaZThNb2xTLTdyYXdXTi1reHdVTmJWWC1uYXUyMW4yYTRRaDk0WnNiY2M2NTQ0b18?oc=5",
+   "summary": "",
+   "sources": [
+    "JeChange"
+   ],
+   "articles": [
+    {
+     "source": "JeChange",
+     "title": "0,32 ml d'eau par question à ChatGPT : d'où vient le faux chiffre de la consommation d'eau des IA",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObFhmdWNyM2YxbHQzTk5ISFhvOUVzUkRjcC1EaEZFandrdUNSS211Y0pBQlo1ZzJPRkw4YWh3bkZpRklVOVN0OTR0Z2pZWlJVZlJuXzhMVmZBUml2OG56SGZwYndBbDZTQnV0eXZjS3hZY2tKWWNfam91RDlaTllab3ZISEtaZThNb2xTLTdyYXdXTi1reHdVTmJWWC1uYXUyMW4yYTRRaDk0WnNiY2M2NTQ0b18?oc=5"
+    }
+   ],
+   "date": "2026-12-21T11:27:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.4
+  },
+  {
+   "id": "mistral-5-vs-minimax-m4-6-points-26-minutes-de-plus",
+   "title": "Mistral 5 vs MiniMax M4 : 6 points, 26 minutes de plus",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PdXZDdDBWWVRqaE83M1gxbWNBWnlVa2FPRXVBdDRwMWJmZGVBQ1g1OXhPU0ZEakJfWXRYR1BHYmhNVTNPdkhUZmM1YTQxSk1mMWJNRnNETFg3S3hpUWxKUnJBVjZFNXd4?oc=5",
+   "summary": "",
+   "sources": [
+    "OrcaRouter"
+   ],
+   "articles": [
+    {
+     "source": "OrcaRouter",
+     "title": "Mistral 5 vs MiniMax M4 : 6 points, 26 minutes de plus",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PdXZDdDBWWVRqaE83M1gxbWNBWnlVa2FPRXVBdDRwMWJmZGVBQ1g1OXhPU0ZEakJfWXRYR1BHYmhNVTNPdkhUZmM1YTQxSk1mMWJNRnNETFg3S3hpUWxKUnJBVjZFNXd4?oc=5"
+    }
+   ],
+   "date": "2026-12-21T10:14:19.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.3
+  },
+  {
+   "id": "les-48-premieres-heures-de-mistral-5-ce-que-la-communaute-a-construit",
+   "title": "Les 48 premières heures de Mistral 5 : ce que la communauté a construit",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfOFVQcG85NTZQWkpMUUtDVExsVUk3WlJqbHkyZGdFWFdfRHhvanlmczBhR2tHQzR6X094YkdmNmVJQmFvX2R1TGVrczN0dmRiU1lrak4tM2Zlem52c0tMSlJhVTQ0VlB2cFJCYmh5N29BY0J2SEpr?oc=5",
+   "summary": "",
+   "sources": [
+    "OrcaRouter"
+   ],
+   "articles": [
+    {
+     "source": "OrcaRouter",
+     "title": "Les 48 premières heures de Mistral 5 : ce que la communauté a construit",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfOFVQcG85NTZQWkpMUUtDVExsVUk3WlJqbHkyZGdFWFdfRHhvanlmczBhR2tHQzR6X094YkdmNmVJQmFvX2R1TGVrczN0dmRiU1lrak4tM2Zlem52c0tMSlJhVTQ0VlB2cFJCYmh5N29BY0J2SEpr?oc=5"
+    }
+   ],
+   "date": "2026-12-21T09:59:31.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.3
+  },
+  {
+   "id": "mistral-5-vs-gpt-6-2-astra-38-fois-moins-cher-desormais-non-note",
+   "title": "Mistral 5 vs GPT-6.2 Astra : 38 fois moins cher, désormais non noté",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5naTJRNnNXektCNnZxVDVUeFN2UzFFLXByZjA1UGlOXy1Db0p3ZW0yTl9fenhBdFFFUjZpWko3M1ZGdGVMaUZXNWdUQlVGcTY3ODFfdjUtNzlfTE5oOUtuNHRpZ1lQcWNSYVRIRg?oc=5",
+   "summary": "",
+   "sources": [
+    "OrcaRouter"
+   ],
+   "articles": [
+    {
+     "source": "OrcaRouter",
+     "title": "Mistral 5 vs GPT-6.2 Astra : 38 fois moins cher, désormais non noté",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5naTJRNnNXektCNnZxVDVUeFN2UzFFLXByZjA1UGlOXy1Db0p3ZW0yTl9fenhBdFFFUjZpWko3M1ZGdGVMaUZXNWdUQlVGcTY3ODFfdjUtNzlfTE5oOUtuNHRpZ1lQcWNSYVRIRg?oc=5"
+    }
+   ],
+   "date": "2026-12-21T10:11:26.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.3
+  },
+  {
+   "id": "mistral-5-vs-gemini-4-pro-un-modele-n-existe-pas",
+   "title": "Mistral 5 vs Gemini 4 Pro : Un modèle n'existe pas",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xSWh2alZneEExdU1zeVJuM25VM1dldlhrNFBMN3hLY3FCUGRYQ2FDZi02SUZrenZ1WXlOZnFxRzlTQUtyZllQM2lFcDdES0w3aEFtZWZ2NlVzb25uMVlhYWJYRndBMC14TWhV?oc=5",
+   "summary": "",
+   "sources": [
+    "OrcaRouter"
+   ],
+   "articles": [
+    {
+     "source": "OrcaRouter",
+     "title": "Mistral 5 vs Gemini 4 Pro : Un modèle n'existe pas",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xSWh2alZneEExdU1zeVJuM25VM1dldlhrNFBMN3hLY3FCUGRYQ2FDZi02SUZrenZ1WXlOZnFxRzlTQUtyZllQM2lFcDdES0w3aEFtZWZ2NlVzb25uMVlhYWJYRndBMC14TWhV?oc=5"
+    }
+   ],
+   "date": "2026-12-21T10:09:43.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.3
+  },
+  {
+   "id": "mistral-5-vs-gemini-4-argon-argon-repond-desormais-en-tant-que-carbon",
+   "title": "Mistral 5 vs Gemini 4 Argon : Argon répond désormais en tant que Carbon",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDSVQyWnNIS0pzbG92Z05FQVFoamZzcF8wX3JCUHFtbEpNaXpBUklpWnZIZXZJZDNER1hldVJLUHhVSnBNRUlwWXhqMy1lNXg0SE84YmZmQnFfZUE5TEVCZXlLV2h2T1RNMTVoemx3?oc=5",
+   "summary": "",
+   "sources": [
+    "OrcaRouter"
+   ],
+   "articles": [
+    {
+     "source": "OrcaRouter",
+     "title": "Mistral 5 vs Gemini 4 Argon : Argon répond désormais en tant que Carbon",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDSVQyWnNIS0pzbG92Z05FQVFoamZzcF8wX3JCUHFtbEpNaXpBUklpWnZIZXZJZDNER1hldVJLUHhVSnBNRUlwWXhqMy1lNXg0SE84YmZmQnFfZUE5TEVCZXlLV2h2T1RNMTVoemx3?oc=5"
+    }
+   ],
+   "date": "2026-12-21T10:07:08.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.3
+  },
+  {
+   "id": "mistral-5-vs-qwen-4-2-derriere-max-13-devant-35b",
+   "title": "Mistral 5 vs Qwen 4 : 2 derrière Max, 13 devant 35B",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0enBZTnR3QTRaR3BTVnZ1ekU2TlZFZ1B0VnY1bkJUcmlUMlZZR3AxcE1JU2plZ1dubXR3X2dfcTQ0OUNXVGM4WDhXSG9rZ1ZpVFN2dU1KSUJGdkNuZTdvVmo4WQ?oc=5",
+   "summary": "",
+   "sources": [
+    "OrcaRouter"
+   ],
+   "articles": [
+    {
+     "source": "OrcaRouter",
+     "title": "Mistral 5 vs Qwen 4 : 2 derrière Max, 13 devant 35B",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0enBZTnR3QTRaR3BTVnZ1ekU2TlZFZ1B0VnY1bkJUcmlUMlZZR3AxcE1JU2plZ1dubXR3X2dfcTQ0OUNXVGM4WDhXSG9rZ1ZpVFN2dU1KSUJGdkNuZTdvVmo4WQ?oc=5"
+    }
+   ],
+   "date": "2026-12-21T10:15:51.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.3
+  },
+  {
+   "id": "olmo-research-preview-72b-a4b-base-vs-mistral-large-4-qui-peut-l-executer",
+   "title": "Olmo-Research-Preview-72B-A4B-Base vs Mistral Large 4 : qui peut l’exécuter ?",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdEliNi1YNjZybXNxZk13U0lmSDk0QWVkcGtlbm9aNzcxR2xhTTR3TFZodHBLR1FlMHRwT25ZQ2N1U09UXzQ0dGd3RW81WmRIQzRHSWdxTERBMGxQdHdzVkJyYnJpTm83WXFmR0NpOEFzeVp2eDFDN3R2N3N3RjRnU0ZTTXFGcm83ME16YzRKa0s?oc=5",
+   "summary": "",
+   "sources": [
+    "OrcaRouter"
+   ],
+   "articles": [
+    {
+     "source": "OrcaRouter",
+     "title": "Olmo-Research-Preview-72B-A4B-Base vs Mistral Large 4 : qui peut l’exécuter ?",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdEliNi1YNjZybXNxZk13U0lmSDk0QWVkcGtlbm9aNzcxR2xhTTR3TFZodHBLR1FlMHRwT25ZQ2N1U09UXzQ0dGd3RW81WmRIQzRHSWdxTERBMGxQdHdzVkJyYnJpTm83WXFmR0NpOEFzeVp2eDFDN3R2N3N3RjRnU0ZTTXFGcm83ME16YzRKa0s?oc=5"
+    }
+   ],
+   "date": "2026-12-21T09:40:13.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.3
+  },
+  {
+   "id": "saaspocalypse-et-si-le-vrai-risque-pour-les-editeurs-de-logiciels-etait-leur-mod",
+   "title": "SaaSpocalypse : et si le vrai risque pour les éditeurs de logiciels était leur modèle de prix ?",
+   "url": "https://www.maddyness.com/2026/12/21/saas-ia-editeurs-repenser-modele-prix-facturation/",
+   "summary": "",
+   "sources": [
+    "Maddyness"
+   ],
+   "articles": [
+    {
+     "source": "Maddyness",
+     "title": "SaaSpocalypse : et si le vrai risque pour les éditeurs de logiciels était leur modèle de prix ?",
+     "url": "https://www.maddyness.com/2026/12/21/saas-ia-editeurs-repenser-modele-prix-facturation/"
+    }
+   ],
+   "date": "2026-12-21T08:00:04.000Z",
+   "categories": [],
+   "score": 4.2
+  },
+  {
+   "id": "face-a-l-explosion-des-attaques-cyber-liees-a-l-ia-ce-label-devenu-incontournabl",
+   "title": "Face à l’explosion des attaques cyber liées à l’IA, ce label devenu incontournable dans le cloud français",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNXzNTZWxHY2xSREthSGZsZ3ItUU1WdUhWREk3T2tDdVYtbW5pVDd1dVplS0hib1dvRDl1SkdXWjk1VXRSdTVLVkNVVUZUZUZJLWt0cnppVlNhRGhEZk5aR001MmFWTXZqZEJWb0dSbk1mOFlYRmw3bm52UGU1WWttTjRpNGxITDBwUGdPOER5S2k4RUwwYXhPMmIycDhldzV5eVl0T1hzT0J0Ri1QNl81azFWV1g1QUE2cVc0ajhEZ3VsMnBFZVR4WEVWYkxkWklDaHVqWkM0TlVKeXoxUWFJd3FydmQ4SjNmX3Nv?oc=5",
+   "summary": "",
+   "sources": [
+    "Le Figaro"
+   ],
+   "articles": [
+    {
+     "source": "Le Figaro",
+     "title": "Face à l’explosion des attaques cyber liées à l’IA, ce label devenu incontournable dans le cloud français",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNXzNTZWxHY2xSREthSGZsZ3ItUU1WdUhWREk3T2tDdVYtbW5pVDd1dVplS0hib1dvRDl1SkdXWjk1VXRSdTVLVkNVVUZUZUZJLWt0cnppVlNhRGhEZk5aR001MmFWTXZqZEJWb0dSbk1mOFlYRmw3bm52UGU1WWttTjRpNGxITDBwUGdPOER5S2k4RUwwYXhPMmIycDhldzV5eVl0T1hzT0J0Ri1QNl81azFWV1g1QUE2cVc0ajhEZ3VsMnBFZVR4WEVWYkxkWklDaHVqWkM0TlVKeXoxUWFJd3FydmQ4SjNmX3Nv?oc=5"
+    }
+   ],
+   "date": "2026-12-20T19:54:26.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.2
+  },
+  {
+   "id": "openai-face-au-mur-de-la-dette-pourquoi-les-banques-freinent-le-financement-de-s",
+   "title": "OpenAI face au mur de la dette : pourquoi les banques freinent le financement de ses infrastructures IA",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLW1NYTRwZS1jaUJJb1VlaDlNSmVSb0llNTBpbVBKVmtyZmRtMVhDSk9kZDhYSzktQVRJVGJsRlJCWG9wV3MydUZfSHk0YTVBSnRrendHbDJvdVh1UFNuWHYtS3RrejEtbUJqVVJDdXhLcFh4a3AwUWgtN2ZhZTBaLU1CLTUzLU9nZ3k2VjJRdVlXeV9JQ3V6d0xoUEZYY2pib1dKNDY0bzhRUkRV?oc=5",
+   "summary": "",
+   "sources": [
+    "ZDNET"
+   ],
+   "articles": [
+    {
+     "source": "ZDNET",
+     "title": "OpenAI face au mur de la dette : pourquoi les banques freinent le financement de ses infrastructures IA",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLW1NYTRwZS1jaUJJb1VlaDlNSmVSb0llNTBpbVBKVmtyZmRtMVhDSk9kZDhYSzktQVRJVGJsRlJCWG9wV3MydUZfSHk0YTVBSnRrendHbDJvdVh1UFNuWHYtS3RrejEtbUJqVVJDdXhLcFh4a3AwUWgtN2ZhZTBaLU1CLTUzLU9nZ3k2VjJRdVlXeV9JQ3V6d0xoUEZYY2pib1dKNDY0bzhRUkRV?oc=5"
+    }
+   ],
+   "date": "2026-12-21T07:00:40.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.1
+  },
+  {
+   "id": "tech-ia-et-geopolitique-le-tournant-de-2026",
+   "title": "Tech, IA et géopolitique : le tournant de 2026",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTURZVnd0T1lCU0theko0VWJqU1dlLWRpQnV0WS03WnhtenNuMS1WNFI5d0J1bmJ6cm5uWS1ETm9sclh3MFZsUlF1ZGtxVFJ2VDZMay1yMTVNclNMSnp2OFI4TTFZcXRGWTQ1QzlsYVZBbFN2Vl9yMmJiVHFKeUhBRi1YQlBJa29TUWYwTUVEenJEYl91VFN4SlNB?oc=5",
+   "summary": "",
+   "sources": [
+    "l'Institut français des relations internationales (IFRI)"
+   ],
+   "articles": [
+    {
+     "source": "l'Institut français des relations internationales (IFRI)",
+     "title": "Tech, IA et géopolitique : le tournant de 2026",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTURZVnd0T1lCU0theko0VWJqU1dlLWRpQnV0WS03WnhtenNuMS1WNFI5d0J1bmJ6cm5uWS1ETm9sclh3MFZsUlF1ZGtxVFJ2VDZMay1yMTVNclNMSnp2OFI4TTFZcXRGWTQ1QzlsYVZBbFN2Vl9yMmJiVHFKeUhBRi1YQlBJa29TUWYwTUVEenJEYl91VFN4SlNB?oc=5"
+    }
+   ],
+   "date": "2026-12-21T03:31:34.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.8
+  },
+  {
+   "id": "face-a-la-chine-et-aux-etats-unis-mistral-joue-la-carte-de-l-efficacite",
+   "title": "Face à la Chine et aux États-Unis, Mistral joue la carte de l’efficacité",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVVNURWtTclRJd1VDYk9IQ3ZvTUYxcjhIbm1NbUdFM0ZKb293LTBlV0hLRDVOMlRrMUlCX0N4WXVnazBIVHdOTmxhVTBEd2VVT2NjYWdZd0s5Q3pPWTdlaWdiTEdRcDBvdmlhWGJ1OHZQdEMtemRxbm5xQ2huTV9sN21XMWVNZVVyUi05dVAzblpNY1FoUEd5cmxMUkpiVDZ6TTBUQw?oc=5",
+   "summary": "",
+   "sources": [
+    "24matins"
+   ],
+   "articles": [
+    {
+     "source": "24matins",
+     "title": "Face à la Chine et aux États-Unis, Mistral joue la carte de l’efficacité",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVVNURWtTclRJd1VDYk9IQ3ZvTUYxcjhIbm1NbUdFM0ZKb293LTBlV0hLRDVOMlRrMUlCX0N4WXVnazBIVHdOTmxhVTBEd2VVT2NjYWdZd0s5Q3pPWTdlaWdiTEdRcDBvdmlhWGJ1OHZQdEMtemRxbm5xQ2huTV9sN21XMWVNZVVyUi05dVAzblpNY1FoUEd5cmxMUkpiVDZ6TTBUQw?oc=5"
+    }
+   ],
+   "date": "2026-12-20T19:00:06.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.1
+  },
+  {
+   "id": "comparatif-2026-des-frameworks-d-agents-ia-langgraph-openai-agents-sdk-pydantic-",
+   "title": "Comparatif 2026 des frameworks d'agents IA : LangGraph, OpenAI Agents SDK, Pydantic AI et Mastra en tête",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPem9KeG9EWVU5SFRPZ0Y3Tm9uRHRCc002bFhNVkprcG9lSnk1YUxIUGc1TDlEQ1RhOE9EXzFaZFZydnEtaWVNV1VyLXlkOTg0VUxvRi1kQU9sTzVsWTlvekxndXRGaXRsUzk4ZWI2WWlrMWlyVjVXdUJTRDV4MUhGRjdkNHB4aG5UaWlMbHlESmFVTWVZSXBSaUJhZW1oMWpxdDVhQ21Pb0pNbWlCZGxCVld0UDFhbVBYQk5BUUw3MHNobEpNRktqcWwzcU5wNl9MdGxDSURR?oc=5",
+   "summary": "",
+   "sources": [
+    "lefilia.fr"
+   ],
+   "articles": [
+    {
+     "source": "lefilia.fr",
+     "title": "Comparatif 2026 des frameworks d'agents IA : LangGraph, OpenAI Agents SDK, Pydantic AI et Mastra en tête",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPem9KeG9EWVU5SFRPZ0Y3Tm9uRHRCc002bFhNVkprcG9lSnk1YUxIUGc1TDlEQ1RhOE9EXzFaZFZydnEtaWVNV1VyLXlkOTg0VUxvRi1kQU9sTzVsWTlvekxndXRGaXRsUzk4ZWI2WWlrMWlyVjVXdUJTRDV4MUhGRjdkNHB4aG5UaWlMbHlESmFVTWVZSXBSaUJhZW1oMWpxdDVhQ21Pb0pNbWlCZGxCVld0UDFhbVBYQk5BUUw3MHNobEpNRktqcWwzcU5wNl9MdGxDSURR?oc=5"
+    }
+   ],
+   "date": "2026-12-20T17:25:49.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
+   "id": "heureux-les-co-fondateurs-de-la-start-up-de-cybersecurite-cyera-yotam-segev-et-t",
+   "title": "Heureux! Les co-fondateurs de la start-up de cybersécurité Cyera : Yotam Segev et Tamar Bar-Ilan.",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRnVmT3ZKN25YV0JfNDZHYjVORFpwQkFBeWJScTI2cW1QWVI3WVloR21BSlBlYlhWUDJrNGtlZXExcG55Z3VmSUJfcjB3dHhNaElqbmJhZW5MV0wza0Y4dldkdnd1a0dxWFMyM28tV29Fd01CdG9ES2dTRFp3VGN4ZDhWbU44dXNYd2d1VURETEdlQm5BSHRwZEhXMzhPbjBFM3NVSTZZVndvaFZxYlVsNUdETElHOEpIQzZDVENaVTBWenAteHZ5cGJR?oc=5",
+   "summary": "",
+   "sources": [
+    "IsraelValley"
+   ],
+   "articles": [
+    {
+     "source": "IsraelValley",
+     "title": "Heureux! Les co-fondateurs de la start-up de cybersécurité Cyera : Yotam Segev et Tamar Bar-Ilan.",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRnVmT3ZKN25YV0JfNDZHYjVORFpwQkFBeWJScTI2cW1QWVI3WVloR21BSlBlYlhWUDJrNGtlZXExcG55Z3VmSUJfcjB3dHhNaElqbmJhZW5MV0wza0Y4dldkdnd1a0dxWFMyM28tV29Fd01CdG9ES2dTRFp3VGN4ZDhWbU44dXNYd2d1VURETEdlQm5BSHRwZEhXMzhPbjBFM3NVSTZZVndvaFZxYlVsNUdETElHOEpIQzZDVENaVTBWenAteHZ5cGJR?oc=5"
+    }
+   ],
+   "date": "2026-12-20T06:43:32.000Z",
+   "categories": [
+    "Talents & nominations"
+   ],
+   "score": 2
+  }
+ ]
+}
