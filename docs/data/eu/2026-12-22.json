@@ -1,11 +1,11 @@
 {
  "date": "2026-12-22",
- "generatedAt": "2026-12-22T16:03:10.452Z",
+ "generatedAt": "2026-12-22T22:17:26.055Z",
  "windowHours": 36,
  "counts": {
-  "articles": 34,
-  "raw": 71,
-  "media": 11
+  "articles": 29,
+  "raw": 61,
+  "media": 12
  },
  "scope": "eu",
  "lang": "en",
@@ -28,22 +28,22 @@
   {
    "source": "Google News · Europe scaleup mega round billion",
    "ok": true,
-   "items": 1
+   "items": 2
   },
   {
    "source": "Google News · European startup raises Series",
    "ok": true,
-   "items": 41
+   "items": 42
   },
   {
    "source": "Google News · European unicorn valuation",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 54
+   "items": 58
   },
   {
    "source": "Sifted",
@@ -52,13 +52,13 @@
   },
   {
    "source": "Tech.eu",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 20
   },
   {
    "source": "Tech.eu (via Google News)",
    "ok": true,
-   "items": 12
+   "items": 13
   },
   {
    "source": "TechCrunch Europe",
@@ -73,26 +73,26 @@
  ],
  "items": [
   {
-   "id": "quantum-systems-hits-11bn-valuation-with-fresh-funding",
-   "title": "Quantum Systems hits $11bn valuation with fresh funding",
-   "url": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/",
-   "summary": "German DefenceTech unicorn Quantum Systems today announced the signing of the first closing of its Series D extension with additional capital to accelerate growth and development for their AI for unmanned systems – reaching a valuation of €10.2 billion ($11 billion). British venture capital firm Hedosophia is reportedly leading the Series D extension. According to […]",
-   "image": "http://www.eu-startups.com/wp-content/uploads/2026/12/chart-bar-50-300x177.png",
+   "id": "quantum-systems-hits-11bn-valuation-in-first-close-of-series-d-extension",
+   "title": "Quantum Systems hits $11bn valuation in first close of Series D extension",
+   "url": "https://tech.eu/2026/12/22/quantum-systems-hits-11bn-valuation-in-first-close-of-series-d-extension/",
+   "summary": "Quantum Systems today announced the signing of the first closing of its Series D extension at a valuation of $11 billion. The extension was driven by strong inbound demand from both new investors and ...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-33-761.png",
    "sources": [
-    "Sifted",
     "Tech.eu",
+    "Sifted",
     "EU-Startups"
    ],
    "articles": [
     {
+     "source": "Tech.eu",
+     "title": "Quantum Systems hits $11bn valuation in first close of Series D extension",
+     "url": "https://tech.eu/2026/12/22/quantum-systems-hits-11bn-valuation-in-first-close-of-series-d-extension/"
+    },
+    {
      "source": "Sifted",
      "title": "Quantum Systems hits $11bn valuation with fresh funding",
      "url": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/"
-    },
-    {
-     "source": "Tech.eu",
-     "title": "Quantum Systems hits $11bn valuation in first close of Series D extension",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOelBvYTJOcGVUMkhxQ0lrMzA1NGZmZVFpd0Y1SG1MSGdUVUFQSjh4Q0ctRkl2bUQxOWkzUzhjZXJkeVRWUzFuN1RsNVdxYkJFWVhUSFJTbDRxbXFjenNmOUJFd2I3SzhjNkJDS09YVWNNYm0zd0JseHIzN1A1V1hISE95VXBjdTNPZWlpOFcxc0FCUnkxeTVIeEFvTXdEOVU3bnc?oc=5"
     },
     {
      "source": "EU-Startups",
@@ -101,12 +101,12 @@
     }
    ],
    "brief": {
-    "essentiel": "German DefenceTech unicorn Quantum Systems today announced the signing of the first closing of its Series D extension with additional capital to accelerate growth and development for their AI for unmanned systems – reaching a valuation of €10.2 billion ($11 billion).",
+    "essentiel": "British venture capital firm Hedosophia is reportedly leading the Series D extension .",
     "points": [
+     "Quantum Systems today announced the signing of the first closing of its Series D extension at a valuation of $11 billion.",
      "The company secured a €63.6 million Series B in 2023, followed by a €160 million Series C in May 2025 and a further €180 million in November , taking its valuation beyond €3 billion.",
      "Source: EU-Startups Jonas Jarosch , CFO of Quantum Systems, adds: “ The $11 billion valuation reflects our strong commercial performance, growing order backlog and the confidence investors have in our strategy.",
-     "This latest valuation represents a 37.5% increase from July 2026, when Quantum Systems raised $1.2 billion at an $8 billion valuation in a round co-led by Blackstone, Noteus, Airbus and Advent.",
-     "British venture capital firm Hedosophia is reportedly leading the Series D extension ."
+     "This latest valuation represents a 37.5% increase from July 2026, when Quantum Systems raised $1.2 billion at an $8 billion valuation in a round co-led by Blackstone, Noteus, Airbus and Advent."
     ],
     "facts": [
      {
@@ -119,7 +119,7 @@
      },
      {
       "key": "valuation",
-      "value": "€10.2 billion"
+      "value": "$11 billion"
      },
      {
       "key": "investors",
@@ -133,24 +133,18 @@
     "Unicorns & scale-ups",
     "AI"
    ],
-   "score": 29.7
+   "score": 29.2
   },
   {
-   "id": "backed-by-plural-and-relentless-desert-ant-labs-raises-21m-to-rethink-the-econom",
-   "title": "Backed by Plural and Relentless, Desert Ant Labs raises €21M to rethink the economics of AI",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQXVHV3dGb0xFMnY3d0tMRnJnWVlyODdYWUpjdHJCdDF2YXFiVjZXb19vT25VZzlwbS1kWWk0S29VSzY1MDl1M3k2aGhwcnNwbHBaWEtKRWlBcWJmYzRYTTJRdmxtZWRBMFg4a2ViTjFfV0Uyb2UtMHR5V3RiYmNOWnppYzV1WUlZNS1NSXZ2NlVHa1RxVjkwdFNYM21HMWFRQXRjMHFaQ3h4LUJHWDU3bU9kTWsxWjhQYXhGTw?oc=5",
+   "id": "dutch-ai-startup-desert-ant-labs-raises-21-million-to-turn-your-cellphone-into-a",
+   "title": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre",
+   "url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
    "summary": "Desert Ant Labs, the Dutch AI lab building an intelligence layer for personal devices, has raised €21 million in Seed funding in order to fund new model research, support for more chips and a larger team. The investment was co-led by Plural and Relentless. Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine. Paul […]",
    "image": "http://www.eu-startups.com/wp-content/uploads/2026/12/chart-bar-47-300x177.png",
    "sources": [
-    "Tech.eu",
     "EU-Startups"
    ],
    "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Backed by Plural and Relentless, Desert Ant Labs raises €21M to rethink the economics of AI",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQXVHV3dGb0xFMnY3d0tMRnJnWVlyODdYWUpjdHJCdDF2YXFiVjZXb19vT25VZzlwbS1kWWk0S29VSzY1MDl1M3k2aGhwcnNwbHBaWEtKRWlBcWJmYzRYTTJRdmxtZWRBMFg4a2ViTjFfV0Uyb2UtMHR5V3RiYmNOWnppYzV1WUlZNS1NSXZ2NlVHa1RxVjkwdFNYM21HMWFRQXRjMHFaQ3h4LUJHWDU3bU9kTWsxWjhQYXhGTw?oc=5"
-    },
     {
      "source": "EU-Startups",
      "title": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre",
@@ -168,7 +162,7 @@
     "facts": [
      {
       "key": "amount",
-      "value": "€21M"
+      "value": "€21 million"
      },
      {
       "key": "round",
@@ -176,38 +170,65 @@
      },
      {
       "key": "investors",
-      "value": "Plural and Relentless, Desert Ant Labs raises €21M"
+      "value": "Plural and Relentless"
      }
     ]
    },
-   "date": "2026-12-21T10:14:57.000Z",
+   "date": "2026-12-21T10:27:15.000Z",
    "categories": [
     "Funding",
     "AI",
     "Policy & ecosystem"
    ],
-   "score": 16
+   "score": 13
   },
   {
-   "id": "tide-upsizes-fasanara-debt-facility-to-250-million-to-expand-financing-for-uk-sm",
-   "title": "Tide Upsizes Fasanara Debt Facility to £250 Million to Expand Financing for UK SMEs",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObldGb096VWQ5dnBwenE4X2tCTFh3NGtMY0JEY0U2MTlNcE9VNmFVd05VWGNlWW9xblFWU3BSbEhNTHczSk0tbF9FTVpMdlhvZEJrQUZnZlZ1Nkd4MDE3SG13NVBJUHY3NXdnanpFcGVrdXBfMUJMTGhETnV0SDlLUlVHLWdXNDNLSlJjNE56UERUaFZwZFRuSkxucUgxeTBmdjVaTXZwdmVvQQ?oc=5",
-   "summary": "",
+   "id": "as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outline",
+   "title": "As European mobility VC funding hits a seven-year low, EIT Urban Mobility outlines €16 million funding opportunity",
+   "url": "https://www.eu-startups.com/2026/12/as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outlines-e16-million-funding-opportunity/",
+   "summary": "With European mobility startups experiencing a 27% year-on-year decline in VC investment, EIT Urban Mobility today announced that up to €16 million will be available over the next two years for early-stage mobility startups across the UK and Europe, with London-based Sustainable Ventures supporting access to the capital. This comes after a November 2026 Investment […]",
+   "image": "http://www.eu-startups.com/wp-content/uploads/2026/12/chart-bar-49-300x177.png",
    "sources": [
-    "City AM"
+    "EU-Startups",
+    "n24.com.tr"
    ],
    "articles": [
     {
-     "source": "City AM",
-     "title": "Tide Upsizes Fasanara Debt Facility to £250 Million to Expand Financing for UK SMEs",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObldGb096VWQ5dnBwenE4X2tCTFh3NGtMY0JEY0U2MTlNcE9VNmFVd05VWGNlWW9xblFWU3BSbEhNTHczSk0tbF9FTVpMdlhvZEJrQUZnZlZ1Nkd4MDE3SG13NVBJUHY3NXdnanpFcGVrdXBfMUJMTGhETnV0SDlLUlVHLWdXNDNLSlJjNE56UERUaFZwZFRuSkxucUgxeTBmdjVaTXZwdmVvQQ?oc=5"
+     "source": "EU-Startups",
+     "title": "As European mobility VC funding hits a seven-year low, EIT Urban Mobility outlines €16 million funding opportunity",
+     "url": "https://www.eu-startups.com/2026/12/as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outlines-e16-million-funding-opportunity/"
+    },
+    {
+     "source": "n24.com.tr",
+     "title": "EIT Urban Mobility Unveils €16M Early-Stage Fund Across Europe",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZUpmOHlRaVRWbXlKcFlGSWdBanFCakJ5UmwwZml3S1VTNm9pVmVHTG9hMmU3SDJDUVJvQW1SeGNQRThxSFE5Q0FTMkJEMm82eVBQQWNyLWJtM2JSZzI1SmI1Y21EZlY5enBlaGJLTW9oNkVsS0JmZUtyNXE3QWFPa2d4TzNjS0Qxa0duZWxJaFVENWNOVDhibFlSSFI?oc=5"
     }
    ],
-   "date": "2026-12-21T09:00:00.000Z",
+   "brief": {
+    "essentiel": "This comes after a November 2026 Investment Portfolio Impact Report that detailed plans to deploy approximately €36 million over the next two years, which followed a July 2026 announcement that announced Sustainable Ventures’ involvement and the ambition to invest up to €44 million in early-stage mobility companies .",
+    "points": [
+     "Whether the €16 million represents remaining capital within these previously announced investment targets or a separate allocation is unclear.",
+     "Interestingly, total private investment in European mobility, including VC, debt, private equity and project finance, reached €9.4 billion ($10.1 billion) in 2025, up from €9 billion ($9.7 billion) in 2024.",
+     "Elsewhere, Germany’s FRYTE Mobility raised €3.5 million in Seed funding, HeyCharge secured a €2.5 million EIC Accelerator grant, and the Netherlands’ Sparqle raised €1.5 million with EU backing.",
+     "In London, Forest secured €31 million through a combination of equity and asset-backed finance, while Hubber raised approximately €18.6 million and PORT secured €14.5 million."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "€16 million"
+     },
+     {
+      "key": "round",
+      "value": "Seed"
+     }
+    ]
+   },
+   "date": "2026-12-21T15:27:35.000Z",
    "categories": [
-    "Funding"
+    "Funding",
+    "Policy & ecosystem"
    ],
-   "score": 16
+   "score": 11.6
   },
   {
    "id": "lord-of-the-rings-inspired-earendil-raises-23-million-for-open-source-ai-agents",
@@ -253,35 +274,36 @@
     "Funding",
     "AI"
    ],
-   "score": 11.5
+   "score": 11
   },
   {
-   "id": "these-european-scaleups-haven-t-raised-since-2021-22-what-are-their-2027-plans",
-   "title": "These European scaleups haven’t raised since 2021-22. What are their 2027 plans?",
-   "url": "https://sifted.eu/articles/european-scaleups-havent-raised-since-2021-22-what-are-2027-plans/",
+   "id": "earendil-an-ai-start-up-built-by-austrian-developers-raises-25-million",
+   "title": "Earendil, an AI Start-Up Built by Austrian Developers, Raises $25 Million",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lcTl2OVoxQTFJOGFwUnhsTHA1Y1hJNkRZQWt2d0xsUlRjR2QxR0FtcmRMbTd4empiMGpBbkQ5TUI4bVJORDkyN0QwaVlGMUsyTVp0Vkp4WVZDLVN0OWFMeEZZVmJwa2I0dUNoRjdJb2hrelRR?oc=5",
    "summary": "",
    "sources": [
-    "Sifted"
+    "www.trendingtopics.eu"
    ],
    "articles": [
     {
-     "source": "Sifted",
-     "title": "These European scaleups haven’t raised since 2021-22. What are their 2027 plans?",
-     "url": "https://sifted.eu/articles/european-scaleups-havent-raised-since-2021-22-what-are-2027-plans/"
+     "source": "www.trendingtopics.eu",
+     "title": "Earendil, an AI Start-Up Built by Austrian Developers, Raises $25 Million",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lcTl2OVoxQTFJOGFwUnhsTHA1Y1hJNkRZQWt2d0xsUlRjR2QxR0FtcmRMbTd4empiMGpBbkQ5TUI4bVJORDkyN0QwaVlGMUsyTVp0Vkp4WVZDLVN0OWFMeEZZVmJwa2I0dUNoRjdJb2hrelRR?oc=5"
     }
    ],
-   "date": "2026-12-21T05:00:38.000Z",
+   "date": "2026-12-21T17:53:40.000Z",
    "categories": [
     "Funding",
-    "Unicorns & scale-ups"
+    "AI"
    ],
-   "score": 11
+   "score": 10
   },
   {
    "id": "oasys-now-raises-3m-to-unlock-hospital-data-without-compromising-patient-privacy",
    "title": "OASYS NOW raises €3M to unlock hospital data without compromising patient privacy",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDFjVTl0NHRYYlltY0c0VGxobm00UERTWHhXek9WWEs5OGJzeUhBUFhaMnVWS0JOTE9fTmozbkZRZTRweTNESUNtWXkxQ3kzazQ2SGFOT196TkVuS2N3cWxnZGlvXzNnMEg2NE4zZHAzci02b3ZOQTlPdXBCemlYZURuRWp2S1NSWEI2cnNqU2NNLUd4Mkg3TGpQQmlxelJobG1pSnVHSlFaWU8xdjk4OQ?oc=5",
-   "summary": "OASYS NOW, a Delft-based health data intelligence company that helps hospitals draw insights from patient records without directly identifiable data leaving the building, has raised €3 million in a Seed round. The round was led by Royalis Investments and InnovationQuarter Capital with participation from General Catalyst, which joined after OASYS NOW won the Slush 100 […]",
+   "url": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/",
+   "summary": "Dutch healthtech company OASYS NOW has raised €3 million ina seed funding round led by Royalis Investments and InnovationQuarter Capital,with participation from existing investors General Catalyst and...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/oasysnow-featured-799.png",
    "sources": [
     "Tech.eu",
     "EU-Startups"
@@ -290,7 +312,7 @@
     {
      "source": "Tech.eu",
      "title": "OASYS NOW raises €3M to unlock hospital data without compromising patient privacy",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDFjVTl0NHRYYlltY0c0VGxobm00UERTWHhXek9WWEs5OGJzeUhBUFhaMnVWS0JOTE9fTmozbkZRZTRweTNESUNtWXkxQ3kzazQ2SGFOT196TkVuS2N3cWxnZGlvXzNnMEg2NE4zZHAzci02b3ZOQTlPdXBCemlYZURuRWp2S1NSWEI2cnNqU2NNLUd4Mkg3TGpQQmlxelJobG1pSnVHSlFaWU8xdjk4OQ?oc=5"
+     "url": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/"
     },
     {
      "source": "EU-Startups",
@@ -299,12 +321,12 @@
     }
    ],
    "brief": {
-    "essentiel": "OASYS NOW , a Delft-based health data intelligence company that helps hospitals draw insights from patient records without directly identifiable data leaving the building, has raised €3 million in a Seed round.",
+    "essentiel": "Dutch healthtech company OASYS NOW has raised €3 million in a seed funding round led by Royalis Investments and InnovationQuarter Capital , with participation from existing investors General Catalyst and TenNine VC.",
     "points": [
-     "The round was led by Royalis Investments and InnovationQuarter Capital with participation from General Catalyst, which joined after OASYS NOW won the Slush 100 startup competition in 2024, and TenNine VC.",
-     "Intermax Group founder Ludo Baauw also joined the round, alongside Carmen van Vilsteren, Joanna Invests, AtVenture, Egas Holding, Stephen McLean Jr. and Rechtvaardig Kapitaal.",
-     "“ With innovations like those developed by OASYS NOW, we are advancing safe and responsible healthcare innovation in South Holland.",
-     "The company demonstrates how hospitals can make better use of their data while protecting patient privacy ,” said Marnix Vermeij , investment manager at InnovationQuarter Capital."
+     "Other investors in the round include Intermax Group founder Ludo Baauw, Carmen van Vilsteren, Joanna Invests, AtVenture, Egas Holding, Stephen McLean Jr. and Rechtvaardig Kapitaaal.",
+     "General Catalyst first backed the company after it won the international startup competition Slush 100 in 2024.",
+     "OASYS NOW develops technology that enables hospitals to use information from patient records for healthcare and research without directly identifiable patient data leaving the hospital.",
+     "As healthcare institutions face growing cybersecurity risks, they are also under increasing pressure to make better use of their data, including to meet the requirements of the European Health Data Space (EHDS) from March 2029."
     ],
     "facts": [
      {
@@ -325,29 +347,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 10.3
-  },
-  {
-   "id": "fonio-austrian-ai-startup-raises-nearly-30-million",
-   "title": "Fonio: Austrian AI Startup Raises Nearly $30 Million",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HNTZFZlVDVWhIODA5MEJ2b1Nfc25YbnhLTnFzNzVZbXU3Vk92dUgwalVQTVNPT2ZjeHZHWkJUeFpiQVNrTDRVTkJyOEJsOEdkWWpPdDZ4NXJNSlJGMTJxMlZ1REJHLWJYdE9RY0xWNXlROWJLcFRHYQ?oc=5",
-   "summary": "",
-   "sources": [
-    "www.trendingtopics.eu"
-   ],
-   "articles": [
-    {
-     "source": "www.trendingtopics.eu",
-     "title": "Fonio: Austrian AI Startup Raises Nearly $30 Million",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HNTZFZlVDVWhIODA5MEJ2b1Nfc25YbnhLTnFzNzVZbXU3Vk92dUgwalVQTVNPT2ZjeHZHWkJUeFpiQVNrTDRVTkJyOEJsOEdkWWpPdDZ4NXJNSlJGMTJxMlZ1REJHLWJYdE9RY0xWNXlROWJLcFRHYQ?oc=5"
-    }
-   ],
-   "date": "2026-12-21T07:30:00.000Z",
-   "categories": [
-    "Funding",
-    "AI"
-   ],
-   "score": 10.2
+   "score": 9.8
   },
   {
    "id": "ai-startup-petrichor-raises-2-6-million-in-record-breaking-western-balkan-pre-se",
@@ -393,49 +393,7 @@
     "Funding",
     "AI"
    ],
-   "score": 10
-  },
-  {
-   "id": "as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outline",
-   "title": "As European mobility VC funding hits a seven-year low, EIT Urban Mobility outlines €16 million funding opportunity",
-   "url": "https://www.eu-startups.com/2026/12/as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outlines-e16-million-funding-opportunity/",
-   "summary": "With European mobility startups experiencing a 27% year-on-year decline in VC investment, EIT Urban Mobility today announced that up to €16 million will be available over the next two years for early-stage mobility startups across the UK and Europe, with London-based Sustainable Ventures supporting access to the capital. This comes after a November 2026 Investment […]",
-   "image": "http://www.eu-startups.com/wp-content/uploads/2026/12/chart-bar-49-300x177.png",
-   "sources": [
-    "EU-Startups"
-   ],
-   "articles": [
-    {
-     "source": "EU-Startups",
-     "title": "As European mobility VC funding hits a seven-year low, EIT Urban Mobility outlines €16 million funding opportunity",
-     "url": "https://www.eu-startups.com/2026/12/as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outlines-e16-million-funding-opportunity/"
-    }
-   ],
-   "brief": {
-    "essentiel": "This comes after a November 2026 Investment Portfolio Impact Report that detailed plans to deploy approximately €36 million over the next two years, which followed a July 2026 announcement that announced Sustainable Ventures’ involvement and the ambition to invest up to €44 million in early-stage mobility companies .",
-    "points": [
-     "Whether the €16 million represents remaining capital within these previously announced investment targets or a separate allocation is unclear.",
-     "Interestingly, total private investment in European mobility, including VC, debt, private equity and project finance, reached €9.4 billion ($10.1 billion) in 2025, up from €9 billion ($9.7 billion) in 2024.",
-     "Elsewhere, Germany’s FRYTE Mobility raised €3.5 million in Seed funding, HeyCharge secured a €2.5 million EIC Accelerator grant, and the Netherlands’ Sparqle raised €1.5 million with EU backing.",
-     "In London, Forest secured €31 million through a combination of equity and asset-backed finance, while Hubber raised approximately €18.6 million and PORT secured €14.5 million."
-    ],
-    "facts": [
-     {
-      "key": "amount",
-      "value": "€16 million"
-     },
-     {
-      "key": "round",
-      "value": "Seed"
-     }
-    ]
-   },
-   "date": "2026-12-21T15:27:35.000Z",
-   "categories": [
-    "Funding",
-    "Policy & ecosystem"
-   ],
-   "score": 9
+   "score": 9.4
   },
   {
    "id": "uk-gov-taps-defencetech-startup-valarian-to-unlock-secure-military-data-sharing-",
@@ -483,8 +441,7 @@
    "id": "all-the-decacorns-in-europe-listed",
    "title": "All the decacorns in Europe: listed",
    "url": "https://sifted.eu/articles/all-the-decacorns-in-europe-listed/",
-   "summary": "Europe’s cohort of $10bn+ startups is growing rapidly, with companies reaching the milestone quicker than ever before.",
-   "image": "https://images.sifted.eu/cdn-cgi/image/width=400,quality=75,fit=cover,format=auto/wp-content/uploads/2025/11/04172948/quantum-systems.jpg",
+   "summary": "",
    "sources": [
     "Sifted"
    ],
@@ -499,7 +456,7 @@
    "categories": [
     "Unicorns & scale-ups"
    ],
-   "score": 8.9
+   "score": 8.4
   },
   {
    "id": "the-most-active-investors-in-european-fintech-in-2026",
@@ -521,7 +478,7 @@
    "categories": [
     "Unicorns & scale-ups"
    ],
-   "score": 8.6
+   "score": 8.1
   },
   {
    "id": "supernovas-afterwind-secures-over-750-000-in-commercial-partnerships",
@@ -542,14 +499,13 @@
    "categories": [
     "Funding"
    ],
-   "score": 8.3
+   "score": 7.8
   },
   {
    "id": "stockholm-s-cytacoat-raises-6-23-million-to-tackle-device-related-hospital-infec",
    "title": "Stockholm’s CytaCoat raises €6.23 million to tackle device-related hospital infections with anti-biofilm coatings",
    "url": "https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/",
    "summary": "CytaCoat, a Stockholm-based MedTech company developing anti-fouling and anti-biofilm surface coatings for medical devices, has raised around €6.23 million (SEK 70 million) in an oversubscribed financing round. According to the company’s announcement, the round drew strong demand from existing shareholders as well as new institutional and private investors. Existing backers, led by Segulah Medical,",
-   "image": "https://www.eu-startups.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-22T092026.141.jpg",
    "sources": [
     "EU-Startups"
    ],
@@ -583,56 +539,14 @@
    "categories": [
     "Funding"
    ],
-   "score": 8.2
-  },
-  {
-   "id": "which-uk-ai-startups-raised-the-most-in-2026-isomorphic-labs-nscale-and-wayve-le",
-   "title": "Which UK AI startups raised the most in 2026? Isomorphic Labs, Nscale and Wayve lead",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQURWMUkyNC10TjliaG4zSkZTbkhhQ3l6b2FObTQ4RnhZVnh2SFJqcWJnXzJBNjFwOTFSeUlydGdESXFEN3R0NXZvMkNNRWJUYnpYeUx6MTBjaG8zWUZES3R1V01LSFJ2cmx6ZTdWYjMtWmcwM2R1ZEdpQmoxZVlENUtuaENaTzhRakF4YmZkbEFBT3RkdzlMQ2lhSmRFbDdaYnlDZ2lxREV5cUktbWkzTQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech Funding News"
-   ],
-   "articles": [
-    {
-     "source": "Tech Funding News",
-     "title": "Which UK AI startups raised the most in 2026? Isomorphic Labs, Nscale and Wayve lead",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQURWMUkyNC10TjliaG4zSkZTbkhhQ3l6b2FObTQ4RnhZVnh2SFJqcWJnXzJBNjFwOTFSeUlydGdESXFEN3R0NXZvMkNNRWJUYnpYeUx6MTBjaG8zWUZES3R1V01LSFJ2cmx6ZTdWYjMtWmcwM2R1ZEdpQmoxZVlENUtuaENaTzhRakF4YmZkbEFBT3RkdzlMQ2lhSmRFbDdaYnlDZ2lxREV5cUktbWkzTQ?oc=5"
-    }
-   ],
-   "date": "2026-12-21T06:39:26.000Z",
-   "categories": [
-    "Funding",
-    "AI"
-   ],
-   "score": 8
-  },
-  {
-   "id": "uk-photonic-quantum-company-orca-raises-32m-series-b",
-   "title": "UK photonic quantum company Orca raises £32m Series B",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOG1iZDVsR240am5ZOW8wZVJHUUxsWFcwZlp5NGYyTHBHSFBOQ3V1MmRtUVZwVU1BWEZ3cGFkU1lOV2NhLVZLU2JXMjdHNEEtWjNNejY3QXM3TnRlSWFWdFVIaDBqUmNOdmJIb0k4OVdLYzZGOUV5TVU3VkFDT2plOGNlQTVqQVY3azctOFRpMFM3d3duOW9hckZvbi1HVWl6bGxYX0NQVXhtTERtemNVcGZyVDJkNTJz?oc=5",
-   "summary": "",
-   "sources": [
-    "Silicon Republic"
-   ],
-   "articles": [
-    {
-     "source": "Silicon Republic",
-     "title": "UK photonic quantum company Orca raises £32m Series B",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOG1iZDVsR240am5ZOW8wZVJHUUxsWFcwZlp5NGYyTHBHSFBOQ3V1MmRtUVZwVU1BWEZ3cGFkU1lOV2NhLVZLU2JXMjdHNEEtWjNNejY3QXM3TnRlSWFWdFVIaDBqUmNOdmJIb0k4OVdLYzZGOUV5TVU3VkFDT2plOGNlQTVqQVY3azctOFRpMFM3d3duOW9hckZvbi1HVWl6bGxYX0NQVXhtTERtemNVcGZyVDJkNTJz?oc=5"
-    }
-   ],
-   "date": "2026-12-21T09:19:02.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 8
+   "score": 7.6
   },
   {
    "id": "agentic-ai-is-a-new-challenge-for-ai-safety-what-will-it-take-for-monitoring-to-",
    "title": "Agentic AI is a new challenge for AI safety. What will it take for monitoring to keep pace?",
    "url": "https://www.uktech.news/opinion/agentic-ai-safety-monitoring-20261222",
    "summary": "by Nik Kairinos, CEO and co-founder, RAIDS AI AI today feels inescapable, both professionally and personally, as agentic AI solutions like ChatGPT and Agentforce are integrated into companies and devices of all sizes around the globe. Users everywhere are gaining new levels of efficiency and convenience, but that benefit comes with significant risk. The developers […]",
+   "image": "https://www.uktech.news/wp-content/uploads/2026/12/Nik-Kairinos-RAIDS-AI-1.webp",
    "sources": [
     "UKTN"
    ],
@@ -658,7 +572,7 @@
     "AI",
     "People"
    ],
-   "score": 7.6
+   "score": 7.1
   },
   {
    "id": "uk-s-10-biggest-funding-rounds-of-2026-5b-tops-list",
@@ -679,13 +593,14 @@
    "categories": [
     "Funding"
    ],
-   "score": 7.6
+   "score": 7.1
   },
   {
    "id": "clean-slate-clinic-raises-4-8m-to-expand-its-australian-model-for-at-home-alcoho",
    "title": "Clean Slate Clinic raises £4.8M to expand its Australian model for at-home alcohol treatment",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeGwzTzl3WTVrWHQ5cnUxdV9MbVJGVXJTZEU4ZUxsUDVTb2tyLTRVOTdGems2MTN5MmRkY1hFSzUwSnliZ1hCaXpoRktsTnRfWTg1MVFYSmIzOVBPaThmam9MLW9EcnlwUElGd3c4WkZGWXM1aFJJallhVHZOZ3hXNlF4UXgwOHFoaFp6WmN0b19hS3NkNTMwUXU4Z050NEZpZG1adTQ5bzJOdGFpa2JPX2xVVFN5UDVLazltLQ?oc=5",
-   "summary": "",
+   "url": "https://tech.eu/2026/12/21/clean-slate-clinic-raises-ps48m-to-expand-its-australian-model-for-at-home-alcohol-treatment/",
+   "summary": "Clean Slate Clinic, the doctor-led provider of at-home alcohol withdrawal and recovery treatment, will have its model evaluated for the NHS, backed by a £2.03 million grant from Innovate UK (part of U...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-63-518.png",
    "sources": [
     "Tech.eu"
    ],
@@ -693,34 +608,72 @@
     {
      "source": "Tech.eu",
      "title": "Clean Slate Clinic raises £4.8M to expand its Australian model for at-home alcohol treatment",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeGwzTzl3WTVrWHQ5cnUxdV9MbVJGVXJTZEU4ZUxsUDVTb2tyLTRVOTdGems2MTN5MmRkY1hFSzUwSnliZ1hCaXpoRktsTnRfWTg1MVFYSmIzOVBPaThmam9MLW9EcnlwUElGd3c4WkZGWXM1aFJJallhVHZOZ3hXNlF4UXgwOHFoaFp6WmN0b19hS3NkNTMwUXU4Z050NEZpZG1adTQ5bzJOdGFpa2JPX2xVVFN5UDVLazltLQ?oc=5"
+     "url": "https://tech.eu/2026/12/21/clean-slate-clinic-raises-ps48m-to-expand-its-australian-model-for-at-home-alcohol-treatment/"
     }
    ],
-   "date": "2026-12-21T15:05:24.000Z",
+   "brief": {
+    "essentiel": "Clean Slate Clinic , the doctor-led provider of at-home alcohol withdrawal and recovery treatment, will have its model evaluated for the NHS, backed by a £2.03 million grant from Innovate UK (part of UK Research and Innovation) towards a £2.5 million ‘Clean Slate at Scale’ project.",
+    "points": [
+     "The company is also announcing a £4.8 million Series A funding round led by Giant Leap, Rubio Impact Ventures and No Brand Holdings.",
+     "Innovate UK funded a £2.5 million “Clean Slate at Scale” project through its Advancing innovation in drug and alcohol addiction healthcare competition.",
+     "It follows a £2.30 million convertible note raise last year and a doubling of the company’s revenue run rate, from £3.16 million to £6.32 million in under a year.",
+     "Together, the public and private funding will test a model proven in Australia at scale, grow the business and create new jobs in the UK over the next year."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "£4.8M"
+     },
+     {
+      "key": "round",
+      "value": "Series A"
+     },
+     {
+      "key": "investors",
+      "value": "Giant Leap, Rubio Impact Ventures and No Brand Holdings"
+     }
+    ]
+   },
+   "date": "2026-12-21T15:01:14.000Z",
    "categories": [
     "Funding"
    ],
    "score": 7
   },
   {
-   "id": "forto-insolvency-how-berlin-s-2-1b-freight-unicorn-ran-out-of-money",
-   "title": "Forto Insolvency: How Berlin's $2.1B Freight Unicorn Ran Out of Money",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMGUwZ0R5VFlzVXlqU2hiUXVhcW81Mk5yU1ZGQ2E5ejRkZzREeHd0aDJ6OUREN1JBdUxyVEdKTUN4Z2lXX3NBdThFMjBnMHZoWHpQamZwUWpRS0lkcndqQjA1QlpodXVtLU1HRjlJZ3NhZC1jWjlVN2hibkc5VXRidWJR?oc=5",
-   "summary": "",
+   "id": "techbbq-launches-375-000-initiative-linking-danish-defence-startups-with-reservi",
+   "title": "TechBBQ launches €375,000 initiative linking Danish defence startups with reservists",
+   "url": "https://tech.eu/2026/12/21/techbbq-launches-eur375000-initiative-linking-danish-defence-startups-with-reservists/",
+   "summary": "TechBBQ today launches Reservists as Smart Capital, a collaborative project backed by €375,000 (DKK 2.8 million) from the Danish Industry Foundation. The funding comes through the foundation’s Challen...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-60-150.png",
    "sources": [
-    "Startuprad.io"
+    "Tech.eu"
    ],
    "articles": [
     {
-     "source": "Startuprad.io",
-     "title": "Forto Insolvency: How Berlin's $2.1B Freight Unicorn Ran Out of Money",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMGUwZ0R5VFlzVXlqU2hiUXVhcW81Mk5yU1ZGQ2E5ejRkZzREeHd0aDJ6OUREN1JBdUxyVEdKTUN4Z2lXX3NBdThFMjBnMHZoWHpQamZwUWpRS0lkcndqQjA1QlpodXVtLU1HRjlJZ3NhZC1jWjlVN2hibkc5VXRidWJR?oc=5"
+     "source": "Tech.eu",
+     "title": "TechBBQ launches €375,000 initiative linking Danish defence startups with reservists",
+     "url": "https://tech.eu/2026/12/21/techbbq-launches-eur375000-initiative-linking-danish-defence-startups-with-reservists/"
     }
    ],
-   "date": "2026-12-21T09:06:44.000Z",
+   "brief": {
+    "essentiel": "TechBBQ today launches Reservists as Smart Capita l , a collaborative project backed by €375,000 (DKK 2.8 million) from the Danish Industry Foundation.",
+    "points": [
+     "This initiative is part of a broader push in which the Danish Industry Foundation is supporting 11 projects totalling €10.7 million (DKK 80 million).",
+     "The funding comes through the foundation’s Challenge for Increased Innovation in Defence and Security, launched with the Danish Defence Command.",
+     "Danish defence and security innovation is facing a crucial gear shift.",
+     "While new technologies are developing rapidly, a missing link often exists between those who understand military needs on the ground and the entrepreneurs and investors building tomorrow’s solutions."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "€10.7 million"
+     }
+    ]
+   },
+   "date": "2026-12-21T11:41:29.000Z",
    "categories": [
-    "Unicorns & scale-ups",
-    "Trouble"
+    "Funding"
    ],
    "score": 7
   },
@@ -743,7 +696,7 @@
    "categories": [
     "AI"
    ],
-   "score": 6.6
+   "score": 6.1
   },
   {
    "id": "opinion-europe-s-best-ideas-reach-consensus-already-wounded",
@@ -774,69 +727,6 @@
    "categories": [
     "AI"
    ],
-   "score": 6.5
-  },
-  {
-   "id": "enpal-valuation-revenue-founders-berlin-solar-unicorn-unicorn-atlas-16",
-   "title": "Enpal Valuation, Revenue & Founders — Berlin Solar Unicorn (Unicorn Atlas #16)",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTldTS0tRMzdwZm9NOElOZnRQYkl2Um1mQ0pvMXVYbmdfbElWemFnYnoxc01ZZldsVm95R2J2T1RfenRfX1pBbm8ybU9RQXJySVQ1Zmx2cHNnTjJzMWpOWDVyc1ZmblZ4amhvbmJSZzExMW1HZFQydTdpY2NOaURtQ282WmotYUxn?oc=5",
-   "summary": "",
-   "sources": [
-    "Startuprad.io"
-   ],
-   "articles": [
-    {
-     "source": "Startuprad.io",
-     "title": "Enpal Valuation, Revenue & Founders — Berlin Solar Unicorn (Unicorn Atlas #16)",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTldTS0tRMzdwZm9NOElOZnRQYkl2Um1mQ0pvMXVYbmdfbElWemFnYnoxc01ZZldsVm95R2J2T1RfenRfX1pBbm8ybU9RQXJySVQ1Zmx2cHNnTjJzMWpOWDVyc1ZmblZ4amhvbmJSZzExMW1HZFQydTdpY2NOaURtQ282WmotYUxn?oc=5"
-    }
-   ],
-   "date": "2026-12-22T09:05:00.000Z",
-   "categories": [
-    "Unicorns & scale-ups"
-   ],
-   "score": 6.4
-  },
-  {
-   "id": "cork-s-legitfit-raises-2-6m-for-uk-growth-and-us-expansion",
-   "title": "Cork’s LegitFit raises €2.6m for UK growth and US expansion",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVzEzazVNei01SlJ0UXhfRlpZdVEyNXFuSF9wY3Q3VHhCSkJUTGtMN3N5N285cUpQQjhxekZUNWk5M3dZSDR6QmV1c2tTSEFCd181dzh3X0hFRDFJODZ2cnk2bDRxS3lJdUdkVE5CbkMtVnp4dll3OUtGR3l5VUVfRWtCUDNxWnhYS3ozdkl6UW1wcEtmd1VKQXpqRzlwellQN0xHVHZvb2o4Zw?oc=5",
-   "summary": "",
-   "sources": [
-    "Silicon Republic"
-   ],
-   "articles": [
-    {
-     "source": "Silicon Republic",
-     "title": "Cork’s LegitFit raises €2.6m for UK growth and US expansion",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVzEzazVNei01SlJ0UXhfRlpZdVEyNXFuSF9wY3Q3VHhCSkJUTGtMN3N5N285cUpQQjhxekZUNWk5M3dZSDR6QmV1c2tTSEFCd181dzh3X0hFRDFJODZ2cnk2bDRxS3lJdUdkVE5CbkMtVnp4dll3OUtGR3l5VUVfRWtCUDNxWnhYS3ozdkl6UW1wcEtmd1VKQXpqRzlwellQN0xHVHZvb2o4Zw?oc=5"
-    }
-   ],
-   "date": "2026-12-21T18:30:35.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 6.2
-  },
-  {
-   "id": "european-tech-policy-in-2027-what-to-expect",
-   "title": "European tech policy in 2027: What to expect",
-   "url": "https://sifted.eu/articles/european-tech-policy-2027/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "European tech policy in 2027: What to expect",
-     "url": "https://sifted.eu/articles/european-tech-policy-2027/"
-    }
-   ],
-   "date": "2026-12-21T05:00:48.000Z",
-   "categories": [
-    "Policy & ecosystem"
-   ],
    "score": 6
   },
   {
@@ -861,25 +751,118 @@
    "score": 6
   },
   {
-   "id": "sweden-s-teksic-raises-978-14k-to-build-a-european-supply-of-semi-insulating-sic",
-   "title": "Sweden’s TekSiC raises €978.14k to build a European supply of semi-insulating SiC wafers",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcFM4MlNKdWUyZU1idmxPMnc5Y0EwSm1LWHNHT1lKTTBVYjE4VXVwNlo3RXloTXlwMnFmd3A2WU16Y0otaHQtR0RUNUlEM0tzbTc4Y2FROG5GakVaejgzZERMTzc3TzJ1a0hJSEdESlBfMTl5eGNIcGthS1ZWZVdWVFlyWHdmaTNVd3pBUnA0RXlsZ1FsTkM1bmNobU5iUkZFcDl5Q3YyS3hPcnhXVGZXRlJDdl9UbFg4RDdvTFhwZ0R2dw?oc=5",
+   "id": "cork-s-legitfit-raises-2-6m-for-uk-growth-and-us-expansion",
+   "title": "Cork’s LegitFit raises €2.6m for UK growth and US expansion",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVzEzazVNei01SlJ0UXhfRlpZdVEyNXFuSF9wY3Q3VHhCSkJUTGtMN3N5N285cUpQQjhxekZUNWk5M3dZSDR6QmV1c2tTSEFCd181dzh3X0hFRDFJODZ2cnk2bDRxS3lJdUdkVE5CbkMtVnp4dll3OUtGR3l5VUVfRWtCUDNxWnhYS3ozdkl6UW1wcEtmd1VKQXpqRzlwellQN0xHVHZvb2o4Zw?oc=5",
    "summary": "",
    "sources": [
-    "EU-Startups"
+    "Silicon Republic"
    ],
    "articles": [
     {
-     "source": "EU-Startups",
-     "title": "Sweden’s TekSiC raises €978.14k to build a European supply of semi-insulating SiC wafers",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcFM4MlNKdWUyZU1idmxPMnc5Y0EwSm1LWHNHT1lKTTBVYjE4VXVwNlo3RXloTXlwMnFmd3A2WU16Y0otaHQtR0RUNUlEM0tzbTc4Y2FROG5GakVaejgzZERMTzc3TzJ1a0hJSEdESlBfMTl5eGNIcGthS1ZWZVdWVFlyWHdmaTNVd3pBUnA0RXlsZ1FsTkM1bmNobU5iUkZFcDl5Q3YyS3hPcnhXVGZXRlJDdl9UbFg4RDdvTFhwZ0R2dw?oc=5"
+     "source": "Silicon Republic",
+     "title": "Cork’s LegitFit raises €2.6m for UK growth and US expansion",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVzEzazVNei01SlJ0UXhfRlpZdVEyNXFuSF9wY3Q3VHhCSkJUTGtMN3N5N285cUpQQjhxekZUNWk5M3dZSDR6QmV1c2tTSEFCd181dzh3X0hFRDFJODZ2cnk2bDRxS3lJdUdkVE5CbkMtVnp4dll3OUtGR3l5VUVfRWtCUDNxWnhYS3ozdkl6UW1wcEtmd1VKQXpqRzlwellQN0xHVHZvb2o4Zw?oc=5"
     }
    ],
-   "date": "2026-12-21T07:30:57.000Z",
+   "date": "2026-12-21T18:30:35.000Z",
    "categories": [
     "Funding"
    ],
    "score": 6
+  },
+  {
+   "id": "enpal-valuation-revenue-founders-berlin-solar-unicorn-unicorn-atlas-16",
+   "title": "Enpal Valuation, Revenue & Founders — Berlin Solar Unicorn (Unicorn Atlas #16)",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTldTS0tRMzdwZm9NOElOZnRQYkl2Um1mQ0pvMXVYbmdfbElWemFnYnoxc01ZZldsVm95R2J2T1RfenRfX1pBbm8ybU9RQXJySVQ1Zmx2cHNnTjJzMWpOWDVyc1ZmblZ4amhvbmJSZzExMW1HZFQydTdpY2NOaURtQ282WmotYUxn?oc=5",
+   "summary": "",
+   "sources": [
+    "Startuprad.io"
+   ],
+   "articles": [
+    {
+     "source": "Startuprad.io",
+     "title": "Enpal Valuation, Revenue & Founders — Berlin Solar Unicorn (Unicorn Atlas #16)",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTldTS0tRMzdwZm9NOElOZnRQYkl2Um1mQ0pvMXVYbmdfbElWemFnYnoxc01ZZldsVm95R2J2T1RfenRfX1pBbm8ybU9RQXJySVQ1Zmx2cHNnTjJzMWpOWDVyc1ZmblZ4amhvbmJSZzExMW1HZFQydTdpY2NOaURtQ282WmotYUxn?oc=5"
+    }
+   ],
+   "date": "2026-12-22T09:05:00.000Z",
+   "categories": [
+    "Unicorns & scale-ups"
+   ],
+   "score": 5.9
+  },
+  {
+   "id": "europe-s-expanded-tech-fund-makes-its-first-bet-on-chips",
+   "title": "Europe’s expanded tech fund makes its first bet on chips",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVlYtRXBXYkNrSWtEc0ZuSXdqRzdIQXVGYmNIUXJWWm5iN0dmclRDZEdIUmprRGVnYTJNVUhOeTJRQWNlR0U0U3VXMmhUVzNaSGZfN25wY3Y1bE9JSWNvdWJJX2xkRXByOUxHTXFaQ2dMUVcwSjV2OVBsb0hMdExkVw?oc=5",
+   "summary": "",
+   "sources": [
+    "150sec"
+   ],
+   "articles": [
+    {
+     "source": "150sec",
+     "title": "Europe’s expanded tech fund makes its first bet on chips",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVlYtRXBXYkNrSWtEc0ZuSXdqRzdIQXVGYmNIUXJWWm5iN0dmclRDZEdIUmprRGVnYTJNVUhOeTJRQWNlR0U0U3VXMmhUVzNaSGZfN25wY3Y1bE9JSWNvdWJJX2xkRXByOUxHTXFaQ2dMUVcwSjV2OVBsb0hMdExkVw?oc=5"
+    }
+   ],
+   "date": "2026-12-22T17:05:21.000Z",
+   "categories": [
+    "Policy & ecosystem"
+   ],
+   "score": 5.6
+  },
+  {
+   "id": "india-eu-deal-and-made-in-europe-rules-put-turkey-s-export-industry-under-pressu",
+   "title": "India-EU Deal and ‘Made in Europe’ Rules Put Turkey’s Export Industry Under Pressure",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQeEUteVpjRDNNSmF5LUpHZU1held0dWEwNGlGWDRlcTNFckFsbzlySC1FZW4wQk1OOXNKeDFXWWRMSm9Ib0hSR0tLbVJCLUpCUU00WWRTYkRacE9GbEpEQ2xxdWxKR0lheGJYNU0zSFNib0tWYk45bXRnZmtSTlRnQlFXdHU3VzRXZkI2ZEV2SHFhSnV2WHlLYmRwNmI0WWtuVTN0VXdjMDg5ZThMV3BDUkRrMV9BaGtxUkJNbWtWczVTS1NtSDBnOG15Z05qYVV0QW5ZWFE2cHFndVVhUUJ5TFNGdENFd0p4d2NEQ3puQ2hDVVnSAfgBQVVfeXFMTXpEV3U2a19mVGc4MGJZUFZFWldDa2lDdXhpX3VjRnc1NnlObklBT1JkSk5RRzBBUHV3TVNlVkoydUE4X2VpSmtxTE54dnZmeTFlLURMYVIyR3owbGlXWlhzX29OcWl1bURxcFlELUZCUk5Uc08yX3JtaXdmNno1SU03U3BEVnhmd00wc28zNFl0OERzckdUT1hlSUxJUWNTUkx0S1JOdDBLWDdpSjZ4ZFR4M2xmVTFSWUJTdzZYQjE1RzhPb25TaXJxTlA1NVItYkMtRW9CUGFJSWVhcFdHMjNIdVFvUGZteVduX2JmS2ExQmtzd21XajM?oc=5",
+   "summary": "",
+   "sources": [
+    "The Times of India"
+   ],
+   "articles": [
+    {
+     "source": "The Times of India",
+     "title": "India-EU Deal and ‘Made in Europe’ Rules Put Turkey’s Export Industry Under Pressure",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQeEUteVpjRDNNSmF5LUpHZU1held0dWEwNGlGWDRlcTNFckFsbzlySC1FZW4wQk1OOXNKeDFXWWRMSm9Ib0hSR0tLbVJCLUpCUU00WWRTYkRacE9GbEpEQ2xxdWxKR0lheGJYNU0zSFNib0tWYk45bXRnZmtSTlRnQlFXdHU3VzRXZkI2ZEV2SHFhSnV2WHlLYmRwNmI0WWtuVTN0VXdjMDg5ZThMV3BDUkRrMV9BaGtxUkJNbWtWczVTS1NtSDBnOG15Z05qYVV0QW5ZWFE2cHFndVVhUUJ5TFNGdENFd0p4d2NEQ3puQ2hDVVnSAfgBQVVfeXFMTXpEV3U2a19mVGc4MGJZUFZFWldDa2lDdXhpX3VjRnc1NnlObklBT1JkSk5RRzBBUHV3TVNlVkoydUE4X2VpSmtxTE54dnZmeTFlLURMYVIyR3owbGlXWlhzX29OcWl1bURxcFlELUZCUk5Uc08yX3JtaXdmNno1SU03U3BEVnhmd00wc28zNFl0OERzckdUT1hlSUxJUWNTUkx0S1JOdDBLWDdpSjZ4ZFR4M2xmVTFSWUJTdzZYQjE1RzhPb25TaXJxTlA1NVItYkMtRW9CUGFJSWVhcFdHMjNIdVFvUGZteVduX2JmS2ExQmtzd21XajM?oc=5"
+    }
+   ],
+   "date": "2026-12-22T16:44:02.000Z",
+   "categories": [
+    "Policy & ecosystem"
+   ],
+   "score": 5.5
+  },
+  {
+   "id": "could-your-ces-demo-put-your-european-patent-at-risk-here-s-what-you-need-to-kno",
+   "title": "Could your CES demo put your European patent at risk? Here's what you need to know before your next event",
+   "url": "https://tech.eu/2026/12/22/could-your-ces-demo-put-your-european-patent-at-risk-here-s-what-you-need-to-know-before-your-next-event/",
+   "summary": "Numerous startups will be showing new products at CES 6-9 January, including delegations from across Europe. CES asks Eureka Park startups to have a clean IP record before they can exhibit. Any invent...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-32-585.png",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Could your CES demo put your European patent at risk? Here's what you need to know before your next event",
+     "url": "https://tech.eu/2026/12/22/could-your-ces-demo-put-your-european-patent-at-risk-here-s-what-you-need-to-know-before-your-next-event/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Numerous startups will be showing new products at CES 6-9 January, including delegations from across Europe.",
+    "points": [
+     "CES asks Eureka Park startups to have a clean IP record before they can exhibit.",
+     "Any invention that isn’t filed yet faces a patent deadline, and to the courts, a booth demo usually counts as a public disclosure.",
+     "A demo in Las Vegas can affect your ability to patent your invention in Europe.",
+     "I spoke to Dominic Davies, an experienced patent attorney and CEO of patent startup Lightbringer, to learn more."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-22T11:25:00.000Z",
+   "categories": [],
+   "score": 5.1
   },
   {
    "id": "15-people-in-european-tech-who-mattered-in-2026",
@@ -898,7 +881,7 @@
    ],
    "date": "2026-12-22T05:00:48.000Z",
    "categories": [],
-   "score": 5.1
+   "score": 4.6
   },
   {
    "id": "valarian-wins-uk-defence-contract-for-ukraine-battlefield-ai-data",
@@ -919,28 +902,7 @@
    "categories": [
     "AI"
    ],
-   "score": 5.1
-  },
-  {
-   "id": "are-lps-falling-out-of-love-with-traditional-vc-funds",
-   "title": "Are LPs falling out of love with traditional VC funds?",
-   "url": "https://sifted.eu/articles/are-lps-falling-out-of-love-with-traditional-vc-funds/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "Are LPs falling out of love with traditional VC funds?",
-     "url": "https://sifted.eu/articles/are-lps-falling-out-of-love-with-traditional-vc-funds/"
-    }
-   ],
-   "date": "2026-12-21T05:00:02.000Z",
-   "categories": [
-    "Policy & ecosystem"
-   ],
-   "score": 5
+   "score": 4.5
   },
   {
    "id": "building-for-scale-why-treasury-infrastructure-matters-as-startups-grow",
@@ -959,63 +921,59 @@
    ],
    "date": "2026-12-22T14:28:47.000Z",
    "categories": [],
-   "score": 4.9
+   "score": 4.3
   },
   {
-   "id": "inside-zurich-s-robotics-revolution",
-   "title": "Inside Zurich's robotics revolution",
-   "url": "https://sifted.eu/articles/inside-zurichs-robotics-revolution/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "Inside Zurich's robotics revolution",
-     "url": "https://sifted.eu/articles/inside-zurichs-robotics-revolution/"
-    }
-   ],
-   "date": "2026-12-21T08:48:28.000Z",
-   "categories": [],
-   "score": 4
-  },
-  {
-   "id": "the-real-hope-for-britain-its-thriving-tech-sector",
-   "title": "The real Hope for Britain? Its thriving tech sector",
-   "url": "https://sifted.eu/articles/the-real-hope-for-britain-its-thriving-tech-sector/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "The real Hope for Britain? Its thriving tech sector",
-     "url": "https://sifted.eu/articles/the-real-hope-for-britain-its-thriving-tech-sector/"
-    }
-   ],
-   "date": "2026-12-21T05:00:15.000Z",
-   "categories": [],
-   "score": 4
-  },
-  {
-   "id": "european-tech-weekly-recap-over-1-8b-invested-across-85-deals",
-   "title": "European tech weekly recap: Over €1.8B invested across 85+ deals",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQjRaN3BkMlh5dEJWemxOUkVtZTRYRFJ6WFBDVzJpSTduZzJQcnlKcDItcm1xU3ppTU1oWVFLNHdwTmV3ck1lQ0JpYXNVTXcxRGlJdXBJb2todFpnVXRVRjI1N3kyTEtFQlp3RmxqTWdvRkRxTEFmYklscW1KUDIzeU9TMGFwYnY1ZUYtMzZLUWo4WDk5TFE?oc=5",
-   "summary": "",
+   "id": "how-knowzilla-went-from-a-knowledge-base-to-a-live-sales-assistant",
+   "title": "How Knowzilla went from a knowledge base to a live sales assistant",
+   "url": "https://tech.eu/2026/12/21/how-knowzilla-went-from-a-knowledge-base-to-a-live-sales-assistant/",
+   "summary": "A startup’s first sales hires are often asked to sell the way the founder does, even when the founder has never spelt out who the product is for, why buyers should care or what gets a deal over the li...",
+   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-62-204.png",
    "sources": [
     "Tech.eu"
    ],
    "articles": [
     {
      "source": "Tech.eu",
-     "title": "European tech weekly recap: Over €1.8B invested across 85+ deals",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQjRaN3BkMlh5dEJWemxOUkVtZTRYRFJ6WFBDVzJpSTduZzJQcnlKcDItcm1xU3ppTU1oWVFLNHdwTmV3ck1lQ0JpYXNVTXcxRGlJdXBJb2todFpnVXRVRjI1N3kyTEtFQlp3RmxqTWdvRkRxTEFmYklscW1KUDIzeU9TMGFwYnY1ZUYtMzZLUWo4WDk5TFE?oc=5"
+     "title": "How Knowzilla went from a knowledge base to a live sales assistant",
+     "url": "https://tech.eu/2026/12/21/how-knowzilla-went-from-a-knowledge-base-to-a-live-sales-assistant/"
     }
    ],
-   "date": "2026-12-21T08:03:25.000Z",
-   "categories": [],
+   "brief": {
+    "essentiel": "A startup’s first sales hires are often asked to sell the way the founder does, even when the founder has never spelt out who the product is for, why buyers should care or what gets a deal over the line.",
+    "points": [
+     "Worse, there might be a whole lot of legacy knowledge in the founder’s head that is never imparted with those trying to sell their product.",
+     "Its a problem Liina Laas kept encountering when she interviewed for various startup sales roles.",
+     "It inspired her to start salestech startup Knowzilla, an AI tool that makes a company’s sales knowledge available to reps while they’re talking to customers.",
+     "I went for a beer with one of my best friends, who is now my co-founder, and it escalated from there.” Getting sales knowledge out of the founder’s head Early-stage founders can close their first deals through a combination of deep product knowledge and personal enthusiasm."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-21T12:58:00.000Z",
+   "categories": [
+    "People"
+   ],
+   "score": 4
+  },
+  {
+   "id": "uk-start-up-report-reveals-widespread-ai-adoption-and-persistent-funding-challen",
+   "title": "UK Start-Up Report Reveals Widespread AI Adoption and Persistent Funding Challenges",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVjVQRjRNZUxtM0dud255SldWcDU1SG0wTEJOdW1OXzRBZmpMOVFkdXFkRnZtaTNmRFhYWE9JTzZCamdtTXQxY1ZpWEduTEc5Z0llRWhwTlVZNWhsR2dSVEFqQlRPWmFVaHBHdDRza240emI4T0RKdEtyWV9Yd2FpY0Z3T044b1dhWU9XYW5OVWpzQVZjTXdTWGJuRmVvemM0Y0ZsRm1BUW1CdGhnSG5KY01UamE?oc=5",
+   "summary": "",
+   "sources": [
+    "Business News Wales"
+   ],
+   "articles": [
+    {
+     "source": "Business News Wales",
+     "title": "UK Start-Up Report Reveals Widespread AI Adoption and Persistent Funding Challenges",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVjVQRjRNZUxtM0dud255SldWcDU1SG0wTEJOdW1OXzRBZmpMOVFkdXFkRnZtaTNmRFhYWE9JTzZCamdtTXQxY1ZpWEduTEc5Z0llRWhwTlVZNWhsR2dSVEFqQlRPWmFVaHBHdDRza240emI4T0RKdEtyWV9Yd2FpY0Z3T044b1dhWU9XYW5OVWpzQVZjTXdTWGJuRmVvemM0Y0ZsRm1BUW1CdGhnSG5KY01UamE?oc=5"
+    }
+   ],
+   "date": "2026-12-21T20:32:58.000Z",
+   "categories": [
+    "AI"
+   ],
    "score": 4
   }
  ]
