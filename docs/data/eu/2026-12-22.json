@@ -1,10 +1,10 @@
 {
  "date": "2026-12-22",
- "generatedAt": "2026-12-22T02:18:21.520Z",
+ "generatedAt": "2026-12-22T16:03:10.452Z",
  "windowHours": 36,
  "counts": {
-  "articles": 26,
-  "raw": 48,
+  "articles": 34,
+  "raw": 71,
   "media": 11
  },
  "scope": "eu",
@@ -13,7 +13,7 @@
   {
    "source": "City AM",
    "ok": true,
-   "items": 1
+   "items": 3
   },
   {
    "source": "EU-Startups",
@@ -33,17 +33,17 @@
   {
    "source": "Google News · European startup raises Series",
    "ok": true,
-   "items": 21
+   "items": 41
   },
   {
    "source": "Google News · European unicorn valuation",
    "ok": true,
-   "items": 4
+   "items": 9
   },
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 42
+   "items": 54
   },
   {
    "source": "Sifted",
@@ -52,13 +52,13 @@
   },
   {
    "source": "Tech.eu",
-   "ok": true,
-   "items": 20
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "Tech.eu (via Google News)",
    "ok": true,
-   "items": 7
+   "items": 12
   },
   {
    "source": "TechCrunch Europe",
@@ -73,76 +73,74 @@
  ],
  "items": [
   {
-   "id": "european-tech-weekly-recap-over-1-8b-invested-across-85-deals",
-   "title": "European tech weekly recap: Over €1.8B invested across 85+ deals",
-   "url": "https://tech.eu/2026/12/21/european-tech-weekly-recap-over-eur18b-invested-across-85-deals/",
-   "summary": "Last week, we tracked more than 85 tech funding deals worth over €1.8 billion and over 15 exits, M&A transactions, rumours, and related news stories across Europe.📊 The top three industries that r...",
-   "image": "https://cdn.tech.eu/uploads/2026/12/featured-image-20122026-809.png",
+   "id": "quantum-systems-hits-11bn-valuation-with-fresh-funding",
+   "title": "Quantum Systems hits $11bn valuation with fresh funding",
+   "url": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/",
+   "summary": "German DefenceTech unicorn Quantum Systems today announced the signing of the first closing of its Series D extension with additional capital to accelerate growth and development for their AI for unmanned systems – reaching a valuation of €10.2 billion ($11 billion). British venture capital firm Hedosophia is reportedly leading the Series D extension. According to […]",
+   "image": "http://www.eu-startups.com/wp-content/uploads/2026/12/chart-bar-50-300x177.png",
    "sources": [
-    "Tech.eu"
+    "Sifted",
+    "Tech.eu",
+    "EU-Startups"
    ],
    "articles": [
     {
+     "source": "Sifted",
+     "title": "Quantum Systems hits $11bn valuation with fresh funding",
+     "url": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/"
+    },
+    {
      "source": "Tech.eu",
-     "title": "European tech weekly recap: Over €1.8B invested across 85+ deals",
-     "url": "https://tech.eu/2026/12/21/european-tech-weekly-recap-over-eur18b-invested-across-85-deals/"
+     "title": "Quantum Systems hits $11bn valuation in first close of Series D extension",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOelBvYTJOcGVUMkhxQ0lrMzA1NGZmZVFpd0Y1SG1MSGdUVUFQSjh4Q0ctRkl2bUQxOWkzUzhjZXJkeVRWUzFuN1RsNVdxYkJFWVhUSFJTbDRxbXFjenNmOUJFd2I3SzhjNkJDS09YVWNNYm0zd0JseHIzN1A1V1hISE95VXBjdTNPZWlpOFcxc0FCUnkxeTVIeEFvTXdEOVU3bnc?oc=5"
+    },
+    {
+     "source": "EU-Startups",
+     "title": "Quantum Systems raises additional Series D capital with €10 billion valuation to become Germany’s fourth ‘decacorn’",
+     "url": "https://www.eu-startups.com/2026/12/quantum-systems-raises-additional-series-d-capital-with-e10-billion-valuation-to-become-germanys-fourth-decacorn/"
     }
    ],
    "brief": {
-    "essentiel": "At the country level, 🇬🇧 the UK took first place (€610.8 million), followed by 🇵🇹 Portugal (€360.6 million) and 🇫🇷 France (€260 million). ❗ Be sure to check out the Tech.eu Funding Explorer , free and open to everyone, for deeper insights into funding data, investor activity, company profiles, and market trends.",
+    "essentiel": "German DefenceTech unicorn Quantum Systems today announced the signing of the first closing of its Series D extension with additional capital to accelerate growth and development for their AI for unmanned systems – reaching a valuation of €10.2 billion ($11 billion).",
     "points": [
-     "Now, let's get you up to speed on everything that happened last week."
+     "The company secured a €63.6 million Series B in 2023, followed by a €160 million Series C in May 2025 and a further €180 million in November , taking its valuation beyond €3 billion.",
+     "Source: EU-Startups Jonas Jarosch , CFO of Quantum Systems, adds: “ The $11 billion valuation reflects our strong commercial performance, growing order backlog and the confidence investors have in our strategy.",
+     "This latest valuation represents a 37.5% increase from July 2026, when Quantum Systems raised $1.2 billion at an $8 billion valuation in a round co-led by Blackstone, Noteus, Airbus and Advent.",
+     "British venture capital firm Hedosophia is reportedly leading the Series D extension ."
     ],
     "facts": [
      {
       "key": "amount",
-      "value": "€1.8 billion"
+      "value": "$11bn"
      },
      {
       "key": "round",
-      "value": "Series B"
+      "value": "Series D"
+     },
+     {
+      "key": "valuation",
+      "value": "€10.2 billion"
      },
      {
       "key": "investors",
-      "value": "Fuel Ventures and Brightcap Ventures NETHERLANDS"
+      "value": "Blackstone, Noteus, Airbus and Advent"
      }
     ]
    },
-   "date": "2026-12-21T08:00:00.000Z",
+   "date": "2026-12-22T08:51:12.000Z",
    "categories": [
     "Funding",
-    "M&A & IPOs"
+    "Unicorns & scale-ups",
+    "AI"
    ],
-   "score": 23.5
-  },
-  {
-   "id": "alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-europ",
-   "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNc1lsNG8xTnpsMFJMLTV6Nk01LTFWcEpYTGtIek4zWWsybUZuMV91TWkxbXg4blRRREJoajkzcHBRdjFkbW1Yb2ZFVkE3WkNJT0IxVVZUV2d4RGtXSUhVTUROWlJrUjd4TXNqMFJhS1BHc0xXQ3JqYnhuSTQyQzJQQmc0M0dnRURoeHVnd015V29USTRGZXFUaVM0cmxGLWxVcHhMd01iZERXQmtQeVhseDBVcXkxRzJCNVpvZV9keFBheHJUc2d3OXZSN1Nfd0N3MXZEcXo2UWM4dnhDdTJzQ2VWUDZlZ2tneldPTk41c3UtUDZhZWfSAfYBQVVfeXFMTXNZbDRvMU56bDBSTC01ejZNNS0xVnBKWExrSHpOM1lrMm1GbjFfdU1pMW14OG5UUURCaGo5M3BwUXYxZG1tWG9mRVZBN1pDSU9CMVVWVFdneERrV0lIVU1ETlpSa1I3eE1zajBSYUtQR3NMV0NyamJ4bkk0MkMyUEJnNDNHZ0VEaHh1Z3dNeVdvVEk0RmVxVGlTNHJsRi1sVXB4THdNYmREV0JrUHlYbHgwVXF5MUcyQjVab2VfZHhQYXhyVHNndzl2UjdTX3dDdzF2RHF6NlFjOHZ4Q3Uyc0NlVlA2ZWdrZ3pXT05ONXN1LVA2YWVn?oc=5",
-   "summary": "",
-   "sources": [
-    "The Economic Times"
-   ],
-   "articles": [
-    {
-     "source": "The Economic Times",
-     "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNc1lsNG8xTnpsMFJMLTV6Nk01LTFWcEpYTGtIek4zWWsybUZuMV91TWkxbXg4blRRREJoajkzcHBRdjFkbW1Yb2ZFVkE3WkNJT0IxVVZUV2d4RGtXSUhVTUROWlJrUjd4TXNqMFJhS1BHc0xXQ3JqYnhuSTQyQzJQQmc0M0dnRURoeHVnd015V29USTRGZXFUaVM0cmxGLWxVcHhMd01iZERXQmtQeVhseDBVcXkxRzJCNVpvZV9keFBheHJUc2d3OXZSN1Nfd0N3MXZEcXo2UWM4dnhDdTJzQ2VWUDZlZ2tneldPTk41c3UtUDZhZWfSAfYBQVVfeXFMTXNZbDRvMU56bDBSTC01ejZNNS0xVnBKWExrSHpOM1lrMm1GbjFfdU1pMW14OG5UUURCaGo5M3BwUXYxZG1tWG9mRVZBN1pDSU9CMVVWVFdneERrV0lIVU1ETlpSa1I3eE1zajBSYUtQR3NMV0NyamJ4bkk0MkMyUEJnNDNHZ0VEaHh1Z3dNeVdvVEk0RmVxVGlTNHJsRi1sVXB4THdNYmREV0JrUHlYbHgwVXF5MUcyQjVab2VfZHhQYXhyVHNndzl2UjdTX3dDdzF2RHF6NlFjOHZ4Q3Uyc0NlVlA2ZWdrZ3pXT05ONXN1LVA2YWVn?oc=5"
-    }
-   ],
-   "date": "2026-12-21T02:31:00.000Z",
-   "categories": [
-    "Funding",
-    "Policy & ecosystem"
-   ],
-   "score": 17
+   "score": 29.7
   },
   {
    "id": "backed-by-plural-and-relentless-desert-ant-labs-raises-21m-to-rethink-the-econom",
    "title": "Backed by Plural and Relentless, Desert Ant Labs raises €21M to rethink the economics of AI",
-   "url": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/",
-   "summary": "European AI lab Desert Ant Labs hasraised €21 million in seed funding in a round co-led by Plural and Relentlessto develop efficient AI models and software designed to run directly oneveryday devices,...",
-   "image": "https://cdn.tech.eu/uploads/2026/12/desertantlabs-featured-964.png",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQXVHV3dGb0xFMnY3d0tMRnJnWVlyODdYWUpjdHJCdDF2YXFiVjZXb19vT25VZzlwbS1kWWk0S29VSzY1MDl1M3k2aGhwcnNwbHBaWEtKRWlBcWJmYzRYTTJRdmxtZWRBMFg4a2ViTjFfV0Uyb2UtMHR5V3RiYmNOWnppYzV1WUlZNS1NSXZ2NlVHa1RxVjkwdFNYM21HMWFRQXRjMHFaQ3h4LUJHWDU3bU9kTWsxWjhQYXhGTw?oc=5",
+   "summary": "Desert Ant Labs, the Dutch AI lab building an intelligence layer for personal devices, has raised €21 million in Seed funding in order to fund new model research, support for more chips and a larger team. The investment was co-led by Plural and Relentless. Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine. Paul […]",
+   "image": "http://www.eu-startups.com/wp-content/uploads/2026/12/chart-bar-47-300x177.png",
    "sources": [
     "Tech.eu",
     "EU-Startups"
@@ -151,7 +149,7 @@
     {
      "source": "Tech.eu",
      "title": "Backed by Plural and Relentless, Desert Ant Labs raises €21M to rethink the economics of AI",
-     "url": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/"
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQXVHV3dGb0xFMnY3d0tMRnJnWVlyODdYWUpjdHJCdDF2YXFiVjZXb19vT25VZzlwbS1kWWk0S29VSzY1MDl1M3k2aGhwcnNwbHBaWEtKRWlBcWJmYzRYTTJRdmxtZWRBMFg4a2ViTjFfV0Uyb2UtMHR5V3RiYmNOWnppYzV1WUlZNS1NSXZ2NlVHa1RxVjkwdFNYM21HMWFRQXRjMHFaQ3h4LUJHWDU3bU9kTWsxWjhQYXhGTw?oc=5"
     },
     {
      "source": "EU-Startups",
@@ -162,10 +160,10 @@
    "brief": {
     "essentiel": "Desert Ant Labs , the Dutch AI lab building an intelligence layer for personal devices, has raised €21 million in Seed funding in order to fund new model research, support for more chips and a larger team.",
     "points": [
-     "European AI lab Desert Ant Labs has raised €21 million in seed funding in a round co-led by Plural and Relentless to develop efficient AI models and software designed to run directly on everyday devices, including smartphones and laptops.",
      "In the Netherlands, Eindhoven-based EUCLYD raised over €200 million for energy-efficient AI infrastructure, while Helin secured €10 million for industrial edge computing and Whispp raised €5 million for on-device voice reconstruction.",
-     "As businesses increasingly integrate AI into their products and services, the cost of running models is becoming a barrier to wider adoption.",
-     "Elsewhere, France’s MountAIn raised €7.3 million, Germany’s Daisytuner secured €6 million, and Britain’s Callosum raised €85.4 million, with participation from Plural."
+     "Elsewhere, France’s MountAIn raised €7.3 million, Germany’s Daisytuner secured €6 million, and Britain’s Callosum raised €85.4 million, with participation from Plural.",
+     "Together with Desert Ant Labs’ latest round, these selected announcements represent over €334.7 million in funding in 2026, including over €236 million across four Dutch companies.",
+     "Paul Veugen , co-founder and CEO of Desert Ant Labs, says: “ The economics of AI need to change if intelligence is going to become part of every product and service we use."
     ],
     "facts": [
      {
@@ -182,13 +180,13 @@
      }
     ]
    },
-   "date": "2026-12-21T10:09:45.000Z",
+   "date": "2026-12-21T10:14:57.000Z",
    "categories": [
     "Funding",
     "AI",
     "Policy & ecosystem"
    ],
-   "score": 16.7
+   "score": 16
   },
   {
    "id": "tide-upsizes-fasanara-debt-facility-to-250-million-to-expand-financing-for-uk-sm",
@@ -209,78 +207,53 @@
    "categories": [
     "Funding"
    ],
-   "score": 16.6
+   "score": 16
   },
   {
-   "id": "rotterdam-based-legal-ai-startup-zeno-acquired-by-wolters-kluwer-for-up-to-30-mi",
-   "title": "Rotterdam-based legal AI startup Zeno acquired by Wolters Kluwer for up to €30 million",
-   "url": "https://www.eu-startups.com/2026/12/rotterdam-based-legal-ai-startup-zeno-acquired-by-wolters-kluwer-for-up-to-e30-million/",
-   "summary": "Zeno, a Rotterdam-based legal AI startup that builds research and reasoning technology for law firms, has been acquired by Wolters Kluwer Legal & Regulatory in a deal worth up to €30 million. In a press statement, Wolters Kluwer said €20 million is an upfront payment, with the balance deferred and contingent on Zeno meeting certain […]",
+   "id": "lord-of-the-rings-inspired-earendil-raises-23-million-for-open-source-ai-agents",
+   "title": "Lord of the Rings-inspired Earendil raises €23 million for open-source AI agents",
+   "url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+   "summary": "Earendil, an Austrian startup building a Pi open-source software that enables AI agents to carry out complex tasks, has raised €23 million ($25 million) in Seed funding as well as launched Pi Roam; their open source OS for building, running and sharing agentic applications. The round was led by Union Square Ventures (USV), Accel and […]",
+   "image": "http://www.eu-startups.com/wp-content/uploads/2026/12/chart-bar-51-300x177.png",
    "sources": [
     "EU-Startups"
    ],
    "articles": [
     {
      "source": "EU-Startups",
-     "title": "Rotterdam-based legal AI startup Zeno acquired by Wolters Kluwer for up to €30 million",
-     "url": "https://www.eu-startups.com/2026/12/rotterdam-based-legal-ai-startup-zeno-acquired-by-wolters-kluwer-for-up-to-e30-million/"
+     "title": "Lord of the Rings-inspired Earendil raises €23 million for open-source AI agents",
+     "url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/"
     }
    ],
    "brief": {
-    "essentiel": "Zeno , a Rotterdam-based legal AI startup that builds research and reasoning technology for law firms, has been acquired by Wolters Kluwer Legal & Regulatory in a deal worth up to €30 million.",
+    "essentiel": "Earendil , an Austrian startup building a Pi open-source software that enables AI agents to carry out complex tasks, has raised €23 million ($25 million) in Seed funding as well as launched Pi Roam; their open source OS for building, running and sharing agentic applications.",
     "points": [
-     "In a press statement, Wolters Kluwer said €20 million is an upfront payment, with the balance deferred and contingent on Zeno meeting certain performance targets.",
-     "It reported revenues of €6.1 billion in 2025, serving customers in over 180 countries and employing around 21,100 people.",
-     "In April 2025, Zeno announced a €2 million investment round led by Chris Oomen, founder of Optiver.",
-     "Wolters Kluwer expects Zeno to reach annual recurring revenue (ARR) of over €3 million by the end of 2026."
+     "Fellow Austrian startups Ora Computing and reebuild secured €3.5 million and €3 million respectively for AI model optimisation and industry-specific AI software.",
+     "Elsewhere, France’s open-source orchestration platform Kestra raised €21 million, Germany’s Interloom and Cognee secured €14.2 million and €7.5 million respectively, while Barcelona and San Francisco-based Modern Relay raised €2.5 million for open-source enterprise AI infrastructure.",
+     "Including Earendil, these announcements represent €74.7 million in funding in 2026.",
+     "The round was led by Union Square Ventures (USV), Accel and Balderton."
     ],
     "facts": [
      {
       "key": "amount",
-      "value": "€30 million"
+      "value": "€23 million"
+     },
+     {
+      "key": "round",
+      "value": "Seed"
      },
      {
       "key": "investors",
-      "value": "Chris Oomen, founder of Optiver"
+      "value": "Union Square Ventures"
      }
     ]
    },
-   "date": "2026-12-21T07:00:27.000Z",
-   "categories": [
-    "Funding",
-    "M&A & IPOs",
-    "AI",
-    "Policy & ecosystem"
-   ],
-   "score": 16.4
-  },
-  {
-   "id": "vienna-s-fonio-ai-raising-nearly-30m-series-a-doubling-its-target",
-   "title": "Vienna's fonio.ai raising nearly $30M Series A, doubling its target",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ080ZmlvZDRxbm1qd3NlTmU4V2tkWUloTS1mcVRVNllFamxobE5sTTF2ZEtEUFhYOEtvN2ZmZVJjRmo0eDJzelpJaTlGdlNic2owOXVkclZyVlFXdmhYdThVcjlQeThVSlJONmg1SDJScmlnZkF0Wl9CNDFjWWJmNVE0Nm9BYncwME5YbFFHbzFDRkpiMzNhcGNVcHhtRXVj?oc=5",
-   "summary": "",
-   "sources": [
-    "Dealroom",
-    "www.trendingtopics.eu"
-   ],
-   "articles": [
-    {
-     "source": "Dealroom",
-     "title": "Vienna's fonio.ai raising nearly $30M Series A, doubling its target",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ080ZmlvZDRxbm1qd3NlTmU4V2tkWUloTS1mcVRVNllFamxobE5sTTF2ZEtEUFhYOEtvN2ZmZVJjRmo0eDJzelpJaTlGdlNic2owOXVkclZyVlFXdmhYdThVcjlQeThVSlJONmg1SDJScmlnZkF0Wl9CNDFjWWJmNVE0Nm9BYncwME5YbFFHbzFDRkpiMzNhcGNVcHhtRXVj?oc=5"
-    },
-    {
-     "source": "www.trendingtopics.eu",
-     "title": "Earendil, Armin Ronacher’s Vienna AI Start-Up, Raises $25 Million",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lcTl2OVoxQTFJOGFwUnhsTHA1Y1hJNkRZQWt2d0xsUlRjR2QxR0FtcmRMbTd4empiMGpBbkQ5TUI4bVJORDkyN0QwaVlGMUsyTVp0Vkp4WVZDLVN0OWFMeEZZVmJwa2I0dUNoRjdJb2hrelRR?oc=5"
-    }
-   ],
-   "date": "2026-12-21T09:39:33.000Z",
+   "date": "2026-12-22T10:29:33.000Z",
    "categories": [
     "Funding",
     "AI"
    ],
-   "score": 13.3
+   "score": 11.5
   },
   {
    "id": "these-european-scaleups-haven-t-raised-since-2021-22-what-are-their-2027-plans",
@@ -302,11 +275,61 @@
     "Funding",
     "Unicorns & scale-ups"
    ],
-   "score": 11.5
+   "score": 11
   },
   {
-   "id": "fonio-austrian-ai-startup-raises-nearly-30-million-scoop",
-   "title": "Fonio: Austrian AI Startup Raises Nearly $30 Million | Scoop",
+   "id": "oasys-now-raises-3m-to-unlock-hospital-data-without-compromising-patient-privacy",
+   "title": "OASYS NOW raises €3M to unlock hospital data without compromising patient privacy",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDFjVTl0NHRYYlltY0c0VGxobm00UERTWHhXek9WWEs5OGJzeUhBUFhaMnVWS0JOTE9fTmozbkZRZTRweTNESUNtWXkxQ3kzazQ2SGFOT196TkVuS2N3cWxnZGlvXzNnMEg2NE4zZHAzci02b3ZOQTlPdXBCemlYZURuRWp2S1NSWEI2cnNqU2NNLUd4Mkg3TGpQQmlxelJobG1pSnVHSlFaWU8xdjk4OQ?oc=5",
+   "summary": "OASYS NOW, a Delft-based health data intelligence company that helps hospitals draw insights from patient records without directly identifiable data leaving the building, has raised €3 million in a Seed round. The round was led by Royalis Investments and InnovationQuarter Capital with participation from General Catalyst, which joined after OASYS NOW won the Slush 100 […]",
+   "sources": [
+    "Tech.eu",
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "OASYS NOW raises €3M to unlock hospital data without compromising patient privacy",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDFjVTl0NHRYYlltY0c0VGxobm00UERTWHhXek9WWEs5OGJzeUhBUFhaMnVWS0JOTE9fTmozbkZRZTRweTNESUNtWXkxQ3kzazQ2SGFOT196TkVuS2N3cWxnZGlvXzNnMEg2NE4zZHAzci02b3ZOQTlPdXBCemlYZURuRWp2S1NSWEI2cnNqU2NNLUd4Mkg3TGpQQmlxelJobG1pSnVHSlFaWU8xdjk4OQ?oc=5"
+    },
+    {
+     "source": "EU-Startups",
+     "title": "Delft-based OASYS NOW raises €3 million to help hospitals unlock patient data without sharing identities",
+     "url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/"
+    }
+   ],
+   "brief": {
+    "essentiel": "OASYS NOW , a Delft-based health data intelligence company that helps hospitals draw insights from patient records without directly identifiable data leaving the building, has raised €3 million in a Seed round.",
+    "points": [
+     "The round was led by Royalis Investments and InnovationQuarter Capital with participation from General Catalyst, which joined after OASYS NOW won the Slush 100 startup competition in 2024, and TenNine VC.",
+     "Intermax Group founder Ludo Baauw also joined the round, alongside Carmen van Vilsteren, Joanna Invests, AtVenture, Egas Holding, Stephen McLean Jr. and Rechtvaardig Kapitaal.",
+     "“ With innovations like those developed by OASYS NOW, we are advancing safe and responsible healthcare innovation in South Holland.",
+     "The company demonstrates how hospitals can make better use of their data while protecting patient privacy ,” said Marnix Vermeij , investment manager at InnovationQuarter Capital."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "€3M"
+     },
+     {
+      "key": "round",
+      "value": "Seed"
+     },
+     {
+      "key": "investors",
+      "value": "Royalis Investments and InnovationQuarter Capital"
+     }
+    ]
+   },
+   "date": "2026-12-22T07:00:43.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 10.3
+  },
+  {
+   "id": "fonio-austrian-ai-startup-raises-nearly-30-million",
+   "title": "Fonio: Austrian AI Startup Raises Nearly $30 Million",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HNTZFZlVDVWhIODA5MEJ2b1Nfc25YbnhLTnFzNzVZbXU3Vk92dUgwalVQTVNPT2ZjeHZHWkJUeFpiQVNrTDRVTkJyOEJsOEdkWWpPdDZ4NXJNSlJGMTJxMlZ1REJHLWJYdE9RY0xWNXlROWJLcFRHYQ?oc=5",
    "summary": "",
    "sources": [
@@ -315,7 +338,7 @@
    "articles": [
     {
      "source": "www.trendingtopics.eu",
-     "title": "Fonio: Austrian AI Startup Raises Nearly $30 Million | Scoop",
+     "title": "Fonio: Austrian AI Startup Raises Nearly $30 Million",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HNTZFZlVDVWhIODA5MEJ2b1Nfc25YbnhLTnFzNzVZbXU3Vk92dUgwalVQTVNPT2ZjeHZHWkJUeFpiQVNrTDRVTkJyOEJsOEdkWWpPdDZ4NXJNSlJGMTJxMlZ1REJHLWJYdE9RY0xWNXlROWJLcFRHYQ?oc=5"
     }
    ],
@@ -324,7 +347,53 @@
     "Funding",
     "AI"
    ],
-   "score": 10.4
+   "score": 10.2
+  },
+  {
+   "id": "ai-startup-petrichor-raises-2-6-million-in-record-breaking-western-balkan-pre-se",
+   "title": "AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round",
+   "url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
+   "summary": "Belgrade-based startup Petrichor, a unified AI revenue memory startup, has raised €2.6 million to build the memory layer for revenue – in what is reportedly the largest pre-Seed round in the Western Balkans. The round was co-led by LAUNCHub Ventures and Day One Capital. “Every company knows a lot about its customers, but that knowledge […]",
+   "image": "http://www.eu-startups.com/wp-content/uploads/2026/12/chart-bar-53-300x177.png",
+   "sources": [
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
+     "title": "AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round",
+     "url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Belgrade-based startup Petrichor , a unified AI revenue memory startup, has raised €2.6 million to build the memory layer for revenue – in what is reportedly the largest pre-Seed round in the Western Balkans.",
+    "points": [
+     "Manchester-based Revnu raised €2.6 million in October, while Vilnius-based Outcraft AI secured €2 million , Paris-based Sillage raised €1.7 million and Warsaw-based Zynt attracted €424k , bringing these four rounds to approximately €6.7 million.",
+     "The round was co-led by LAUNCHub Ventures and Day One Capital.",
+     "“ Every company knows a lot about its customers, but that knowledge is spread across people and tools.",
+     "Petrichor’s funding comes amid continued European investment in AI-powered sales and revenue automation platforms in 2026."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "€2.6 million"
+     },
+     {
+      "key": "round",
+      "value": "Pre-Seed"
+     },
+     {
+      "key": "investors",
+      "value": "LAUNCHub Ventures and Day One Capital"
+     }
+    ]
+   },
+   "date": "2026-12-22T15:39:21.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 10
   },
   {
    "id": "as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outline",
@@ -366,7 +435,7 @@
     "Funding",
     "Policy & ecosystem"
    ],
-   "score": 10.1
+   "score": 9
   },
   {
    "id": "uk-gov-taps-defencetech-startup-valarian-to-unlock-secure-military-data-sharing-",
@@ -408,28 +477,113 @@
     "Funding",
     "AI"
    ],
-   "score": 9.8
+   "score": 9
   },
   {
-   "id": "uk-photonic-quantum-company-orca-raises-32m-series-b",
-   "title": "UK photonic quantum company Orca raises £32m Series B",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOG1iZDVsR240am5ZOW8wZVJHUUxsWFcwZlp5NGYyTHBHSFBOQ3V1MmRtUVZwVU1BWEZ3cGFkU1lOV2NhLVZLU2JXMjdHNEEtWjNNejY3QXM3TnRlSWFWdFVIaDBqUmNOdmJIb0k4OVdLYzZGOUV5TVU3VkFDT2plOGNlQTVqQVY3azctOFRpMFM3d3duOW9hckZvbi1HVWl6bGxYX0NQVXhtTERtemNVcGZyVDJkNTJz?oc=5",
-   "summary": "",
+   "id": "all-the-decacorns-in-europe-listed",
+   "title": "All the decacorns in Europe: listed",
+   "url": "https://sifted.eu/articles/all-the-decacorns-in-europe-listed/",
+   "summary": "Europe’s cohort of $10bn+ startups is growing rapidly, with companies reaching the milestone quicker than ever before.",
+   "image": "https://images.sifted.eu/cdn-cgi/image/width=400,quality=75,fit=cover,format=auto/wp-content/uploads/2025/11/04172948/quantum-systems.jpg",
    "sources": [
-    "Silicon Republic"
+    "Sifted"
    ],
    "articles": [
     {
-     "source": "Silicon Republic",
-     "title": "UK photonic quantum company Orca raises £32m Series B",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOG1iZDVsR240am5ZOW8wZVJHUUxsWFcwZlp5NGYyTHBHSFBOQ3V1MmRtUVZwVU1BWEZ3cGFkU1lOV2NhLVZLU2JXMjdHNEEtWjNNejY3QXM3TnRlSWFWdFVIaDBqUmNOdmJIb0k4OVdLYzZGOUV5TVU3VkFDT2plOGNlQTVqQVY3azctOFRpMFM3d3duOW9hckZvbi1HVWl6bGxYX0NQVXhtTERtemNVcGZyVDJkNTJz?oc=5"
+     "source": "Sifted",
+     "title": "All the decacorns in Europe: listed",
+     "url": "https://sifted.eu/articles/all-the-decacorns-in-europe-listed/"
     }
    ],
-   "date": "2026-12-21T09:19:02.000Z",
+   "date": "2026-12-22T14:32:25.000Z",
+   "categories": [
+    "Unicorns & scale-ups"
+   ],
+   "score": 8.9
+  },
+  {
+   "id": "the-most-active-investors-in-european-fintech-in-2026",
+   "title": "The most active investors in European fintech in 2026",
+   "url": "https://sifted.eu/articles/fintech-most-active-investors-europe-2026/",
+   "summary": "AI has drawn investors away from fintech — but some are still writing plenty of cheques",
+   "image": "https://images.sifted.eu/cdn-cgi/image/width=1046,quality=75,fit=cover,format=auto/wp-content/uploads/2026/02/04162230/Screenshot-2026-02-04-at-20.22.12.png",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "The most active investors in European fintech in 2026",
+     "url": "https://sifted.eu/articles/fintech-most-active-investors-europe-2026/"
+    }
+   ],
+   "date": "2026-12-22T05:00:13.000Z",
+   "categories": [
+    "Unicorns & scale-ups"
+   ],
+   "score": 8.6
+  },
+  {
+   "id": "supernovas-afterwind-secures-over-750-000-in-commercial-partnerships",
+   "title": "Supernovas - Afterwind secures over €750,000 in commercial partnerships",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcE9uT3hOMlJGN09hMktzcmUyNk5pdVpsNTF4VFF3dFdKWTJpemhMOVlkSldNNkIwOVltck91UUlQMllJQjBtLTZyc0RweHVCU2hCNTF4Ykx0SUZWREZHdDk5ejFuTk05M3BZclZnQnY2bzVYLWl2ZkgteU5idUp6b2tvZVN4SG1kM3FFTTEzRDJEYWJBYXE3OHdEYXA?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Supernovas - Afterwind secures over €750,000 in commercial partnerships",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcE9uT3hOMlJGN09hMktzcmUyNk5pdVpsNTF4VFF3dFdKWTJpemhMOVlkSldNNkIwOVltck91UUlQMllJQjBtLTZyc0RweHVCU2hCNTF4Ykx0SUZWREZHdDk5ejFuTk05M3BZclZnQnY2bzVYLWl2ZkgteU5idUp6b2tvZVN4SG1kM3FFTTEzRDJEYWJBYXE3OHdEYXA?oc=5"
+    }
+   ],
+   "date": "2026-12-22T07:30:35.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 8.6
+   "score": 8.3
+  },
+  {
+   "id": "stockholm-s-cytacoat-raises-6-23-million-to-tackle-device-related-hospital-infec",
+   "title": "Stockholm’s CytaCoat raises €6.23 million to tackle device-related hospital infections with anti-biofilm coatings",
+   "url": "https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/",
+   "summary": "CytaCoat, a Stockholm-based MedTech company developing anti-fouling and anti-biofilm surface coatings for medical devices, has raised around €6.23 million (SEK 70 million) in an oversubscribed financing round. According to the company’s announcement, the round drew strong demand from existing shareholders as well as new institutional and private investors. Existing backers, led by Segulah Medical,",
+   "image": "https://www.eu-startups.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-22T092026.141.jpg",
+   "sources": [
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
+     "title": "Stockholm’s CytaCoat raises €6.23 million to tackle device-related hospital infections with anti-biofilm coatings",
+     "url": "https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/"
+    }
+   ],
+   "brief": {
+    "essentiel": "According to the company’s announcement, the round drew strong demand from existing shareholders as well as new institutional and private investors.",
+    "points": [
+     "Existing backers, led by Segulah Medical, put in about €1.78 million (SEK 20 million), while new investors contributed about €4.45 million (SEK 50 million).",
+     "According to the company, the European Centre for Disease Prevention and Control estimates about 4 million HAI cases a year in the EU, with around 37,000 associated deaths and direct healthcare costs of roughly €7 billion annually.",
+     "“ We are thrilled by the overwhelming support from both our existing shareholders and our new investors.",
+     "With SEK 70 million in fresh capital, we are well-equipped to scale our operations, advance our commercial partnerships, and bring our non-releasing, silver-free and non-antimicrobial coating technology to patients worldwide ,” said Graeme Brookes , CEO of CytaCoat."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "€6.23 million"
+     },
+     {
+      "key": "investors",
+      "value": "Segulah Medical, put in about €1"
+     }
+    ]
+   },
+   "date": "2026-12-22T06:00:22.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 8.2
   },
   {
    "id": "which-uk-ai-startups-raised-the-most-in-2026-isomorphic-labs-nscale-and-wayve-le",
@@ -451,14 +605,87 @@
     "Funding",
     "AI"
    ],
-   "score": 8.4
+   "score": 8
+  },
+  {
+   "id": "uk-photonic-quantum-company-orca-raises-32m-series-b",
+   "title": "UK photonic quantum company Orca raises £32m Series B",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOG1iZDVsR240am5ZOW8wZVJHUUxsWFcwZlp5NGYyTHBHSFBOQ3V1MmRtUVZwVU1BWEZ3cGFkU1lOV2NhLVZLU2JXMjdHNEEtWjNNejY3QXM3TnRlSWFWdFVIaDBqUmNOdmJIb0k4OVdLYzZGOUV5TVU3VkFDT2plOGNlQTVqQVY3azctOFRpMFM3d3duOW9hckZvbi1HVWl6bGxYX0NQVXhtTERtemNVcGZyVDJkNTJz?oc=5",
+   "summary": "",
+   "sources": [
+    "Silicon Republic"
+   ],
+   "articles": [
+    {
+     "source": "Silicon Republic",
+     "title": "UK photonic quantum company Orca raises £32m Series B",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOG1iZDVsR240am5ZOW8wZVJHUUxsWFcwZlp5NGYyTHBHSFBOQ3V1MmRtUVZwVU1BWEZ3cGFkU1lOV2NhLVZLU2JXMjdHNEEtWjNNejY3QXM3TnRlSWFWdFVIaDBqUmNOdmJIb0k4OVdLYzZGOUV5TVU3VkFDT2plOGNlQTVqQVY3azctOFRpMFM3d3duOW9hckZvbi1HVWl6bGxYX0NQVXhtTERtemNVcGZyVDJkNTJz?oc=5"
+    }
+   ],
+   "date": "2026-12-21T09:19:02.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 8
+  },
+  {
+   "id": "agentic-ai-is-a-new-challenge-for-ai-safety-what-will-it-take-for-monitoring-to-",
+   "title": "Agentic AI is a new challenge for AI safety. What will it take for monitoring to keep pace?",
+   "url": "https://www.uktech.news/opinion/agentic-ai-safety-monitoring-20261222",
+   "summary": "by Nik Kairinos, CEO and co-founder, RAIDS AI AI today feels inescapable, both professionally and personally, as agentic AI solutions like ChatGPT and Agentforce are integrated into companies and devices of all sizes around the globe. Users everywhere are gaining new levels of efficiency and convenience, but that benefit comes with significant risk. The developers […]",
+   "sources": [
+    "UKTN"
+   ],
+   "articles": [
+    {
+     "source": "UKTN",
+     "title": "Agentic AI is a new challenge for AI safety. What will it take for monitoring to keep pace?",
+     "url": "https://www.uktech.news/opinion/agentic-ai-safety-monitoring-20261222"
+    }
+   ],
+   "brief": {
+    "essentiel": "by Nik Kairinos, CEO and co-founder, RAIDS AI AI today feels inescapable, both professionally and personally, as agentic AI solutions like ChatGPT and Agentforce are integrated into companies and devices of all sizes around the globe.",
+    "points": [
+     "Users everywhere are gaining new levels of efficiency and convenience, but that benefit comes with significant risk.",
+     "The developers behind these solutions are facing a new wave of challenges as they try to ensure their creations behave as intended, and not everyone is up to the task.",
+     "It also raised a broader question: if the world’s leading AI companies can’t operate agents safely, what chance do smaller operators have?",
+     "In McKinsey’s 2026 State of AI report , 40% of respondents from large organizations said that their company was scaling AI agents, up from 27% the year before."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-22T11:16:18.000Z",
+   "categories": [
+    "AI",
+    "People"
+   ],
+   "score": 7.6
+  },
+  {
+   "id": "uk-s-10-biggest-funding-rounds-of-2026-5b-tops-list",
+   "title": "UK's 10 Biggest Funding Rounds of 2026: $5B Tops List",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMDVWZTFtQnFZUEtwZUpycjBCeExVUGZrZXY5M2lkRVRrVmUzUERDSEVjY0lxRVFmVTU4bUNMUy05N09ib3dmZXBEWno0dHNHZE90T3BoX3JsUjdRR1V4QXp1ZGxIdC01ZGdtQzMwXzJJODQ5cGFlYjZweE1fUzZNSGtTb2puVWczNUVWTWdTdDBqejRJZWpuNQ?oc=5",
+   "summary": "",
+   "sources": [
+    "shattered.io"
+   ],
+   "articles": [
+    {
+     "source": "shattered.io",
+     "title": "UK's 10 Biggest Funding Rounds of 2026: $5B Tops List",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMDVWZTFtQnFZUEtwZUpycjBCeExVUGZrZXY5M2lkRVRrVmUzUERDSEVjY0lxRVFmVTU4bUNMUy05N09ib3dmZXBEWno0dHNHZE90T3BoX3JsUjdRR1V4QXp1ZGxIdC01ZGdtQzMwXzJJODQ5cGFlYjZweE1fUzZNSGtTb2puVWczNUVWTWdTdDBqejRJZWpuNQ?oc=5"
+    }
+   ],
+   "date": "2026-12-22T11:03:17.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 7.6
   },
   {
    "id": "clean-slate-clinic-raises-4-8m-to-expand-its-australian-model-for-at-home-alcoho",
    "title": "Clean Slate Clinic raises £4.8M to expand its Australian model for at-home alcohol treatment",
-   "url": "https://tech.eu/2026/12/21/clean-slate-clinic-raises-ps48m-to-expand-its-australian-model-for-at-home-alcohol-treatment/",
-   "summary": "Clean Slate Clinic, the doctor-led provider of at-home alcohol withdrawal and recovery treatment, will have its model evaluated for the NHS, backed by a £2.03 million grant from Innovate UK (part of U...",
-   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-63-518.png",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeGwzTzl3WTVrWHQ5cnUxdV9MbVJGVXJTZEU4ZUxsUDVTb2tyLTRVOTdGems2MTN5MmRkY1hFSzUwSnliZ1hCaXpoRktsTnRfWTg1MVFYSmIzOVBPaThmam9MLW9EcnlwUElGd3c4WkZGWXM1aFJJallhVHZOZ3hXNlF4UXgwOHFoaFp6WmN0b19hS3NkNTMwUXU4Z050NEZpZG1adTQ5bzJOdGFpa2JPX2xVVFN5UDVLazltLQ?oc=5",
+   "summary": "",
    "sources": [
     "Tech.eu"
    ],
@@ -466,74 +693,14 @@
     {
      "source": "Tech.eu",
      "title": "Clean Slate Clinic raises £4.8M to expand its Australian model for at-home alcohol treatment",
-     "url": "https://tech.eu/2026/12/21/clean-slate-clinic-raises-ps48m-to-expand-its-australian-model-for-at-home-alcohol-treatment/"
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeGwzTzl3WTVrWHQ5cnUxdV9MbVJGVXJTZEU4ZUxsUDVTb2tyLTRVOTdGems2MTN5MmRkY1hFSzUwSnliZ1hCaXpoRktsTnRfWTg1MVFYSmIzOVBPaThmam9MLW9EcnlwUElGd3c4WkZGWXM1aFJJallhVHZOZ3hXNlF4UXgwOHFoaFp6WmN0b19hS3NkNTMwUXU4Z050NEZpZG1adTQ5bzJOdGFpa2JPX2xVVFN5UDVLazltLQ?oc=5"
     }
    ],
-   "brief": {
-    "essentiel": "Clean Slate Clinic , the doctor-led provider of at-home alcohol withdrawal and recovery treatment, will have its model evaluated for the NHS, backed by a £2.03 million grant from Innovate UK (part of UK Research and Innovation) towards a £2.5 million ‘Clean Slate at Scale’ project.",
-    "points": [
-     "The company is also announcing a £4.8 million Series A funding round led by Giant Leap, Rubio Impact Ventures and No Brand Holdings.",
-     "Innovate UK funded a £2.5 million “Clean Slate at Scale” project through its Advancing innovation in drug and alcohol addiction healthcare competition.",
-     "It follows a £2.30 million convertible note raise last year and a doubling of the company’s revenue run rate, from £3.16 million to £6.32 million in under a year.",
-     "Together, the public and private funding will test a model proven in Australia at scale, grow the business and create new jobs in the UK over the next year."
-    ],
-    "facts": [
-     {
-      "key": "amount",
-      "value": "£4.8M"
-     },
-     {
-      "key": "round",
-      "value": "Series A"
-     },
-     {
-      "key": "investors",
-      "value": "Giant Leap, Rubio Impact Ventures and No Brand Holdings"
-     }
-    ]
-   },
-   "date": "2026-12-21T15:01:14.000Z",
+   "date": "2026-12-21T15:05:24.000Z",
    "categories": [
     "Funding"
    ],
-   "score": 8.1
-  },
-  {
-   "id": "techbbq-launches-375-000-initiative-linking-danish-defence-startups-with-reservi",
-   "title": "TechBBQ launches €375,000 initiative linking Danish defence startups with reservists",
-   "url": "https://tech.eu/2026/12/21/techbbq-launches-eur375000-initiative-linking-danish-defence-startups-with-reservists/",
-   "summary": "TechBBQ today launches Reservists as Smart Capital, a collaborative project backed by €375,000 (DKK 2.8 million) from the Danish Industry Foundation. The funding comes through the foundation’s Challen...",
-   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-60-150.png",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "TechBBQ launches €375,000 initiative linking Danish defence startups with reservists",
-     "url": "https://tech.eu/2026/12/21/techbbq-launches-eur375000-initiative-linking-danish-defence-startups-with-reservists/"
-    }
-   ],
-   "brief": {
-    "essentiel": "TechBBQ today launches Reservists as Smart Capita l , a collaborative project backed by €375,000 (DKK 2.8 million) from the Danish Industry Foundation.",
-    "points": [
-     "This initiative is part of a broader push in which the Danish Industry Foundation is supporting 11 projects totalling €10.7 million (DKK 80 million).",
-     "The funding comes through the foundation’s Challenge for Increased Innovation in Defence and Security, launched with the Danish Defence Command.",
-     "Danish defence and security innovation is facing a crucial gear shift.",
-     "While new technologies are developing rapidly, a missing link often exists between those who understand military needs on the ground and the entrepreneurs and investors building tomorrow’s solutions."
-    ],
-    "facts": [
-     {
-      "key": "amount",
-      "value": "€10.7 million"
-     }
-    ]
-   },
-   "date": "2026-12-21T11:41:29.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 7.8
+   "score": 7
   },
   {
    "id": "forto-insolvency-how-berlin-s-2-1b-freight-unicorn-ran-out-of-money",
@@ -555,47 +722,80 @@
     "Unicorns & scale-ups",
     "Trouble"
    ],
-   "score": 7.6
+   "score": 7
   },
   {
-   "id": "sweden-s-teksic-raises-978-14k-to-build-a-european-supply-of-semi-insulating-sic",
-   "title": "Sweden’s TekSiC raises €978.14k to build a European supply of semi-insulating SiC wafers",
-   "url": "https://www.eu-startups.com/2026/12/swedens-teksic-raises-e978-14k-to-build-a-european-supply-of-semi-insulating-sic-wafers/",
-   "summary": "TekSiC, a Linköping-based developer of silicon carbide (SiC) crystal growth systems and semi-insulating SiC wafers, has raised around €978.14k (SEK 11 million) in a follow-on investment. The round adds to a €1.42 million (SEK 16 million) first round led by Turbine Capital, bringing the total raised in 2026 to €2.40 million (SEK 27 million). The […]",
+   "id": "18-fintech-startups-to-watch-in-2027-according-to-vcs",
+   "title": "18 fintech startups to watch in 2027, according to VCs",
+   "url": "https://sifted.eu/articles/fintech-startups-to-watch-in-2027/",
+   "summary": "",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "18 fintech startups to watch in 2027, according to VCs",
+     "url": "https://sifted.eu/articles/fintech-startups-to-watch-in-2027/"
+    }
+   ],
+   "date": "2026-12-22T05:00:42.000Z",
+   "categories": [
+    "AI"
+   ],
+   "score": 6.6
+  },
+  {
+   "id": "opinion-europe-s-best-ideas-reach-consensus-already-wounded",
+   "title": "OPINION: Europe’s best ideas reach consensus already wounded",
+   "url": "https://www.eu-startups.com/2026/12/opinion-europes-best-ideas-reach-consensus-already-wounded/",
+   "summary": "A founder recently described his company as building “quantum AI thought-to-text.” His goal: give a voice to people who cannot speak. Some heard three buzzwords and stopped listening. One experienced founder kept listening. A few months later, he showed thought-to-text working on recorded brain data. Skepticism is now giving way to co-investment. The next challenge? […]",
    "sources": [
     "EU-Startups"
    ],
    "articles": [
     {
      "source": "EU-Startups",
-     "title": "Sweden’s TekSiC raises €978.14k to build a European supply of semi-insulating SiC wafers",
-     "url": "https://www.eu-startups.com/2026/12/swedens-teksic-raises-e978-14k-to-build-a-european-supply-of-semi-insulating-sic-wafers/"
+     "title": "OPINION: Europe’s best ideas reach consensus already wounded",
+     "url": "https://www.eu-startups.com/2026/12/opinion-europes-best-ideas-reach-consensus-already-wounded/"
     }
    ],
    "brief": {
-    "essentiel": "TekSiC , a Linköping-based developer of silicon carbide (SiC) crystal growth systems and semi-insulating SiC wafers, has raised around €978.14k (SEK 11 million) in a follow-on investment.",
+    "essentiel": "A founder recently described his company as building “q uantum AI thought-to-text .” His goal: give a voice to people who cannot speak.",
     "points": [
-     "The round adds to a €1.42 million (SEK 16 million) first round led by Turbine Capital, bringing the total raised in 2026 to €2.40 million (SEK 27 million).",
-     "The follow-on round saw participation from new investors Industrifonden and PSV Hafnium, who join an ownership group that combines established venture capital with Swedish entrepreneurs and experienced SiC semiconductor experts.",
-     "“ Europe needs its own supply of the semiconductor materials that critical infrastructure runs on.",
-     "TekSiC combines proven equipment sales with a credible path to becoming Europe’s commercial supplier of semi-insulating SiC wafers."
+     "It added a new Founders’ Relief and gave the British Business Bank another €5.75 billion (£5 billion) of capacity, including €1.61 billion (£1.4 billion) for equity funds.",
+     "The EIC funds excellent companies and its €634m Accelerator budget matters.",
+     "A few months later, he showed thought-to-text working on recorded brain data.",
+     "In a randomised study of 2,130 grant evaluations, Kevin Boudreau and colleagues found that reviewers systematically mark highly novel proposals down."
     ],
-    "facts": [
-     {
-      "key": "amount",
-      "value": "€1.42 million"
-     },
-     {
-      "key": "investors",
-      "value": "Turbine Capital"
-     }
-    ]
+    "facts": []
    },
-   "date": "2026-12-21T07:30:57.000Z",
+   "date": "2026-12-22T10:00:22.000Z",
    "categories": [
-    "Funding"
+    "AI"
    ],
-   "score": 7.4
+   "score": 6.5
+  },
+  {
+   "id": "enpal-valuation-revenue-founders-berlin-solar-unicorn-unicorn-atlas-16",
+   "title": "Enpal Valuation, Revenue & Founders — Berlin Solar Unicorn (Unicorn Atlas #16)",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTldTS0tRMzdwZm9NOElOZnRQYkl2Um1mQ0pvMXVYbmdfbElWemFnYnoxc01ZZldsVm95R2J2T1RfenRfX1pBbm8ybU9RQXJySVQ1Zmx2cHNnTjJzMWpOWDVyc1ZmblZ4amhvbmJSZzExMW1HZFQydTdpY2NOaURtQ282WmotYUxn?oc=5",
+   "summary": "",
+   "sources": [
+    "Startuprad.io"
+   ],
+   "articles": [
+    {
+     "source": "Startuprad.io",
+     "title": "Enpal Valuation, Revenue & Founders — Berlin Solar Unicorn (Unicorn Atlas #16)",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTldTS0tRMzdwZm9NOElOZnRQYkl2Um1mQ0pvMXVYbmdfbElWemFnYnoxc01ZZldsVm95R2J2T1RfenRfX1pBbm8ybU9RQXJySVQ1Zmx2cHNnTjJzMWpOWDVyc1ZmblZ4amhvbmJSZzExMW1HZFQydTdpY2NOaURtQ282WmotYUxn?oc=5"
+    }
+   ],
+   "date": "2026-12-22T09:05:00.000Z",
+   "categories": [
+    "Unicorns & scale-ups"
+   ],
+   "score": 6.4
   },
   {
    "id": "cork-s-legitfit-raises-2-6m-for-uk-growth-and-us-expansion",
@@ -616,49 +816,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 7.4
-  },
-  {
-   "id": "uruguay-s-kinzbio-closes-3m-round-eyes-30m-raise-in-europe",
-   "title": "Uruguay's Kinzbio closes $3M round, eyes $30M raise in Europe",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVGNoUVlaR3I4R2dkVnBEX09zY01TT1pWVGRmTGd5amFicDllRkt3U1JWLUNLYzJIdVU3a2VqU3lHNzZkZ3RXc0QxVHdNQ245MmRJay05N3dBd2x4ZzI1NzJ0ZWVuZzFIUHlNNGtBaU81ZW42YUVfY3pudmhuLXBDSXY1RnJkQlRyTS1UWk5abDhrenJBXzQ4?oc=5",
-   "summary": "",
-   "sources": [
-    "Dealroom"
-   ],
-   "articles": [
-    {
-     "source": "Dealroom",
-     "title": "Uruguay's Kinzbio closes $3M round, eyes $30M raise in Europe",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVGNoUVlaR3I4R2dkVnBEX09zY01TT1pWVGRmTGd5amFicDllRkt3U1JWLUNLYzJIdVU3a2VqU3lHNzZkZ3RXc0QxVHdNQ245MmRJay05N3dBd2x4ZzI1NzJ0ZWVuZzFIUHlNNGtBaU81ZW42YUVfY3pudmhuLXBDSXY1RnJkQlRyTS1UWk5abDhrenJBXzQ4?oc=5"
-    }
-   ],
-   "date": "2026-12-21T18:25:08.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 7.3
-  },
-  {
-   "id": "tech-eu-european-startup-funding-and-technology-news",
-   "title": "Tech.eu - European Startup, Funding and Technology News",
-   "url": "https://news.google.com/rss/articles/CBMiMkFVX3lxTE1ERnplLWMxQkJsRzFjZVZDMkVvZ0FtamlUUlgtYnd2OTJ3VXdwUnhKY2V3?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Tech.eu - European Startup, Funding and Technology News",
-     "url": "https://news.google.com/rss/articles/CBMiMkFVX3lxTE1ERnplLWMxQkJsRzFjZVZDMkVvZ0FtamlUUlgtYnd2OTJ3VXdwUnhKY2V3?oc=5"
-    }
-   ],
-   "date": "2026-12-21T11:48:35.000Z",
-   "categories": [
-    "Policy & ecosystem"
-   ],
-   "score": 6.8
+   "score": 6.2
   },
   {
    "id": "european-tech-policy-in-2027-what-to-expect",
@@ -679,7 +837,89 @@
    "categories": [
     "Policy & ecosystem"
    ],
-   "score": 6.2
+   "score": 6
+  },
+  {
+   "id": "tech-eu-european-startup-funding-and-technology-news",
+   "title": "Tech.eu - European Startup, Funding and Technology News",
+   "url": "https://news.google.com/rss/articles/CBMiMkFVX3lxTE1ERnplLWMxQkJsRzFjZVZDMkVvZ0FtamlUUlgtYnd2OTJ3VXdwUnhKY2V3?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Tech.eu - European Startup, Funding and Technology News",
+     "url": "https://news.google.com/rss/articles/CBMiMkFVX3lxTE1ERnplLWMxQkJsRzFjZVZDMkVvZ0FtamlUUlgtYnd2OTJ3VXdwUnhKY2V3?oc=5"
+    }
+   ],
+   "date": "2026-12-21T13:04:57.000Z",
+   "categories": [
+    "Policy & ecosystem"
+   ],
+   "score": 6
+  },
+  {
+   "id": "sweden-s-teksic-raises-978-14k-to-build-a-european-supply-of-semi-insulating-sic",
+   "title": "Sweden’s TekSiC raises €978.14k to build a European supply of semi-insulating SiC wafers",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcFM4MlNKdWUyZU1idmxPMnc5Y0EwSm1LWHNHT1lKTTBVYjE4VXVwNlo3RXloTXlwMnFmd3A2WU16Y0otaHQtR0RUNUlEM0tzbTc4Y2FROG5GakVaejgzZERMTzc3TzJ1a0hJSEdESlBfMTl5eGNIcGthS1ZWZVdWVFlyWHdmaTNVd3pBUnA0RXlsZ1FsTkM1bmNobU5iUkZFcDl5Q3YyS3hPcnhXVGZXRlJDdl9UbFg4RDdvTFhwZ0R2dw?oc=5",
+   "summary": "",
+   "sources": [
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
+     "title": "Sweden’s TekSiC raises €978.14k to build a European supply of semi-insulating SiC wafers",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcFM4MlNKdWUyZU1idmxPMnc5Y0EwSm1LWHNHT1lKTTBVYjE4VXVwNlo3RXloTXlwMnFmd3A2WU16Y0otaHQtR0RUNUlEM0tzbTc4Y2FROG5GakVaejgzZERMTzc3TzJ1a0hJSEdESlBfMTl5eGNIcGthS1ZWZVdWVFlyWHdmaTNVd3pBUnA0RXlsZ1FsTkM1bmNobU5iUkZFcDl5Q3YyS3hPcnhXVGZXRlJDdl9UbFg4RDdvTFhwZ0R2dw?oc=5"
+    }
+   ],
+   "date": "2026-12-21T07:30:57.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 6
+  },
+  {
+   "id": "15-people-in-european-tech-who-mattered-in-2026",
+   "title": "15 people in European tech who mattered in 2026",
+   "url": "https://sifted.eu/articles/people-who-mattered-2026/",
+   "summary": "",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "15 people in European tech who mattered in 2026",
+     "url": "https://sifted.eu/articles/people-who-mattered-2026/"
+    }
+   ],
+   "date": "2026-12-22T05:00:48.000Z",
+   "categories": [],
+   "score": 5.1
+  },
+  {
+   "id": "valarian-wins-uk-defence-contract-for-ukraine-battlefield-ai-data",
+   "title": "Valarian Wins UK Defence Contract for Ukraine Battlefield AI Data",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUHpLb3ViLTJxcnRQM1FIWnlzUEloRDgwZVFRTm5VNUlQb194eEhNZWR1NXBGSmwweVI1cGtYbmVFYmZnOUtOR3dwUXNPWDVWMmwxSzQ5VjRGZmJBSnptZkNqV1dEWGE3S3A5Y3VJSGI0aGJLZ3VPOEVGcTRIaWNTU0ZGRFU1bm02MF9rZFZGOGJkTnB2NXRWWFluSkRncGlNMlp2VQ?oc=5",
+   "summary": "",
+   "sources": [
+    "n24.com.tr"
+   ],
+   "articles": [
+    {
+     "source": "n24.com.tr",
+     "title": "Valarian Wins UK Defence Contract for Ukraine Battlefield AI Data",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUHpLb3ViLTJxcnRQM1FIWnlzUEloRDgwZVFRTm5VNUlQb194eEhNZWR1NXBGSmwweVI1cGtYbmVFYmZnOUtOR3dwUXNPWDVWMmwxSzQ5VjRGZmJBSnptZkNqV1dEWGE3S3A5Y3VJSGI0aGJLZ3VPOEVGcTRIaWNTU0ZGRFU1bm02MF9rZFZGOGJkTnB2NXRWWFluSkRncGlNMlp2VQ?oc=5"
+    }
+   ],
+   "date": "2026-12-22T04:46:40.000Z",
+   "categories": [
+    "AI"
+   ],
+   "score": 5.1
   },
   {
    "id": "are-lps-falling-out-of-love-with-traditional-vc-funds",
@@ -700,38 +940,25 @@
    "categories": [
     "Policy & ecosystem"
    ],
-   "score": 5.2
+   "score": 5
   },
   {
-   "id": "how-knowzilla-went-from-a-knowledge-base-to-a-live-sales-assistant",
-   "title": "How Knowzilla went from a knowledge base to a live sales assistant",
-   "url": "https://tech.eu/2026/12/21/how-knowzilla-went-from-a-knowledge-base-to-a-live-sales-assistant/",
-   "summary": "A startup’s first sales hires are often asked to sell the way the founder does, even when the founder has never spelt out who the product is for, why buyers should care or what gets a deal over the li...",
-   "image": "https://cdn.tech.eu/uploads/2026/12/untitled-design-62-204.png",
+   "id": "building-for-scale-why-treasury-infrastructure-matters-as-startups-grow",
+   "title": "Building for scale: why treasury infrastructure matters as startups grow",
+   "url": "https://sifted.eu/articles/why-treasury-infrastructure-matters-brnd/",
+   "summary": "",
    "sources": [
-    "Tech.eu"
+    "Sifted"
    ],
    "articles": [
     {
-     "source": "Tech.eu",
-     "title": "How Knowzilla went from a knowledge base to a live sales assistant",
-     "url": "https://tech.eu/2026/12/21/how-knowzilla-went-from-a-knowledge-base-to-a-live-sales-assistant/"
+     "source": "Sifted",
+     "title": "Building for scale: why treasury infrastructure matters as startups grow",
+     "url": "https://sifted.eu/articles/why-treasury-infrastructure-matters-brnd/"
     }
    ],
-   "brief": {
-    "essentiel": "A startup’s first sales hires are often asked to sell the way the founder does, even when the founder has never spelt out who the product is for, why buyers should care or what gets a deal over the line.",
-    "points": [
-     "Worse, there might be a whole lot of legacy knowledge in the founder’s head that is never imparted with those trying to sell their product.",
-     "Its a problem Liina Laas kept encountering when she interviewed for various startup sales roles.",
-     "It inspired her to start salestech startup Knowzilla, an AI tool that makes a company’s sales knowledge available to reps while they’re talking to customers.",
-     "I went for a beer with one of my best friends, who is now my co-founder, and it escalated from there.” Getting sales knowledge out of the founder’s head Early-stage founders can close their first deals through a combination of deep product knowledge and personal enthusiasm."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-21T12:58:00.000Z",
-   "categories": [
-    "People"
-   ],
+   "date": "2026-12-22T14:28:47.000Z",
+   "categories": [],
    "score": 4.9
   },
   {
@@ -751,38 +978,7 @@
    ],
    "date": "2026-12-21T08:48:28.000Z",
    "categories": [],
-   "score": 4.6
-  },
-  {
-   "id": "opinion-token-maxxing-is-the-new-vanity-metric-in-ai",
-   "title": "OPINION: Token maxxing is the new vanity metric in AI",
-   "url": "https://www.eu-startups.com/2026/12/opinion-token-maxxing-is-the-new-vanity-metric-in-ai/",
-   "summary": "Token maxxing is having a moment in Tech. Teams compare how many AI tokens they burn through each week, and some leaders treat a high number as proof their company is winning at AI. There is a lot of pressure on business leaders to stay ahead and demonstrate their AI credentials. A recent report found that […]",
-   "sources": [
-    "EU-Startups"
-   ],
-   "articles": [
-    {
-     "source": "EU-Startups",
-     "title": "OPINION: Token maxxing is the new vanity metric in AI",
-     "url": "https://www.eu-startups.com/2026/12/opinion-token-maxxing-is-the-new-vanity-metric-in-ai/"
-    }
-   ],
-   "brief": {
-    "essentiel": "Teams compare how many AI tokens they burn through each week, and some leaders treat a high number as proof their company is winning at AI.",
-    "points": [
-     "There is a lot of pressure on business leaders to stay ahead and demonstrate their AI credentials.",
-     "A recent report found that around a quarter of businesses cited “pressure to keep up with competitors” as the main reason for using AI.",
-     "This suggests that, for many companies, corporate “ FOMO ” or the fear of missing out is driving adoption rather than a clear understanding of what they want AI to achieve.",
-     "When introducing AI into a business model, it’s important not to confuse action with impact ."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-21T10:00:09.000Z",
-   "categories": [
-    "AI"
-   ],
-   "score": 4.6
+   "score": 4
   },
   {
    "id": "the-real-hope-for-britain-its-thriving-tech-sector",
@@ -801,36 +997,26 @@
    ],
    "date": "2026-12-21T05:00:15.000Z",
    "categories": [],
-   "score": 4.2
+   "score": 4
   },
   {
-   "id": "why-hybrid-tech-teams-are-betting-on-the-away-day",
-   "title": "Why hybrid tech teams are betting on the away day",
-   "url": "https://www.uktech.news/growth-strategy/why-hybrid-tech-teams-are-betting-on-the-away-day-20261220",
-   "summary": "With most UK tech teams split across homes, offices and time zones, the company away day has turned from a perk into part of the operating model.",
+   "id": "european-tech-weekly-recap-over-1-8b-invested-across-85-deals",
+   "title": "European tech weekly recap: Over €1.8B invested across 85+ deals",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQjRaN3BkMlh5dEJWemxOUkVtZTRYRFJ6WFBDVzJpSTduZzJQcnlKcDItcm1xU3ppTU1oWVFLNHdwTmV3ck1lQ0JpYXNVTXcxRGlJdXBJb2todFpnVXRVRjI1N3kyTEtFQlp3RmxqTWdvRkRxTEFmYklscW1KUDIzeU9TMGFwYnY1ZUYtMzZLUWo4WDk5TFE?oc=5",
+   "summary": "",
    "sources": [
-    "UKTN"
+    "Tech.eu"
    ],
    "articles": [
     {
-     "source": "UKTN",
-     "title": "Why hybrid tech teams are betting on the away day",
-     "url": "https://www.uktech.news/growth-strategy/why-hybrid-tech-teams-are-betting-on-the-away-day-20261220"
+     "source": "Tech.eu",
+     "title": "European tech weekly recap: Over €1.8B invested across 85+ deals",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQjRaN3BkMlh5dEJWemxOUkVtZTRYRFJ6WFBDVzJpSTduZzJQcnlKcDItcm1xU3ppTU1oWVFLNHdwTmV3ck1lQ0JpYXNVTXcxRGlJdXBJb2todFpnVXRVRjI1N3kyTEtFQlp3RmxqTWdvRkRxTEFmYklscW1KUDIzeU9TMGFwYnY1ZUYtMzZLUWo4WDk5TFE?oc=5"
     }
    ],
-   "brief": {
-    "essentiel": "Hybrid working is now normal for a big part of the UK workforce, and in tech it is close to the default.",
-    "points": [
-     "The Office for National Statistics found that 28% of working adults in Great Britain were hybrid working between January and March 2025.",
-     "What has proved harder to keep is the part of work that happens between tasks: the corridor conversation, the long lunch where two teams realise they are solving the same problem, the trust that makes a hard decision easier to take.",
-     "What people actually come together for The research is fairly consistent on this.",
-     "In CBRE’s 2025 workplace survey of more than 5,000 employees, 72% named team connection and community as their main reason for going into the office, and around a third said social isolation was one of the biggest drawbacks of remote work."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-20T21:44:18.000Z",
+   "date": "2026-12-21T08:03:25.000Z",
    "categories": [],
-   "score": 3
+   "score": 4
   }
  ]
 }
