@@ -1,19 +1,19 @@
 {
  "date": "2026-12-24",
- "generatedAt": "2026-12-24T15:50:05.770Z",
+ "generatedAt": "2026-12-24T22:07:07.231Z",
  "windowHours": 36,
  "counts": {
-  "articles": 22,
-  "raw": 37,
-  "media": 11
+  "articles": 17,
+  "raw": 29,
+  "media": 12
  },
  "scope": "eu",
  "lang": "en",
  "sources": [
   {
    "source": "City AM",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "items": 2
   },
   {
    "source": "EU-Startups",
@@ -33,17 +33,17 @@
   {
    "source": "Google News · European startup raises Series",
    "ok": true,
-   "items": 28
+   "items": 32
   },
   {
    "source": "Google News · European unicorn valuation",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "items": 6
   },
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 37
+   "items": 39
   },
   {
    "source": "Sifted",
@@ -73,47 +73,25 @@
  ],
  "items": [
   {
-   "id": "kintai-bags-250m-armenia-s-physical-ai-future-and-listen-to-europe-s-biggest-sto",
-   "title": "Kintai bags €250M, Armenia's physical AI future, and listen to Europe's biggest stories in 2026",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdDJLbDZIdzV3bWo3MFRHQTluZF8xSUlxcVRaNS1tWGZiQWU5b1k4NkFmSDJYWWstdkpaLXg3V0RhcklLQnFGVHpqWXBoa3laaW53aTU1eHFzdTBnU2dmeTJ2QWFHenNPX3ZvX21odmtHcUNfdW1Kc0c0ajZlbjlhV080UmVORkZuSnU3dW5jVW9Fa3VoLWpVVVJWMTJTaVE0ZS1MRUxDTUU1c2J2T051VXdiV3lsMU96Y2Y0Z3Zn?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu",
-    "n24.com.tr"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "Kintai bags €250M, Armenia's physical AI future, and listen to Europe's biggest stories in 2026",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdDJLbDZIdzV3bWo3MFRHQTluZF8xSUlxcVRaNS1tWGZiQWU5b1k4NkFmSDJYWWstdkpaLXg3V0RhcklLQnFGVHpqWXBoa3laaW53aTU1eHFzdTBnU2dmeTJ2QWFHenNPX3ZvX21odmtHcUNfdW1Kc0c0ajZlbjlhV080UmVORkZuSnU3dW5jVW9Fa3VoLWpVVVJWMTJTaVE0ZS1MRUxDTUU1c2J2T051VXdiV3lsMU96Y2Y0Z3Zn?oc=5"
-    },
-    {
-     "source": "n24.com.tr",
-     "title": "Kintai Secures €250M Facility as European Tech Deals Top €348M",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNamtJYlBvVjlyN0FESmRZYzRIRXpBc2V5cXpXamMxOUhLMWZ5em9fTjZfTnR0RF9lLWVvcGpyZEpoUUdDTmtQU2hqdXNlS1B1ZThndS1nUnZpcVdndnlVNElITkpjU3BIdVpVSFBRQ2d0OTQ1N0lzdll4aGZwTDU1U1JPZ19oc2dWamQzTHFVeFU2b2EzZXFqaHF0czcwZw?oc=5"
-    }
-   ],
-   "date": "2026-12-23T14:50:50.000Z",
-   "categories": [
-    "Funding",
-    "AI"
-   ],
-   "score": 21.6
-  },
-  {
    "id": "catalonia-backs-qilimanjaro-quantum-tech-with-4-5-million-as-spain-builds-domest",
    "title": "Catalonia backs Qilimanjaro Quantum Tech with €4.5 million as Spain builds domestic quantum capabilities",
    "url": "https://www.eu-startups.com/2026/12/catalonia-backs-qilimanjaro-quantum-tech-with-e4-5-million-as-spain-builds-domestic-quantum-capabilities/",
    "summary": "Barcelona-based DeepTech startup Qilimanjaro Quantum Tech, which develops full-stack quantum computing systems, is set to receive further public backing after the Government of Catalonia authorised the conversion of a €4.5 million participatory loan into equity through its industrial investment arm, Avançsa. The operation follows the company’s €19.6 million Series A first close in October 2026, […",
    "image": "http://www.eu-startups.com/wp-content/uploads/2026/12/chart-bar-24-1-300x177.png",
    "sources": [
-    "EU-Startups"
+    "EU-Startups",
+    "Inventure.com.ua."
    ],
    "articles": [
     {
      "source": "EU-Startups",
      "title": "Catalonia backs Qilimanjaro Quantum Tech with €4.5 million as Spain builds domestic quantum capabilities",
      "url": "https://www.eu-startups.com/2026/12/catalonia-backs-qilimanjaro-quantum-tech-with-e4-5-million-as-spain-builds-domestic-quantum-capabilities/"
+    },
+    {
+     "source": "Inventure.com.ua.",
+     "title": "German Drone Supplier to Ukraine Quantum Systems Raises $1.2 Billion in Funding",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYVFlMGI5R0JyZllYTUVFR2FlZVRrYVVtYVlwOVBhTlNSclpvTEV4WEJFc09tSEJiXzVCRl91R3U0Y29SOGFBazZfLXdld3VsaVJROVFRMzZOY2ZkZlduRFJxYmJkbWtocGppZ090cGVEWGgxVGl0MlZJWF9Jbnlld0ctWHQ3cmotUjVtNjhiWW8ta2NyUVI2c1VNMUZSYzIyRG1pc0JwMlE0QXFub3dqOUV1bUt3SmgwWi15TjVvUXQ?oc=5"
     }
    ],
    "brief": {
@@ -144,7 +122,71 @@
     "Funding",
     "Policy & ecosystem"
    ],
-   "score": 9
+   "score": 22
+  },
+  {
+   "id": "kintai-bags-250m-armenia-s-physical-ai-future-and-listen-to-europe-s-biggest-sto",
+   "title": "Kintai bags €250M, Armenia's physical AI future, and listen to Europe's biggest stories in 2026",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdDJLbDZIdzV3bWo3MFRHQTluZF8xSUlxcVRaNS1tWGZiQWU5b1k4NkFmSDJYWWstdkpaLXg3V0RhcklLQnFGVHpqWXBoa3laaW53aTU1eHFzdTBnU2dmeTJ2QWFHenNPX3ZvX21odmtHcUNfdW1Kc0c0ajZlbjlhV080UmVORkZuSnU3dW5jVW9Fa3VoLWpVVVJWMTJTaVE0ZS1MRUxDTUU1c2J2T051VXdiV3lsMU96Y2Y0Z3Zn?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech.eu"
+   ],
+   "articles": [
+    {
+     "source": "Tech.eu",
+     "title": "Kintai bags €250M, Armenia's physical AI future, and listen to Europe's biggest stories in 2026",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdDJLbDZIdzV3bWo3MFRHQTluZF8xSUlxcVRaNS1tWGZiQWU5b1k4NkFmSDJYWWstdkpaLXg3V0RhcklLQnFGVHpqWXBoa3laaW53aTU1eHFzdTBnU2dmeTJ2QWFHenNPX3ZvX21odmtHcUNfdW1Kc0c0ajZlbjlhV080UmVORkZuSnU3dW5jVW9Fa3VoLWpVVVJWMTJTaVE0ZS1MRUxDTUU1c2J2T051VXdiV3lsMU96Y2Y0Z3Zn?oc=5"
+    }
+   ],
+   "date": "2026-12-23T14:50:50.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 19
+  },
+  {
+   "id": "european-tech-funding-surges-to-89-6-billion-in-2026-record-run",
+   "title": "European Tech Funding Surges to $89.6 Billion in 2026 Record Run",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUzhPaW5NckRWa3pIb3dJTGpRNkswc094d2k3UmpyWUxRYzhFbVY3LUVPSGpLQkdaQVJLc0lXNTRlMzN4dGpGSFREUV9OUXllNTRMcGg5aWVwYnp2SjJkS0E4ZFJpSVlFTjNQTkNCYVdTREpsNmZkM3hjMWtBS3BPWGNnRFVGektrNEFiQUZZZVRjXzlzdjVuMjYxMA?oc=5",
+   "summary": "",
+   "sources": [
+    "n24.com.tr"
+   ],
+   "articles": [
+    {
+     "source": "n24.com.tr",
+     "title": "European Tech Funding Surges to $89.6 Billion in 2026 Record Run",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUzhPaW5NckRWa3pIb3dJTGpRNkswc094d2k3UmpyWUxRYzhFbVY3LUVPSGpLQkdaQVJLc0lXNTRlMzN4dGpGSFREUV9OUXllNTRMcGg5aWVwYnp2SjJkS0E4ZFJpSVlFTjNQTkNCYVdTREpsNmZkM3hjMWtBS3BPWGNnRFVGektrNEFiQUZZZVRjXzlzdjVuMjYxMA?oc=5"
+    }
+   ],
+   "date": "2026-12-24T13:15:00.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 18.3
+  },
+  {
+   "id": "10-european-funding-rounds-of-2026-to-know-from-cloover-s-1-2b-financing-to-verd",
+   "title": "10 European funding rounds of 2026 to know: from Cloover’s $1.2B financing to Verda’s $189M Series B",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTHcxU0dSYVN2U185T1ZOVl9TdXZMSmp5dm5aenJielo2aG90eWtRYW9UcW5vaG5BT05ZeUhzenI4Sk1EOHI3MTg1eDlyWndZZEs0ZHZ4R0ZXNk94Qm9BUEUzXy1WbFptcjhFZllUUE94bVlpVWt3TVdyN1p5NGN0Vnh5WnJQVG5PdS1yQmFZSEJEMm5uUGQzM3NMLTNmblI3UDM0UGFRbHVDUDBqQUtmOExqZlFJY0FrNmk0aVMyNXg0UQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech Funding News"
+   ],
+   "articles": [
+    {
+     "source": "Tech Funding News",
+     "title": "10 European funding rounds of 2026 to know: from Cloover’s $1.2B financing to Verda’s $189M Series B",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTHcxU0dSYVN2U185T1ZOVl9TdXZMSmp5dm5aenJielo2aG90eWtRYW9UcW5vaG5BT05ZeUhzenI4Sk1EOHI3MTg1eDlyWndZZEs0ZHZ4R0ZXNk94Qm9BUEUzXy1WbFptcjhFZllUUE94bVlpVWt3TVdyN1p5NGN0Vnh5WnJQVG5PdS1yQmFZSEJEMm5uUGQzM3NMLTNmblI3UDM0UGFRbHVDUDBqQUtmOExqZlFJY0FrNmk0aVMyNXg0UQ?oc=5"
+    }
+   ],
+   "date": "2026-12-24T08:01:00.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 13.8
   },
   {
    "id": "defense-ai-newtype-industries-raises-pre-series-a-funding-speeds-up-expansion-in",
@@ -166,7 +208,7 @@
     "Funding",
     "AI"
    ],
-   "score": 8.9
+   "score": 8.4
   },
   {
    "id": "european-tech-s-biggest-stories-of-2026-from-ai-agents-to-eu-inc-and-what-comes-",
@@ -189,42 +231,6 @@
     "Policy & ecosystem"
    ],
    "score": 8
-  },
-  {
-   "id": "sweden-s-einride-secures-over-18-72-million-in-non-dilutive-financing-backed-by-",
-   "title": "Sweden’s Einride secures over €18.72 million in non-dilutive financing backed by a new customer contract",
-   "url": "https://www.eu-startups.com/2026/12/swedens-einride-secures-over-e18-72-million-in-non-dilutive-financing-backed-by-a-new-customer-contract/",
-   "summary": "Einride, a Stockholm-based company developing electric and autonomous freight technology, has raised more than €18.72 million ($20 million). The raise comes in the form of a non-dilutive financing deal tied to a new customer contract, but the company did not name the financing provider. The company had raised €8.5 million to expand its freight service […]",
-   "sources": [
-    "EU-Startups"
-   ],
-   "articles": [
-    {
-     "source": "EU-Startups",
-     "title": "Sweden’s Einride secures over €18.72 million in non-dilutive financing backed by a new customer contract",
-     "url": "https://www.eu-startups.com/2026/12/swedens-einride-secures-over-e18-72-million-in-non-dilutive-financing-backed-by-a-new-customer-contract/"
-    }
-   ],
-   "brief": {
-    "essentiel": "Einride , a Stockholm-based company developing electric and autonomous freight technology, has raised more than €18.72 million ($20 million).",
-    "points": [
-     "The company had raised €8.5 million to expand its freight service using driverless e-vehicles in late 2021.",
-     "The raise comes in the form of a non-dilutive financing deal tied to a new customer contract, but the company did not name the financing provider.",
-     "Einride reports that its contracted annual recurring revenue (CARR), a measure of expected yearly revenue from signed customer agreements, reached about €156 million as of November 2026.",
-     "This was a 76% increase from roughly €89 million at the end of June."
-    ],
-    "facts": [
-     {
-      "key": "amount",
-      "value": "€18.72 million"
-     }
-    ]
-   },
-   "date": "2026-12-23T05:15:16.000Z",
-   "categories": [
-    "Funding"
-   ],
-   "score": 7
   },
   {
    "id": "bionic-hand-developer-bionit-labs-raises-6-7-million-to-bring-its-technology-to-",
@@ -272,60 +278,6 @@
    "score": 6
   },
   {
-   "id": "beyond-obesity-and-diabetes-oviva-agrees-to-buy-hellobetter-to-offer-mental-heal",
-   "title": "Beyond obesity and diabetes: Oviva agrees to buy HelloBetter to offer mental healthcare",
-   "url": "https://www.eu-startups.com/2026/12/beyond-obesity-and-diabetes-oviva-agrees-to-buy-hellobetter-to-offer-mental-healthcare/",
-   "summary": "Oviva, a Zurich-based digital health provider that treats weight-related conditions, has agreed to acquire German digital mental health company HelloBetter. The deal is expected to close in the first quarter of 2027, and HelloBetter will remain the group’s mental health brand. According to the announcement, financial terms are not being disclosed, but the two businesses […]",
-   "image": "https://www.eu-startups.com/wp-content/uploads/2026/12/HelloBetter-Oviva.jpg",
-   "sources": [
-    "EU-Startups"
-   ],
-   "articles": [
-    {
-     "source": "EU-Startups",
-     "title": "Beyond obesity and diabetes: Oviva agrees to buy HelloBetter to offer mental healthcare",
-     "url": "https://www.eu-startups.com/2026/12/beyond-obesity-and-diabetes-oviva-agrees-to-buy-hellobetter-to-offer-mental-healthcare/"
-    }
-   ],
-   "brief": {
-    "essentiel": "Oviva , a Zurich-based digital health provider that treats weight-related conditions, has agreed to acquire German digital mental health company HelloBetter .",
-    "points": [
-     "The deal is expected to close in the first quarter of 2027, and HelloBetter will remain the group’s mental health brand.",
-     "This year, it also completed a €200 million Series D round to widen access to chronic care, which followed its €67.5 million Series C funding in 2021.",
-     "According to the announcement, financial terms are not being disclosed, but the two businesses will operate independently until completion.",
-     "With this acquisition, we are expanding our care into this large and important field."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-23T04:14:45.000Z",
-   "categories": [
-    "M&A & IPOs"
-   ],
-   "score": 6
-  },
-  {
-   "id": "the-takedown-of-hollywood-is-a-good-thing-says-ceo-of-ai-startup-asage",
-   "title": "“The takedown of Hollywood is a good thing,” says CEO of AI startup Asage",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWhQM01na05oZ2pudGVCUE9vZDU2SVN0T29kSHhEVFNOV0JMV2h0aGdLSXpveTI3QTRWNkNDbjBhNURXcEtPMEgyWlBxRjh3Wlk5M2lSNmt0eExVTXJHV09CNEpSd0xHX0FCdVZsU3F6Q19Ld01kS0VGZHk3dGgxV0NJNDFnYkZ1YjY3dmRmTDB4bHp4MmNuNEExaDJXcVU?oc=5",
-   "summary": "",
-   "sources": [
-    "Tech.eu"
-   ],
-   "articles": [
-    {
-     "source": "Tech.eu",
-     "title": "“The takedown of Hollywood is a good thing,” says CEO of AI startup Asage",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWhQM01na05oZ2pudGVCUE9vZDU2SVN0T29kSHhEVFNOV0JMV2h0aGdLSXpveTI3QTRWNkNDbjBhNURXcEtPMEgyWlBxRjh3Wlk5M2lSNmt0eExVTXJHV09CNEpSd0xHX0FCdVZsU3F6Q19Ld01kS0VGZHk3dGgxV0NJNDFnYkZ1YjY3dmRmTDB4bHp4MmNuNEExaDJXcVU?oc=5"
-    }
-   ],
-   "date": "2026-12-23T07:33:33.000Z",
-   "categories": [
-    "AI",
-    "People"
-   ],
-   "score": 6
-  },
-  {
    "id": "tech-eu-european-startup-funding-and-technology-news",
    "title": "Tech.eu - European Startup, Funding and Technology News",
    "url": "https://news.google.com/rss/articles/CBMiMkFVX3lxTE1ERnplLWMxQkJsRzFjZVZDMkVvZ0FtamlUUlgtYnd2OTJ3VXdwUnhKY2V3?oc=5",
@@ -347,53 +299,10 @@
    "score": 6
   },
   {
-   "id": "verne-and-pony-ai-enter-germany-with-plans-to-offer-autonomous-rides-in-berlin-w",
-   "title": "Verne and Pony.ai enter Germany, with plans to offer autonomous rides in Berlin with Uber – Company Announcement",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSHA1T0NzaWQzOXcxTkllb2I0RFJvdndqMEZ6RFV3ODFGbldlNHQ3Y05QV0lYcW9ObC1jRjAxcnJmbFRyYWlNaXotTXpMUGxQSU5lX1dwel85UHNnQmhpaGY3bkFfeWZRbFpFblllMHZjMktLNFkwTFBUNFc5dW9HZGJlTTljNTdHeUVhZ0dJWW9HcjYtd0V2aw?oc=5",
-   "summary": "",
-   "sources": [
-    "Financial Times"
-   ],
-   "articles": [
-    {
-     "source": "Financial Times",
-     "title": "Verne and Pony.ai enter Germany, with plans to offer autonomous rides in Berlin with Uber – Company Announcement",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSHA1T0NzaWQzOXcxTkllb2I0RFJvdndqMEZ6RFV3ODFGbldlNHQ3Y05QV0lYcW9ObC1jRjAxcnJmbFRyYWlNaXotTXpMUGxQSU5lX1dwel85UHNnQmhpaGY3bkFfeWZRbFpFblllMHZjMktLNFkwTFBUNFc5dW9HZGJlTTljNTdHeUVhZ0dJWW9HcjYtd0V2aw?oc=5"
-    }
-   ],
-   "date": "2026-12-23T08:00:00.000Z",
-   "categories": [
-    "AI"
-   ],
-   "score": 6
-  },
-  {
-   "id": "ai-companies-are-raising-billions-for-products-few-want",
-   "title": "AI companies are raising billions for products few want",
-   "url": "https://sifted.eu/articles/ai-companies-are-raising-billions-for-products-nobody-wants/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "AI companies are raising billions for products few want",
-     "url": "https://sifted.eu/articles/ai-companies-are-raising-billions-for-products-nobody-wants/"
-    }
-   ],
-   "date": "2026-12-23T10:00:30.000Z",
-   "categories": [
-    "AI"
-   ],
-   "score": 5
-  },
-  {
    "id": "we-need-to-get-rid-of-this-myth-that-technology-belongs-to-developers-says-amazo",
    "title": "“We need to get rid of this myth that technology belongs to developers,” says Amazon’s Europe Director of SAS",
    "url": "https://www.eu-startups.com/2026/12/we-need-to-get-rid-of-this-myth-that-technology-belongs-to-developers-says-lila-fernandez-delgado-amazons-europe-director-of-sas/",
    "summary": "Key Points How Lila’s day-to-day work with thousands of European sellers shapes Amazon’s view of what SMEs actually need from AI. The main findings of the “Applying AI” report, including why adoption has doubled yet most SMEs remain novices. The real barriers preventing European entrepreneurs from moving beyond basic AI tools, and when advanced AI […]",
-   "image": "https://www.eu-startups.com/wp-content/uploads/2026/12/Lila-Fernandez-Delgado-Amazon-1-1.png",
    "sources": [
     "EU-Startups"
    ],
@@ -442,84 +351,6 @@
    "score": 5
   },
   {
-   "id": "how-did-sifted-s-predictions-for-2026-go",
-   "title": "How did Sifted’s predictions for 2026 go?",
-   "url": "https://sifted.eu/articles/european-tech-predictions-for-2026-review/",
-   "summary": "From a billionaire running for French president to a $10bn robotics startup, we dust off our crystal balls to see how well we called the year in European tech.",
-   "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/23131514/sasun-bughdaryan-iNlMseQIlEM-unsplash-scaled.jpg",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "How did Sifted’s predictions for 2026 go?",
-     "url": "https://sifted.eu/articles/european-tech-predictions-for-2026-review/"
-    }
-   ],
-   "date": "2026-12-24T05:00:43.000Z",
-   "categories": [],
-   "score": 4.1
-  },
-  {
-   "id": "all-the-new-european-funds-launched-in-2026",
-   "title": "All the new European funds launched in 2026",
-   "url": "https://sifted.eu/articles/all-the-new-european-funds-launched-in-2026/",
-   "summary": "all-the-new-european-funds-launched-in-2026 All the new European funds launched in 2026",
-   "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2022/11/16103633/130A1573-resized-scaled-e1671212268633.jpg",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "All the new European funds launched in 2026",
-     "url": "https://sifted.eu/articles/all-the-new-european-funds-launched-in-2026/"
-    }
-   ],
-   "date": "2026-12-23T05:00:26.000Z",
-   "categories": [],
-   "score": 4
-  },
-  {
-   "id": "chips-robots-and-drones-europe-s-breakout-tech-sectors-of-2026-ranked",
-   "title": "Chips, robots and drones: Europe's breakout tech sectors of 2026, ranked",
-   "url": "https://sifted.eu/articles/fastest-growing-sectors-2026/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "Chips, robots and drones: Europe's breakout tech sectors of 2026, ranked",
-     "url": "https://sifted.eu/articles/fastest-growing-sectors-2026/"
-    }
-   ],
-   "date": "2026-12-23T05:00:15.000Z",
-   "categories": [],
-   "score": 4
-  },
-  {
-   "id": "europe-s-20-largest-equity-deals-of-the-year",
-   "title": "Europe’s 20 largest equity deals of the year",
-   "url": "https://sifted.eu/articles/europe-20-largest-equity-deals-2026/",
-   "summary": "",
-   "sources": [
-    "Sifted"
-   ],
-   "articles": [
-    {
-     "source": "Sifted",
-     "title": "Europe’s 20 largest equity deals of the year",
-     "url": "https://sifted.eu/articles/europe-20-largest-equity-deals-2026/"
-    }
-   ],
-   "date": "2026-12-23T05:00:01.000Z",
-   "categories": [],
-   "score": 4
-  },
-  {
    "id": "2026-year-in-review-top-ten-things-to-know-about-european-tech-vc",
    "title": "2026 YEAR IN REVIEW: Top Ten Things to Know About European Tech & VC",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRaG56WlpxUkJOcUFIOGdTeFRKY2xZblhCQ3Z0R2p4dEtHcU1nSVp5UkVtNC1MWlJmUGtrdWFLN2psMWFPcXJOMjdvUjgwWWUyU0JmeUREMzNwdDRRNG5SUDNCOWp2Q3RUUGZZcw?oc=5",
@@ -537,6 +368,27 @@
    "date": "2026-12-23T15:43:57.000Z",
    "categories": [
     "Policy & ecosystem"
+   ],
+   "score": 4
+  },
+  {
+   "id": "the-ai-arms-race-between-online-gambling-operators-and-digital-fraudsters-in-the",
+   "title": "The AI Arms Race Between Online Gambling Operators and Digital Fraudsters in the UK",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVTdkenhNV01kRFU2czgzX1JITFFwZWFNeFUxU2dLZVZSWDlKaHM5dnExRTB6NmdJV2w1bEJWUkNzZ29hVS1GXzFDeDJSMlVGZTNCbzVBVkY1NlMyQVFrZ1BBclJ1cmZCWkN0M3hpSDE0VFRuZHIyYWlEc2o2ZGJydnlmd0VqQ3lXVEdMVFZ2MjI1Rm13WGRvblpiM09sNmZpV0s1X3NWd21mR3pYbV9MYUluM1V5VFJjQkE?oc=5",
+   "summary": "",
+   "sources": [
+    "UKTN"
+   ],
+   "articles": [
+    {
+     "source": "UKTN",
+     "title": "The AI Arms Race Between Online Gambling Operators and Digital Fraudsters in the UK",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVTdkenhNV01kRFU2czgzX1JITFFwZWFNeFUxU2dLZVZSWDlKaHM5dnExRTB6NmdJV2w1bEJWUkNzZ29hVS1GXzFDeDJSMlVGZTNCbzVBVkY1NlMyQVFrZ1BBclJ1cmZCWkN0M3hpSDE0VFRuZHIyYWlEc2o2ZGJydnlmd0VqQ3lXVEdMVFZ2MjI1Rm13WGRvblpiM09sNmZpV0s1X3NWd21mR3pYbV9MYUluM1V5VFJjQkE?oc=5"
+    }
+   ],
+   "date": "2026-12-23T12:55:18.000Z",
+   "categories": [
+    "AI"
    ],
    "score": 4
   },
@@ -583,46 +435,61 @@
    "score": 4
   },
   {
-   "id": "the-ai-arms-race-between-online-gambling-operators-and-digital-fraudsters-in-the",
-   "title": "The AI Arms Race Between Online Gambling Operators and Digital Fraudsters in the UK",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVTdkenhNV01kRFU2czgzX1JITFFwZWFNeFUxU2dLZVZSWDlKaHM5dnExRTB6NmdJV2w1bEJWUkNzZ29hVS1GXzFDeDJSMlVGZTNCbzVBVkY1NlMyQVFrZ1BBclJ1cmZCWkN0M3hpSDE0VFRuZHIyYWlEc2o2ZGJydnlmd0VqQ3lXVEdMVFZ2MjI1Rm13WGRvblpiM09sNmZpV0s1X3NWd21mR3pYbV9MYUluM1V5VFJjQkE?oc=5",
+   "id": "how-did-sifted-s-predictions-for-2026-go",
+   "title": "How did Sifted’s predictions for 2026 go?",
+   "url": "https://sifted.eu/articles/european-tech-predictions-for-2026-review/",
    "summary": "",
    "sources": [
-    "UKTN"
+    "Sifted"
    ],
    "articles": [
     {
-     "source": "UKTN",
-     "title": "The AI Arms Race Between Online Gambling Operators and Digital Fraudsters in the UK",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVTdkenhNV01kRFU2czgzX1JITFFwZWFNeFUxU2dLZVZSWDlKaHM5dnExRTB6NmdJV2w1bEJWUkNzZ29hVS1GXzFDeDJSMlVGZTNCbzVBVkY1NlMyQVFrZ1BBclJ1cmZCWkN0M3hpSDE0VFRuZHIyYWlEc2o2ZGJydnlmd0VqQ3lXVEdMVFZ2MjI1Rm13WGRvblpiM09sNmZpV0s1X3NWd21mR3pYbV9MYUluM1V5VFJjQkE?oc=5"
+     "source": "Sifted",
+     "title": "How did Sifted’s predictions for 2026 go?",
+     "url": "https://sifted.eu/articles/european-tech-predictions-for-2026-review/"
     }
    ],
-   "date": "2026-12-23T12:55:18.000Z",
-   "categories": [
-    "AI"
-   ],
-   "score": 4
+   "date": "2026-12-24T05:00:43.000Z",
+   "categories": [],
+   "score": 3.6
   },
   {
-   "id": "british-teenager-left-school-before-completing-his-gcses-to-build-an-ai-assistan",
-   "title": "British teenager left school before completing his GCSEs to build an AI assistant; at 17, Toby Brown has",
-   "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxOdVdxb3ZlR3BXMWw3SkdaaE4tVmVSWVF2U0dWOVhXNnZKSEtKNWJ2Qm0yWmY1TnJNVU56bENUN1o5RjJ4TExDYmlsVm5hZ3JoU0dYSl9vZ2dmTjZ6OXkyMWtieEtvZ01XRDgxVDZiVk02TXJielRBWmlGdXBNSjR4UTBpaURLMV9KMTFfMkdUbFpzbE1tM0RidmtwbGVmNExWaUViUUZyakVzU1M2a1BVX3oxaW9KRTg2T3BoZzZVTWYyLVRTSHA3WEhQRWFrbFFXcktRNnBxWUkxal9HUkdDNVAtdU1YdUIxM2Q4aVdCSkgyNVFEUFZzMmNBYmVRaXZTdjNPalVPXzRHRnZ2TVEycVdDZ1hHbkxkdTFINGFSSVMySUxlczVOU0NlaGZaaWRxYW5lUDlEdm9LTzRiNC0zRlJCUDdNUE91MmMwVmFxWVJmTDROenNwcVFST3JEYkJhRTQtb05qVTh2MldYblBXdmdFWjNvUHhoV2FXVFh1aDFvb002andBQVIzTWhjcEJKTnfSAZcDQVVfeXFMTU9DYzRtZ1BLT0xxMnFWUkZnN2pwMEVWOUdvQnpnYUhOdXJZXzdDOV9xcER2eHFYdWN1VnkzSDRNYlFISW53WFRvZjA1R3Nqa2gzVlRJUS1yOG15cVhiTFVnLTFOVFN5THBWaG1pYU92S21zdmdpQ0doTnFDY2k4cmJhb1pVV3p3eFYydlFZWXJxZkYwRUpFb3RlNno1ZmhBb2haaklTNXVoWVp2ZFlJc1dnNG5keGRNazBWUHRuaTJtYTFSR0F3UmthMTZ0aGF6ZW1fOTFmV3ZvWmRLdUxnRG80UUxqSThXSVNseFBwS3owYjFUVmxYOS1fQ0d6M2V3bTJLdW1KTGM2OUtQc0xnamtEMzVKN3hSLVhfVXFqR20xRllZMWVBdkdORmpoVzNNdzhSSXV0aVhGa0ZlWHpxRXBPS3VFWEtYRnYzNXdTVHBldEVJdlo3Zm1JVUQxTi1UbEFfNDZEUFIyNkJSdHcwc011ZmdrbjRYSnN1TFlxSm1DczJGWHhBMi1IZ3VOSFZFOVNaaGtaclk?oc=5",
+   "id": "startup-news-germany-austria-switzerland-for-june-2026",
+   "title": "Startup News Germany, Austria, Switzerland for June 2026",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLUR6cXJYTk1pSlBJUVZCaFNBMHVDcF93RDBkS0ZvcUhhLWNlSVlkZDFpOE5oMjlweTR3SEN5azE2MDFjNXg0aXJiMFRjRFBWRzdfWC1VbmVVOXZCNDVYSDM2NDR1RGNyNzNiOURYN24yeG9Hc0VQRE5Ld1EzWjhGc0dya1MwN3BlR1MxUkFQd1QteTZXbnJrQndEc3Q5ejZYMzhVaWRqZDMzSjhCS05WS0J4X2pQQk0?oc=5",
    "summary": "",
    "sources": [
-    "The Times of India"
+    "Startuprad.io"
    ],
    "articles": [
     {
-     "source": "The Times of India",
-     "title": "British teenager left school before completing his GCSEs to build an AI assistant; at 17, Toby Brown has",
-     "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxOdVdxb3ZlR3BXMWw3SkdaaE4tVmVSWVF2U0dWOVhXNnZKSEtKNWJ2Qm0yWmY1TnJNVU56bENUN1o5RjJ4TExDYmlsVm5hZ3JoU0dYSl9vZ2dmTjZ6OXkyMWtieEtvZ01XRDgxVDZiVk02TXJielRBWmlGdXBNSjR4UTBpaURLMV9KMTFfMkdUbFpzbE1tM0RidmtwbGVmNExWaUViUUZyakVzU1M2a1BVX3oxaW9KRTg2T3BoZzZVTWYyLVRTSHA3WEhQRWFrbFFXcktRNnBxWUkxal9HUkdDNVAtdU1YdUIxM2Q4aVdCSkgyNVFEUFZzMmNBYmVRaXZTdjNPalVPXzRHRnZ2TVEycVdDZ1hHbkxkdTFINGFSSVMySUxlczVOU0NlaGZaaWRxYW5lUDlEdm9LTzRiNC0zRlJCUDdNUE91MmMwVmFxWVJmTDROenNwcVFST3JEYkJhRTQtb05qVTh2MldYblBXdmdFWjNvUHhoV2FXVFh1aDFvb002andBQVIzTWhjcEJKTnfSAZcDQVVfeXFMTU9DYzRtZ1BLT0xxMnFWUkZnN2pwMEVWOUdvQnpnYUhOdXJZXzdDOV9xcER2eHFYdWN1VnkzSDRNYlFISW53WFRvZjA1R3Nqa2gzVlRJUS1yOG15cVhiTFVnLTFOVFN5THBWaG1pYU92S21zdmdpQ0doTnFDY2k4cmJhb1pVV3p3eFYydlFZWXJxZkYwRUpFb3RlNno1ZmhBb2haaklTNXVoWVp2ZFlJc1dnNG5keGRNazBWUHRuaTJtYTFSR0F3UmthMTZ0aGF6ZW1fOTFmV3ZvWmRLdUxnRG80UUxqSThXSVNseFBwS3owYjFUVmxYOS1fQ0d6M2V3bTJLdW1KTGM2OUtQc0xnamtEMzVKN3hSLVhfVXFqR20xRllZMWVBdkdORmpoVzNNdzhSSXV0aVhGa0ZlWHpxRXBPS3VFWEtYRnYzNXdTVHBldEVJdlo3Zm1JVUQxTi1UbEFfNDZEUFIyNkJSdHcwc011ZmdrbjRYSnN1TFlxSm1DczJGWHhBMi1IZ3VOSFZFOVNaaGtaclk?oc=5"
+     "source": "Startuprad.io",
+     "title": "Startup News Germany, Austria, Switzerland for June 2026",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLUR6cXJYTk1pSlBJUVZCaFNBMHVDcF93RDBkS0ZvcUhhLWNlSVlkZDFpOE5oMjlweTR3SEN5azE2MDFjNXg0aXJiMFRjRFBWRzdfWC1VbmVVOXZCNDVYSDM2NDR1RGNyNzNiOURYN24yeG9Hc0VQRE5Ld1EzWjhGc0dya1MwN3BlR1MxUkFQd1QteTZXbnJrQndEc3Q5ejZYMzhVaWRqZDMzSjhCS05WS0J4X2pQQk0?oc=5"
     }
    ],
-   "date": "2026-12-23T04:39:00.000Z",
-   "categories": [
-    "AI"
+   "date": "2026-12-23T17:22:53.000Z",
+   "categories": [],
+   "score": 2
+  },
+  {
+   "id": "europe-s-20-largest-equity-deals-of-the-year",
+   "title": "Europe’s 20 largest equity deals of the year",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KNzY2dGdRZlZ4VkoxZklRendvM1VmalVjb2VqMGhHNlpNYkhHVzVhcW1DaXpHcHN1UnRPaTdyOXBLanpPaVZhOHNfclhtN1N6SWR5Wjdwek43dUFUVGtfdjgwNjZFdEE2OUJxVDQzTQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Sifted"
    ],
-   "score": 4
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "Europe’s 20 largest equity deals of the year",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KNzY2dGdRZlZ4VkoxZklRendvM1VmalVjb2VqMGhHNlpNYkhHVzVhcW1DaXpHcHN1UnRPaTdyOXBLanpPaVZhOHNfclhtN1N6SWR5Wjdwek43dUFUVGtfdjgwNjZFdEE2OUJxVDQzTQ?oc=5"
+    }
+   ],
+   "date": "2026-12-23T10:41:57.000Z",
+   "categories": [],
+   "score": 2
   }
  ]
 }
