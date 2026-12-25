@@ -1,11 +1,11 @@
 {
  "date": "2026-12-25",
- "generatedAt": "2026-12-25T15:54:13.385Z",
+ "generatedAt": "2026-12-25T22:03:10.553Z",
  "windowHours": 36,
  "counts": {
-  "articles": 28,
-  "raw": 60,
-  "media": 23
+  "articles": 24,
+  "raw": 50,
+  "media": 19
  },
  "scope": "fr",
  "lang": "fr",
@@ -38,12 +38,12 @@
   {
    "source": "Google News · licorne française",
    "ok": true,
-   "items": 8
+   "items": 5
   },
   {
    "source": "Google News · Mistral AI",
    "ok": true,
-   "items": 49
+   "items": 42
   },
   {
    "source": "Google News · startup française levée de fonds",
@@ -53,7 +53,7 @@
   {
    "source": "Google News · Station F",
    "ok": true,
-   "items": 5
+   "items": 3
   },
   {
    "source": "Journal du Net",
@@ -63,12 +63,12 @@
   {
    "source": "L'Usine Digitale",
    "ok": true,
-   "items": 2
+   "items": 1
   },
   {
    "source": "Les Echos (start-up)",
    "ok": true,
-   "items": 96
+   "items": 80
   },
   {
    "source": "Maddyness",
@@ -126,31 +126,66 @@
    "score": 9
   },
   {
-   "id": "nvidia-et-mistral-5-defient-openai-et-anthropic-sur-les-modeles-d-ia-ouverts-sho",
-   "title": "Nvidia et Mistral 5 défient OpenAI et Anthropic sur les modèles d’IA ouverts #Shorts",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeXpneW0wcG55LTY4MVhKRlVuS0o1XzVHTnpPZGpjWkQ5WWk4bzE2MWtuVWxkNzBwYUtpSU8xYjBJUWxQTXNqeUFWRWdwVHFURGVuTWpaZndFY3lRdXZDNk03eG84Tmpua0txaGg5UUFjdW5BbWJvM0haREgzanVsM1ZpTVBVakl0TUN6ajJzR09Cdm1uN3k2cjk1aHk3RUlVWEZqS2RfNkJDQVlxVXNiM21DcmFVT1lvdklRMkVNQVNUbDg0aVp6VTRBbw?oc=5",
-   "summary": "",
+   "id": "cyberattaques-en-france-aujourd-hui-c-est-difficile-de-dresser-un-profil-type-d-",
+   "title": "Cyberattaques en France: \"Aujourd'hui c'est difficile de dresser un profil type\" d'un hacker, explique Clément Domingo, cyber diplomate",
+   "url": "https://www.bfmtv.com/tech/video-cyberattaques-en-france-aujourd-hui-c-est-difficile-de-dresser-un-profil-type-d-un-hacker-explique-clement-domingo-cyber-diplomate_VN-202612250237.html",
+   "summary": "Le ministère de l'Intérieur a été la cible d'une cyberattaque, touchant une vingtaine de comptes de messagerie, une enquête a été ouverte. L’IA donne aux pirates une vitesse que les équipes de défense peinent à suivre. Mais leur épuisement vient aussi de plus loin: des décennies de logiciels fragiles, de mises à jour repoussées et d’alertes ignorées. Une dette technologique dont la facture arrive ",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/v4BlUWj6l17zrH4OFaE-zCS3snw=/0x0:1280x720/800x0/images/Cyberattaques-en-France-Aujourd-hui-c-est-difficile-de-dresser-un-profil-type-d-un-hacker-explique-Clement-Domingo-cyber-diplomate-2407294.jpg",
    "sources": [
-    "EcranMobile",
-    "Pasquale Pillitteri"
+    "BFM Tech"
    ],
    "articles": [
     {
-     "source": "EcranMobile",
-     "title": "Nvidia et Mistral 5 défient OpenAI et Anthropic sur les modèles d’IA ouverts #Shorts",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeXpneW0wcG55LTY4MVhKRlVuS0o1XzVHTnpPZGpjWkQ5WWk4bzE2MWtuVWxkNzBwYUtpSU8xYjBJUWxQTXNqeUFWRWdwVHFURGVuTWpaZndFY3lRdXZDNk03eG84Tmpua0txaGg5UUFjdW5BbWJvM0haREgzanVsM1ZpTVBVakl0TUN6ajJzR09Cdm1uN3k2cjk1aHk3RUlVWEZqS2RfNkJDQVlxVXNiM21DcmFVT1lvdklRMkVNQVNUbDg0aVp6VTRBbw?oc=5"
-    },
-    {
-     "source": "Pasquale Pillitteri",
-     "title": "AI Fluency for nonprofits en français, le cours pour associations",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSXowa3JKeF9tT0lwRElSVjFrY1JTNnUxaG90Sm8wMjNNTjBndmVzUEoyRDZaQ2hpN2RNQWtzZndBQjBTSkJxXzExQk5MR2VHc0U1SWh5Y3MtdTRDZjllYko3QWI0Yjg4VlBadG1pUGZXOVBRSGIwS0ppczZ0ZGJTTm5zNHVWT2sxeVlzZTdDMU9BOEU?oc=5"
+     "source": "BFM Tech",
+     "title": "Cyberattaques en France: \"Aujourd'hui c'est difficile de dresser un profil type\" d'un hacker, explique Clément Domingo, cyber diplomate",
+     "url": "https://www.bfmtv.com/tech/video-cyberattaques-en-france-aujourd-hui-c-est-difficile-de-dresser-un-profil-type-d-un-hacker-explique-clement-domingo-cyber-diplomate_VN-202612250237.html"
     }
    ],
-   "date": "2026-12-24T10:00:00.000Z",
+   "brief": {
+    "essentiel": "Le ministère de l'Intérieur a été la cible d'une cyberattaque, touchant une vingtaine de comptes de messagerie, une enquête a été ouverte.",
+    "points": [
+     "L’IA donne aux pirates une vitesse que les équipes de défense peinent à suivre.",
+     "Mais leur épuisement vient aussi de plus loin: des décennies de logiciels fragiles, de mises à jour repoussées et d’alertes ignorées."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-25T16:10:44.000Z",
    "categories": [
-    "IA"
+    "IA",
+    "Politique & écosystème"
    ],
-   "score": 8.6
+   "score": 8.5
+  },
+  {
+   "id": "cyberattaques-en-serie-en-france-l-enjeu-est-considerable-pour-les-entreprises-e",
+   "title": "Cyberattaques en série en France: \"L'enjeu est considérable pour les entreprises et la taille du problème est exponentielle\", explique Christophe Aulnette, ancien dirigeant de Microsoft",
+   "url": "https://www.bfmtv.com/tech/video-cyberattaques-en-serie-en-france-l-enjeu-est-considerable-pour-les-entreprises-et-la-taille-du-probleme-est-exponentielle-explique-christophe-aulnette-ancien-dirigeant-de-microsoft_VN-202612250236.html",
+   "summary": "Le ministère de l'Intérieur a été la cible d'une cyberattaque, touchant une vingtaine de comptes de messagerie, une enquête a été ouverte. L’IA donne aux pirates une vitesse que les équipes de défense peinent à suivre. Mais leur épuisement vient aussi de plus loin: des décennies de logiciels fragiles, de mises à jour repoussées et d’alertes ignorées. Une dette technologique dont la facture arrive ",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/PGm6Eg7K01L7jiMQ_i2_cO3-g1I=/0x0:1280x720/800x0/images/Cyberattaques-en-serie-en-France-L-enjeu-est-considerable-pour-les-entreprises-et-la-taille-du-probleme-est-exponentielle-explique-Christophe-Aulnette-ancien-dirigeant-de-Microsoft-2407293.jpg",
+   "sources": [
+    "BFM Tech"
+   ],
+   "articles": [
+    {
+     "source": "BFM Tech",
+     "title": "Cyberattaques en série en France: \"L'enjeu est considérable pour les entreprises et la taille du problème est exponentielle\", explique Christophe Aulnette, ancien dirigeant de Microsoft",
+     "url": "https://www.bfmtv.com/tech/video-cyberattaques-en-serie-en-france-l-enjeu-est-considerable-pour-les-entreprises-et-la-taille-du-probleme-est-exponentielle-explique-christophe-aulnette-ancien-dirigeant-de-microsoft_VN-202612250236.html"
+    }
+   ],
+   "brief": {
+    "essentiel": "Le ministère de l'Intérieur a été la cible d'une cyberattaque, touchant une vingtaine de comptes de messagerie, une enquête a été ouverte.",
+    "points": [
+     "L’IA donne aux pirates une vitesse que les équipes de défense peinent à suivre.",
+     "Mais leur épuisement vient aussi de plus loin: des décennies de logiciels fragiles, de mises à jour repoussées et d’alertes ignorées."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-25T16:04:47.000Z",
+   "categories": [
+    "IA",
+    "Politique & écosystème"
+   ],
+   "score": 8.5
   },
   {
    "id": "character-ai-rachete-32-millions-comment-sauver-ou-supprimer-ses-chats",
@@ -172,7 +207,29 @@
     "Rachats & IPO",
     "IA"
    ],
-   "score": 8.5
+   "score": 8
+  },
+  {
+   "id": "mistral-5-flash-nano-pr-vllm-gain-de-kernel-b200-non-fusionne",
+   "title": "Mistral 5 Flash/Nano PR vLLM : gain de kernel B200, non fusionné",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01QjNfd0l5WWtQVUNNSVlZV1gtNWJGZklIUjQ1ZzJJNmh3Q2traHluNzZUenZWLTdqcW5fVmw5aXZzWTdFQWw0eTVncjRCWjZCRVl4dlByS1NsbXhGbzRrVVJOa2o0ZUw1NDVocGtVWDl3MU0?oc=5",
+   "summary": "",
+   "sources": [
+    "OrcaRouter"
+   ],
+   "articles": [
+    {
+     "source": "OrcaRouter",
+     "title": "Mistral 5 Flash/Nano PR vLLM : gain de kernel B200, non fusionné",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01QjNfd0l5WWtQVUNNSVlZV1gtNWJGZklIUjQ1ZzJJNmh3Q2traHluNzZUenZWLTdqcW5fVmw5aXZzWTdFQWw0eTVncjRCWjZCRVl4dlByS1NsbXhGbzRrVVJOa2o0ZUw1NDVocGtVWDl3MU0?oc=5"
+    }
+   ],
+   "date": "2026-12-24T21:12:56.000Z",
+   "categories": [
+    "Rachats & IPO",
+    "IA"
+   ],
+   "score": 7
   },
   {
    "id": "amendes-gouv-fr-a-l-arret-quatorze-jours-apres-l-alerte-publique-de-la-cnil-sur-",
@@ -203,29 +260,7 @@
    },
    "date": "2026-12-25T08:34:33.000Z",
    "categories": [],
-   "score": 7.4
-  },
-  {
-   "id": "mistral-5-flash-nano-pr-vllm-gain-de-kernel-b200-non-fusionne",
-   "title": "Mistral 5 Flash/Nano PR vLLM : gain de kernel B200, non fusionné",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01QjNfd0l5WWtQVUNNSVlZV1gtNWJGZklIUjQ1ZzJJNmh3Q2traHluNzZUenZWLTdqcW5fVmw5aXZzWTdFQWw0eTVncjRCWjZCRVl4dlByS1NsbXhGbzRrVVJOa2o0ZUw1NDVocGtVWDl3MU0?oc=5",
-   "summary": "",
-   "sources": [
-    "OrcaRouter"
-   ],
-   "articles": [
-    {
-     "source": "OrcaRouter",
-     "title": "Mistral 5 Flash/Nano PR vLLM : gain de kernel B200, non fusionné",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01QjNfd0l5WWtQVUNNSVlZV1gtNWJGZklIUjQ1ZzJJNmh3Q2traHluNzZUenZWLTdqcW5fVmw5aXZzWTdFQWw0eTVncjRCWjZCRVl4dlByS1NsbXhGbzRrVVJOa2o0ZUw1NDVocGtVWDl3MU0?oc=5"
-    }
-   ],
-   "date": "2026-12-24T21:12:56.000Z",
-   "categories": [
-    "Rachats & IPO",
-    "IA"
-   ],
-   "score": 7.4
+   "score": 6.9
   },
   {
    "id": "google-for-startups-accelerator-15-startups-ia-diplomees",
@@ -252,28 +287,28 @@
    "categories": [
     "IA"
    ],
-   "score": 7.1
+   "score": 6.5
   },
   {
-   "id": "clement-delangue-helene-huby-les-14-personnalites-qui-ont-marque-la-french-tech-",
-   "title": "Clément Delangue, Hélène Huby… Les 14 personnalités qui ont marqué la French Tech en 2026",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTHI3aWpKY1pRX2VadlcwWk9sMDBYZkQ2SURZT1FUME9UQV9vVzNfMG9tTlZsTktsaE1LVVJsYk05UldmLUQtSDA2Y1daUW82SDc0ZkNkVnVLZm1ROFpuRjBteW5KU3BtNU1CRlc1YlVwX0FfMEdrTW5pSXFLTWpiN0FQSHp0NTQ5d3pUOEctVUNGVHdVaGVWS0xsYlJ5VHBGMUllVFprUzJEbnA1dTM0M3FQZ3FURC11S0tpQy1qZzFSc250M3kwMy1Jbk05dGJCRnVOSw?oc=5",
+   "id": "oxio-rachete-movistar-au-mexique-le-pari-d-une-jeune-entreprise-sur-plus-de-20-m",
+   "title": "OXIO rachète Movistar au Mexique : le pari d’une jeune entreprise sur plus de 20 millions d’abonnés",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeVEwek1VNG81cHhXbzJTOC1zQ1RHMVN5UHdTRm40c19JLW1DV0k0alN3R3FvWS1lampCWFZvV1Zuc0pYRTNXWjdUOGpyc3VvTEl4VFRKSFotbm1UNk1KX0hEX1dEMndHQTFBVHZoSFpNYXZDM1V2ay1jQnVMT3o4dG9BSDJBTFlP?oc=5",
    "summary": "",
    "sources": [
-    "Les Echos"
+    "https://www.leconseilpatrimoine.fr/"
    ],
    "articles": [
     {
-     "source": "Les Echos",
-     "title": "Clément Delangue, Hélène Huby… Les 14 personnalités qui ont marqué la French Tech en 2026",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTHI3aWpKY1pRX2VadlcwWk9sMDBYZkQ2SURZT1FUME9UQV9vVzNfMG9tTlZsTktsaE1LVVJsYk05UldmLUQtSDA2Y1daUW82SDc0ZkNkVnVLZm1ROFpuRjBteW5KU3BtNU1CRlc1YlVwX0FfMEdrTW5pSXFLTWpiN0FQSHp0NTQ5d3pUOEctVUNGVHdVaGVWS0xsYlJ5VHBGMUllVFprUzJEbnA1dTM0M3FQZ3FURC11S0tpQy1qZzFSc250M3kwMy1Jbk05dGJCRnVOSw?oc=5"
+     "source": "https://www.leconseilpatrimoine.fr/",
+     "title": "OXIO rachète Movistar au Mexique : le pari d’une jeune entreprise sur plus de 20 millions d’abonnés",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeVEwek1VNG81cHhXbzJTOC1zQ1RHMVN5UHdTRm40c19JLW1DV0k0alN3R3FvWS1lampCWFZvV1Zuc0pYRTNXWjdUOGpyc3VvTEl4VFRKSFotbm1UNk1KX0hEX1dEMndHQTFBVHZoSFpNYXZDM1V2ay1jQnVMT3o4dG9BSDJBTFlP?oc=5"
     }
    ],
-   "date": "2026-12-24T06:30:32.000Z",
+   "date": "2026-12-25T14:41:00.000Z",
    "categories": [
-    "Politique & écosystème"
+    "Rachats & IPO"
    ],
-   "score": 7
+   "score": 6.4
   },
   {
    "id": "blue-capsule-une-pepite-aixoise-dans-le-programme-french-tech-2030",
@@ -294,7 +329,7 @@
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6.1
+   "score": 5.6
   },
   {
    "id": "paris-cloudera-booste-son-ecosysteme-pour-l-ia-d-entreprise",
@@ -315,28 +350,28 @@
    "categories": [
     "IA"
    ],
-   "score": 5.9
+   "score": 5.4
   },
   {
-   "id": "marques-de-france-lance-un-assistant-ia-dedie-aux-produits-francais",
-   "title": "Marques de France lance un assistant IA dédié aux produits français",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOXprZGlOSlV1aWRXazJsTGlfeUQ0SVJUMmtIU1BXMkdIZ3JQZlVTYTNwLTZYdXJqY1FjYzFQLVFWSkgwT3lqdzBocVIyM3JPdFNsMmh2aTE3RHhBNlE4NENVRXgyUFdEMmVHd0EyYTQ4ZFNpQjYzTDRzNmZVRV81cldNMWRjbWJydmpkTGE5S3ZuUGdJTC1RY01aaDNoVV9HQXpacWVfMUtXMnRRZUd4bkZnZw?oc=5",
+   "id": "ai-fluency-for-nonprofits-en-francais-le-cours-pour-associations",
+   "title": "AI Fluency for nonprofits en français, le cours pour associations",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSXowa3JKeF9tT0lwRElSVjFrY1JTNnUxaG90Sm8wMjNNTjBndmVzUEoyRDZaQ2hpN2RNQWtzZndBQjBTSkJxXzExQk5MR2VHc0U1SWh5Y3MtdTRDZjllYko3QWI0Yjg4VlBadG1pUGZXOVBRSGIwS0ppczZ0ZGJTTm5zNHVWT2sxeVlzZTdDMU9BOEU?oc=5",
    "summary": "",
    "sources": [
-    "Presse Agence"
+    "Pasquale Pillitteri"
    ],
    "articles": [
     {
-     "source": "Presse Agence",
-     "title": "Marques de France lance un assistant IA dédié aux produits français",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOXprZGlOSlV1aWRXazJsTGlfeUQ0SVJUMmtIU1BXMkdIZ3JQZlVTYTNwLTZYdXJqY1FjYzFQLVFWSkgwT3lqdzBocVIyM3JPdFNsMmh2aTE3RHhBNlE4NENVRXgyUFdEMmVHd0EyYTQ4ZFNpQjYzTDRzNmZVRV81cldNMWRjbWJydmpkTGE5S3ZuUGdJTC1RY01aaDNoVV9HQXpacWVfMUtXMnRRZUd4bkZnZw?oc=5"
+     "source": "Pasquale Pillitteri",
+     "title": "AI Fluency for nonprofits en français, le cours pour associations",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSXowa3JKeF9tT0lwRElSVjFrY1JTNnUxaG90Sm8wMjNNTjBndmVzUEoyRDZaQ2hpN2RNQWtzZndBQjBTSkJxXzExQk5MR2VHc0U1SWh5Y3MtdTRDZjllYko3QWI0Yjg4VlBadG1pUGZXOVBRSGIwS0ppczZ0ZGJTTm5zNHVWT2sxeVlzZTdDMU9BOEU?oc=5"
     }
    ],
-   "date": "2026-12-25T13:00:00.000Z",
+   "date": "2026-12-24T15:26:32.000Z",
    "categories": [
     "IA"
    ],
-   "score": 5.8
+   "score": 5.1
   },
   {
    "id": "la-france-a-des-atouts-pour-l-ia-mais-les-convertir-en-puissance-reste-le-vrai-d",
@@ -357,114 +392,7 @@
    "categories": [
     "IA"
    ],
-   "score": 5.2
-  },
-  {
-   "id": "quel-usage-de-l-ia-renforce-la-confiance-au-sein-d-une-equipe",
-   "title": "Quel usage de l’IA renforce la confiance au sein d’une équipe ?",
-   "url": "https://www.maddyness.com/2026/12/24/ia-entreprise-confiance-equipes-transmission-savoirs/",
-   "summary": "Comment utiliser l'IA en entreprise sans fragiliser la confiance ? Transmission des savoirs, apprentissage collectif et responsabilité.",
-   "image": "https://www.maddyness.com/app/uploads/2026/12/Illus-V5-2026-12-23T121713.596.png",
-   "sources": [
-    "Maddyness"
-   ],
-   "articles": [
-    {
-     "source": "Maddyness",
-     "title": "Quel usage de l’IA renforce la confiance au sein d’une équipe ?",
-     "url": "https://www.maddyness.com/2026/12/24/ia-entreprise-confiance-equipes-transmission-savoirs/"
-    }
-   ],
-   "date": "2026-12-24T08:00:38.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 5
-  },
-  {
-   "id": "l-intelligence-artificielle-va-accelerer-l-arrivee-des-ordinateurs-quantiques",
-   "title": "L’intelligence artificielle va accélérer l’arrivée des ordinateurs quantiques",
-   "url": "https://www.maddyness.com/2026/12/24/lintelligence-artificielle-va-accelerer-larrivee-des-ordinateurs-quantiques/",
-   "summary": "On a souvent tendance à imaginer que l’informatique quantique permettra un jour d’augmenter considérablement les performances de l’IA.",
-   "image": "https://www.maddyness.com/app/uploads/2026/12/Pierre-Desjardins-C12.jpg",
-   "sources": [
-    "Maddyness"
-   ],
-   "articles": [
-    {
-     "source": "Maddyness",
-     "title": "L’intelligence artificielle va accélérer l’arrivée des ordinateurs quantiques",
-     "url": "https://www.maddyness.com/2026/12/24/lintelligence-artificielle-va-accelerer-larrivee-des-ordinateurs-quantiques/"
-    }
-   ],
-   "date": "2026-12-24T07:00:28.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 5
-  },
-  {
-   "id": "travel-tech-les-levees-de-fonds-ralentissent-en-2026-tandis-que-les-acquisitions",
-   "title": "Travel tech : les levées de fonds ralentissent en 2026, tandis que les acquisitions se multiplient",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSC1HV0xzMjB6U255WENmQXRYMUh0Tk5aV2Z2Sy01ZEJqRjBQNzMxVkx5cjlPSU5RWXB2NmY3dU5Eb3JuZFl3NndWVk9Jb2d2WjY2QUJXLUltWDktbERnUTB2djhzR3lfR2xINkxzRGJZU2pnMkFqMXhWei12dnpaNHdEUXg5MDJPODhCZ2UxTmRkWW1HVUxsTjFSVlQyX2pReVYtRUFMSHhjYkhiZ3c?oc=5",
-   "summary": "",
-   "sources": [
-    "infostourisme.com"
-   ],
-   "articles": [
-    {
-     "source": "infostourisme.com",
-     "title": "Travel tech : les levées de fonds ralentissent en 2026, tandis que les acquisitions se multiplient",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSC1HV0xzMjB6U255WENmQXRYMUh0Tk5aV2Z2Sy01ZEJqRjBQNzMxVkx5cjlPSU5RWXB2NmY3dU5Eb3JuZFl3NndWVk9Jb2d2WjY2QUJXLUltWDktbERnUTB2djhzR3lfR2xINkxzRGJZU2pnMkFqMXhWei12dnpaNHdEUXg5MDJPODhCZ2UxTmRkWW1HVUxsTjFSVlQyX2pReVYtRUFMSHhjYkhiZ3c?oc=5"
-    }
-   ],
-   "date": "2026-12-24T07:34:00.000Z",
-   "categories": [
-    "Rachats & IPO"
-   ],
-   "score": 5
-  },
-  {
-   "id": "french-tech-agoranov-incubateur-de-start-up-sciences-et-tech-24-12",
-   "title": "French Tech : Agoranov, incubateur de start-up sciences et tech - 24/12",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcDFwZHZIR1lTendWUzB6WkNtcGo3eTBLQmp3dGNkTk5ZRE1JcmxOY3pwNWdHSEZHTExEZkxJNWtUYXA2QVBqeUpwcG9UQ3VGV0hTRVJsRVJIdkxpTXhERUpsUV9iQjBVeFdpakhMaGFjdEVxb3J1ZnJLdmMyejhsNVl4WlBsUTExSmlSczRkUVJHQi1HSGpyNkRPaHNwTmdyUVRNYnNlWDRBRFBtV2dWUXdsbDNPM01JVDRabFg5R1N5UURzN2RRcTRJQzEtclJOUlZBMlVZYTZlMUJMZTNKYXYzc29rbWYz?oc=5",
-   "summary": "",
-   "sources": [
-    "BFM"
-   ],
-   "articles": [
-    {
-     "source": "BFM",
-     "title": "French Tech : Agoranov, incubateur de start-up sciences et tech - 24/12",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcDFwZHZIR1lTendWUzB6WkNtcGo3eTBLQmp3dGNkTk5ZRE1JcmxOY3pwNWdHSEZHTExEZkxJNWtUYXA2QVBqeUpwcG9UQ3VGV0hTRVJsRVJIdkxpTXhERUpsUV9iQjBVeFdpakhMaGFjdEVxb3J1ZnJLdmMyejhsNVl4WlBsUTExSmlSczRkUVJHQi1HSGpyNkRPaHNwTmdyUVRNYnNlWDRBRFBtV2dWUXdsbDNPM01JVDRabFg5R1N5UURzN2RRcTRJQzEtclJOUlZBMlVZYTZlMUJMZTNKYXYzc29rbWYz?oc=5"
-    }
-   ],
-   "date": "2026-12-24T07:37:24.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
-   "score": 5
-  },
-  {
-   "id": "l-ia-rend-tout-le-monde-mediocre-face-a-la-soupe-ia-ces",
-   "title": "L’IA rend tout le monde médiocre » : face à la « soupe IA », ces ...",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcFA0cTV2bjQweG9wNzI4Ui1IU1BXeHVzRFozbi16alFaaFVhdTRrakRNUW9jeGVFdUhralhDX0RncnpNM0tEYTlpc1lMb3htMmV0TU1zTkxMSUROemJpay0xS0I0el9LX2lLS3Y1T1FhRlFCaWYwM3lmV0tyQ3AtYTlGTXhVYzVzX1Bkc09vY0gzQXFlUWFCR3otR281UEpxSW1vZW1QSHhGMU0wWnhtbEhGdHhWal90X1ZMRDVsNFc0SnM4WllLR3VkQ2NmUS1BRWJCdEIyOE5xYV9uYVdxZFY1ajBkWHFVYlF3QUNRR0k2dTR3Q2tfd1luSFhsYlNCdDNIUXJpd0t5TXRsZlE?oc=5",
-   "summary": "",
-   "sources": [
-    "ZDNET"
-   ],
-   "articles": [
-    {
-     "source": "ZDNET",
-     "title": "L’IA rend tout le monde médiocre » : face à la « soupe IA », ces ...",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcFA0cTV2bjQweG9wNzI4Ui1IU1BXeHVzRFozbi16alFaaFVhdTRrakRNUW9jeGVFdUhralhDX0RncnpNM0tEYTlpc1lMb3htMmV0TU1zTkxMSUROemJpay0xS0I0el9LX2lLS3Y1T1FhRlFCaWYwM3lmV0tyQ3AtYTlGTXhVYzVzX1Bkc09vY0gzQXFlUWFCR3otR281UEpxSW1vZW1QSHhGMU0wWnhtbEhGdHhWal90X1ZMRDVsNFc0SnM4WllLR3VkQ2NmUS1BRWJCdEIyOE5xYV9uYVdxZFY1ajBkWHFVYlF3QUNRR0k2dTR3Q2tfd1luSFhsYlNCdDNIUXJpd0t5TXRsZlE?oc=5"
-    }
-   ],
-   "date": "2026-12-25T13:00:01.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.8
+   "score": 4.7
   },
   {
    "id": "les-predictions-2027-autour-de-l-intelligence-artificielle-semblent-delirantes-m",
@@ -485,7 +413,91 @@
    "categories": [
     "IA"
    ],
-   "score": 4.8
+   "score": 4.3
+  },
+  {
+   "id": "l-ia-rend-tout-le-monde-mediocre-face-a-la-soupe-ia-ces",
+   "title": "L’IA rend tout le monde médiocre » : face à la « soupe IA », ces ...",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcFA0cTV2bjQweG9wNzI4Ui1IU1BXeHVzRFozbi16alFaaFVhdTRrakRNUW9jeGVFdUhralhDX0RncnpNM0tEYTlpc1lMb3htMmV0TU1zTkxMSUROemJpay0xS0I0el9LX2lLS3Y1T1FhRlFCaWYwM3lmV0tyQ3AtYTlGTXhVYzVzX1Bkc09vY0gzQXFlUWFCR3otR281UEpxSW1vZW1QSHhGMU0wWnhtbEhGdHhWal90X1ZMRDVsNFc0SnM4WllLR3VkQ2NmUS1BRWJCdEIyOE5xYV9uYVdxZFY1ajBkWHFVYlF3QUNRR0k2dTR3Q2tfd1luSFhsYlNCdDNIUXJpd0t5TXRsZlE?oc=5",
+   "summary": "",
+   "sources": [
+    "ZDNET"
+   ],
+   "articles": [
+    {
+     "source": "ZDNET",
+     "title": "L’IA rend tout le monde médiocre » : face à la « soupe IA », ces ...",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcFA0cTV2bjQweG9wNzI4Ui1IU1BXeHVzRFozbi16alFaaFVhdTRrakRNUW9jeGVFdUhralhDX0RncnpNM0tEYTlpc1lMb3htMmV0TU1zTkxMSUROemJpay0xS0I0el9LX2lLS3Y1T1FhRlFCaWYwM3lmV0tyQ3AtYTlGTXhVYzVzX1Bkc09vY0gzQXFlUWFCR3otR281UEpxSW1vZW1QSHhGMU0wWnhtbEhGdHhWal90X1ZMRDVsNFc0SnM4WllLR3VkQ2NmUS1BRWJCdEIyOE5xYV9uYVdxZFY1ajBkWHFVYlF3QUNRR0k2dTR3Q2tfd1luSFhsYlNCdDNIUXJpd0t5TXRsZlE?oc=5"
+    }
+   ],
+   "date": "2026-12-25T13:00:01.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.2
+  },
+  {
+   "id": "marques-de-france-lance-un-assistant-ia-dedie-aux-produits-francais",
+   "title": "Marques de France lance un assistant IA dédié aux produits français",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOXprZGlOSlV1aWRXazJsTGlfeUQ0SVJUMmtIU1BXMkdIZ3JQZlVTYTNwLTZYdXJqY1FjYzFQLVFWSkgwT3lqdzBocVIyM3JPdFNsMmh2aTE3RHhBNlE4NENVRXgyUFdEMmVHd0EyYTQ4ZFNpQjYzTDRzNmZVRV81cldNMWRjbWJydmpkTGE5S3ZuUGdJTC1RY01aaDNoVV9HQXpacWVfMUtXMnRRZUd4bkZnZw?oc=5",
+   "summary": "",
+   "sources": [
+    "Presse Agence"
+   ],
+   "articles": [
+    {
+     "source": "Presse Agence",
+     "title": "Marques de France lance un assistant IA dédié aux produits français",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOXprZGlOSlV1aWRXazJsTGlfeUQ0SVJUMmtIU1BXMkdIZ3JQZlVTYTNwLTZYdXJqY1FjYzFQLVFWSkgwT3lqdzBocVIyM3JPdFNsMmh2aTE3RHhBNlE4NENVRXgyUFdEMmVHd0EyYTQ4ZFNpQjYzTDRzNmZVRV81cldNMWRjbWJydmpkTGE5S3ZuUGdJTC1RY01aaDNoVV9HQXpacWVfMUtXMnRRZUd4bkZnZw?oc=5"
+    }
+   ],
+   "date": "2026-12-25T00:00:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.2
+  },
+  {
+   "id": "intelligence-artificielle-la-caisse-des-depots-veut-entrer-au-capital-de-nexpubl",
+   "title": "Intelligence artificielle : la Caisse des Dépôts veut entrer au capital de Nexpublica",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObjR6eWxyUjRCWXM5d0FMektJZjEtRXk3UUZLZ2h1R09iODQ0ams5b0JTeXl1N3hFUi1oWUM2d0RlOE5vS0ZZSHVRcmRFRHVBM3h3M2xDakJrb1VQNjdxRGFFUE9wNFIzRzBMR2lJejRvZng4eUl4M2NNV2RqYWZmUVN4LW9vT0FaNlhBMA?oc=5",
+   "summary": "",
+   "sources": [
+    "Politique Matin"
+   ],
+   "articles": [
+    {
+     "source": "Politique Matin",
+     "title": "Intelligence artificielle : la Caisse des Dépôts veut entrer au capital de Nexpublica",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObjR6eWxyUjRCWXM5d0FMektJZjEtRXk3UUZLZ2h1R09iODQ0ams5b0JTeXl1N3hFUi1oWUM2d0RlOE5vS0ZZSHVRcmRFRHVBM3h3M2xDakJrb1VQNjdxRGFFUE9wNFIzRzBMR2lJejRvZng4eUl4M2NNV2RqYWZmUVN4LW9vT0FaNlhBMA?oc=5"
+    }
+   ],
+   "date": "2026-12-25T11:51:22.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.2
+  },
+  {
+   "id": "tovix-ai-un-premier-produit-lance-en-mars-et-des-revenus",
+   "title": "Tovix AI : un premier produit lancé en mars et des revenus",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0JSN1pQX0JDV2hWWFNFNENfUzBVZEVlWk1GbXZXWm1WaVBnbnY5QlJUMHB3SEhEMGxQM3VhYlJYdEM3ektKS1ViMDlyc0owcWU0TE8ya1VDcnZnT1c4cGZmbnNsRXdDdjJhencxNzhFV0VFaXljX2liN29lSTdSYXhzWlQ5WEZ4dXZnNm0wdlg?oc=5",
+   "summary": "",
+   "sources": [
+    "Brief IA"
+   ],
+   "articles": [
+    {
+     "source": "Brief IA",
+     "title": "Tovix AI : un premier produit lancé en mars et des revenus",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0JSN1pQX0JDV2hWWFNFNENfUzBVZEVlWk1GbXZXWm1WaVBnbnY5QlJUMHB3SEhEMGxQM3VhYlJYdEM3ektKS1ViMDlyc0owcWU0TE8ya1VDcnZnT1c4cGZmbnNsRXdDdjJhencxNzhFV0VFaXljX2liN29lSTdSYXhzWlQ5WEZ4dXZnNm0wdlg?oc=5"
+    }
+   ],
+   "date": "2026-12-25T11:09:05.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.1
   },
   {
    "id": "l-ia-de-pointe-d-il-y-a-11-mois-arrive-sur-un-macbook-revele-epoch-ai",
@@ -506,7 +518,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.5
+   "score": 4
   },
   {
    "id": "la-justice-neerlandaise-interdit-a-meta-de-vendre-ses-lunettes-connectees",
@@ -526,49 +538,7 @@
    ],
    "date": "2026-12-25T07:30:18.000Z",
    "categories": [],
-   "score": 4.3
-  },
-  {
-   "id": "lana-nova-the-unicorn-au-theatre-bo-saint-martin-2027-billets",
-   "title": "Lana Nova - The Unicorn au Théâtre BO Saint-Martin 2027 | billets",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVd3SUVrVDI0TzI3OFQtSzRYbVJpLW1uUHZMUVpfWTgwRnJhOURGZWt1M2syMXFTYnV0VVhoV25EQnVxRzBXcmFqNERmbUJnN0N6U0NzR21BdlhxV0ZMS1JWa3RvSjFfaUZBOGpIRjBSemgyZ0F4T1ZnRDFsYkVBQ3RfUVA0X2l4WC1r?oc=5",
-   "summary": "",
-   "sources": [
-    "jds.fr"
-   ],
-   "articles": [
-    {
-     "source": "jds.fr",
-     "title": "Lana Nova - The Unicorn au Théâtre BO Saint-Martin 2027 | billets",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVd3SUVrVDI0TzI3OFQtSzRYbVJpLW1uUHZMUVpfWTgwRnJhOURGZWt1M2syMXFTYnV0VVhoV25EQnVxRzBXcmFqNERmbUJnN0N6U0NzR21BdlhxV0ZMS1JWa3RvSjFfaUZBOGpIRjBSemgyZ0F4T1ZnRDFsYkVBQ3RfUVA0X2l4WC1r?oc=5"
-    }
-   ],
-   "date": "2026-12-24T05:40:49.000Z",
-   "categories": [
-    "Licornes & scale-ups"
-   ],
-   "score": 4
-  },
-  {
-   "id": "mistral-ai-evalue-les-investissements-dans-les-infrastructures-informatiques-au-",
-   "title": "Mistral AI évalue les investissements dans les infrastructures informatiques au Portugal",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORDBFY180UHJJdU95M3dlNkJnNHV2bHJUNEI5Y29zVjFUdXk3Vm1zdC1kVWRwTm9kNHZfUU5fSGhaT0hzdDQ0X2FMQThPZm5JWmtHZjZIUGtnekhnRVRLZmo4ZGlla1JLaG5oa0FrOFBia0lGa0VhNTEtTk1xNnJHbG93M3NNNzdqcV9LVlpoUUhZbERkNlVKQmhKSXdsZUxKQ2trT1dxTENRNmVHdHhPVFpLeEtreEdxd2tXdDN5Q0I4UTdRRzItb2FWeVNaQnJfQ2NUbzAtaUgxQ2tsTkdTdXJFZ1dXWFk?oc=5",
-   "summary": "",
-   "sources": [
-    "The Portugal News"
-   ],
-   "articles": [
-    {
-     "source": "The Portugal News",
-     "title": "Mistral AI évalue les investissements dans les infrastructures informatiques au Portugal",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORDBFY180UHJJdU95M3dlNkJnNHV2bHJUNEI5Y29zVjFUdXk3Vm1zdC1kVWRwTm9kNHZfUU5fSGhaT0hzdDQ0X2FMQThPZm5JWmtHZjZIUGtnekhnRVRLZmo4ZGlla1JLaG5oa0FrOFBia0lGa0VhNTEtTk1xNnJHbG93M3NNNzdqcV9LVlpoUUhZbERkNlVKQmhKSXdsZUxKQ2trT1dxTENRNmVHdHhPVFpLeEtreEdxd2tXdDN5Q0I4UTdRRzItb2FWeVNaQnJfQ2NUbzAtaUgxQ2tsTkdTdXJFZ1dXWFk?oc=5"
-    }
-   ],
-   "date": "2026-12-24T18:46:35.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.2
+   "score": 3.8
   },
   {
    "id": "mistral-large-4-le-chonk-poids-ouverts-licence-prix-et-benchmarks",
@@ -589,108 +559,66 @@
    "categories": [
     "IA"
    ],
-   "score": 3.1
+   "score": 3
   },
   {
-   "id": "face-au-durcissement-des-restrictions-des-laboratoires-americains-mistral-ai-fai",
-   "title": "Face au durcissement des restrictions des laboratoires américains, Mistral AI fait de l’ouverture un argument stratégique",
-   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPWm1GeWNaaGJieVFYcW1EQnMtM29Ybzc0RnZnQ1VRMHdUcGQ0ZzByeXlzdHBvTUMtSmhTOG42a1Ftb01fVUdqLUQ4WmE3WFozVUZkV2EycWM5XzJOdHp2cGJzamd3cDllaG1zdVRRbXZpOVRxc2dnV2Q5RXd3WWcxSXVSV3c1OXJMRDI1TzROZTNYdUM1RE9RRWFEMjd5SDUyLWNFS2JPWkRRLTBBX1lPR1JlcWJCdDFhWDVIOU1YRkVhUHBxeGZYT3dTdkJtb2ZiV1hvUEJEdmxsMVN6dHlCVGxHUzJ0U18yQi1wbVgtMVNQaFloSi1uLVRQcFAzZDkzNUdwS25PNVFOaFJKSXA1Szhaa3ZhVjZMbHFWUldCTXBCdmJYcjlaUVJMVjRMX3pn?oc=5",
+   "id": "mistral-ai-evalue-les-investissements-dans-les-infrastructures-informatiques-au-",
+   "title": "Mistral AI évalue les investissements dans les infrastructures informatiques au Portugal",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORDBFY180UHJJdU95M3dlNkJnNHV2bHJUNEI5Y29zVjFUdXk3Vm1zdC1kVWRwTm9kNHZfUU5fSGhaT0hzdDQ0X2FMQThPZm5JWmtHZjZIUGtnekhnRVRLZmo4ZGlla1JLaG5oa0FrOFBia0lGa0VhNTEtTk1xNnJHbG93M3NNNzdqcV9LVlpoUUhZbERkNlVKQmhKSXdsZUxKQ2trT1dxTENRNmVHdHhPVFpLeEtreEdxd2tXdDN5Q0I4UTdRRzItb2FWeVNaQnJfQ2NUbzAtaUgxQ2tsTkdTdXJFZ1dXWFk?oc=5",
    "summary": "",
    "sources": [
-    "L'Usine Digitale"
+    "The Portugal News"
    ],
    "articles": [
     {
-     "source": "L'Usine Digitale",
-     "title": "Face au durcissement des restrictions des laboratoires américains, Mistral AI fait de l’ouverture un argument stratégique",
-     "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPWm1GeWNaaGJieVFYcW1EQnMtM29Ybzc0RnZnQ1VRMHdUcGQ0ZzByeXlzdHBvTUMtSmhTOG42a1Ftb01fVUdqLUQ4WmE3WFozVUZkV2EycWM5XzJOdHp2cGJzamd3cDllaG1zdVRRbXZpOVRxc2dnV2Q5RXd3WWcxSXVSV3c1OXJMRDI1TzROZTNYdUM1RE9RRWFEMjd5SDUyLWNFS2JPWkRRLTBBX1lPR1JlcWJCdDFhWDVIOU1YRkVhUHBxeGZYT3dTdkJtb2ZiV1hvUEJEdmxsMVN6dHlCVGxHUzJ0U18yQi1wbVgtMVNQaFloSi1uLVRQcFAzZDkzNUdwS25PNVFOaFJKSXA1Szhaa3ZhVjZMbHFWUldCTXBCdmJYcjlaUVJMVjRMX3pn?oc=5"
+     "source": "The Portugal News",
+     "title": "Mistral AI évalue les investissements dans les infrastructures informatiques au Portugal",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORDBFY180UHJJdU95M3dlNkJnNHV2bHJUNEI5Y29zVjFUdXk3Vm1zdC1kVWRwTm9kNHZfUU5fSGhaT0hzdDQ0X2FMQThPZm5JWmtHZjZIUGtnekhnRVRLZmo4ZGlla1JLaG5oa0FrOFBia0lGa0VhNTEtTk1xNnJHbG93M3NNNzdqcV9LVlpoUUhZbERkNlVKQmhKSXdsZUxKQ2trT1dxTENRNmVHdHhPVFpLeEtreEdxd2tXdDN5Q0I4UTdRRzItb2FWeVNaQnJfQ2NUbzAtaUgxQ2tsTkdTdXJFZ1dXWFk?oc=5"
     }
    ],
-   "date": "2026-12-24T10:00:00.000Z",
+   "date": "2026-12-24T18:46:35.000Z",
    "categories": [
     "IA"
    ],
    "score": 3
   },
   {
-   "id": "mistral-5-est-telechargeable-votre-pc-pourra-t-il-le-faire-tourner",
-   "title": "💻 Mistral 5 est téléchargeable : votre PC pourra-t-il le faire tourner ?",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMi1Kdk5DMm9XTFFCa3hhdmkxX1dNVW9Xd3JoM1Nrbjd3cUw2RDZERWJtcXR5Tl9yYWRLc012anlwU0hDcTlMSHo1Wi1DVGRmWm9HLWgxM19fYWpsM2ZqcHNJcnB1N2FESHVHVmx6UkgzRUJPLTRtM2hpdTU5aGkyMG9VRjVPMlRCa1E?oc=5",
+   "id": "nvidia-et-mistral-5-defient-openai-et-anthropic-sur-les-modeles-d-ia-ouverts-sho",
+   "title": "Nvidia et Mistral 5 défient OpenAI et Anthropic sur les modèles d’IA ouverts #Shorts",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeXpneW0wcG55LTY4MVhKRlVuS0o1XzVHTnpPZGpjWkQ5WWk4bzE2MWtuVWxkNzBwYUtpSU8xYjBJUWxQTXNqeUFWRWdwVHFURGVuTWpaZndFY3lRdXZDNk03eG84Tmpua0txaGg5UUFjdW5BbWJvM0haREgzanVsM1ZpTVBVakl0TUN6ajJzR09Cdm1uN3k2cjk1aHk3RUlVWEZqS2RfNkJDQVlxVXNiM21DcmFVT1lvdklRMkVNQVNUbDg0aVp6VTRBbw?oc=5",
    "summary": "",
    "sources": [
-    "Techno-Science"
+    "EcranMobile"
    ],
    "articles": [
     {
-     "source": "Techno-Science",
-     "title": "💻 Mistral 5 est téléchargeable : votre PC pourra-t-il le faire tourner ?",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMi1Kdk5DMm9XTFFCa3hhdmkxX1dNVW9Xd3JoM1Nrbjd3cUw2RDZERWJtcXR5Tl9yYWRLc012anlwU0hDcTlMSHo1Wi1DVGRmWm9HLWgxM19fYWpsM2ZqcHNJcnB1N2FESHVHVmx6UkgzRUJPLTRtM2hpdTU5aGkyMG9VRjVPMlRCa1E?oc=5"
+     "source": "EcranMobile",
+     "title": "Nvidia et Mistral 5 défient OpenAI et Anthropic sur les modèles d’IA ouverts #Shorts",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeXpneW0wcG55LTY4MVhKRlVuS0o1XzVHTnpPZGpjWkQ5WWk4bzE2MWtuVWxkNzBwYUtpSU8xYjBJUWxQTXNqeUFWRWdwVHFURGVuTWpaZndFY3lRdXZDNk03eG84Tmpua0txaGg5UUFjdW5BbWJvM0haREgzanVsM1ZpTVBVakl0TUN6ajJzR09Cdm1uN3k2cjk1aHk3RUlVWEZqS2RfNkJDQVlxVXNiM21DcmFVT1lvdklRMkVNQVNUbDg0aVp6VTRBbw?oc=5"
     }
    ],
-   "date": "2026-12-24T08:00:00.000Z",
+   "date": "2026-12-24T18:07:25.000Z",
    "categories": [
     "IA"
    ],
    "score": 3
   },
   {
-   "id": "chatgpt-mistral-grok-selon-une-etude-de-sciences-po-les-ia-donnent-plus-souvent-",
-   "title": "ChatGPT, Mistral, Grok : selon une étude de Sciences Po, les IA donnent plus souvent raison à la gauche",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeGFFaHdoU0dLZmxuMkFVMndDbUxTcXZCMzBheTd5MTM3emo3M1BJVjBtbG9kaU15bWJDZXY3bEZkbEpDdHl3c3NxYnlrb3lHZGhnMng5OGFaTmo3c0VDUmtIbG9QZUtwenJhMVoxRnhDUC1kTkJndGQ0NTRsWmNlS0hlLUhLTk5lUnVUMHlsblV4SjJrMFBQR0lRamVjdHJtMGIxcEhQcmJOclBMbmctR0ZYLUNDZFp0YUNCallkT09Kb2NLVXFKWExDbmtNMzR1cGg5cjFWNlcydw?oc=5",
+   "id": "anthropic-une-entreprise-fantome-ou-les-agents-ia-font-presque-tout-le-travail",
+   "title": "Anthropic : une 'entreprise fantôme' où les agents IA font presque tout le travail",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNempTRUJjdGZlTGxDbGtzT0ZhTTlmY2QzU0x6Y1NnTGlaU1Q3NFY4RE9aN1UtMkV2QlVPdS0wZy1lZlplamFtUTBITVhVU0dFMU4wVEJ5b3F6akdtZHVsOUQxZUNGVkdmeUVEdUxKNVFfekFjcVI3NTFMNEV6S21SUGROYkJsOWtEMENFaWRPR0hSV3RBWFk5RUpB?oc=5",
    "summary": "",
    "sources": [
-    "Frontières"
+    "Head Topics"
    ],
    "articles": [
     {
-     "source": "Frontières",
-     "title": "ChatGPT, Mistral, Grok : selon une étude de Sciences Po, les IA donnent plus souvent raison à la gauche",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeGFFaHdoU0dLZmxuMkFVMndDbUxTcXZCMzBheTd5MTM3emo3M1BJVjBtbG9kaU15bWJDZXY3bEZkbEpDdHl3c3NxYnlrb3lHZGhnMng5OGFaTmo3c0VDUmtIbG9QZUtwenJhMVoxRnhDUC1kTkJndGQ0NTRsWmNlS0hlLUhLTk5lUnVUMHlsblV4SjJrMFBQR0lRamVjdHJtMGIxcEhQcmJOclBMbmctR0ZYLUNDZFp0YUNCallkT09Kb2NLVXFKWExDbmtNMzR1cGg5cjFWNlcydw?oc=5"
+     "source": "Head Topics",
+     "title": "Anthropic : une 'entreprise fantôme' où les agents IA font presque tout le travail",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNempTRUJjdGZlTGxDbGtzT0ZhTTlmY2QzU0x6Y1NnTGlaU1Q3NFY4RE9aN1UtMkV2QlVPdS0wZy1lZlplamFtUTBITVhVU0dFMU4wVEJ5b3F6akdtZHVsOUQxZUNGVkdmeUVEdUxKNVFfekFjcVI3NTFMNEV6S21SUGROYkJsOWtEMENFaWRPR0hSV3RBWFk5RUpB?oc=5"
     }
    ],
-   "date": "2026-12-24T07:31:15.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3
-  },
-  {
-   "id": "airbus-s-appuie-sur-l-a350-1000-d-essais-msn059-et-sur-mistral-ai-pour-developpe",
-   "title": "Airbus s’appuie sur l’A350-1000 d’essais MSN059 et sur Mistral AI pour développer une technologie de vol autonome pilotée par logiciel et mise à jour par liaison radio",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qUmFZMzFXY3UySldPVl9Kcy13TEtfZ09Kd0tTTE95LUktX01LLURETGlkcTEyREUtTEVId0pwaFhaOVVkOEdpSmo0VWhOLWJ2UFZHUVF2OEpZWU51OFQ4QzJOSjFubEZHcjVsZl9XOUJuQ0ZEUU1LUE5aNTZYUQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Avi-Go"
-   ],
-   "articles": [
-    {
-     "source": "Avi-Go",
-     "title": "Airbus s’appuie sur l’A350-1000 d’essais MSN059 et sur Mistral AI pour développer une technologie de vol autonome pilotée par logiciel et mise à jour par liaison radio",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qUmFZMzFXY3UySldPVl9Kcy13TEtfZ09Kd0tTTE95LUktX01LLURETGlkcTEyREUtTEVId0pwaFhaOVVkOEdpSmo0VWhOLWJ2UFZHUVF2OEpZWU51OFQ4QzJOSjFubEZHcjVsZl9XOUJuQ0ZEUU1LUE5aNTZYUQ?oc=5"
-    }
-   ],
-   "date": "2026-12-24T06:11:59.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3
-  },
-  {
-   "id": "les-personnes-ayant-utilise-l-ia-doivent-preciser-dans-quelle-mesure-elles-y-ont",
-   "title": "\"Les personnes ayant utilisé l'IA doivent préciser dans quelle mesure elles y ont eu recours\": en Corée du Sud, bientôt des droits d'auteur pour des chansons créées avec l'IA",
-   "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNMWlBa1dMdmtCQXo0MVpOYjBSa052cnZkbDlxeWQtR2RfRW54QVBiSlpaOWRwLUU3LWs4X2g4WVB0UWtCNWh2VlBnQnpyM0xtX1VlUTViZEx6eERGTkVwajR2UTBzZ3dQQk13b3gxTEJaekQ0SGoxOV9iVjgtTV9LUE92Qm0wRUl6aVBJLTNTcmtCS0JmTmFpTnNhaEpTY2k4dmFjRXNjN1JxYkw0SVFvRGZuaTNuWFhrQnI4SGhEenNxWHh4ZnZwZjFkQmNOcHVHYVpIcnlHVWdYTF9iNnhoS0x1ODdDOTVDUFpxdU8yS0h2Vk9WRWRoaWhLMGNDMDhOUm96bkRkWXRfT1VMUDNMNVBLYkoyVk1RNmNkcXJpeEJJak1xS1dZTDdjTlJLaHZPbng2MWpaQmhmSExyOWJZaXFxaWd2NDFZTXJ5V1BiVFJJVkplN2xGNFlOM1lPRzBrX2c?oc=5",
-   "summary": "",
-   "sources": [
-    "BFM"
-   ],
-   "articles": [
-    {
-     "source": "BFM",
-     "title": "\"Les personnes ayant utilisé l'IA doivent préciser dans quelle mesure elles y ont eu recours\": en Corée du Sud, bientôt des droits d'auteur pour des chansons créées avec l'IA",
-     "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNMWlBa1dMdmtCQXo0MVpOYjBSa052cnZkbDlxeWQtR2RfRW54QVBiSlpaOWRwLUU3LWs4X2g4WVB0UWtCNWh2VlBnQnpyM0xtX1VlUTViZEx6eERGTkVwajR2UTBzZ3dQQk13b3gxTEJaekQ0SGoxOV9iVjgtTV9LUE92Qm0wRUl6aVBJLTNTcmtCS0JmTmFpTnNhaEpTY2k4dmFjRXNjN1JxYkw0SVFvRGZuaTNuWFhrQnI4SGhEenNxWHh4ZnZwZjFkQmNOcHVHYVpIcnlHVWdYTF9iNnhoS0x1ODdDOTVDUFpxdU8yS0h2Vk9WRWRoaWhLMGNDMDhOUm96bkRkWXRfT1VMUDNMNVBLYkoyVk1RNmNkcXJpeEJJak1xS1dZTDdjTlJLaHZPbng2MWpaQmhmSExyOWJZaXFxaWd2NDFZTXJ5V1BiVFJJVkplN2xGNFlOM1lPRzBrX2c?oc=5"
-    }
-   ],
-   "date": "2026-12-24T08:32:59.000Z",
+   "date": "2026-12-24T17:05:00.000Z",
    "categories": [
     "IA"
    ],
