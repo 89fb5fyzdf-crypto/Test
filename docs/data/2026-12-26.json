@@ -1,11 +1,11 @@
 {
  "date": "2026-12-26",
- "generatedAt": "2026-12-26T15:04:27.202Z",
+ "generatedAt": "2026-12-26T21:01:20.142Z",
  "windowHours": 36,
  "counts": {
-  "articles": 30,
-  "raw": 41,
-  "media": 22
+  "articles": 27,
+  "raw": 36,
+  "media": 20
  },
  "scope": "fr",
  "lang": "fr",
@@ -28,27 +28,27 @@
   {
    "source": "Google News · \"French Tech\"",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "source": "Google News · Bpifrance startup",
-   "ok": true,
-   "items": 0
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "source": "Google News · licorne française",
    "ok": true,
-   "items": 3
+   "items": 1
   },
   {
    "source": "Google News · Mistral AI",
    "ok": true,
-   "items": 37
+   "items": 30
   },
   {
    "source": "Google News · startup française levée de fonds",
-   "ok": true,
-   "items": 4
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "source": "Google News · Station F",
@@ -63,12 +63,12 @@
   {
    "source": "L'Usine Digitale",
    "ok": true,
-   "items": 1
+   "items": 0
   },
   {
    "source": "Les Echos (start-up)",
    "ok": true,
-   "items": 53
+   "items": 49
   },
   {
    "source": "Maddyness",
@@ -93,26 +93,31 @@
  ],
  "items": [
   {
-   "id": "comment-passer-d-une-simple-idee-ia-a-une-entreprise-qui-leve-des-fonds-6-consei",
-   "title": "Comment passer d’une simple idée IA à une entreprise qui lève des fonds : 6 conseils clés pour les jeunes pousses",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSDdpclRia2VVQ2tTdEQyOVY5TkwxYU01blVHeTB1aG5GYi10aTdtbVoxb0pVaHFFbF9Eb0pKREZHQV9aVXUxZXJtOWJUREh4VXRTUHBxLUZxcnpYY0M2TU9fNU9KTzZkYUQ4THpTZnUzMS0tZVQxOElZV1U1UklvcDFJZXlGTnA1djZjRlctWW9ycm5oUzhjVUEtNThNS1RNeFRxQWFRZzNrdkZyMGMzaDNfaC15a21fN19HMkJGN2VCQUM3VVZqZHRQUkRHbFZKQnV0bHBieVc?oc=5",
+   "id": "mistral-ai-une-equipe-d-une-dizaine-de-chercheurs-pour-mettre-l-ia-au-service-de",
+   "title": "Mistral AI : une équipe d’une dizaine de chercheurs pour mettre l’IA au service de la physique et des mathématiques",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOFhVcmUzUzBOSlBwVVBDdmU1TWNuQlBtQXluc3dFOHJrYWZyWEwzZE5QQ2p6Qmg3SWFXanZ2U1VaQnllRDk4YTE2d2lxM2dCeWFsRVBaT1lxTy1Kd0xYMUxJdUNJbjQzMENORERUN29ySFEzcXJ0N0tNeEZBd3pUMUdySGVBTGJsQldrWTkzS0lSOGxlVDFETGlscVZRVW9yX2lkT2ZnNlBKWVhISUk4NkVSZC1rZjgtQzJJX1l5ZEtBZnJRdmZIZmQxbEo?oc=5",
    "summary": "",
    "sources": [
-    "Presse-citron"
+    "Revue économique de France",
+    "Numerama"
    ],
    "articles": [
     {
-     "source": "Presse-citron",
-     "title": "Comment passer d’une simple idée IA à une entreprise qui lève des fonds : 6 conseils clés pour les jeunes pousses",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSDdpclRia2VVQ2tTdEQyOVY5TkwxYU01blVHeTB1aG5GYi10aTdtbVoxb0pVaHFFbF9Eb0pKREZHQV9aVXUxZXJtOWJUREh4VXRTUHBxLUZxcnpYY0M2TU9fNU9KTzZkYUQ4THpTZnUzMS0tZVQxOElZV1U1UklvcDFJZXlGTnA1djZjRlctWW9ycm5oUzhjVUEtNThNS1RNeFRxQWFRZzNrdkZyMGMzaDNfaC15a21fN19HMkJGN2VCQUM3VVZqZHRQUkRHbFZKQnV0bHBieVc?oc=5"
+     "source": "Revue économique de France",
+     "title": "Mistral AI : une équipe d’une dizaine de chercheurs pour mettre l’IA au service de la physique et des mathématiques",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOFhVcmUzUzBOSlBwVVBDdmU1TWNuQlBtQXluc3dFOHJrYWZyWEwzZE5QQ2p6Qmg3SWFXanZ2U1VaQnllRDk4YTE2d2lxM2dCeWFsRVBaT1lxTy1Kd0xYMUxJdUNJbjQzMENORERUN29ySFEzcXJ0N0tNeEZBd3pUMUdySGVBTGJsQldrWTkzS0lSOGxlVDFETGlscVZRVW9yX2lkT2ZnNlBKWVhISUk4NkVSZC1rZjgtQzJJX1l5ZEtBZnJRdmZIZmQxbEo?oc=5"
+    },
+    {
+     "source": "Numerama",
+     "title": "Une énigme mathématique vacille, SpaceX récupère le booster du Starship, Mistral met ses IA au service des chercheurs – le récap’ sciences de la semaine",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPWmtMT2drMU5qaUZULWZiazA1S2tHeU4zbjZrYkJMenlvQ2JKemYxUVRfSzN6OFZGOXZqNE1IWWF0UTBGdWNDM0RSSHoyZ29vSFdRaC05bkRZWGplQmxHV1dBalJoTnVqRnNwNGV1aFUwUTFKQUlreVdmZkVRTUItTVNySm90SWJZd1J1QzVueWE5eVo1cERsVW81V25BaDhVUjl1UlAyWXg1bWFzVXlIUnJzVWRtZGtYc1o4QjUwQjk0dm8xNHRzemEtdTQwYjB4ZnZTTmRfMHFTWlBtaHpJME1LbWdJTHNIeVRQUXVqTVJUV1VaOThYVXhPLUNPWTlsTjlSXzdHZjZ2czNTLVl0YW93bnBqTXZCVFoxUUN4dw?oc=5"
     }
    ],
-   "date": "2026-12-26T09:00:38.000Z",
+   "date": "2026-12-26T12:00:00.000Z",
    "categories": [
-    "Levées de fonds",
     "IA"
    ],
-   "score": 8.5
+   "score": 7.7
   },
   {
    "id": "cyberattaques-en-france-aujourd-hui-c-est-difficile-de-dresser-un-profil-type-d-",
@@ -143,7 +148,7 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 7.1
+   "score": 7
   },
   {
    "id": "cyberattaques-en-serie-en-france-l-enjeu-est-considerable-pour-les-entreprises-e",
@@ -174,7 +179,7 @@
     "IA",
     "Politique & écosystème"
    ],
-   "score": 7.1
+   "score": 7
   },
   {
    "id": "character-ai-rachete-32-millions-comment-sauver-ou-supprimer-ses-chats",
@@ -217,37 +222,6 @@
    "categories": [
     "Levées de fonds"
    ],
-   "score": 6.5
-  },
-  {
-   "id": "amendes-gouv-fr-a-l-arret-quatorze-jours-apres-l-alerte-publique-de-la-cnil-sur-",
-   "title": "Amendes.gouv.fr à l’arrêt, quatorze jours après l’alerte publique de la CNIL sur la cybersécurité de Bercy",
-   "url": "https://www.frenchweb.fr/breaking-news/amendes-gouv-fr-a-l-arret-quatorze-jours-apres-l-alerte-publique-de-la-cnil-sur-la-cybersecurite-de-bercy/c8bd8a1b-391d-4791-8ee8-d885bfcbf17b?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "summary": "Amendes.gouv.fr à l’arrêt, quatorze jours après l’alerte publique de la CNIL sur la cybersécurité de Bercy",
-   "image": "https://www.frenchweb.fr/breaking-news/images/r23/cyber.jpg",
-   "sources": [
-    "FrenchWeb",
-    "FrenchWeb.fr"
-   ],
-   "articles": [
-    {
-     "source": "FrenchWeb",
-     "title": "Amendes.gouv.fr à l’arrêt, quatorze jours après l’alerte publique de la CNIL sur la cybersécurité de Bercy",
-     "url": "https://www.frenchweb.fr/breaking-news/amendes-gouv-fr-a-l-arret-quatorze-jours-apres-l-alerte-publique-de-la-cnil-sur-la-cybersecurite-de-bercy/c8bd8a1b-391d-4791-8ee8-d885bfcbf17b?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
-    },
-    {
-     "source": "FrenchWeb.fr",
-     "title": "Amendes.gouv.fr à l’arrêt, quatorze jours après l’alerte publique de la CNIL sur la cybersécurité de Bercy",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOWVRNNTk1cTR0X2VraUJnSlRoRzFxR3I5UVFWUzBjMGtabVhNTlBTZGtMMG5US3VHT2JFRFhpbUVhVXFNd0hwR05LVC1jQzk2THFydTk1OXlacmlrQjl0ZWRjOHhvOXR4WDBQWTFnWE1GNGw3WGtXSGd0MExWbUN1Ul9JUUlmcXNTa3VwZVVNRXFldWQ4RGszNFBYV0UxQ3V4UFRhOTVIX1J3Y2dzRDVZMVJUeXhsaDNSWk5adF9ocFBpd3lDRzBuQTlIT3RQY0VMVFYxci14VlI3azF0ZlBKeGI0SnlMUEdGRWl6Ny1GZEZ6QTduMDVrX1RoUThKY0I3dUhNWXl4STFBZXFLRlE?oc=5"
-    }
-   ],
-   "brief": {
-    "essentiel": "Amendes.gouv.fr à l’arrêt, quatorze jours après l’alerte publique de la CNIL sur la cybersécurité de Bercy",
-    "points": [],
-    "facts": []
-   },
-   "date": "2026-12-25T08:34:33.000Z",
-   "categories": [],
    "score": 6
   },
   {
@@ -278,7 +252,7 @@
    "categories": [
     "IA"
    ],
-   "score": 5.7
+   "score": 5.2
   },
   {
    "id": "france-inter-sur-l-usage-quotidien-de-l-intelligence-artificielle-l-historien-an",
@@ -299,28 +273,70 @@
    "categories": [
     "IA"
    ],
-   "score": 5.7
+   "score": 5.2
   },
   {
-   "id": "lana-nova-the-unicorn-au-theatre-bo-saint-martin-2027-billets",
-   "title": "Lana Nova - The Unicorn au Théâtre BO Saint-Martin 2027 | billets",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVd3SUVrVDI0TzI3OFQtSzRYbVJpLW1uUHZMUVpfWTgwRnJhOURGZWt1M2syMXFTYnV0VVhoV25EQnVxRzBXcmFqNERmbUJnN0N6U0NzR21BdlhxV0ZMS1JWa3RvSjFfaUZBOGpIRjBSemgyZ0F4T1ZnRDFsYkVBQ3RfUVA0X2l4WC1r?oc=5",
+   "id": "l-essentiel-de-l-ia-du-samedi-26-decembre",
+   "title": "L'essentiel de l'IA du samedi 26 décembre",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzFwRU1oc0pidUNtVVNubkFsWEQwY1M0TFZjUFVFdkRvTlhlaTFuMkhxTnYyQVdTbmhQWWRwR0NyeW5uNzdIX21UTV93b0lxNGZkdzhxMmttckYyN0ljTktrRWN4aXJnOXRoaWhsaXFUeE4xNnFFd1V6OVU2UWZTV3NUNEM5Zw?oc=5",
    "summary": "",
    "sources": [
-    "jds.fr"
+    "Buttondown"
    ],
    "articles": [
     {
-     "source": "jds.fr",
-     "title": "Lana Nova - The Unicorn au Théâtre BO Saint-Martin 2027 | billets",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVd3SUVrVDI0TzI3OFQtSzRYbVJpLW1uUHZMUVpfWTgwRnJhOURGZWt1M2syMXFTYnV0VVhoV25EQnVxRzBXcmFqNERmbUJnN0N6U0NzR21BdlhxV0ZMS1JWa3RvSjFfaUZBOGpIRjBSemgyZ0F4T1ZnRDFsYkVBQ3RfUVA0X2l4WC1r?oc=5"
+     "source": "Buttondown",
+     "title": "L'essentiel de l'IA du samedi 26 décembre",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzFwRU1oc0pidUNtVVNubkFsWEQwY1M0TFZjUFVFdkRvTlhlaTFuMkhxTnYyQVdTbmhQWWRwR0NyeW5uNzdIX21UTV93b0lxNGZkdzhxMmttckYyN0ljTktrRWN4aXJnOXRoaWhsaXFUeE4xNnFFd1V6OVU2UWZTV3NUNEM5Zw?oc=5"
     }
    ],
-   "date": "2026-12-26T01:39:23.000Z",
+   "date": "2026-12-26T20:08:44.000Z",
    "categories": [
-    "Licornes & scale-ups"
+    "IA"
    ],
    "score": 4.9
+  },
+  {
+   "id": "playstation-confirme-que-vos-donnees-peuvent-entrainer-l-ia-de-sony",
+   "title": "PlayStation confirme que vos données peuvent entraîner l'IA de Sony",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONTFEQURUN3hZektWdkpIWXZZSlltTlB4WmRaQXFzYWMwYS05VjJvbnUwOUJfY0tOcDNkSFhPUzZ4LUlEVDJfMGk4VEt5ZndzcUlxSTZxX1pFMW1IekRFQzlOc3VNOGZ3UEFGam5IaWlQMmJIbDVaRlNDNDdaWFdER3hXOTd3T05Jd21lY0NrVmtBTHYzUDNHWmpueHdQZjhiN0drT0p3?oc=5",
+   "summary": "",
+   "sources": [
+    "Pasquale Pillitteri"
+   ],
+   "articles": [
+    {
+     "source": "Pasquale Pillitteri",
+     "title": "PlayStation confirme que vos données peuvent entraîner l'IA de Sony",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONTFEQURUN3hZektWdkpIWXZZSlltTlB4WmRaQXFzYWMwYS05VjJvbnUwOUJfY0tOcDNkSFhPUzZ4LUlEVDJfMGk4VEt5ZndzcUlxSTZxX1pFMW1IekRFQzlOc3VNOGZ3UEFGam5IaWlQMmJIbDVaRlNDNDdaWFdER3hXOTd3T05Jd21lY0NrVmtBTHYzUDNHWmpueHdQZjhiN0drT0p3?oc=5"
+    }
+   ],
+   "date": "2026-12-26T19:10:06.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.8
+  },
+  {
+   "id": "agent-ia-comment-le-comprendre-et-en-creer-un-gratuit",
+   "title": "Agent IA : comment le comprendre et en créer un gratuit",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VQUNyeHlRUzJHS21hOENKSk9VNjloYVR0eTNsamVOSF9rQ2l0a1FvVkpvVTVfQTNjQ0tvamRQSEIzT0VfQlZHVVl3NmFVcjQzOXlzallKZw?oc=5",
+   "summary": "",
+   "sources": [
+    "Innovant"
+   ],
+   "articles": [
+    {
+     "source": "Innovant",
+     "title": "Agent IA : comment le comprendre et en créer un gratuit",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VQUNyeHlRUzJHS21hOENKSk9VNjloYVR0eTNsamVOSF9rQ2l0a1FvVkpvVTVfQTNjQ0tvamRQSEIzT0VfQlZHVVl3NmFVcjQzOXlzallKZw?oc=5"
+    }
+   ],
+   "date": "2026-12-26T16:09:05.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.6
   },
   {
    "id": "bidart-l-intelligence-artificielle-les-fake-news-et-la-manipulation-de-l-opinion",
@@ -341,28 +357,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.7
-  },
-  {
-   "id": "mistral-ai-une-equipe-d-une-dizaine-de-chercheurs-pour-mettre-l-ia-au-service-de",
-   "title": "Mistral AI : une équipe d’une dizaine de chercheurs pour mettre l’IA au service de la physique et des mathématiques",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOFhVcmUzUzBOSlBwVVBDdmU1TWNuQlBtQXluc3dFOHJrYWZyWEwzZE5QQ2p6Qmg3SWFXanZ2U1VaQnllRDk4YTE2d2lxM2dCeWFsRVBaT1lxTy1Kd0xYMUxJdUNJbjQzMENORERUN29ySFEzcXJ0N0tNeEZBd3pUMUdySGVBTGJsQldrWTkzS0lSOGxlVDFETGlscVZRVW9yX2lkT2ZnNlBKWVhISUk4NkVSZC1rZjgtQzJJX1l5ZEtBZnJRdmZIZmQxbEo?oc=5",
-   "summary": "",
-   "sources": [
-    "Revue économique de France"
-   ],
-   "articles": [
-    {
-     "source": "Revue économique de France",
-     "title": "Mistral AI : une équipe d’une dizaine de chercheurs pour mettre l’IA au service de la physique et des mathématiques",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOFhVcmUzUzBOSlBwVVBDdmU1TWNuQlBtQXluc3dFOHJrYWZyWEwzZE5QQ2p6Qmg3SWFXanZ2U1VaQnllRDk4YTE2d2lxM2dCeWFsRVBaT1lxTy1Kd0xYMUxJdUNJbjQzMENORERUN29ySFEzcXJ0N0tNeEZBd3pUMUdySGVBTGJsQldrWTkzS0lSOGxlVDFETGlscVZRVW9yX2lkT2ZnNlBKWVhISUk4NkVSZC1rZjgtQzJJX1l5ZEtBZnJRdmZIZmQxbEo?oc=5"
-    }
-   ],
-   "date": "2026-12-26T12:00:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.7
+   "score": 4.2
   },
   {
    "id": "les-predictions-2027-autour-de-l-intelligence-artificielle-semblent-delirantes-m",
@@ -383,7 +378,28 @@
    "categories": [
     "IA"
    ],
-   "score": 4.7
+   "score": 4.2
+  },
+  {
+   "id": "marques-de-france-lance-un-assistant-ia-dedie-aux-produits-francais",
+   "title": "Marques de France lance un assistant IA dédié aux produits français",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOXprZGlOSlV1aWRXazJsTGlfeUQ0SVJUMmtIU1BXMkdIZ3JQZlVTYTNwLTZYdXJqY1FjYzFQLVFWSkgwT3lqdzBocVIyM3JPdFNsMmh2aTE3RHhBNlE4NENVRXgyUFdEMmVHd0EyYTQ4ZFNpQjYzTDRzNmZVRV81cldNMWRjbWJydmpkTGE5S3ZuUGdJTC1RY01aaDNoVV9HQXpacWVfMUtXMnRRZUd4bkZnZw?oc=5",
+   "summary": "",
+   "sources": [
+    "Presse Agence"
+   ],
+   "articles": [
+    {
+     "source": "Presse Agence",
+     "title": "Marques de France lance un assistant IA dédié aux produits français",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOXprZGlOSlV1aWRXazJsTGlfeUQ0SVJUMmtIU1BXMkdIZ3JQZlVTYTNwLTZYdXJqY1FjYzFQLVFWSkgwT3lqdzBocVIyM3JPdFNsMmh2aTE3RHhBNlE4NENVRXgyUFdEMmVHd0EyYTQ4ZFNpQjYzTDRzNmZVRV81cldNMWRjbWJydmpkTGE5S3ZuUGdJTC1RY01aaDNoVV9HQXpacWVfMUtXMnRRZUd4bkZnZw?oc=5"
+    }
+   ],
+   "date": "2026-12-26T00:00:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.2
   },
   {
    "id": "agentic-ai-quand-l-intelligence-artificielle-passe-a-l-action",
@@ -404,7 +420,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.6
+   "score": 4.1
   },
   {
    "id": "ai-act-apres-le-digital-omnibus-les-dates-a-retenir-pour-les-entreprises-de-2026",
@@ -425,7 +441,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.5
+   "score": 4
   },
   {
    "id": "meta-ai-des-pieces-revelent-que-meta-craignait-pour-le-trafic-des-editeurs",
@@ -443,111 +459,6 @@
     }
    ],
    "date": "2026-12-26T08:57:58.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.5
-  },
-  {
-   "id": "agents-ia-et-si-leur-faiblesse-etait-la-lecture-des-documents",
-   "title": "Agents IA : et si leur faiblesse était la lecture des documents ?",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY09sWWhHVnRyOVJmUm5TZ1hEZWtRMENJUG5JcDZGWFhEWHhlTlJvVzQxWGhyanNiSFU1YnhVRXpra3NSYU90OGEzWVhpQ0tMbXQtWGtwZ1hGRnlSOTJxZkdWcWlYNE9FNUJyMGpWakNPSW9NSjZTT01QT1NsZ1ZmVFdGemZLOUM5c1dVazRJb2RxUWh5b3NEOUdkMUY4YTBvRTlWZkFFbXJlN3VSSC1IZnhXclNJVm9wZVdwTy1iZ1hSQkp1RFBQQkJpT19takFqT2sxTHNOSmV1d28?oc=5",
-   "summary": "",
-   "sources": [
-    "Presse Agence"
-   ],
-   "articles": [
-    {
-     "source": "Presse Agence",
-     "title": "Agents IA : et si leur faiblesse était la lecture des documents ?",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY09sWWhHVnRyOVJmUm5TZ1hEZWtRMENJUG5JcDZGWFhEWHhlTlJvVzQxWGhyanNiSFU1YnhVRXpra3NSYU90OGEzWVhpQ0tMbXQtWGtwZ1hGRnlSOTJxZkdWcWlYNE9FNUJyMGpWakNPSW9NSjZTT01QT1NsZ1ZmVFdGemZLOUM5c1dVazRJb2RxUWh5b3NEOUdkMUY4YTBvRTlWZkFFbXJlN3VSSC1IZnhXclNJVm9wZVdwTy1iZ1hSQkp1RFBQQkJpT19takFqT2sxTHNOSmV1d28?oc=5"
-    }
-   ],
-   "date": "2026-12-26T08:00:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.4
-  },
-  {
-   "id": "mistral-discovery-12-scientifiques-cern-et-cnrs",
-   "title": "Mistral Discovery : 12 scientifiques, CERN et CNRS",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa1NnaTAwc0lZUkRIdFZvTEJFMW16enUzbVI2Y0ZmUmtVSVZLMFpDb2E4UGNyeHZ0RGY3cXdORlpZODFpeHN6dTY3aTM4bl9PZllrV0Ywa0ZsMlRseHgxQW1JOUpUMVJtVkt6OTVKLWlwUmZzdTk4SksyV3MtSE40TDZQY2xXNG5BakltMXJ0VkVjRGRFWlBlRE1CVERRZFcy?oc=5",
-   "summary": "",
-   "sources": [
-    "shattered.io"
-   ],
-   "articles": [
-    {
-     "source": "shattered.io",
-     "title": "Mistral Discovery : 12 scientifiques, CERN et CNRS",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa1NnaTAwc0lZUkRIdFZvTEJFMW16enUzbVI2Y0ZmUmtVSVZLMFpDb2E4UGNyeHZ0RGY3cXdORlpZODFpeHN6dTY3aTM4bl9PZllrV0Ywa0ZsMlRseHgxQW1JOUpUMVJtVkt6OTVKLWlwUmZzdTk4SksyV3MtSE40TDZQY2xXNG5BakltMXJ0VkVjRGRFWlBlRE1CVERRZFcy?oc=5"
-    }
-   ],
-   "date": "2026-12-26T03:40:32.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.1
-  },
-  {
-   "id": "paris-cloudera-booste-son-ecosysteme-pour-l-ia-d-entreprise",
-   "title": "Paris : Cloudera booste son écosystème pour l'IA d'entreprise",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzFvMmVhN20xeE5KNm42eEY3Zzk2VmllUHotQzdHVUJkbXlqZkRLYkFockc4RjF6UWhNNE50ZnIwSDBsb1FvWGZRSUFNa3pWczRNTkN5MmluVWhYQmJWajc2NmdmZ29CSW13MmxhNkdEM3BqeU9kSF84Wl9VamgyM1dGLXdac1N0eHBVeHUwUXlJSlJGVXcxZl9LUUpDNlUzNFE?oc=5",
-   "summary": "",
-   "sources": [
-    "Presse Agence"
-   ],
-   "articles": [
-    {
-     "source": "Presse Agence",
-     "title": "Paris : Cloudera booste son écosystème pour l'IA d'entreprise",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzFvMmVhN20xeE5KNm42eEY3Zzk2VmllUHotQzdHVUJkbXlqZkRLYkFockc4RjF6UWhNNE50ZnIwSDBsb1FvWGZRSUFNa3pWczRNTkN5MmluVWhYQmJWajc2NmdmZ29CSW13MmxhNkdEM3BqeU9kSF84Wl9VamgyM1dGLXdac1N0eHBVeHUwUXlJSlJGVXcxZl9LUUpDNlUzNFE?oc=5"
-    }
-   ],
-   "date": "2026-12-25T15:00:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4
-  },
-  {
-   "id": "la-france-a-des-atouts-pour-l-ia-mais-les-convertir-en-puissance-reste-le-vrai-d",
-   "title": "La France a des atouts pour l’IA — mais les convertir en puissance reste le vrai défi",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWWxVTU4wSFQ2NWhVSEtSbUxBQlFUYXlJRllsVXRobnR6UGFST091RzJZUWI1c1VqRHJVMm52aTc5Z3BjUFBoODdGZGV6RWRocWloak9zQTN0Zi0tMFpuYldyRFBxaFFKbTFnWWtKTVlYSXNueXI1amh0Zi1McjZEcTNEZHBVbkkxSnlELVUzNDd2N2M?oc=5",
-   "summary": "",
-   "sources": [
-    "EchoTechno.fr"
-   ],
-   "articles": [
-    {
-     "source": "EchoTechno.fr",
-     "title": "La France a des atouts pour l’IA — mais les convertir en puissance reste le vrai défi",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWWxVTU4wSFQ2NWhVSEtSbUxBQlFUYXlJRllsVXRobnR6UGFST091RzJZUWI1c1VqRHJVMm52aTc5Z3BjUFBoODdGZGV6RWRocWloak9zQTN0Zi0tMFpuYldyRFBxaFFKbTFnWWtKTVlYSXNueXI1amh0Zi1McjZEcTNEZHBVbkkxSnlELVUzNDd2N2M?oc=5"
-    }
-   ],
-   "date": "2026-12-25T06:25:56.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4
-  },
-  {
-   "id": "ai-fluency-for-nonprofits-en-francais-le-cours-pour-associations",
-   "title": "AI Fluency for nonprofits en français, le cours pour associations",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSXowa3JKeF9tT0lwRElSVjFrY1JTNnUxaG90Sm8wMjNNTjBndmVzUEoyRDZaQ2hpN2RNQWtzZndBQjBTSkJxXzExQk5MR2VHc0U1SWh5Y3MtdTRDZjllYko3QWI0Yjg4VlBadG1pUGZXOVBRSGIwS0ppczZ0ZGJTTm5zNHVWT2sxeVlzZTdDMU9BOEU?oc=5",
-   "summary": "",
-   "sources": [
-    "Pasquale Pillitteri"
-   ],
-   "articles": [
-    {
-     "source": "Pasquale Pillitteri",
-     "title": "AI Fluency for nonprofits en français, le cours pour associations",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSXowa3JKeF9tT0lwRElSVjFrY1JTNnUxaG90Sm8wMjNNTjBndmVzUEoyRDZaQ2hpN2RNQWtzZndBQjBTSkJxXzExQk5MR2VHc0U1SWh5Y3MtdTRDZjllYko3QWI0Yjg4VlBadG1pUGZXOVBRSGIwS0ppczZ0ZGJTTm5zNHVWT2sxeVlzZTdDMU9BOEU?oc=5"
-    }
-   ],
-   "date": "2026-12-25T08:46:47.000Z",
    "categories": [
     "IA"
    ],
@@ -575,6 +486,69 @@
    "score": 4
   },
   {
+   "id": "agents-ia-et-si-leur-faiblesse-etait-la-lecture-des-documents",
+   "title": "Agents IA : et si leur faiblesse était la lecture des documents ?",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY09sWWhHVnRyOVJmUm5TZ1hEZWtRMENJUG5JcDZGWFhEWHhlTlJvVzQxWGhyanNiSFU1YnhVRXpra3NSYU90OGEzWVhpQ0tMbXQtWGtwZ1hGRnlSOTJxZkdWcWlYNE9FNUJyMGpWakNPSW9NSjZTT01QT1NsZ1ZmVFdGemZLOUM5c1dVazRJb2RxUWh5b3NEOUdkMUY4YTBvRTlWZkFFbXJlN3VSSC1IZnhXclNJVm9wZVdwTy1iZ1hSQkp1RFBQQkJpT19takFqT2sxTHNOSmV1d28?oc=5",
+   "summary": "",
+   "sources": [
+    "Presse Agence"
+   ],
+   "articles": [
+    {
+     "source": "Presse Agence",
+     "title": "Agents IA : et si leur faiblesse était la lecture des documents ?",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY09sWWhHVnRyOVJmUm5TZ1hEZWtRMENJUG5JcDZGWFhEWHhlTlJvVzQxWGhyanNiSFU1YnhVRXpra3NSYU90OGEzWVhpQ0tMbXQtWGtwZ1hGRnlSOTJxZkdWcWlYNE9FNUJyMGpWakNPSW9NSjZTT01QT1NsZ1ZmVFdGemZLOUM5c1dVazRJb2RxUWh5b3NEOUdkMUY4YTBvRTlWZkFFbXJlN3VSSC1IZnhXclNJVm9wZVdwTy1iZ1hSQkp1RFBQQkJpT19takFqT2sxTHNOSmV1d28?oc=5"
+    }
+   ],
+   "date": "2026-12-26T08:00:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.9
+  },
+  {
+   "id": "economie-et-marche-de-l-ia",
+   "title": "Économie et marché de l'IA",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkUjJXNWpZMGsxZXFhS1JzYzk2dnR3T2hsUzFBUVphb1FRbVhyLVBQUTAxZUc3eWkyZFZjVFJ2RFJtcDN2c3l4dlNEX21DLVZLRTNOcEVVMHNIbXZHRGdVZkdPbw?oc=5",
+   "summary": "",
+   "sources": [
+    "ActuIA"
+   ],
+   "articles": [
+    {
+     "source": "ActuIA",
+     "title": "Économie et marché de l'IA",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkUjJXNWpZMGsxZXFhS1JzYzk2dnR3T2hsUzFBUVphb1FRbVhyLVBQUTAxZUc3eWkyZFZjVFJ2RFJtcDN2c3l4dlNEX21DLVZLRTNOcEVVMHNIbXZHRGdVZkdPbw?oc=5"
+    }
+   ],
+   "date": "2026-12-26T05:17:43.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.7
+  },
+  {
+   "id": "mistral-discovery-12-scientifiques-cern-et-cnrs",
+   "title": "Mistral Discovery : 12 scientifiques, CERN et CNRS",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa1NnaTAwc0lZUkRIdFZvTEJFMW16enUzbVI2Y0ZmUmtVSVZLMFpDb2E4UGNyeHZ0RGY3cXdORlpZODFpeHN6dTY3aTM4bl9PZllrV0Ywa0ZsMlRseHgxQW1JOUpUMVJtVkt6OTVKLWlwUmZzdTk4SksyV3MtSE40TDZQY2xXNG5BakltMXJ0VkVjRGRFWlBlRE1CVERRZFcy?oc=5",
+   "summary": "",
+   "sources": [
+    "shattered.io"
+   ],
+   "articles": [
+    {
+     "source": "shattered.io",
+     "title": "Mistral Discovery : 12 scientifiques, CERN et CNRS",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa1NnaTAwc0lZUkRIdFZvTEJFMW16enUzbVI2Y0ZmUmtVSVZLMFpDb2E4UGNyeHZ0RGY3cXdORlpZODFpeHN6dTY3aTM4bl9PZllrV0Ywa0ZsMlRseHgxQW1JOUpUMVJtVkt6OTVKLWlwUmZzdTk4SksyV3MtSE40TDZQY2xXNG5BakltMXJ0VkVjRGRFWlBlRE1CVERRZFcy?oc=5"
+    }
+   ],
+   "date": "2026-12-26T03:40:32.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.6
+  },
+  {
    "id": "chapsvision-lance-une-campagne-de-recrutement-de-7-profils-it-et-finance-a-casab",
    "title": "ChapsVision lance une campagne de recrutement de 7 profils IT et finance à Casablanca",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaURGZkRGYjhySEg5QnlSdjZyQlU1UklDMk5FS2xRSE1zcEpOMkZDNUdFZnEwYk1IQnN2MXJzSzlKbjFEZ0hwSnY5ZXhXZzVCMkd1VGJkZnNRdDAzR0VlcWRTTldGYnNhSmkyVE0tOGozU2ZvMDNMMVNHZFhUS1VZTGN0Z2NfdXRId2JUVlQzX0lsS1BFZy15UThUdGZGUk5xLVVnUGZJRUhUMGM2RTd5TzJxTFV6UkJs?oc=5",
@@ -593,7 +567,7 @@
    "categories": [
     "Talents & nominations"
    ],
-   "score": 3.9
+   "score": 3.4
   },
   {
    "id": "les-grands-modeles-de-langage-fantasment-sur-le-fait-de-faire-du-mal-aux-concept",
@@ -614,7 +588,7 @@
    "categories": [
     "IA"
    ],
-   "score": 3.9
+   "score": 3.4
   },
   {
    "id": "douceur-et-mistral",
@@ -632,48 +606,6 @@
     }
    ],
    "date": "2026-12-25T16:11:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.1
-  },
-  {
-   "id": "tovix-ai-un-premier-produit-lance-en-mars-et-des-revenus",
-   "title": "Tovix AI : un premier produit lancé en mars et des revenus",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0JSN1pQX0JDV2hWWFNFNENfUzBVZEVlWk1GbXZXWm1WaVBnbnY5QlJUMHB3SEhEMGxQM3VhYlJYdEM3ektKS1ViMDlyc0owcWU0TE8ya1VDcnZnT1c4cGZmbnNsRXdDdjJhencxNzhFV0VFaXljX2liN29lSTdSYXhzWlQ5WEZ4dXZnNm0wdlg?oc=5",
-   "summary": "",
-   "sources": [
-    "Brief IA"
-   ],
-   "articles": [
-    {
-     "source": "Brief IA",
-     "title": "Tovix AI : un premier produit lancé en mars et des revenus",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0JSN1pQX0JDV2hWWFNFNENfUzBVZEVlWk1GbXZXWm1WaVBnbnY5QlJUMHB3SEhEMGxQM3VhYlJYdEM3ektKS1ViMDlyc0owcWU0TE8ya1VDcnZnT1c4cGZmbnNsRXdDdjJhencxNzhFV0VFaXljX2liN29lSTdSYXhzWlQ5WEZ4dXZnNm0wdlg?oc=5"
-    }
-   ],
-   "date": "2026-12-25T11:09:05.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3
-  },
-  {
-   "id": "google-for-startups-accelerator-15-startups-ia-diplomees",
-   "title": "Google for Startups Accelerator : 15 startups IA diplômées",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUnJSWVVULWhXQmVOcUxiUnMzTmlXMDZSUFJMblZzOHBXQ0M0UHRQOHd6VE5IZXl2YVQ5eVB4VnZ2WHg3LVh3ZzhKLUw4MDVZUDNhdnplMVI1RzhjN2RnTHRVS0lGYWQzWU12ZU9nNDNqMGlwbnlXVWlBZFZLLTJQRFpHajgtYjAwTFdSbEY4OEZweENLalhuUDVwRnJqcm56MVhubG5B?oc=5",
-   "summary": "",
-   "sources": [
-    "Socialnetlink"
-   ],
-   "articles": [
-    {
-     "source": "Socialnetlink",
-     "title": "Google for Startups Accelerator : 15 startups IA diplômées",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUnJSWVVULWhXQmVOcUxiUnMzTmlXMDZSUFJMblZzOHBXQ0M0UHRQOHd6VE5IZXl2YVQ5eVB4VnZ2WHg3LVh3ZzhKLUw4MDVZUDNhdnplMVI1RzhjN2RnTHRVS0lGYWQzWU12ZU9nNDNqMGlwbnlXVWlBZFZLLTJQRFpHajgtYjAwTFdSbEY4OEZweENLalhuUDVwRnJqcm56MVhubG5B?oc=5"
-    }
-   ],
-   "date": "2026-12-25T04:32:27.000Z",
    "categories": [
     "IA"
    ],
@@ -743,23 +675,24 @@
    "score": 3
   },
   {
-   "id": "la-justice-neerlandaise-interdit-a-meta-de-vendre-ses-lunettes-connectees",
-   "title": "La justice néerlandaise interdit à META de vendre ses lunettes connectées",
-   "url": "https://www.frenchweb.fr/breaking-news/la-justice-neerlandaise-interdit-a-meta-de-vendre-ses-lunettes-connectees/27ca1cef-bdc2-4826-99f3-157ee010c25d?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "summary": "La justice néerlandaise interdit à META de vendre ses lunettes connectées",
-   "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
+   "id": "rodolphe-steffan-met-en-avant-une-ia-sans-monopole-au-benefice-de-nvidia",
+   "title": "Rodolphe Steffan met en avant une IA sans monopole au bénéfice de NVIDIA",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT1FkclBmR1cxZVF6YVVUdjRPU2UwLXZ4VjZSLUluUjVQZVlYajBzV21nbllucDFMcmVqZnk1VDVPREItbzFmbzRETkdlSjVzaDNIUlFaR0UtN1dWdkVUaV9YZ181UWhiOHJDRnEyZkNVNGtSOVZIYW8yelNvZU9kNGJUMjhQX1dhbnQzbA?oc=5",
+   "summary": "",
    "sources": [
-    "FrenchWeb"
+    "Traders Union"
    ],
    "articles": [
     {
-     "source": "FrenchWeb",
-     "title": "La justice néerlandaise interdit à META de vendre ses lunettes connectées",
-     "url": "https://www.frenchweb.fr/breaking-news/la-justice-neerlandaise-interdit-a-meta-de-vendre-ses-lunettes-connectees/27ca1cef-bdc2-4826-99f3-157ee010c25d?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
+     "source": "Traders Union",
+     "title": "Rodolphe Steffan met en avant une IA sans monopole au bénéfice de NVIDIA",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT1FkclBmR1cxZVF6YVVUdjRPU2UwLXZ4VjZSLUluUjVQZVlYajBzV21nbllucDFMcmVqZnk1VDVPREItbzFmbzRETkdlSjVzaDNIUlFaR0UtN1dWdkVUaV9YZ181UWhiOHJDRnEyZkNVNGtSOVZIYW8yelNvZU9kNGJUMjhQX1dhbnQzbA?oc=5"
     }
    ],
-   "date": "2026-12-25T07:30:18.000Z",
-   "categories": [],
+   "date": "2026-12-25T18:24:39.000Z",
+   "categories": [
+    "IA"
+   ],
    "score": 3
   }
  ]
