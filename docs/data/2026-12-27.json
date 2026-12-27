@@ -1,0 +1,590 @@
+{
+ "date": "2026-12-27",
+ "generatedAt": "2026-12-27T15:31:31.954Z",
+ "windowHours": 36,
+ "counts": {
+  "articles": 21,
+  "raw": 46,
+  "media": 27
+ },
+ "scope": "fr",
+ "lang": "fr",
+ "sources": [
+  {
+   "source": "BFM Tech",
+   "ok": true,
+   "items": 30
+  },
+  {
+   "source": "EU-Startups (France)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "source": "FrenchWeb",
+   "ok": true,
+   "items": 30
+  },
+  {
+   "source": "Google News · \"French Tech\"",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "source": "Google News · Bpifrance startup",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "source": "Google News · licorne française",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "source": "Google News · Mistral AI",
+   "ok": true,
+   "items": 37
+  },
+  {
+   "source": "Google News · startup française levée de fonds",
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "source": "Google News · Station F",
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "source": "Journal du Net",
+   "ok": true,
+   "items": 60
+  },
+  {
+   "source": "L'Usine Digitale",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "source": "Les Echos (start-up)",
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "source": "Maddyness",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "source": "Siècle Digital",
+   "ok": true,
+   "items": 20
+  },
+  {
+   "source": "Sifted",
+   "ok": true,
+   "items": 24
+  },
+  {
+   "source": "TechCrunch (France)",
+   "ok": true,
+   "items": 20
+  }
+ ],
+ "items": [
+  {
+   "id": "incident-mistral-ai-sur-vibe-donnees-potentiellement-exposees-dans-des-sandboxes",
+   "title": "Incident Mistral AI sur Vibe : données potentiellement exposées dans des sandboxes, que vérifier",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORG5CRk43d1hZZlNMV2t0ZHltRTRwWklsb2hocTN3Z2xfZUFRTFZVdE0xMGlZWnZyZ1EzdHBXeHB3UTdGWEI4T0xRcHVZTk9IQ1RyQ2ZRdVgxWmJYdTAwQVRXTkNXWWVDcUFmRFg4ejZDdmtHR0FUNnBlcHJsa2w0VU1FNXBzdXlzU0F6NnZieGd5VkdCV1BUa0k3VQ?oc=5",
+   "summary": "",
+   "sources": [
+    "dpo partage",
+    "iPhonote",
+    "Tinynews",
+    "Le Nouvelliste Maroc",
+    "InfoMagazine Maroc",
+    "NeoTeo"
+   ],
+   "articles": [
+    {
+     "source": "dpo partage",
+     "title": "Incident Mistral AI sur Vibe : données potentiellement exposées dans des sandboxes, que vérifier",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORG5CRk43d1hZZlNMV2t0ZHltRTRwWklsb2hocTN3Z2xfZUFRTFZVdE0xMGlZWnZyZ1EzdHBXeHB3UTdGWEI4T0xRcHVZTk9IQ1RyQ2ZRdVgxWmJYdTAwQVRXTkNXWWVDcUFmRFg4ejZDdmtHR0FUNnBlcHJsa2w0VU1FNXBzdXlzU0F6NnZieGd5VkdCV1BUa0k3VQ?oc=5"
+    },
+    {
+     "source": "iPhonote",
+     "title": "Mistral AI : intrusion dans Vibe, les bons réflexes",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJQjYwRjNlbUhFYU5qWDZSdVE1QmlzS0hsOGpoUnF6NWo1VS1Cel9McjJxU3Fyal9KTW9ZejY3V3JTUGpKeUluQWhYdm1Ca085eTY1amw5S2NTLUs4ZlYxVGlKWXB6WVlScm9CcXZBaWloNlk4QW95cThB?oc=5"
+    },
+    {
+     "source": "Tinynews",
+     "title": "Mistral Vibe : ce que l’on sait de l’incident de sécurité",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MUV9zT3lULXY0TDRVQzBqam1PVGRRT0tuS0swMUd0ajFBcUgzTHBKQnY1VmhqUkpub3JxbHEtQ2ZjTEpEa0lOYm9ITXVsOHcwYU5ib0VKd1ZRbXI0R1RHTURfY08yNzNiOWp3ZzB4LWdWbUE?oc=5"
+    },
+    {
+     "source": "Le Nouvelliste Maroc",
+     "title": "Mistral AI confronté à un nouvel incident de cybersécurité",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DUDR3UHU4dE4wMjl0MkNMVWI5eTBBbTNMcVA3cEd1eGVJc2JTMjI3c1BFTDh1Y1BBNWtFM18waE5ESEtBU0NiVEdqbzBGVHNHLXNhcS1xTjdWRE5Td3pUUnUzdw?oc=5"
+    },
+    {
+     "source": "InfoMagazine Maroc",
+     "title": "Mistral AI confronté à une intrusion dans ses infrastructures Vibe",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSkp4a3J3NGRBbGthRWlTaWY0TXZGTXZXa1NVNmwyTUtQVkotVDdiUEJBdURBbS1xSDlaQlBtc2Zpb2s1ZEhyOEp6QjJGY081RWVtY3RpUV9CS2tSamJVQlcyX0pTY2ZaYVVhQWJfV2M5WmVnUzJ6M1MwZXhacmF1T3BZWkVyaktlZGhqYl9mLW80S1l6OXdVaTRMQVhNWVNlc2ZVSnVjRFl3RzNnaHpEd3JNZlA3dUVMVHJUOQ?oc=5"
+    },
+    {
+     "source": "NeoTeo",
+     "title": "Benchmark de code Mistral Vibe : résultats détaillés",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcWh4WXQ5UHp4MGx1VTg0a2ZVRHVvRW05WklKbk9jOVBMdnVjRTM5NjNVc1dObGNiTDM1cXl2RU1EY1pKYWdtcUNyOEp2STRqdDZKTS1LbEpwTjY4cVRoQ04weXRDTlZHempsZFBtQ2JZSUFCbVFPVXpUX3pRMmlYeDhheURBbXRKcEVwQkJCMjZvbXlLRWtzUFVpVS1sdw?oc=5"
+    }
+   ],
+   "date": "2026-12-27T05:22:32.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 20
+  },
+  {
+   "id": "cyberattaque-chez-mistral-ai-le-geant-francais-de-l-intelligence-artificielle-al",
+   "title": "Cyberattaque chez Mistral AI : le géant français de l’intelligence artificielle alerte ses utilisateurs",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdFhIYnVWc05CdFBHcEJqbTJoek82Ulp1TjF1dS1BUTRSNWl6NFRMWU5wdTNtbzRQSzdjbzR6VC1kOG5neUpLaTJ1MV84Und3dFZpLXU0SUoxRDF6bllwTzhmSld6eVZ2dG9oRG5sNGpXdFYzby1JVVc2OFZ2RTh6ZnNETDY0azBGRUREYW8wYzR2NG9XNDlob3JOUGk?oc=5",
+   "summary": "",
+   "sources": [
+    "French Breaches",
+    "InfoMaroc"
+   ],
+   "articles": [
+    {
+     "source": "French Breaches",
+     "title": "Cyberattaque chez Mistral AI : le géant français de l’intelligence artificielle alerte ses utilisateurs",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdFhIYnVWc05CdFBHcEJqbTJoek82Ulp1TjF1dS1BUTRSNWl6NFRMWU5wdTNtbzRQSzdjbzR6VC1kOG5neUpLaTJ1MV84Und3dFZpLXU0SUoxRDF6bllwTzhmSld6eVZ2dG9oRG5sNGpXdFYzby1JVVc2OFZ2RTh6ZnNETDY0azBGRUREYW8wYzR2NG9XNDlob3JOUGk?oc=5"
+    },
+    {
+     "source": "InfoMaroc",
+     "title": "Une cyberattaque touche les utilisateurs de Mistral AI",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMkdxajRRcW14b1ZOTzRXZkNOY21lYjc3WFpqcllRN1RzUjJPVFlCbjlUVTlWaTl4REw0RHNtV18yU2ZrdlA5eEZHaEtUNmlhaHRNMWxpbFVzQVJwaFpSNURsS0I3V2pCWjVFbkl4U0lWSGRMYkdxOXhPbG9HR2JHRFVtdG5oTXkw?oc=5"
+    }
+   ],
+   "date": "2026-12-27T12:10:52.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 9
+  },
+  {
+   "id": "le-patron-de-mistral-tacle-anthropic-claude-publie-222-notes-de-cryptographie-d-",
+   "title": "Le patron de Mistral tacle Anthropic, Claude publie 222 notes de cryptographie d'un coup et des agents d'OpenAI se prennent pour des poètes : on vous raconte la semaine Cyberguerre",
+   "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPZFNQNnoyQXRuc0VUOXZ0b2tKS3JPMndkUVNlOFp3Ny1IY3FFQjcxRkdnUnlZY3lrQWlGTWZ6SUlKLUZvM0p2cERhWEdyQnhwNUVleUxzTnRkU1lLTmJXbFlvS0NQbG82Ny1peHV4YlR0RDZsQnZ4NlZkR2FaWHkwSFNfd0lPWkJialRaaDYwOEZkQ0V2dnNzOFR1WVJLeWd2UGJBcTVkcE5ZaENINlR2SFVFcjBXMEtSU1RqbmYtdFdUV3JSUTJQQ1pNWkl5bm4zalBIQXl0M1V3RHJ3QmpRX3Z3OHNHekVPdjBJNFFMSFZ6cW04LTR0TVlZMFg1dkM2c3huOUhwcW53T1Fvc0p6UExkQ1pSVDFxZFZja0pVZDNjRlNpaDRPX1UwckU5eTJIemxiNFhJY1NQUEw4dGl0OEo1Ny1tMFdL?oc=5",
+   "summary": "",
+   "sources": [
+    "Numerama",
+    "TradingView"
+   ],
+   "articles": [
+    {
+     "source": "Numerama",
+     "title": "Le patron de Mistral tacle Anthropic, Claude publie 222 notes de cryptographie d'un coup et des agents d'OpenAI se prennent pour des poètes : on vous raconte la semaine Cyberguerre",
+     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPZFNQNnoyQXRuc0VUOXZ0b2tKS3JPMndkUVNlOFp3Ny1IY3FFQjcxRkdnUnlZY3lrQWlGTWZ6SUlKLUZvM0p2cERhWEdyQnhwNUVleUxzTnRkU1lLTmJXbFlvS0NQbG82Ny1peHV4YlR0RDZsQnZ4NlZkR2FaWHkwSFNfd0lPWkJialRaaDYwOEZkQ0V2dnNzOFR1WVJLeWd2UGJBcTVkcE5ZaENINlR2SFVFcjBXMEtSU1RqbmYtdFdUV3JSUTJQQ1pNWkl5bm4zalBIQXl0M1V3RHJ3QmpRX3Z3OHNHekVPdjBJNFFMSFZ6cW04LTR0TVlZMFg1dkM2c3huOUhwcW53T1Fvc0p6UExkQ1pSVDFxZFZja0pVZDNjRlNpaDRPX1UwckU5eTJIemxiNFhJY1NQUEw4dGl0OEo1Ny1tMFdL?oc=5"
+    },
+    {
+     "source": "TradingView",
+     "title": "Nvidia veut concurrencer ses propres clients, OpenAI et Anthropic",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qcUt5azlUN2lfVjJ0SDNTT2tiWC1CYy1pNmQ0U3pMWmFhTFQ2a1BibkVhS09EYXJfZFNnRW1HeWVJeE9uRkMtdjFscU4yZnJ6U3JmVG54QkNWRlZDTnVzSTFHZ0NjRjlzZnNUaA?oc=5"
+    }
+   ],
+   "date": "2026-12-27T09:30:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 7.6
+  },
+  {
+   "id": "en-2026-l-europe-a-gagne-57-nouvelles-licornes-dont-4-sont-francaises",
+   "title": "En 2026, l'Europe a gagné 57 nouvelles licornes, dont 4 sont françaises",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT19LLVhFNWZFMVRFSm1GdnpMRTdhc0c1dXJrbDZ4bGVSNkNvcXJlUFFxTUgxcHFObE42TmZFVUZwb1BubTFsd005azQxbElPVlJJdEV5VGJ1RXhYa3NEazhfLU1SZUo0eERzUU9jS3I3YjZEYWI1Nnlvd1lsOW9UWVB6TktyLWZaWGlHYnhndEF5Y0FCbGY2YmdzblFkUnJ5d0dMSE1CcU5iRmllMEowaw?oc=5",
+   "summary": "",
+   "sources": [
+    "Clubic.com"
+   ],
+   "articles": [
+    {
+     "source": "Clubic.com",
+     "title": "En 2026, l'Europe a gagné 57 nouvelles licornes, dont 4 sont françaises",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT19LLVhFNWZFMVRFSm1GdnpMRTdhc0c1dXJrbDZ4bGVSNkNvcXJlUFFxTUgxcHFObE42TmZFVUZwb1BubTFsd005azQxbElPVlJJdEV5VGJ1RXhYa3NEazhfLU1SZUo0eERzUU9jS3I3YjZEYWI1Nnlvd1lsOW9UWVB6TktyLWZaWGlHYnhndEF5Y0FCbGY2YmdzblFkUnJ5d0dMSE1CcU5iRmllMEowaw?oc=5"
+    }
+   ],
+   "date": "2026-12-27T13:36:00.000Z",
+   "categories": [
+    "Licornes & scale-ups"
+   ],
+   "score": 6.8
+  },
+  {
+   "id": "une-enigme-mathematique-vacille-spacex-recupere-le-booster-du-starship-mistral-m",
+   "title": "Une énigme mathématique vacille, SpaceX récupère le booster du Starship, Mistral met ses IA au service des chercheurs – le récap’ sciences de la semaine",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPWmtMT2drMU5qaUZULWZiazA1S2tHeU4zbjZrYkJMenlvQ2JKemYxUVRfSzN6OFZGOXZqNE1IWWF0UTBGdWNDM0RSSHoyZ29vSFdRaC05bkRZWGplQmxHV1dBalJoTnVqRnNwNGV1aFUwUTFKQUlreVdmZkVRTUItTVNySm90SWJZd1J1QzVueWE5eVo1cERsVW81V25BaDhVUjl1UlAyWXg1bWFzVXlIUnJzVWRtZGtYc1o4QjUwQjk0dm8xNHRzemEtdTQwYjB4ZnZTTmRfMHFTWlBtaHpJME1LbWdJTHNIeVRQUXVqTVJUV1VaOThYVXhPLUNPWTlsTjlSXzdHZjZ2czNTLVl0YW93bnBqTXZCVFoxUUN4dw?oc=5",
+   "summary": "",
+   "sources": [
+    "Numerama",
+    "Dosya Haber"
+   ],
+   "articles": [
+    {
+     "source": "Numerama",
+     "title": "Une énigme mathématique vacille, SpaceX récupère le booster du Starship, Mistral met ses IA au service des chercheurs – le récap’ sciences de la semaine",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPWmtMT2drMU5qaUZULWZiazA1S2tHeU4zbjZrYkJMenlvQ2JKemYxUVRfSzN6OFZGOXZqNE1IWWF0UTBGdWNDM0RSSHoyZ29vSFdRaC05bkRZWGplQmxHV1dBalJoTnVqRnNwNGV1aFUwUTFKQUlreVdmZkVRTUItTVNySm90SWJZd1J1QzVueWE5eVo1cERsVW81V25BaDhVUjl1UlAyWXg1bWFzVXlIUnJzVWRtZGtYc1o4QjUwQjk0dm8xNHRzemEtdTQwYjB4ZnZTTmRfMHFTWlBtaHpJME1LbWdJTHNIeVRQUXVqTVJUV1VaOThYVXhPLUNPWTlsTjlSXzdHZjZ2czNTLVl0YW93bnBqTXZCVFoxUUN4dw?oc=5"
+    },
+    {
+     "source": "Dosya Haber",
+     "title": "IA, Starship et Mistral : les avancées scientifiques de la semaine",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZWhvZVl6S0p3a1RocFEtb3QwcllBLUd1amRyUWdvSDN3Y01pUUJZM3FRUmdtSEF0SzRRVXRZd2cxUFpzNUxQc2k5bTZqSXNBUHpFZm9LV2NYdDczREdnQVMxMkU5WXoyWXFtTXpEbmFHcDhQX1F4c1c2dU8tY29hQU9iV1JfZFl5a0xfVjRYQi1MREplVW55VDI4dzVwQUdzQ0YtOUNPdEg3Zw?oc=5"
+    }
+   ],
+   "date": "2026-12-26T17:05:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 6.4
+  },
+  {
+   "id": "la-start-up-polynesienne-tickee-de-thibaut-desemberg-leve-pres-de-2-millions-d-e",
+   "title": "La start-up polynésienne Tickee de Thibaut Desemberg lève près de 2 millions d'euros en deux ans et accélère son développement à l'international",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPVlF3MU0xR0wxWjdJZjVZdWs2RzVhaTEtX2RNaUgxOVhUNHdNSmg0WEdkenFvTUZwbXRtQVhqMlVySk5BejFaMTRSaGt3eURCaEx6cVZIUDZObFdaal8tQkRLZk9Ncm9CeWFhRkRoc3NlYVhwSEh1MXFGLWFudWIzRXlxSVpWLWtoQWpSaWt4OXd0TkNhMU1HRHFpb0xNV0ZVcFo1T1NSMm5laUZHZmpCNzdGREtaMFFCdWZ2b1lVVEVHb1Z1THpNbkt2QWt6eUZxWTNHbTg2ZTZ1a05RdDZNY2NwSjYweU1SUDlTTG5KamVocFpFNkdZNDBxeGtMVk5GOEhRVGhjVjhpZVNIZ2pOVExtQzdnTWZSLUE?oc=5",
+   "summary": "",
+   "sources": [
+    "Outremers360"
+   ],
+   "articles": [
+    {
+     "source": "Outremers360",
+     "title": "La start-up polynésienne Tickee de Thibaut Desemberg lève près de 2 millions d'euros en deux ans et accélère son développement à l'international",
+     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPVlF3MU0xR0wxWjdJZjVZdWs2RzVhaTEtX2RNaUgxOVhUNHdNSmg0WEdkenFvTUZwbXRtQVhqMlVySk5BejFaMTRSaGt3eURCaEx6cVZIUDZObFdaal8tQkRLZk9Ncm9CeWFhRkRoc3NlYVhwSEh1MXFGLWFudWIzRXlxSVpWLWtoQWpSaWt4OXd0TkNhMU1HRHFpb0xNV0ZVcFo1T1NSMm5laUZHZmpCNzdGREtaMFFCdWZ2b1lVVEVHb1Z1THpNbkt2QWt6eUZxWTNHbTg2ZTZ1a05RdDZNY2NwSjYweU1SUDlTTG5KamVocFpFNkdZNDBxeGtMVk5GOEhRVGhjVjhpZVNIZ2pOVExtQzdnTWZSLUE?oc=5"
+    }
+   ],
+   "date": "2026-12-26T09:18:33.000Z",
+   "categories": [
+    "Levées de fonds"
+   ],
+   "score": 5
+  },
+  {
+   "id": "mistral-5-nano-en-local-quel-pc-et-combien-de-ram",
+   "title": "Mistral 5 Nano en local : quel PC et combien de RAM ?",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0N2xRaUc4MURodmg0eVV0ZXZKdDVEUnNhNm1wQ0IzdG1iTklpdXFpaGpIR20yVkZqRlhmZEdHektsRE9ld3hoTm1mclVEcHU3R0QzYjBHUzAyUllBeThhZmpHNmVCWWpaYnkxZW1memg?oc=5",
+   "summary": "",
+   "sources": [
+    "HardwareCooking"
+   ],
+   "articles": [
+    {
+     "source": "HardwareCooking",
+     "title": "Mistral 5 Nano en local : quel PC et combien de RAM ?",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0N2xRaUc4MURodmg0eVV0ZXZKdDVEUnNhNm1wQ0IzdG1iTklpdXFpaGpIR20yVkZqRlhmZEdHektsRE9ld3hoTm1mclVEcHU3R0QzYjBHUzAyUllBeThhZmpHNmVCWWpaYnkxZW1memg?oc=5"
+    }
+   ],
+   "date": "2026-12-27T14:44:42.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.9
+  },
+  {
+   "id": "les-predictions-2027-autour-de-l-intelligence-artificielle-semblent-delirantes-m",
+   "title": "Les prédictions 2027 autour de l’intelligence artificielle semblent délirantes, mais il faut les prendre très au sérieux",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUmhQbnVRTkFRTzNrYnVRMENkMDNiZEhIdnVObUk5MHFqamIxalNXWGo4UVY3TGI5SGdib25sWGlSU1FtU0hfMVM0bmpVN2J5NVpBVW91ZUUtLWxmNUhBblhiaU5veVZ3RnlyRWhaQVFZb05pdVFjOUpWZU80eGdMTHZhOF93RDd5WXJwVTZFSVd5cjFOMVZzakI0eHNDTkduQ3NyUl9oNWN3em9nRFZUOXhScHFBMmVxZlFSYzB5RUlHenpxNk54ZW9jRU1sUVJVVktmQm1yc2JSVmFIVzNNR3F0QV83eEExUDUzMlV5R1lwN3hUOF9HWWhNbmVjajZQelM3ag?oc=5",
+   "summary": "",
+   "sources": [
+    "Le Temps"
+   ],
+   "articles": [
+    {
+     "source": "Le Temps",
+     "title": "Les prédictions 2027 autour de l’intelligence artificielle semblent délirantes, mais il faut les prendre très au sérieux",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUmhQbnVRTkFRTzNrYnVRMENkMDNiZEhIdnVObUk5MHFqamIxalNXWGo4UVY3TGI5SGdib25sWGlSU1FtU0hfMVM0bmpVN2J5NVpBVW91ZUUtLWxmNUhBblhiaU5veVZ3RnlyRWhaQVFZb05pdVFjOUpWZU80eGdMTHZhOF93RDd5WXJwVTZFSVd5cjFOMVZzakI0eHNDTkduQ3NyUl9oNWN3em9nRFZUOXhScHFBMmVxZlFSYzB5RUlHenpxNk54ZW9jRU1sUVJVVktmQm1yc2JSVmFIVzNNR3F0QV83eEExUDUzMlV5R1lwN3hUOF9HWWhNbmVjajZQelM3ag?oc=5"
+    }
+   ],
+   "date": "2026-12-27T14:21:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.9
+  },
+  {
+   "id": "vesence-veut-10-cabines-de-plus-pour-les-echanges-avec-l-ia",
+   "title": "Vesence veut 10 cabines de plus pour les échanges avec l’IA",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTUd1dVA4WVdGVWUzQ3RibzZnMktjU2FUYnZzdVYyZXdWMlV5RThSN2N3cE1LRVR4UTVIZXljTjJjUlBmemlsRjZuVjRNazFnb1BrMXFFSEVrY3ZBUkY4NmdwN0l1c2d6LV9RTklNV05tSE9NLXV2bXNQaDNnU1FuWjlzbW11cnBuV2NfMDJ6eFdqdWdQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Brief IA"
+   ],
+   "articles": [
+    {
+     "source": "Brief IA",
+     "title": "Vesence veut 10 cabines de plus pour les échanges avec l’IA",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTUd1dVA4WVdGVWUzQ3RibzZnMktjU2FUYnZzdVYyZXdWMlV5RThSN2N3cE1LRVR4UTVIZXljTjJjUlBmemlsRjZuVjRNazFnb1BrMXFFSEVrY3ZBUkY4NmdwN0l1c2d6LV9RTklNV05tSE9NLXV2bXNQaDNnU1FuWjlzbW11cnBuV2NfMDJ6eFdqdWdQ?oc=5"
+    }
+   ],
+   "date": "2026-12-27T11:11:23.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.6
+  },
+  {
+   "id": "cet-agent-ia-francais-est-tellement-efficace-qu-il-fait-peur-a-meta",
+   "title": "Cet agent IA français est tellement efficace qu’il fait peur... à Meta !",
+   "url": "https://www.bfmtv.com/tech/actualites/video-cet-agent-ia-francais-est-tellement-efficace-qu-il-fait-peur-a-meta_VN-202612260133.html",
+   "summary": "Cet agent IA français est tellement efficace qu’il fait peur... à Meta ! Twin est un agent IA autonome et gratuit conçu pour automatiser de nombreuses tâches, comme réserver des vacances, envoyer des messages ou faire des courses à votre place. Directement intégré à la messagerie WhatsApp, il n'a pas manqué de s'attirer les foudres du géant Meta. Anthony Morel, Brigitte Boucher",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/SRQ4v7wNIJuCNMNKju-jUbBYHHw=/0x0:1280x720/800x0/images/Cet-agent-IA-francais-est-tellement-efficace-qu-il-fait-peur-a-Meta-2407429.jpg",
+   "sources": [
+    "BFM Tech"
+   ],
+   "articles": [
+    {
+     "source": "BFM Tech",
+     "title": "Cet agent IA français est tellement efficace qu’il fait peur... à Meta !",
+     "url": "https://www.bfmtv.com/tech/actualites/video-cet-agent-ia-francais-est-tellement-efficace-qu-il-fait-peur-a-meta_VN-202612260133.html"
+    }
+   ],
+   "brief": {
+    "essentiel": "Cet agent IA français est tellement efficace qu’il fait peur... à Meta !",
+    "points": [
+     "Twin est un agent IA autonome et gratuit conçu pour automatiser de nombreuses tâches, comme réserver des vacances, envoyer des messages ou faire des courses à votre place.",
+     "Directement intégré à la messagerie WhatsApp, il n'a pas manqué de s'attirer les foudres du géant Meta."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-26T12:00:03.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4
+  },
+  {
+   "id": "france-inter-sur-l-usage-quotidien-de-l-intelligence-artificielle-l-historien-an",
+   "title": "France Inter. . Sur l'usage quotidien de l'intelligence artificielle, l'historien Antoine Lilti conseille d'abord de savoir la mettre de côté, autant par esprit critique que pour son coût environnemental. Mais ce qui inquiète le plus le titulaire de la chaire Histoire des Lumières au Collège de France est ailleurs : \"l'appropriation privée par des grandes boîtes de la tech \"d'outils dont personne ne sait vraiment comment ils fonctionnent. Il était l'invité du \"Grand entretien\" de France Inter ➡️ https://l.franceinter.fr/8ss",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZUw4VmlpeG5DakxDOEhrbWpDVWwxSkxuXzZBeGJ5VnNTbmVPektPNTR2MWJkdi1Td1dUeHVEcGs5d3FIdXdCOHkxYWJ3dHN3cWExODVzUXVKY1pWeTdJU0U1dXNrc0IyQWNMZmQxY2hDc1NIbUt1dTc3YXJUN3A4RzRWdERZSnYtYTR3aXlnY2gxWUJpLTRlOXp3cFB3c1hnb2lBUXlPeXZBbmtwSTBrTmREelNVVlVTdURETkFZRHpfZWpTM3QtU3VIRHk1aDFPenpkSmtjUWdsa3c?oc=5",
+   "summary": "",
+   "sources": [
+    "Facebook"
+   ],
+   "articles": [
+    {
+     "source": "Facebook",
+     "title": "France Inter. . Sur l'usage quotidien de l'intelligence artificielle, l'historien Antoine Lilti conseille d'abord de savoir la mettre de côté, autant par esprit critique que pour son coût environnemental. Mais ce qui inquiète le plus le titulaire de la chaire Histoire des Lumières au Collège de France est ailleurs : \"l'appropriation privée par des grandes boîtes de la tech \"d'outils dont personne ne sait vraiment comment ils fonctionnent. Il était l'invité du \"Grand entretien\" de France Inter ➡️ https://l.franceinter.fr/8ss",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZUw4VmlpeG5DakxDOEhrbWpDVWwxSkxuXzZBeGJ5VnNTbmVPektPNTR2MWJkdi1Td1dUeHVEcGs5d3FIdXdCOHkxYWJ3dHN3cWExODVzUXVKY1pWeTdJU0U1dXNrc0IyQWNMZmQxY2hDc1NIbUt1dTc3YXJUN3A4RzRWdERZSnYtYTR3aXlnY2gxWUJpLTRlOXp3cFB3c1hnb2lBUXlPeXZBbmtwSTBrTmREelNVVlVTdURETkFZRHpfZWpTM3QtU3VIRHk1aDFPenpkSmtjUWdsa3c?oc=5"
+    }
+   ],
+   "date": "2026-12-26T11:00:25.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4
+  },
+  {
+   "id": "l-essentiel-de-l-ia-du-samedi-26-decembre",
+   "title": "L'essentiel de l'IA du samedi 26 décembre",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzFwRU1oc0pidUNtVVNubkFsWEQwY1M0TFZjUFVFdkRvTlhlaTFuMkhxTnYyQVdTbmhQWWRwR0NyeW5uNzdIX21UTV93b0lxNGZkdzhxMmttckYyN0ljTktrRWN4aXJnOXRoaWhsaXFUeE4xNnFFd1V6OVU2UWZTV3NUNEM5Zw?oc=5",
+   "summary": "",
+   "sources": [
+    "Buttondown"
+   ],
+   "articles": [
+    {
+     "source": "Buttondown",
+     "title": "L'essentiel de l'IA du samedi 26 décembre",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzFwRU1oc0pidUNtVVNubkFsWEQwY1M0TFZjUFVFdkRvTlhlaTFuMkhxTnYyQVdTbmhQWWRwR0NyeW5uNzdIX21UTV93b0lxNGZkdzhxMmttckYyN0ljTktrRWN4aXJnOXRoaWhsaXFUeE4xNnFFd1V6OVU2UWZTV3NUNEM5Zw?oc=5"
+    }
+   ],
+   "date": "2026-12-26T20:08:44.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.4
+  },
+  {
+   "id": "playstation-confirme-que-vos-donnees-peuvent-entrainer-l-ia-de-sony",
+   "title": "PlayStation confirme que vos données peuvent entraîner l'IA de Sony",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONTFEQURUN3hZektWdkpIWXZZSlltTlB4WmRaQXFzYWMwYS05VjJvbnUwOUJfY0tOcDNkSFhPUzZ4LUlEVDJfMGk4VEt5ZndzcUlxSTZxX1pFMW1IekRFQzlOc3VNOGZ3UEFGam5IaWlQMmJIbDVaRlNDNDdaWFdER3hXOTd3T05Jd21lY0NrVmtBTHYzUDNHWmpueHdQZjhiN0drT0p3?oc=5",
+   "summary": "",
+   "sources": [
+    "Pasquale Pillitteri"
+   ],
+   "articles": [
+    {
+     "source": "Pasquale Pillitteri",
+     "title": "PlayStation confirme que vos données peuvent entraîner l'IA de Sony",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONTFEQURUN3hZektWdkpIWXZZSlltTlB4WmRaQXFzYWMwYS05VjJvbnUwOUJfY0tOcDNkSFhPUzZ4LUlEVDJfMGk4VEt5ZndzcUlxSTZxX1pFMW1IekRFQzlOc3VNOGZ3UEFGam5IaWlQMmJIbDVaRlNDNDdaWFdER3hXOTd3T05Jd21lY0NrVmtBTHYzUDNHWmpueHdQZjhiN0drT0p3?oc=5"
+    }
+   ],
+   "date": "2026-12-26T19:10:06.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.3
+  },
+  {
+   "id": "agent-ia-comment-le-comprendre-et-en-creer-un-gratuit",
+   "title": "Agent IA : comment le comprendre et en créer un gratuit",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VQUNyeHlRUzJHS21hOENKSk9VNjloYVR0eTNsamVOSF9rQ2l0a1FvVkpvVTVfQTNjQ0tvamRQSEIzT0VfQlZHVVl3NmFVcjQzOXlzallKZw?oc=5",
+   "summary": "",
+   "sources": [
+    "Innovant"
+   ],
+   "articles": [
+    {
+     "source": "Innovant",
+     "title": "Agent IA : comment le comprendre et en créer un gratuit",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VQUNyeHlRUzJHS21hOENKSk9VNjloYVR0eTNsamVOSF9rQ2l0a1FvVkpvVTVfQTNjQ0tvamRQSEIzT0VfQlZHVVl3NmFVcjQzOXlzallKZw?oc=5"
+    }
+   ],
+   "date": "2026-12-26T16:09:05.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.1
+  },
+  {
+   "id": "bidart-l-intelligence-artificielle-les-fake-news-et-la-manipulation-de-l-opinion",
+   "title": "Bidart : l’intelligence artificielle, les fake news et la manipulation de l’opinion abordées lors d’une seule et même conférence",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOYzBaUHVBMm5pR1dtT2F2OWNuYjdLdDV1cFBtQWsxdktrY29KeS1iRTJvNERmNWpWdnpZRmk5YjhHd3FCVWMtT09DWUM3VWhEY2E4T0hQRXNabTFSNHNGazdwdmQ5eTlnSkhXMFdaY3BNcjU0VHV2TU1pTFFSWDBndTNYSHBSWVZyRDRxcWNCM3FsZFRMYkpNamY3cjRvY1pjS3NBLUdicVJkUHg4VFV3d1lZbjk5YndlYmdXLVdubHlqNlRXYzVnRFlyZzZGRjgzODZpRlJScmdjSFdoTzg4YWFJUzNNbm9TSGZ0N2w2dlhHMkdSbWdQYUZ5UzI1aUY5Vko2TzFsWTNhUFBLNm9EdTdkTEF0cjZSQmc?oc=5",
+   "summary": "",
+   "sources": [
+    "Sud Ouest"
+   ],
+   "articles": [
+    {
+     "source": "Sud Ouest",
+     "title": "Bidart : l’intelligence artificielle, les fake news et la manipulation de l’opinion abordées lors d’une seule et même conférence",
+     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOYzBaUHVBMm5pR1dtT2F2OWNuYjdLdDV1cFBtQWsxdktrY29KeS1iRTJvNERmNWpWdnpZRmk5YjhHd3FCVWMtT09DWUM3VWhEY2E4T0hQRXNabTFSNHNGazdwdmQ5eTlnSkhXMFdaY3BNcjU0VHV2TU1pTFFSWDBndTNYSHBSWVZyRDRxcWNCM3FsZFRMYkpNamY3cjRvY1pjS3NBLUdicVJkUHg4VFV3d1lZbjk5YndlYmdXLVdubHlqNlRXYzVnRFlyZzZGRjgzODZpRlJScmdjSFdoTzg4YWFJUzNNbm9TSGZ0N2w2dlhHMkdSbWdQYUZ5UzI1aUY5Vko2TzFsWTNhUFBLNm9EdTdkTEF0cjZSQmc?oc=5"
+    }
+   ],
+   "date": "2026-12-26T11:44:39.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
+   "id": "mistral-ai-une-equipe-d-une-dizaine-de-chercheurs-pour-mettre-l-ia-au-service-de",
+   "title": "Mistral AI : une équipe d’une dizaine de chercheurs pour mettre l’IA au service de la physique et des mathématiques",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOFhVcmUzUzBOSlBwVVBDdmU1TWNuQlBtQXluc3dFOHJrYWZyWEwzZE5QQ2p6Qmg3SWFXanZ2U1VaQnllRDk4YTE2d2lxM2dCeWFsRVBaT1lxTy1Kd0xYMUxJdUNJbjQzMENORERUN29ySFEzcXJ0N0tNeEZBd3pUMUdySGVBTGJsQldrWTkzS0lSOGxlVDFETGlscVZRVW9yX2lkT2ZnNlBKWVhISUk4NkVSZC1rZjgtQzJJX1l5ZEtBZnJRdmZIZmQxbEo?oc=5",
+   "summary": "",
+   "sources": [
+    "Revue économique de France"
+   ],
+   "articles": [
+    {
+     "source": "Revue économique de France",
+     "title": "Mistral AI : une équipe d’une dizaine de chercheurs pour mettre l’IA au service de la physique et des mathématiques",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOFhVcmUzUzBOSlBwVVBDdmU1TWNuQlBtQXluc3dFOHJrYWZyWEwzZE5QQ2p6Qmg3SWFXanZ2U1VaQnllRDk4YTE2d2lxM2dCeWFsRVBaT1lxTy1Kd0xYMUxJdUNJbjQzMENORERUN29ySFEzcXJ0N0tNeEZBd3pUMUdySGVBTGJsQldrWTkzS0lSOGxlVDFETGlscVZRVW9yX2lkT2ZnNlBKWVhISUk4NkVSZC1rZjgtQzJJX1l5ZEtBZnJRdmZIZmQxbEo?oc=5"
+    }
+   ],
+   "date": "2026-12-26T12:00:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
+   "id": "millet-fuite-de-donnees-de-clients-chez-son-partenaire-yotpo",
+   "title": "Millet : fuite de données de clients chez son partenaire Yotpo",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oSlg3MUdtRjA3MXZvZ0VmTnI5T0dRUjhZSTlUdjNBdC1YN09JcndxZnl5TkhBLWN2R1RRRno5Wk9HRmJ4R3NneFo4WEx1OVNFNzFsa29xY0xXdFhq?oc=5",
+   "summary": "",
+   "sources": [
+    "Fuites Infos"
+   ],
+   "articles": [
+    {
+     "source": "Fuites Infos",
+     "title": "Millet : fuite de données de clients chez son partenaire Yotpo",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oSlg3MUdtRjA3MXZvZ0VmTnI5T0dRUjhZSTlUdjNBdC1YN09JcndxZnl5TkhBLWN2R1RRRno5Wk9HRmJ4R3NneFo4WEx1OVNFNzFsa29xY0xXdFhq?oc=5"
+    }
+   ],
+   "date": "2026-12-27T00:19:37.000Z",
+   "categories": [],
+   "score": 3
+  },
+  {
+   "id": "mistral-discovery-12-scientifiques-cern-et-cnrs",
+   "title": "Mistral Discovery : 12 scientifiques, CERN et CNRS",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa1NnaTAwc0lZUkRIdFZvTEJFMW16enUzbVI2Y0ZmUmtVSVZLMFpDb2E4UGNyeHZ0RGY3cXdORlpZODFpeHN6dTY3aTM4bl9PZllrV0Ywa0ZsMlRseHgxQW1JOUpUMVJtVkt6OTVKLWlwUmZzdTk4SksyV3MtSE40TDZQY2xXNG5BakltMXJ0VkVjRGRFWlBlRE1CVERRZFcy?oc=5",
+   "summary": "",
+   "sources": [
+    "shattered.io"
+   ],
+   "articles": [
+    {
+     "source": "shattered.io",
+     "title": "Mistral Discovery : 12 scientifiques, CERN et CNRS",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa1NnaTAwc0lZUkRIdFZvTEJFMW16enUzbVI2Y0ZmUmtVSVZLMFpDb2E4UGNyeHZ0RGY3cXdORlpZODFpeHN6dTY3aTM4bl9PZllrV0Ywa0ZsMlRseHgxQW1JOUpUMVJtVkt6OTVKLWlwUmZzdTk4SksyV3MtSE40TDZQY2xXNG5BakltMXJ0VkVjRGRFWlBlRE1CVERRZFcy?oc=5"
+    }
+   ],
+   "date": "2026-12-26T03:40:32.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
+   "id": "agentic-ai-quand-l-intelligence-artificielle-passe-a-l-action",
+   "title": "Agentic AI : quand l’intelligence artificielle passe à l’action",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbjREb0YySE5xUDBsN0RYRmR0Y2VaYXlRVUhhNDFET2QzWERfZzdtWnk1dE5ySHhsYUFmSWlFeVgzc1lFNU5oTUthb3FVQ0lLNjlhb3o2ZDlyQm9ySUZ5YU5BSDlnTllKZkhoVVJKZEU3LWJuT2ZocWZVT0JBclV5TnlVUmp0QlFSY1hpZ0dRa01KNU1ELXdrUjdEUFdyc0hid1hLMjlBLTNuNkszNVc1Zw?oc=5",
+   "summary": "",
+   "sources": [
+    "Webmanagercenter"
+   ],
+   "articles": [
+    {
+     "source": "Webmanagercenter",
+     "title": "Agentic AI : quand l’intelligence artificielle passe à l’action",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbjREb0YySE5xUDBsN0RYRmR0Y2VaYXlRVUhhNDFET2QzWERfZzdtWnk1dE5ySHhsYUFmSWlFeVgzc1lFNU5oTUthb3FVQ0lLNjlhb3o2ZDlyQm9ySUZ5YU5BSDlnTllKZkhoVVJKZEU3LWJuT2ZocWZVT0JBclV5TnlVUmp0QlFSY1hpZ0dRa01KNU1ELXdrUjdEUFdyc0hid1hLMjlBLTNuNkszNVc1Zw?oc=5"
+    }
+   ],
+   "date": "2026-12-26T10:40:22.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
+   "id": "chapsvision-lance-une-campagne-de-recrutement-de-7-profils-it-et-finance-a-casab",
+   "title": "ChapsVision lance une campagne de recrutement de 7 profils IT et finance à Casablanca",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaURGZkRGYjhySEg5QnlSdjZyQlU1UklDMk5FS2xRSE1zcEpOMkZDNUdFZnEwYk1IQnN2MXJzSzlKbjFEZ0hwSnY5ZXhXZzVCMkd1VGJkZnNRdDAzR0VlcWRTTldGYnNhSmkyVE0tOGozU2ZvMDNMMVNHZFhUS1VZTGN0Z2NfdXRId2JUVlQzX0lsS1BFZy15UThUdGZGUk5xLVVnUGZJRUhUMGM2RTd5TzJxTFV6UkJs?oc=5",
+   "summary": "",
+   "sources": [
+    "Dreamjob.ma"
+   ],
+   "articles": [
+    {
+     "source": "Dreamjob.ma",
+     "title": "ChapsVision lance une campagne de recrutement de 7 profils IT et finance à Casablanca",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaURGZkRGYjhySEg5QnlSdjZyQlU1UklDMk5FS2xRSE1zcEpOMkZDNUdFZnEwYk1IQnN2MXJzSzlKbjFEZ0hwSnY5ZXhXZzVCMkd1VGJkZnNRdDAzR0VlcWRTTldGYnNhSmkyVE0tOGozU2ZvMDNMMVNHZFhUS1VZTGN0Z2NfdXRId2JUVlQzX0lsS1BFZy15UThUdGZGUk5xLVVnUGZJRUhUMGM2RTd5TzJxTFV6UkJs?oc=5"
+    }
+   ],
+   "date": "2026-12-26T14:06:43.000Z",
+   "categories": [
+    "Talents & nominations"
+   ],
+   "score": 2
+  },
+  {
+   "id": "hotel-le-grand-tetras-font-romeu-fuite-de-donnees-de-ses-clients",
+   "title": "Hôtel Le Grand Tétras, Font-Romeu : fuite de données de ses clients",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92OFgtbWlqNW1OTmVLdFpCam5sMmhEQnVBdVYzUEI3dlNtc3VxSUlhVURTNDR2LWw1VVRGcEZ1Mzd3c0laaTFxTGc1T3lDM016WGJ2aEt3REcxOUxMSVlEcExvMWxWaVlkRFJGZXJQMU0?oc=5",
+   "summary": "",
+   "sources": [
+    "Fuites Infos"
+   ],
+   "articles": [
+    {
+     "source": "Fuites Infos",
+     "title": "Hôtel Le Grand Tétras, Font-Romeu : fuite de données de ses clients",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92OFgtbWlqNW1OTmVLdFpCam5sMmhEQnVBdVYzUEI3dlNtc3VxSUlhVURTNDR2LWw1VVRGcEZ1Mzd3c0laaTFxTGc1T3lDM016WGJ2aEt3REcxOUxMSVlEcExvMWxWaVlkRFJGZXJQMU0?oc=5"
+    }
+   ],
+   "date": "2026-12-27T00:19:37.000Z",
+   "categories": [],
+   "score": 1.7
+  }
+ ]
+}
