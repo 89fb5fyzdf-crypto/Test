@@ -1,11 +1,11 @@
 {
  "date": "2026-12-28",
- "generatedAt": "2026-12-28T15:01:49.048Z",
+ "generatedAt": "2026-12-28T19:19:27.086Z",
  "windowHours": 36,
  "counts": {
-  "articles": 5,
-  "raw": 10,
-  "media": 4
+  "articles": 7,
+  "raw": 17,
+  "media": 6
  },
  "scope": "eu",
  "lang": "en",
@@ -33,17 +33,17 @@
   {
    "source": "Google News · European startup raises Series",
    "ok": true,
-   "items": 10
+   "items": 11
   },
   {
    "source": "Google News · European unicorn valuation",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "items": 5
   },
   {
    "source": "Google News · UK startup raises funding round",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "items": 24
   },
   {
    "source": "Sifted",
@@ -91,7 +91,7 @@
    "categories": [
     "Funding"
    ],
-   "score": 18.4
+   "score": 18.1
   },
   {
    "id": "malmo-based-crowdster-raises-1-68-million-to-take-its-real-estate-crowdlending-p",
@@ -138,7 +138,7 @@
     "Funding",
     "Policy & ecosystem"
    ],
-   "score": 12.5
+   "score": 12.1
   },
   {
    "id": "oslo-based-somebodymakeit-raises-570k-in-total-funding-backed-by-angry-birds-pet",
@@ -176,7 +176,49 @@
     "Funding",
     "AI"
    ],
-   "score": 10.4
+   "score": 10
+  },
+  {
+   "id": "arondite-raises-30-million-in-series-a-round-uk-defence-journal",
+   "title": "Arondite raises $30 million in Series A round — UK Defence Journal",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ09yTTFPYkZKYmllNTVvOTRTTHZJQ1FGblVMS1Z4eDMyMTFNXzZibHppS3RTQzdyRGtTZTJodmR5cHpLaGVjWlg2Ui1WR3hiWVR6YjBTZURyMmVFeUlLMWhITllwZXBuZ0IzbXhsVHN6aVJwNkJObGVPQ1RFNDdfTzFEWDRkVURCVk1UX3hYMXhQUnJueHFNMUhsQjJkdUZMTkZZZ2V1Tzhydw?oc=5",
+   "summary": "",
+   "sources": [
+    "UA.NEWS"
+   ],
+   "articles": [
+    {
+     "source": "UA.NEWS",
+     "title": "Arondite raises $30 million in Series A round — UK Defence Journal",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ09yTTFPYkZKYmllNTVvOTRTTHZJQ1FGblVMS1Z4eDMyMTFNXzZibHppS3RTQzdyRGtTZTJodmR5cHpLaGVjWlg2Ui1WR3hiWVR6YjBTZURyMmVFeUlLMWhITllwZXBuZ0IzbXhsVHN6aVJwNkJObGVPQ1RFNDdfTzFEWDRkVURCVk1UX3hYMXhQUnJueHFNMUhsQjJkdUZMTkZZZ2V1Tzhydw?oc=5"
+    }
+   ],
+   "date": "2026-12-27T13:16:07.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 8
+  },
+  {
+   "id": "european-unicorns-2026-the-uk-leads-with-22-of-the-57-new-startups",
+   "title": "European unicorns 2026: the UK leads with 22 of the 57 new startups",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTWdGQ0ZsQVZJeFB6Smd3RVlWeXlMel9JMVR5VUo2ZEhSNHc4V0pRSk1iYzNseFZxV3dXZHZsYjl4SDRUZk02STBnV2NpTU10clk5RUxlbWctUlFkTkplUGRPYUFmNl80c2dEdlBBaDhpVDVRZUh3RFc3bnAyRm1fOUh3?oc=5",
+   "summary": "",
+   "sources": [
+    "The Next Web"
+   ],
+   "articles": [
+    {
+     "source": "The Next Web",
+     "title": "European unicorns 2026: the UK leads with 22 of the 57 new startups",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTWdGQ0ZsQVZJeFB6Smd3RVlWeXlMel9JMVR5VUo2ZEhSNHc4V0pRSk1iYzNseFZxV3dXZHZsYjl4SDRUZk02STBnV2NpTU10clk5RUxlbWctUlFkTkplUGRPYUFmNl80c2dEdlBBaDhpVDVRZUh3RFc3bnAyRm1fOUh3?oc=5"
+    }
+   ],
+   "date": "2026-12-27T11:09:37.000Z",
+   "categories": [
+    "Unicorns & scale-ups"
+   ],
+   "score": 5
   },
   {
    "id": "european-unicorns-emerge-weekly-as-defense-and-energy-attract-big-money",
@@ -193,7 +235,7 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZXZ3Xy0wLWQ2SVlkbjZNeGhmbEhYQXRoQl9VT2U3ZVFRVE1Hc1Zva2tTajFfU0VPaUZxbWxpMDRXQ1p1em1vTVFJbk5zdFdZaUhJaERzcENtR3RPbS1mdFREbThGNGZvLXFKWW9YeWxObXZzbmRGb3JEQkZ4QUxqMENQaE5pSzdo?oc=5"
     }
    ],
-   "date": "2026-12-27T05:34:45.000Z",
+   "date": "2026-12-27T12:47:04.000Z",
    "categories": [
     "Unicorns & scale-ups"
    ],
@@ -227,7 +269,7 @@
    },
    "date": "2026-12-28T10:00:22.000Z",
    "categories": [],
-   "score": 3.6
+   "score": 3.2
   }
  ]
 }
