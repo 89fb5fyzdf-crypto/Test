@@ -13,6 +13,7 @@ import { fileURLToPath } from 'node:url';
 // d'origine reste affiché).
 const TO_EUR = { EUR: 1, USD: 0.92, GBP: 1.17, CHF: 1.05, SEK: 0.087, NOK: 0.085, DKK: 0.134 };
 const FUNDING = new Set(['Levées de fonds', 'Funding']);
+const FRANCE = /\bfran[cç]ais|\bfrance\b|\bfrench\b|paris|lyon|marseille|toulouse|bordeaux|nantes|lille|grenoble|montpellier|rennes|strasbourg|nice\b|bpifrance|station f/i;
 
 // Montants : « 4,7 millions d'euros », « 25 M€ », « $500m », « €1.2bn », « £2.1M », « 2 billion dollars »…
 const MONEY = /(?:([€$£])\s?(\d+(?:[.,]\d+)?)\s?(bn|billion|md|mds|m|mn|million|k)\b|(\d+(?:[.,]\d+)?)\s?(milliards?|millions?|billions?|mds?|bn|m|k)\s?(?:d['’]\s?euros|de dollars|de livres|d['’]euros|euros?|dollars?|pounds?|€|\$|£|chf|sek|nok|dkk)|(\d+(?:[.,]\d+)?)\s?(m€|md€|k€))/gi;
@@ -102,7 +103,7 @@ const ROUNDS = [
   [/s[ée]rie[s]? [d-h]\b/i, 'Series D+'], [/growth|croissance|late.stage/i, 'Growth'],
 ];
 const roundOf = (text) => (ROUNDS.find(([re]) => re.test(text)) || [])[1] || null;
-const FUND_RE = /(?<!lev[ée]e de )(?:to back (?:europe|startups|founders|\w+ startups)|to invest in (?:startups|founders)|first close|final close|\b(?:new|first|second|third|debut|venture|vc|growth)\s+fund\b|\bfund\s+(?:i{1,3}|iv|v|\d)\b|raises? (?:a |its )?[€$£]?\s?[\d.,]+\s?(?:m|bn|million|billion)?\s?fund\b|closes? .*fund\b|(?:lance|boucle|clôture|annonce)\s+(?:un|son)\s+(?:nouveau\s+)?fonds|premier closing|(?<!lev[ée]e de )fonds de \d|fonds souverain)|\bfund\b/i;
+const FUND_RE = /(?<!lev[ée]e de )(?:(?:pour )?(?:son |un |le )?(?:nouveau )?fonds (?:i{1,3}|iv|v|vi|\d)\b|pour son (?:nouveau )?fonds|to back (?:europe|startups|founders|\w+ startups)|to invest in (?:startups|founders)|first close|final close|\b(?:new|first|second|third|debut|venture|vc|growth)\s+fund\b|\bfund\s+(?:i{1,3}|iv|v|\d)\b|raises? (?:a |its )?[€$£]?\s?[\d.,]+\s?(?:m|bn|million|billion)?\s?fund\b|closes? .*fund\b|(?:lance|boucle|clôture|annonce)\s+(?:un|son)\s+(?:nouveau\s+)?fonds|premier closing|(?<!lev[ée]e de )fonds de \d|fonds souverain)|\bfund\b/i;
 const TALKS_RE = /in talks|\bseeks? (?:to raise|[€$£]|funding|investment)|looking to raise|is raising|reportedly rais|en discussion|cherche à lever|s'apprête à lever|would raise|could raise|plans to raise|selon nos informations/i;
 
 function factOf(brief, key) {
@@ -131,7 +132,7 @@ export async function buildFunding(dataDir, lang = 'fr', { excludeCompaniesFrom 
     for (const it of day.items || []) {
       if (!it.categories?.some((c) => FUNDING.has(c))) continue;
       if (!FUNDING_VERB.test(it.title)) continue; // « Europe Has €10 Billion for Startups » : pas une levée
-      if (/\bles lev[ée]es\b|baromètre|bilan|panorama|report\b|most-funded|h[12] 20\d\d|\bq[1-4] 20\d\d|on track|this year|so far|en 20\d\d|depuis le début/i.test(it.title)) continue; // synthèses
+      if (/\bles lev[ée]es\b|baromètre|bilan|panorama|report\b|most-funded|h[12] 20\d\d|\bq[1-4] 20\d\d|on track|this year|so far|en 20\d\d|in 20\d\d|depuis le début|startups raise|start-up lèvent|startups lèvent|\brecord\b|in funds raised|private capital|venture capital in|vc funding in/i.test(it.title)) continue; // synthèses, bilans
       if (/^(how|why|what|inside|when|comment|pourquoi|dans les coulisses)\b/i.test(it.title.replace(/^[^:]*:\s*/, ''))) continue; // analyses, récits
       const text = `${it.title}. ${it.summary || ''} ${it.brief?.essentiel || ''}`;
       // Montant : d'abord dans le titre, sinon dans le résumé ; jamais une valorisation.
@@ -140,6 +141,11 @@ export async function buildFunding(dataDir, lang = 'fr', { excludeCompaniesFrom 
       if (!money) continue;
       // Résumés hebdomadaires qui citent plusieurs levées (« …, Isomorphic Labs bags $5B, and inside Plural's €1B fund »).
       if (parseMoney(it.title).length >= 2 || /,\s+and inside|this week|roundup|weekly|newsletter|recap/i.test(it.title)) continue;
+      // « Eau de Paris investit 640 M€ dans son réseau » : un investissement, pas une levée.
+      if (/\b(?:investit|invests?)\b.*\b(?:dans|in|into)\s+(?:son|sa|ses|its|their|le|la|les)\s/i.test(it.title)) continue;
+      // French Tech : une levée en dollars ou en livres sans mention de la France concerne en général une
+      // entreprise étrangère relayée par la presse française (Blue Origin, Cognition…).
+      if (lang === 'fr' && money.currency !== 'EUR' && !FRANCE.test(`${it.title} ${it.summary || ''}`)) continue;
       const company = companyOf(it.title);
       if (company && foreign.has(company.toLowerCase())) continue;
       // Grosse levée déjà dans l'autre édition (même montant à 3 % près, à moins de 10 jours).

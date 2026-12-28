@@ -1,7 +1,7 @@
 // Service worker de Radar : l'app s'ouvre hors connexion avec la dernière veille consultée.
 // Stratégie : réseau d'abord (le contenu est mis à jour 4 fois par jour), copie locale en secours.
 // Les images des articles sont gardées en cache (au plus 120) pour s'afficher hors connexion.
-const VERSION = 'radar-v1';
+const VERSION = 'radar-v2';
 const SHELL = ['./', 'index.html', 'app.js', 'style.css', 'topo.svg', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 const IMAGES = 'radar-images';
 

@@ -20,7 +20,6 @@ const isFunding = (c) => c === 'Levées de fonds' || c === 'Funding';
 const FACT_LABELS = { amount: 'Amount', round: 'Round', valuation: 'Valuation', investors: 'Investors',
   Montant: 'Amount', Tour: 'Round', Valorisation: 'Valuation', Investisseurs: 'Investors' };
 
-const fmtDay = (d) => new Date(`${d}T12:00:00`).toLocaleDateString(LOCALE, { weekday: 'long', day: 'numeric', month: 'long' });
 const fmtLong = (d) => new Date(`${d}T12:00:00`).toLocaleDateString(LOCALE, { weekday: 'long', day: 'numeric', month: 'long' });
 const fmtTime = (iso) => {
   const d = new Date(iso);
@@ -70,9 +69,6 @@ async function init() {
   $('#funding').hidden = state.view !== 'funding';
   paintScope(false);
 
-  $('#day').onchange = (e) => loadDay(e.target.value);
-  $('#prev').onclick = () => step(1);
-  $('#next').onclick = () => step(-1);
   $('#q').oninput = (e) => { state.q = e.target.value.trim().toLowerCase(); render(); };
   document.querySelectorAll('[data-scope]').forEach((b) => (b.onclick = () => switchScope(b.dataset.scope)));
   document.addEventListener('click', (e) => {
@@ -96,8 +92,7 @@ async function init() {
     try {
       const index = await getJSON(`${SCOPES[state.scope].base}index.json`);
       if (index.updatedAt === state.updatedAt) return;
-      const wasLatest = !state.day || state.day.date === state.days[0]?.date;
-      if (wasLatest) await loadScope();
+      await loadScope();
       if (state.view === 'funding') { await loadFunding(); renderFunding(); }
     } catch {}
   };
@@ -109,19 +104,15 @@ async function init() {
   if (state.view === 'funding') { await loadFunding(); renderFunding(); }
 }
 
-// preferredDate : seulement lors d'un changement d'édition (on reste sur le jour consulté) ;
-// sinon le jour le plus récent.
-async function loadScope(preferredDate) {
+// Le site n'affiche que la veille la plus récente (pas d'historique consultable).
+async function loadScope() {
   try {
     const index = await getJSON(`${SCOPES[state.scope].base}index.json`);
     state.days = index.days;
     state.updatedAt = index.updatedAt;
   } catch { state.days = []; }
-  $('#day').innerHTML = state.days.map((d) => `<option value="${d.date}">${fmtDay(d.date)}</option>`).join('');
   if (!state.days.length) return renderEmpty();
-  ['#prev', '#next', '#day'].forEach((s) => ($(s).disabled = false));
-  const date = state.days.some((d) => d.date === preferredDate) ? preferredDate : state.days[0].date;
-  await loadDay(date);
+  await loadDay(state.days[0].date);
 }
 
 // Bascule French Tech ↔ European Tech : le contenu glisse vers la sortie, la pastille du
@@ -130,7 +121,6 @@ async function switchScope(scope) {
   if (scope === state.scope) return;
   const dir = scope === 'eu' ? 1 : -1;
   const main = document.querySelector('main');
-  const keepDate = state.day?.date;
   state.scope = scope;
   try { localStorage.setItem('scope', scope); } catch {}
   state.q = ''; $('#q').value = '';
@@ -138,7 +128,7 @@ async function switchScope(scope) {
   main.style.setProperty('--dir', dir);
   main.classList.add('swap-out');
   await new Promise((r) => setTimeout(r, 220));
-  await loadScope(keepDate);
+  await loadScope();
   if (state.view === 'funding') { await loadFunding(); renderFunding(); }
   main.classList.remove('swap-out');
   main.classList.add('swap-in');
@@ -167,20 +157,11 @@ function paintScope(animate) {
   if (animate) { h1.classList.remove('retitle'); void h1.offsetWidth; h1.classList.add('retitle'); }
 }
 
-function step(delta) {
-  const i = state.days.findIndex((d) => d.date === state.day.date) + delta;
-  if (state.days[i]) loadDay(state.days[i].date);
-}
-
 async function loadDay(date) {
   state.day = await getJSON(`${SCOPES[state.scope].base}${date}.json`);
   state.day.items = state.day.items.filter((i) => i.kind !== 'linkedin'); // anciennes données
   state.cats.clear();
-  $('#day').value = date;
   writeHash();
-  const i = state.days.findIndex((d) => d.date === date);
-  $('#prev').disabled = i >= state.days.length - 1;
-  $('#next').disabled = i <= 0;
   renderStatic();
   render();
 }
@@ -195,7 +176,9 @@ function renderStatic() {
   const d = state.day;
   const media = new Set(d.items.flatMap((i) => i.sources)).size;
   const funding = d.items.filter((i) => i.categories.some(isFunding)).length;
-  $('#eyebrow').textContent = (d.date === parisToday() ? 'Today, ' : '') + fmtLong(d.date);
+  // « Today, Monday 28 December · updated 13:30 » ; avant la première collecte du jour, la veille de la veille.
+  const at = new Date(d.generatedAt).toLocaleTimeString(LOCALE, { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' });
+  $('#eyebrow').textContent = d.date === parisToday() ? `Today, ${fmtLong(d.date)} · updated ${at}` : `Latest update · ${fmtLong(d.date)}, ${at}`;
   if (state.view !== 'funding') $('#summary').innerHTML = `<b>${plural(d.items.length, 'story', 'stories')}</b>, including ${plural(funding, 'funding round')}, from ${plural(media, 'outlet')}.`;
 
   const counts = {};
@@ -474,8 +457,6 @@ function renderEmpty() {
   $('#summary').textContent = `The first ${SCOPES[state.scope].name} briefing will appear after the next update (9:30, 13:30, 18:30 or 21:30, Paris time).`;
   ['#chips', '#top', '#list', '#sources'].forEach((s) => ($(s).innerHTML = ''));
   $('#src-count').textContent = '';
-  $('#day').innerHTML = '';
-  ['#prev', '#next', '#day'].forEach((s) => ($(s).disabled = true));
 }
 
 // ---------- Ouverture ----------
