@@ -1,11 +1,11 @@
 {
  "date": "2026-12-29",
- "generatedAt": "2026-12-29T16:42:05.168Z",
+ "generatedAt": "2026-12-29T22:47:23.389Z",
  "windowHours": 36,
  "counts": {
-  "articles": 25,
-  "raw": 97,
-  "media": 62
+  "articles": 23,
+  "raw": 63,
+  "media": 36
  },
  "scope": "fr",
  "lang": "fr",
@@ -27,8 +27,8 @@
   },
   {
    "source": "Google News · \"French Tech\"",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "items": 6
   },
   {
    "source": "Google News · Bpifrance startup",
@@ -38,12 +38,12 @@
   {
    "source": "Google News · licorne française",
    "ok": true,
-   "items": 7
+   "items": 5
   },
   {
    "source": "Google News · Mistral AI",
    "ok": true,
-   "items": 75
+   "items": 69
   },
   {
    "source": "Google News · startup française levée de fonds",
@@ -53,7 +53,7 @@
   {
    "source": "Google News · Station F",
    "ok": true,
-   "items": 5
+   "items": 8
   },
   {
    "source": "Journal du Net",
@@ -93,57 +93,23 @@
  ],
  "items": [
   {
-   "id": "l-acces-non-autorise-de-tiers-a-ete-contenu-en-quelques-heures-le-champion-franc",
-   "title": "\"L'accès non autorisé de tiers a été contenu en quelques heures\": le champion français de l'IA Mistral révèle avoir été victime d'un incident de sécurité en novembre",
-   "url": "https://www.bfmtv.com/tech/cybersecurite/l-acces-non-autorise-de-tiers-a-ete-contenu-en-quelques-heures-le-champion-francais-de-l-ia-mistral-revele-avoir-ete-victime-d-un-incident-de-securite-en-novembre_AD-202612280157.html",
-   "summary": "L'entreprise française d'IA Mistral a assuré avoir \"pris les mesures nécessaires pour sécuriser et renforcer\" sa plateforme après avoir été victime d'un incident de sécurité début novembre.",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/mLjfpqbGEJDs25AVCej7wr-ApsA=/0x40:768x472/800x0/images/La-societe-francaise-d-intelligence-artificielle-IA-Mistral-a-indique-dimanche-qu-elle-avait-ete-victime-en-novembre-d-un-incident-de-securite-contenu-en-quelques-heures-2407697.jpg",
+   "id": "ia-victime-d-une-cyberattaque-la-pepite-francaise-mistral-assure-avoir-maitrise-",
+   "title": "IA : victime d'une cyberattaque, la pépite française Mistral assure avoir maîtrisé l'incident",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQSG5YUjdZMldFcV9yMC1GdWdJMzlYMXpNcDJULUpydEowTHo5d0RkSng3bzNSRDRkMk1lci13REhzUXJwb0h6ZDl6U2JqSzVmWDRiOWdVMkRaVUo0cDlHREJnamhZbHNJS3BwNHJCTEpic1F2M1RRNkN1b1ZWa1prMTJyaF9MVFNGdnBDWWVHeW1YU2owTDNKd2pyX2puRzU2UmF2WkdYSENNdUJPaUt3a0lVMHpmOFVxQ3RZcmZWLUhYbG01LUgyNDZPQjFleUxzbUR2YU1NLUl5VlVNbmx2MV82Z19UQVk0UDVRWnlKM3U1b3ZhSk56Q0F3?oc=5",
+   "summary": "",
    "sources": [
-    "BFM Tech",
     "La Tribune",
     "Boursier.com",
-    "Numerama",
-    "Kingofgeek",
-    "IT-Connect",
-    "L'Éclaireur Fnac",
-    "Frandroid",
-    "L'Humanité",
-    "MacGeneration",
-    "ITforBusiness.fr",
-    "IT Social",
     "Univers-Simu.com",
-    "KultureGeek",
-    "EcranMobile",
-    "Next.ink",
     "Génération NT",
-    "Clubic.com",
-    "Linformatique.org",
-    "TheSiteOueb",
-    "lebigdata.fr",
-    "Entrevue.fr",
-    "TechRadar",
-    "Brief IA",
-    "L'Echo",
-    "putsch.media",
     "Le Soir",
-    "Politique Matin",
+    "L'Echo",
     "Jean-Marc Morandini",
-    "news.lavx.hu",
-    "Meteora Web",
     "01net.com",
-    "www.prudencia.media",
     "20 Minutes",
-    "Business AM",
-    "Head Topics",
-    "Labomobile",
-    "JulSa"
+    "Business AM"
    ],
    "articles": [
-    {
-     "source": "BFM Tech",
-     "title": "\"L'accès non autorisé de tiers a été contenu en quelques heures\": le champion français de l'IA Mistral révèle avoir été victime d'un incident de sécurité en novembre",
-     "url": "https://www.bfmtv.com/tech/cybersecurite/l-acces-non-autorise-de-tiers-a-ete-contenu-en-quelques-heures-le-champion-francais-de-l-ia-mistral-revele-avoir-ete-victime-d-un-incident-de-securite-en-novembre_AD-202612280157.html"
-    },
     {
      "source": "La Tribune",
      "title": "IA : victime d'une cyberattaque, la pépite française Mistral assure avoir maîtrisé l'incident",
@@ -155,69 +121,9 @@
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMUttQno2S09TbjdHUUFIZUNwaVoxaXNvSHRqWDg4eVo1MXNpTnVzakpkSEZ1dUdaZkhmd3ZTQmFIZjZBR01GS3Y4ZjdHdFc2eDY5aE8yMHRhbXJXNmJTcVB3OTM3dU1YcWNJTzlFc2lqZWZzNGRmaXlQcklqbFFJS2M1ZGdoNjlRQnhBZWg2R09vNnRmOUt1Y0pmTWFQRDhNenlBZERFSHV1QkxMc1NZWDFucVlVUQ?oc=5"
     },
     {
-     "source": "Numerama",
-     "title": "Cinquante jours plus tard : Mistral AI prévient des utilisateurs de son assistant IA Vibe qu'un intrus a pu accéder à leurs fichiers, sans savoir dire lesquels ont été copiés",
-     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxORzloTzVWSUZHUWh2cEVWVTQ2cE11VGFtV1BSQjZaUUpRSDJpQVVGaTB2UE91YmQzUW1oNkQ0aUcyNGI3RERXQ0pZWElLeHlKdnlSRWFHQjNqOS1VRVBGZnhqa2JiLTlvQjZjdjZYUVB2cnNOMlhtbUZIb3dUUUtFWkZpUklvd0V2eS1hNFpPOFdSSE05UEFaYU5WZkhxU3I1dlpGcWtfeVg1aHlaUWhTZGRvcXFXczBLZENtazhtQ1ltU2xYQ0hQOFVIR1pvUG9OSjhQMTd3aWY3LVotT3F5cWtyYW5YLUk0QWRCVnhkTkJyYnZzOE1RZ0s1cVBfM2x0eXBSQWJMTlJXZFRFam5GSFcxekFIbXYyNm1fWUI0WWRYNkVpN25ZOGY3UXNOYnBuT2c2NWVYa3loU0FDanFjLWtn?oc=5"
-    },
-    {
-     "source": "Kingofgeek",
-     "title": "Cyberattaque Mistral AI : pourquoi changer son mot de passe Vibe ne suffit pas",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX0QtZVNWci1UaUxmeFh4MHRrZEV1djVkdDh5TzNOMXZuX2dsVzRBTUxhUlhiei1sY2cxZk9sckM2VU5HUW9mUTI4UWJYRU1HWkRtNUdYWWUzQ2ZjcGJkS1MwWHdpdTdncW9sWjNkRnI2bWE5T3dQVW9zejRlWGgxZWJERUZubDBidEJmNmlsd0lOMnFmc3p0RA?oc=5"
-    },
-    {
-     "source": "IT-Connect",
-     "title": "Cyberattaque chez Mistral AI : êtes-vous concerné ?",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtQTVKYzNNclVYZzA2czY5YWMtT1VvUHcyN2JUUDVMcWJ3NUdzMjVjbHdMUlF4OGZfdDRyZTRiTVFOTjlILU1tTUIzT2hFYlhIbHBaQTJCc21sM19fMWRyVTNDeVNBUQ?oc=5"
-    },
-    {
-     "source": "L'Éclaireur Fnac",
-     "title": "Mistral AI reconnaît une intrusion dans Vibe et demande à des clients de remplacer leurs clés",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTDc5YTJaUU9qdWgyUDl6ZDlEWnJVdHBMRnJEVGhoSUFwUmR3Y3lpZEpSdjF4UWZYM3lIeWpBR19pUWRTWUFVSkp1ZWcyR0xYRWtNWU9CMWZ6bEpSUXFpRVNEVkxzd3hCd0kwZUZXZXhSSWJyQ2lZVm5XaS1xWnEySXY0V3dEUEh5Y0tqeWJIOF9xQ1hIa1ZRNnU4OXdSaGxZeXFVYzFVRGhNYmp5bm1hdzYzQkFsR3E5dHhIcXc3TGtBS1E4cVc1aXUtb0k0X0JRcy0w?oc=5"
-    },
-    {
-     "source": "Frandroid",
-     "title": "Mistral AI confirme une intrusion et reconnaît ignorer ce qui a été copié",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYXUyMW9JQ1BPR3FJREpuOEUwU1AxbGNKMGVPcURxTE9SS1RhUS1ocTBUNnA1Nm1pXzM5akY4Nk1HdnBKc1BnMWVjUDdxRjktUC1LR3UtMWNYb3JKRHRXZWpsZ25NNU81eFBTQUpxcmZZQnM2alhzSkl4MFlMa1Z3RVIzTHMtU3loVUFxN3NzSWp0cGdoblpneTI2TEpMbnUtX2JBWEdtOUNnNnhnS0ZYT1RjMGdxcVZyWEVpUkVaSXd3VlBWTXdLbzFzSEpSWk4xU2lvbk5UU1lWMkJIRXhz?oc=5"
-    },
-    {
-     "source": "L'Humanité",
-     "title": "Cyberattaque : le français Mistral AI prévient ses clients... Un mois après les faits",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdlVsUU10LWh5M0RMa01yQTRfamJrYXgxOUhDNUt0ZVRoSTgxUEI3ZjNncmFfNnJfcWEtOV9yM2xBdmQtenloYTRTc3Qwc1VVOVNjN09kdERSTjBiT3dWWC1tSDZjQUx0UXlDVVZySTljOHJmWGxudm5ha010aFlfUmlVZFQzUnNpUWVPdko3M0N3cC1vVEJMX3liTDU0T0JZbWh3UGJVcmVJdFdDWkZfeW9haTVOR204UTh2UEswNVpTRlFFQkFsckdObUNKTnRfMS14Vw?oc=5"
-    },
-    {
-     "source": "MacGeneration",
-     "title": "Mistral AI victime d’une cyberattaque, des données de clients potentiellement dérobées",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ0VSX3BuTVhDLTdZUnNmeEl5eS1sLTFwTS1yWVhjcXVPSGVReDhWSWo0c3RHZ1owaUM0TXRqRVRnakZnbm05azBZQnNRdE5WanJtaW96cjJlVmdTMWRDUmxMa0N2UnFHOUNHRzZ3LWtkUFZWV1RlR1FDeFJQMG9lUnVQbUwyVDIxcnRKeV9LSGFSR1l5TVJ3U3NaOEhXdGZyNW1zR3FxZzNoWno4TE4tbE5sRFVzalo4RFBybGl0b3VtaE1IZHNR?oc=5"
-    },
-    {
-     "source": "ITforBusiness.fr",
-     "title": "Mistral AI victime d’une intrusion dans les environnements de travail de son agent Vibe",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByejVSQWZVTmJnUmtpX19PWnVsa21BWGlzc1IwSjRRTlQ0Z2tpRERaVDNOT05XWEF3NUZpZ1ZPTWk0eEtmdmZnQl9MYlVBUnhmZVZkbUk4SVFRVVNoSWE4TlBPbHJCWVVFRy1TZFJKTndyN0o2WVE?oc=5"
-    },
-    {
-     "source": "IT Social",
-     "title": "Mistral AI confirme une intrusion dans Vibe, les fichiers confiés aux agents en question",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZS1YLTBHLWIxcEh1eXo2WWNGYy1feURDUTZ3N0ROUFRzWDFQdFRTWUM1UUtyMGlqRmpBdjFkaEMzRHZjVEpSVFZuang5TUZ5SXJHWEdNR3ZWNmMzd2syWWtoRjczQy1DajB1VUxsWEo2Q002TjN5YkJ1NEhPT0VQa1hIQzNCQ3pTV004U043T3NxWkh0NUVTbWY2djFzQ2FxZG9NUkUzMGloTkIzU0lkZg?oc=5"
-    },
-    {
      "source": "Univers-Simu.com",
      "title": "Mistral AI confirme une intrusion dans Vibe : quelles clés devez-vous remplacer ?",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdmxmaHk1c3dOM05fcEQ1S29MckxzLUxEeGRodmFlRzFaS2RsR3ZzQTRRVjRINFBsNHk5UTNRS1JPaG9DbVhXOUpLdXRrbkdNWDZoMkdTT1RMSGpfUG8zWHNNUFZ2Mk5NZlU3TmdFLUhVdm43ZWFteFJMVHYtRUY3LVFqdWhndw?oc=5"
-    },
-    {
-     "source": "KultureGeek",
-     "title": "Mistral AI visé par une cyberattaque avec vol de données des clients",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYzYtWnd3YVE0RXZvVFlhRmhkYlJ5cHA3ZGZuem1rZFItLWtxbkhaTXRraHNHQVQzSThwc1ZXSWR0Ym02TzhXVy1TYnJRV01MR1BSVjVyRzFxd1cxU1NaV09qRDF5a1NIQlJBMnk1b1VqSHFESGNzblI2djlaUUh6Mi1iaEtJZENuVnQ0?oc=5"
-    },
-    {
-     "source": "EcranMobile",
-     "title": "Mistral AI : un intrus a accédé à des espaces de travail de Vibe",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdUl1YXZBRmxGeE95dXhIal80dHhzRTJrdVNHSzloaWVFd1E1YURaVEpielI0ZTVOVG1Yb0ZfVEtnS0FhdEZxZ0htNWtCUzE1OW81TF9BbGpnT2xDdUpsMFBqUHlQMjJ5TTB3emRCcFY0M1laUjc3WHI3c1VkaERLbDVNQ2lSdFhzQnhFXw?oc=5"
-    },
-    {
-     "source": "Next.ink",
-     "title": "Mistral AI a été brièvement piraté : des sandboxes Vibe touchées",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRTVqRzdtaUZjZGZBY0tscjVob2xoSjlDT3hOMi1nRmFTcEFzVnY0dVJaOV81OTgzMUhNdWR0RVRGRjNqU1ZoQWVQY1hnc0o0TnVsRGZ2TmlkdFpuMTBlVFE5ajZxZjN3S2NsTU42TlQ1RWd6clAyWDM2UVhneS1pazI0Yl9HRkN4dGtRTllsc0tKM0FHNDc1UTd3?oc=5"
     },
     {
      "source": "Génération NT",
@@ -225,65 +131,97 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOWE4azNmVUxYRVF6UkJ2enNCZmpRN3M3MjFBTTZGTC14dHYwaF9VMXJtcmZKTlNHWVpjdEZCck85bjJUN0VYRlJxSWVLaG5NZ1N1S0ZRenRzc0N3U1R1TkZlZEltbHRpMGJ1c0Jtbm5MX3FNZmhIclR0d0pOdTN3UzhpbFhFejZY0gGOAUFVX3lxTE93bXdYYWJaS1p6T2UwWmtlNWNCRDFtMVgyY0MxcGpxV2tvNnVxUC1MVWUxeXY4ZDFUY0NleUtrTHhQUXNWdVNWM3J0MWFpLTNkekNoeU1nYzNUd1Y0eXljc0FJVkJyVXhYSXJiTzNlSmI0ZU1xaVFHS2I3emVXa2R2RTMyYloteFRBYTRxd1E?oc=5"
     },
     {
-     "source": "Clubic.com",
-     "title": "Mistral AI a subi une cyberattaque en novembre dans des espaces de travail de Vibe, l'assistant qui a succédé à Le Chat",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd1htVElUUkx0SV81Y3BIZHVyUlM2Mkc2NEJEX0djVVEtalBDMU9sQUNWemZqWHgxSUxFUDNON2RkTWhCWXM2NlpqbVlyUzQwdF80NHlWaklvcjIyQWRIYnA0YjBQM25uYjcxdmNmUHdBODhWVUZpWUc0UDNhQlltQ0szZENmaVlHNEpBZUE2UlB1Y3cxZlVpdFpNSFI0cG9USTlUX2VLQjRoQQ?oc=5"
+     "source": "Le Soir",
+     "title": "Mistral AI révèle avoir été victime d’une cyberattaque",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVjhkMGpJVTFGMk9VemVIaFFOYjNRRm4xSkh3RzFiZTJNeGtsUTZfc2NVR1N2d0Zybk9LTk1PZDdTTlpNOEUxWUlhYXVrd3I4VTVqaGE4MjZMS3JpZmJkQzRqc2JMaE9IQzZUZF9BcTBvNDZmNUZ4cDZvMjN4bjZqMGwzSHdyeE04Rk9xeThkQkc5V3pEd24tX29xQnIwQktqRk0w?oc=5"
     },
     {
-     "source": "Linformatique.org",
-     "title": "Mistral AI révèle un incident de sécurité dans ses sandboxes Vibe",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTE1ZTEFGYVAyV0lfSWFoTXIyOTdUczhMUV94NXBSX054SGpPblFlQzltaXNVd29salpRSTB4MEFRUXp4NFM4Umt5S0hxRGZOOE5DdlU1aF9lOUUzcUF5d3Z5c20xZ2pVSlVYWHdETjhqNDZyTWR6ZnYzQmlMb3hmb2R6YkdDQQ?oc=5"
+     "source": "L'Echo",
+     "title": "Mistral confirme avoir été victime d’un «incident de sécurité» en novembre",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX0VEbXZlUWdUVVA5UTlDMmRtbGhEeTJEbHdVX0dWbG85bW1wQWVwVXZZRmFIMjlaaU5CMFBmU0k3LTFlLW9qTXJjWHEtbUFWdm9IQXNBRkhLZnZ3Mzd4U0Z1OGhlejlQQnAybEFnLUNTaDJ1eE9CRTRXb2NSWW85QmtNQTdsbDlmZFNXVjF6Q0hiOTcxNWpmWXRwUHBVZHZnR3UyR0I2cl9WMU9CREctYlg3bmNMc1h1UGFGZzhGVllMMnluX2tNMHFlaUI?oc=5"
     },
     {
-     "source": "TheSiteOueb",
-     "title": "Cyberattaque chez Mistral AI : ce que l’on sait de la faille sur l’assistant Vibe",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTVdhMUxmakFSaUttSXFTOVR4SEZ2VXJLQmwwMjV6ZFA3ZXRDRGZxbGNOV3lGcjlDdVU2ZWdWb3BfY1F0WUFsQkZrWjBLc2VTdlFBLW1LOXFvVWI4aU11SWd5dEZtNDYzOGYxZUhtSUczemFPU29oNUNzYUpodmJQMFdJS0F1dVE5Q3k4OHIzX21wNlZXUy1DRldVb3dSZHk2aGxNUnVScDFGc0FOeGJwanM0NFpkbzllTk9memY0Z1Q0dmRKaWZqNFBQOFhCOHJQ?oc=5"
+     "source": "Jean-Marc Morandini",
+     "title": "La société française d'intelligence artificielle Mistral indique avoir été victime en novembre d'un \"incident de sécurité\", \"contenu en quelques heures\" d'après l'entreprise",
+     "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOYXhWMFl1ZmczNEZrWk1NRGM5QXljaVZXRngtdzFlTkVFaDZ6bnhhS1lFQkZYdDU2UUQ2dnFyOHphNUVja3RxMDlVUEg4bGx5VW0tSkRGOGVDYXA0Y2I1VXFJeXVWNXdfdERXb1FrM2JFWDItMXVPWmJlTnl5cVdDTk1KanZxenVuRkhiakhTUHhuT3dQaWh1cldjaHFSUzdfQmYwVjN0X05Yb25yMkpuSjJRUzExTFUtY1NNTW5rMnVwd3BCT2x5Zi1LalJKa0lYOGpxcGV4bXZ3clI0VzJNY3BoRy1PZGVvVmhNai1neHhlLUZMdmU4Y2JOR2prRWYtd1FKSUM1emZZOW9UZUdPQmpkNGNaNmZHdmo5bmxYeWZ0aElpN1hMdDZSbi1rSWROTWd6M2sxTlJ5b0pEZEd0VnRoNzU?oc=5"
+    },
+    {
+     "source": "01net.com",
+     "title": "Mistral victime d’une cyberattaque : quelles mesures doivent prendre les utilisateurs ?",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOek5FSmdGY0F0cXFMNVpoNlI3amlEUHk2cm1weloxOVhod2hJbTNiVkEzUV9ma3Nqd3o0UWVVbWtPMmFuak5mLXZUUkVEcklhS2tKbF8tRHhiN0hmVGhBV0hQVEx3UlBtNlpaamVrNmplaEV4WURpellRWnRRNjJBQTQyN29LdmszLXJLZkUyOG5mMVUtMkFwZWppRFZTNzFCbmlWaDBTcUVhTUJDVXBzaEJxYjF5dkc5bnpHZA?oc=5"
+    },
+    {
+     "source": "20 Minutes",
+     "title": "IA : Le Français Mistral confirme avoir été victime d’une cyberattaque",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVXozd0NHeV93WGloZklVSUhEMExKXzhDWHBJc3M2MHJJX0xjSzdWSTVnV3VhQjdKMlo2Y25xcTFKMkJXTjFvU3hIak9NOUE4blYtWEtrX19KUUlyM0g3RmhPYVVoa3dBMUZCUTIzN0dBTnR4X0RqTWVzOE9vYXZNLU11Y21NSDNQNGRvV2JRVktoUVg1ZFBxQ3FGd2ROUjZRZUZwNEZBMDlvSW8?oc=5"
+    },
+    {
+     "source": "Business AM",
+     "title": "Faille de sécurité chez la start-up française d’IA Mistral touche les sandboxes de l’assistant Vibe",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV3pOTEVFNFhCNW5WcVhmODhSMHNGVHF2cU80RHAxc0dZNmJSSURUTXJrRnR0WlFuR1F1bi1HVDY5clVnMkJ4NU51ODRRUmxvd1kzNlAyU2tndTNpZHFJU3h4dmV4dFAyaXRwakg5WFpob0JaUmhPSTBTazBfY3pPRHU3Wlg4Wnh3eU1nbkkyQ3JQbFNBZEpIRWVJVWVTcDdGa2s3UjNkY0ZCZjVMMFBoUVBsYTAydHppajlGdjJhRzE?oc=5"
     }
    ],
-   "brief": {
-    "essentiel": "L'entreprise française d'IA Mistral a assuré avoir \"pris les mesures nécessaires pour sécuriser et renforcer\" sa plateforme après avoir été victime d'un incident de sécurité début novembre.",
-    "points": [],
-    "facts": []
-   },
-   "date": "2026-12-28T05:35:00.000Z",
+   "date": "2026-12-28T10:51:53.000Z",
    "categories": [
     "IA"
    ],
-   "score": 20.5
+   "score": 20
   },
   {
-   "id": "nous-regrettons-sincerement-cet-incident-mistral-le-chatgpt-francais-a-ete-pirat",
-   "title": "\"Nous regrettons sincèrement cet incident” : Mistral, le ChatGPT français, a été piraté",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSGZYbm5zWkxyeVdCTE9IcEtoWmp2eGt5RWFXcUMxQXRqdl9RUXlwenVDeE5ZckZMWFJRa2ktSXhjN0NrdHNXOTdHT2RtZjdMY012ZjlUcjRDaDhtTU1ENnFwaGc5V3VyVW5uWkJMX2tpaW9pMmcyZVZXYVlfc2pKQ2haajZrMTByeHp0MTQ2bjVteDF3U0NwRnpKZ285OF9fYlA2WktkUzZvXzY1VVE1QUdGT2x2RTllZS11TktKT09Ya3NSSzQxRVhTeHpXOVZ2b2ZVbWxPc3pZVG9KcElVbnNkOTU?oc=5",
+   "id": "cyberattaque-mistral-ai-pourquoi-changer-son-mot-de-passe-vibe-ne-suffit-pas",
+   "title": "Cyberattaque Mistral AI : pourquoi changer son mot de passe Vibe ne suffit pas",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX0QtZVNWci1UaUxmeFh4MHRrZEV1djVkdDh5TzNOMXZuX2dsVzRBTUxhUlhiei1sY2cxZk9sckM2VU5HUW9mUTI4UWJYRU1HWkRtNUdYWWUzQ2ZjcGJkS1MwWHdpdTdncW9sWjNkRnI2bWE5T3dQVW9zejRlWGgxZWJERUZubDBidEJmNmlsd0lOMnFmc3p0RA?oc=5",
    "summary": "",
    "sources": [
-    "Les Numériques",
+    "Kingofgeek",
+    "L'Humanité",
+    "IT-Connect",
+    "putsch.media"
+   ],
+   "articles": [
+    {
+     "source": "Kingofgeek",
+     "title": "Cyberattaque Mistral AI : pourquoi changer son mot de passe Vibe ne suffit pas",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX0QtZVNWci1UaUxmeFh4MHRrZEV1djVkdDh5TzNOMXZuX2dsVzRBTUxhUlhiei1sY2cxZk9sckM2VU5HUW9mUTI4UWJYRU1HWkRtNUdYWWUzQ2ZjcGJkS1MwWHdpdTdncW9sWjNkRnI2bWE5T3dQVW9zejRlWGgxZWJERUZubDBidEJmNmlsd0lOMnFmc3p0RA?oc=5"
+    },
+    {
+     "source": "L'Humanité",
+     "title": "Cyberattaque : le français Mistral AI prévient ses clients... Un mois après les faits",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdlVsUU10LWh5M0RMa01yQTRfamJrYXgxOUhDNUt0ZVRoSTgxUEI3ZjNncmFfNnJfcWEtOV9yM2xBdmQtenloYTRTc3Qwc1VVOVNjN09kdERSTjBiT3dWWC1tSDZjQUx0UXlDVVZySTljOHJmWGxudm5ha010aFlfUmlVZFQzUnNpUWVPdko3M0N3cC1vVEJMX3liTDU0T0JZbWh3UGJVcmVJdFdDWkZfeW9haTVOR204UTh2UEswNVpTRlFFQkFsckdObUNKTnRfMS14Vw?oc=5"
+    },
+    {
+     "source": "IT-Connect",
+     "title": "Cyberattaque chez Mistral AI : êtes-vous concerné ?",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtQTVKYzNNclVYZzA2czY5YWMtT1VvUHcyN2JUUDVMcWJ3NUdzMjVjbHdMUlF4OGZfdDRyZTRiTVFOTjlILU1tTUIzT2hFYlhIbHBaQTJCc21sM19fMWRyVTNDeVNBUQ?oc=5"
+    },
+    {
+     "source": "putsch.media",
+     "title": "Cyberattaque : Mistral AI admet un accès non autorisé à Vibe",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNHdySTRJMDh0azhaaE9NcmZsYzZqNXhoOEd5ZE1BZTdpYWlWWDloeFA1akdQa0JvRVZqeUVuamx5cE1CRFhkLVZNZFpnUkktUTdlWGhLb3dENFA2cW1MeE45XzlLSWE1WTk3cHZaMnZrbWlHbTN6bktjSXRBSU5sVTd1ZEtJSmM?oc=5"
+    }
+   ],
+   "date": "2026-12-28T11:00:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 13.8
+  },
+  {
+   "id": "mistral-discovery-l-ia-scientifique-open-weight-qui-bat-claude",
+   "title": "Mistral Discovery : l'IA scientifique open-weight qui bat Claude",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTW83TVR5X2p3UEFSMmdfXzF3VllrYmVMVFBNS3RGU1NpSDRVel9uS05XSllWRGdFa204c1d6Q1ZfY0tobHFjQ0NBbHRfR3M2OFVoV19nZ3liYW5fOE1MMTZUVFBqU2ROOE9iVUpIam90TnMtZUJEcGQ4S2JQcUF3Q1FoaDd5OXlQWW4tWk13?oc=5",
+   "summary": "",
+   "sources": [
     "vu-magazine.com",
-    "OrcaRouter",
-    "La Libre.be",
     "BuzzArena",
+    "OrcaRouter",
     "shattered.io"
    ],
    "articles": [
     {
-     "source": "Les Numériques",
-     "title": "\"Nous regrettons sincèrement cet incident” : Mistral, le ChatGPT français, a été piraté",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSGZYbm5zWkxyeVdCTE9IcEtoWmp2eGt5RWFXcUMxQXRqdl9RUXlwenVDeE5ZckZMWFJRa2ktSXhjN0NrdHNXOTdHT2RtZjdMY012ZjlUcjRDaDhtTU1ENnFwaGc5V3VyVW5uWkJMX2tpaW9pMmcyZVZXYVlfc2pKQ2haajZrMTByeHp0MTQ2bjVteDF3U0NwRnpKZ285OF9fYlA2WktkUzZvXzY1VVE1QUdGT2x2RTllZS11TktKT09Ya3NSSzQxRVhTeHpXOVZ2b2ZVbWxPc3pZVG9KcElVbnNkOTU?oc=5"
-    },
-    {
      "source": "vu-magazine.com",
      "title": "Mistral Discovery : l'IA scientifique open-weight qui bat Claude",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTW83TVR5X2p3UEFSMmdfXzF3VllrYmVMVFBNS3RGU1NpSDRVel9uS05XSllWRGdFa204c1d6Q1ZfY0tobHFjQ0NBbHRfR3M2OFVoV19nZ3liYW5fOE1MMTZUVFBqU2ROOE9iVUpIam90TnMtZUJEcGQ4S2JQcUF3Q1FoaDd5OXlQWW4tWk13?oc=5"
-    },
-    {
-     "source": "OrcaRouter",
-     "title": "Claude Opus 5.6 vs Mistral 5 Flash : 28 points, 12 fois la facture",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmZnIzZ1FLTG9NUVk3Q3VxcmpqY1lvV3otMXE1TnZ2aGFfdkV5VjkwSXFnUU10ajZFbHpvak5LbW1MV0VTSWdQTnVubWtXMDh0MmNyQkpmNld5YnJNd3h2NEhCQXBLU2Vwb3RVT3NtSQ?oc=5"
-    },
-    {
-     "source": "La Libre.be",
-     "title": "Le champion européen de l'IA piraté : \"Nous ne pouvons confirmer ce qui a été effectivement copié\"",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNaHB2LUFkVGVpOVBZNkJjMmRVT29oOElEbDMyZ3BfX0xTbjRBMDFzZzJKaDMzUzd0VXR2dzF5NkxOQ2pNSHB2R3N0OHJ5bWpRczBRSmVfblV3d2g0ck5yUXI4Y01Wa2llUXNjRmltNlBabUN6aEVaM0dEMzgzWmpqWC1SOXJKMFo4NlljN2NlcnBpeXE4czlvMG5Fb3pPRGpqY1U2TnBFNUhmRTJDTkE3NjcyZ2JIeHBMSVNxT0dpekxRbzFqQzZ4NUdGVnczS3dXM1VGeHowdHlzQUY1SlRJMmdhMlJMYzcyX3pZa2V2RVNZR1lIdlhaWFM3ZmRTV1NHcEE?oc=5"
     },
     {
      "source": "BuzzArena",
@@ -291,16 +229,21 @@
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdEFvc3lISFJ4cUVvQ1N2ZlR4R0hHS01ZRE1zdlFyVTlDR1htVG5EWElNRkxGbHVGUHgxVkFOUDlqVmlqb1pVOGtDLVc2V2ZqTzJ5bGhYajBWcXNnVTVVYzVLbG9hV1JhNW5VWjRVQy03Y3RvX3E1V085a3pjU0VFcS01eV9PS2IxbjNNUTVxbzNDNklVd29pS013V3RLa0o5eDNKVmpVb0cyVW5FY0FIVzQ5WjYyX19KQ3pQQXVBVXo2Z2Q1T3dqVnFqRjZjSDNoUmpQYkxyNDJSMXJWTFE?oc=5"
     },
     {
+     "source": "OrcaRouter",
+     "title": "Claude Opus 5.6 vs Mistral 5 Flash : 28 points, 12 fois la facture",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmZnIzZ1FLTG9NUVk3Q3VxcmpqY1lvV3otMXE1TnZ2aGFfdkV5VjkwSXFnUU10ajZFbHpvak5LbW1MV0VTSWdQTnVubWtXMDh0MmNyQkpmNld5YnJNd3h2NEhCQXBLU2Vwb3RVT3NtSQ?oc=5"
+    },
+    {
      "source": "shattered.io",
      "title": "Mistral Large 4 ou Flash : 0,70 $ contre 0,21 $ le million",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV0l2WEFTNkJUbWFpZnF6TzhiR0FNV1VSMnhDS0dPcE85QTVjbDFaUWEwZ2lOd2NlY29JSjlZUkRHOXBFUVpPYm5oUF9XWHNKQUpFUVlqOHplTGNxdjBjMm0zSVFLbHNkX3lNS3A0VVdnLVBWX0JRbmZIWUoxbXBIbXctQ05BQkpDNUZ0LXZ0ZGJhSlItSkhER3E3Zm55cHVabHdFQnZOb2Fobmc?oc=5"
     }
    ],
-   "date": "2026-12-28T05:45:00.000Z",
+   "date": "2026-12-28T14:34:25.000Z",
    "categories": [
     "IA"
    ],
-   "score": 19.4
+   "score": 13
   },
   {
    "id": "l-ue-doit-construire-un-modele-alternatif-pour-exploiter-l-ia-francesca-bria-la-",
@@ -321,39 +264,6 @@
    "categories": [
     "IA",
     "Politique & écosystème"
-   ],
-   "score": 9
-  },
-  {
-   "id": "on-ne-pensait-pas-que-nano-allait-etre-si-bon-meme-mistral-a-ete-surpris-par-son",
-   "title": "« On ne pensait pas que Nano allait être si bon » : même Mistral a été surpris par son IA",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTV8tU1lhYlhDVW1EenhabS1zYTZSV09ldGE0TE1Nd0VZX0xVTmRfSE5vVDZGSlQ2ejU5N09hUFdlVnRSYW1rY01wa29za3hvYVdWMVBpczNJbl9TWVhBSjZ0WFFaMTZYVGVVanFTY011OGhqMUREdjBuV2J0N1ZhT2gtTUhBMzQ0UXB5V2dmbGtvN0VuNnVveGNKSzRfLXNTRkp1dy1KV0NnVHhFZzlhY3NZeWdVeDR3X1VlcjV6MHdFLUdfOUxiV0FGOE5zMktpTjByZTRUZVBQdUU2eWd2by1qLUpqSk1SWExSTQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Frandroid",
-    "lefilia.fr",
-    "Head Topics"
-   ],
-   "articles": [
-    {
-     "source": "Frandroid",
-     "title": "« On ne pensait pas que Nano allait être si bon » : même Mistral a été surpris par son IA",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTV8tU1lhYlhDVW1EenhabS1zYTZSV09ldGE0TE1Nd0VZX0xVTmRfSE5vVDZGSlQ2ejU5N09hUFdlVnRSYW1rY01wa29za3hvYVdWMVBpczNJbl9TWVhBSjZ0WFFaMTZYVGVVanFTY011OGhqMUREdjBuV2J0N1ZhT2gtTUhBMzQ0UXB5V2dmbGtvN0VuNnVveGNKSzRfLXNTRkp1dy1KV0NnVHhFZzlhY3NZeWdVeDR3X1VlcjV6MHdFLUdfOUxiV0FGOE5zMktpTjByZTRUZVBQdUU2eWd2by1qLUpqSk1SWExSTQ?oc=5"
-    },
-    {
-     "source": "lefilia.fr",
-     "title": "Mistral reconnaît ne pas avoir prévu que son petit modèle Nano serait aussi performant",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXhWNVpXemtOTHRuSmVtNDB4VXczNFdOU0pDcGgwVFoyaFBHZC1GdXI3TGpsWTBZblNITjdBMUsxSExLeFgwQlZVLUdOQ3BHQ21qZGgwTjk1dW9Ca2lPb0NESFVJcnZESFJvQlJTTVRaN2hEc2dTMEhneUNBaTBHZW9yMmVVSDFTRW1nM1ZiU0NWWDZEajVsLXVKSnN6dUxHZW1CSHdxZXJTU3hWZ21GWThwVWZMNnc1LXlYSXpmaWZGSzA?oc=5"
-    },
-    {
-     "source": "Head Topics",
-     "title": "« On ne pensait pas que Nano allait être si bon » : même Mistral a été surpris par son IA — Frandroid",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNME1BTHBwa245UzhwNjZwcjJZVmR2N1pfa0w3SGpDYWhNNE10LWt0QzB6N2swWGdoQ1l6WWc0Mklybnc0RWNXa1ZiRkpGTDFBNWFNYWdfZk1xMklqZ0V0TTh0czdheTJBM2ptQ3VzY3E0ak1CaWlZU2RXa2FDdVd6eHBPb2xmLVZvcUNMYmk3WE93dzQ?oc=5"
-    }
-   ],
-   "date": "2026-12-28T10:16:03.000Z",
-   "categories": [
-    "IA"
    ],
    "score": 9
   },
@@ -379,74 +289,52 @@
    "score": 8
   },
   {
-   "id": "toutes-les-nouveautes-de-mistral-ai-en-decembre-2026",
-   "title": "Toutes les nouveautés de Mistral AI en décembre 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CUXZYTVhJLVBZeGw3Q1JTbmlEREhnQlVvQnpCcjd6anlKdU1iYkVRNFRmX1FVUC1ZbFVjN2szYzhJQXFEWW93V3ZVMmdsOHNJWjVuSTQ2YjFrdmJPWU5GQUFBVElObkJfN29Ud2MyWkR0S1dj?oc=5",
+   "id": "mistral-faille-vibe-changez-vos-cles-api-tout-de-suite",
+   "title": "Mistral, faille Vibe. Changez vos clés API tout de suite",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeXJmVDVXaTh6V29KcWkzb0FlY3d1N1Q4QTcxWFZfckhLZWVXTWxmRWR3anRHR2ZGVXIwb2VISlFzU0d0MXJ1MmhLRnVQeFRlUmVEeDZPUXF0VEhrUUlvOXluUEx4STBodUx5NnVheGVHQlhLUVE3YWUxZ181V1ZYdVJHNURTRVVRRTdjNzJ1OVZYMXFhVktpQW4xWVA?oc=5",
    "summary": "",
    "sources": [
-    "buzzinessman, blog e-commerce 2.0",
-    "s2pmag"
+    "Meteora Web",
+    "Labomobile"
    ],
    "articles": [
     {
-     "source": "buzzinessman, blog e-commerce 2.0",
-     "title": "Toutes les nouveautés de Mistral AI en décembre 2026",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CUXZYTVhJLVBZeGw3Q1JTbmlEREhnQlVvQnpCcjd6anlKdU1iYkVRNFRmX1FVUC1ZbFVjN2szYzhJQXFEWW93V3ZVMmdsOHNJWjVuSTQ2YjFrdmJPWU5GQUFBVElObkJfN29Ud2MyWkR0S1dj?oc=5"
+     "source": "Meteora Web",
+     "title": "Mistral, faille Vibe. Changez vos clés API tout de suite",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeXJmVDVXaTh6V29KcWkzb0FlY3d1N1Q4QTcxWFZfckhLZWVXTWxmRWR3anRHR2ZGVXIwb2VISlFzU0d0MXJ1MmhLRnVQeFRlUmVEeDZPUXF0VEhrUUlvOXluUEx4STBodUx5NnVheGVHQlhLUVE3YWUxZ181V1ZYdVJHNURTRVVRRTdjNzJ1OVZYMXFhVktpQW4xWVA?oc=5"
     },
     {
-     "source": "s2pmag",
-     "title": "Le Brief Tech du 29 décembre 2026 : Mistral AI dans la tourmente, BYD défie Tesla et Samsung repousse les limites de la photo",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORW9aMlhCNDZkRWh5eGV1Z2xjczhfbU9CNU5LczdmOFlzTk9hRTBuejdxdHRVVG9zbXlOcEMxdnJtU0d0dnhuM2c1VUV6OXE4cmxyWFU0aFdFQmd3cVBjcFNPblZvX3EzLVB3TEhWaUIwaGJSc0RzdnJaQW56cDd6MFdMWm9sc1ZVcDA1a3BfNkhMZGdpWFdjeDZoUDhpUmFGRGYyclFKREd1RUdYV0hQUTRHNTlJUWMwZHFVenduWW14Smt0aVBpMVYzZmgxeHlBbU9oMi14RzE?oc=5"
+     "source": "Labomobile",
+     "title": "Mistral AI : cyberattaque sur Vibe, clés API et code exposés",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaYTl0emNseFVFWF82aHBMZUpwU29tVEVyR2Fpd3BtREFNVXI1dFZ4LXA1VmQ0NUZ2aGVlOWpWSFdsbmVkRTJBd0Q5bzEtXzI4amlQYi04azZCdHp2U0o2VlRSZFBRRFZtOE5WQ1Q0elptcm5PaDJISw?oc=5"
     }
    ],
-   "date": "2026-12-28T09:50:12.000Z",
+   "date": "2026-12-28T15:58:22.000Z",
    "categories": [
     "IA"
    ],
-   "score": 7.3
+   "score": 6
   },
   {
-   "id": "vibe-pigment-wemaintain-les-plus-grosses-sorties-de-la-french-tech-en-chiffres",
-   "title": "Vibe, Pigment, WeMaintain… Les plus grosses sorties de la French Tech en chiffres",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU0hpSjh2M25DUDhOamxJa1BsWHVfYkNLYnc2bWs1R1d6U19GSXBGMW4wU1ZWLXB2OHJJSjFTMzlURTlaclBiMUZLa3hzUXM2MERFR2t5RTNoN2VPZG5tYkN6V2ZUZ3d4b2E2YkpTWnJjQnlsZmctQTBodm9GblFPV1NBVjB5OVM4QWZYa1FWOXdMUDRtU1M1NlVFWXJMOHZQMDV5cVJDZkQ5WE4wSW9DazZlYUNOT0tFN1NJMUpVWmNGbmM?oc=5",
+   "id": "metz-pour-le-collectif-de-start-up-french-tech-est-les-rendez-vous-les-plus-impo",
+   "title": "Metz. Pour le collectif de start-up French Tech Est , « les rendez-vous les plus importants de 2027 seront financiers »",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNb2NRa0gwSHk5dl90UnpmSkpEUzhPc2xSNkpJV3d0MXlXU1kycG9XeC1xSk5RdmJjRk5aTndjLTZ5NnFlMTJVeUUydjBWY1JoLUdNMzhkdEFqb0t6R2RVNVJXd1ZFbVlRam5NMzBDUTdSVmNLeWw2YnhWb0tFUHdJVjRmY2RQWEg4c1FuMnJZR2ZCa2xTS3A4YjZaR0M3OTB3a0dPaExFRkNBWE9hdWh1dldTM0VtT29razQxRERBeG0xOFlpakJ6WFpuTGdCMDktclZjZUdfUWZKaFcyd01CbzNfdXRoVzhLVWc2aURaNEtTcGow?oc=5",
    "summary": "",
    "sources": [
-    "Les Echos"
+    "Le Republicain Lorrain"
    ],
    "articles": [
     {
-     "source": "Les Echos",
-     "title": "Vibe, Pigment, WeMaintain… Les plus grosses sorties de la French Tech en chiffres",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU0hpSjh2M25DUDhOamxJa1BsWHVfYkNLYnc2bWs1R1d6U19GSXBGMW4wU1ZWLXB2OHJJSjFTMzlURTlaclBiMUZLa3hzUXM2MERFR2t5RTNoN2VPZG5tYkN6V2ZUZ3d4b2E2YkpTWnJjQnlsZmctQTBodm9GblFPV1NBVjB5OVM4QWZYa1FWOXdMUDRtU1M1NlVFWXJMOHZQMDV5cVJDZkQ5WE4wSW9DazZlYUNOT0tFN1NJMUpVWmNGbmM?oc=5"
+     "source": "Le Republicain Lorrain",
+     "title": "Metz. Pour le collectif de start-up French Tech Est , « les rendez-vous les plus importants de 2027 seront financiers »",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNb2NRa0gwSHk5dl90UnpmSkpEUzhPc2xSNkpJV3d0MXlXU1kycG9XeC1xSk5RdmJjRk5aTndjLTZ5NnFlMTJVeUUydjBWY1JoLUdNMzhkdEFqb0t6R2RVNVJXd1ZFbVlRam5NMzBDUTdSVmNLeWw2YnhWb0tFUHdJVjRmY2RQWEg4c1FuMnJZR2ZCa2xTS3A4YjZaR0M3OTB3a0dPaExFRkNBWE9hdWh1dldTM0VtT29razQxRERBeG0xOFlpakJ6WFpuTGdCMDktclZjZUdfUWZKaFcyd01CbzNfdXRoVzhLVWc2aURaNEtTcGow?oc=5"
     }
    ],
-   "date": "2026-12-28T06:30:08.000Z",
+   "date": "2026-12-29T06:00:56.000Z",
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 7
-  },
-  {
-   "id": "intelligence-artificielle-monaco-mise-sur-le-francais-mistral-ai-pour-equiper-so",
-   "title": "Intelligence artificielle Monaco mise sur le français Mistral AI pour équiper son administration",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYmp4WndKRTdMM1Frb2xISU85alhUMFRSMHFDZUdsbmNkZzI3SGVIR2h6b1FvUXRNUWxXUEVQaFkzYksyV0R1REppSzg4d3V2c0VRSGI0MjJUZWg3ZVpYYWw4ak5oaHB5bzJDYVBMRDYwVDUzODZseGZsZ1RCNmxRZ0xFc1NwYjZfN1daZEs5YkpqMzhjd200YjBDVEt3NGdMLVJSYlU4RXRESmlVSkNiVDZCVkFQN0swY0RJazg2NGJ4Xy00MVptNjBON3k?oc=5",
-   "summary": "",
-   "sources": [
-    "Monaco Hebdo"
-   ],
-   "articles": [
-    {
-     "source": "Monaco Hebdo",
-     "title": "Intelligence artificielle Monaco mise sur le français Mistral AI pour équiper son administration",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYmp4WndKRTdMM1Frb2xISU85alhUMFRSMHFDZUdsbmNkZzI3SGVIR2h6b1FvUXRNUWxXUEVQaFkzYksyV0R1REppSzg4d3V2c0VRSGI0MjJUZWg3ZVpYYWw4ak5oaHB5bzJDYVBMRDYwVDUzODZseGZsZ1RCNmxRZ0xFc1NwYjZfN1daZEs5YkpqMzhjd200YjBDVEt3NGdMLVJSYlU4RXRESmlVSkNiVDZCVkFQN0swY0RJazg2NGJ4Xy00MVptNjBON3k?oc=5"
-    }
-   ],
-   "date": "2026-12-28T07:01:00.000Z",
-   "categories": [
-    "IA",
-    "Politique & écosystème"
-   ],
-   "score": 7
+   "score": 5.6
   },
   {
    "id": "mistral-ai-la-fierte-francaise-qui-depend-de-l-argent-etranger",
@@ -467,7 +355,7 @@
    "categories": [
     "IA"
    ],
-   "score": 5.9
+   "score": 5.4
   },
   {
    "id": "oci-renforce-sa-presence-en-centre-val-de-loire-avec-le-rachat-de-mgs-et-cj-pres",
@@ -491,33 +379,25 @@
    "score": 5
   },
   {
-   "id": "ces-2027-le-guide-indispensable-pour-ne-pas-passer-a-cote-de-l-essentiel",
-   "title": "CES 2027 : le guide indispensable pour ne pas passer à côté de l’essentiel",
-   "url": "https://www.frenchweb.fr/ces-2027-le-guide-indispensable-pour-ne-pas-passer-a-cote-de-l-essentiel/900000128?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "summary": "Crédit : FRENCHWEB — illustration générée par IA Du 6 au 9 janvier, Las Vegas accueillera le CES 2027. Pour préparer le salon ou suivre les innovations à distance, la rédaction de FRENCHWEB a recensé 362 entreprises et 503 innovations et références, et conçu 20 parcours thématiques.",
-   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/9a45bb7058a4b7d6714a082db2ad699077e1457c1d89ac2a3f3fca5263d6b16e.jpg",
+   "id": "google-confirme-une-cyberattaque-contre-son-ia-gemini",
+   "title": "Google confirme une cyberattaque contre son IA Gemini",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMFRKejNrcUZYVDlYbFA5OGJQazh6aW56WEgwV3BBVkFIM3FXSkhzanVuRXZIOXdaUlQxQzJoQkswUHpoWTM1Qm95NFJ0VTVVVml0SGZydkREb0NZRzN2RlFYbDFlX1hjNDB5VWlJanM1d3NuamdsSUxYTkh4dy1NSTFBMDVDendaZy1DaWNrVDZJYmFBc1c0YjB3dmUyVWZwSzVyT0Myaw?oc=5",
+   "summary": "",
    "sources": [
-    "FrenchWeb"
+    "Cyberattaque.org"
    ],
    "articles": [
     {
-     "source": "FrenchWeb",
-     "title": "CES 2027 : le guide indispensable pour ne pas passer à côté de l’essentiel",
-     "url": "https://www.frenchweb.fr/ces-2027-le-guide-indispensable-pour-ne-pas-passer-a-cote-de-l-essentiel/900000128?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+     "source": "Cyberattaque.org",
+     "title": "Google confirme une cyberattaque contre son IA Gemini",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMFRKejNrcUZYVDlYbFA5OGJQazh6aW56WEgwV3BBVkFIM3FXSkhzanVuRXZIOXdaUlQxQzJoQkswUHpoWTM1Qm95NFJ0VTVVVml0SGZydkREb0NZRzN2RlFYbDFlX1hjNDB5VWlJanM1d3NuamdsSUxYTkh4dy1NSTFBMDVDendaZy1DaWNrVDZJYmFBc1c0YjB3dmUyVWZwSzVyT0Myaw?oc=5"
     }
    ],
-   "brief": {
-    "essentiel": "Crédit : FRENCHWEB — illustration générée par IA Du 6 au 9 janvier, Las Vegas accueillera le CES 2027.",
-    "points": [
-     "Pour préparer le salon ou suivre les innovations à distance, la rédaction de FRENCHWEB a recensé 362 entreprises et 503 innovations et références, et conçu 20 parcours thématiques."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-28T08:01:22.000Z",
+   "date": "2026-12-29T18:11:29.000Z",
    "categories": [
     "IA"
    ],
-   "score": 5
+   "score": 4.6
   },
   {
    "id": "cyclade-ai-decouvrez-les-coulisses-de-la-startup",
@@ -538,69 +418,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4.8
-  },
-  {
-   "id": "quand-une-panne-locale-devient-une-crise-systemique",
-   "title": "Quand une panne locale devient une crise systémique",
-   "url": "https://www.maddyness.com/2026/12/29/quand-une-panne-locale-devient-une-crise-systemique/",
-   "summary": "Résilience cyber : les organisations doivent maîtriser les dépendances de leurs outils de sécurité et envisager le déploiement self-hosted.",
-   "image": "https://www.maddyness.com/app/uploads/2026/12/Illus-V5-2026-12-28T193420.199.png",
-   "sources": [
-    "Maddyness"
-   ],
-   "articles": [
-    {
-     "source": "Maddyness",
-     "title": "Quand une panne locale devient une crise systémique",
-     "url": "https://www.maddyness.com/2026/12/29/quand-une-panne-locale-devient-une-crise-systemique/"
-    }
-   ],
-   "date": "2026-12-29T08:00:13.000Z",
-   "categories": [],
-   "score": 4.3
-  },
-  {
-   "id": "mistral-ai-l-argent-public-a-tous-les-etages",
-   "title": "Mistral AI : l’argent public à tous les étages",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbkVZNWREMkRBTUR6Z21wRFBGUE9qWG13WDAxYXNyeFFPSVQ1aVdWTEl5VVBDS1AwdjlpTVlIa0d2YUl0aUFLOHlFeHZyWW5wczA2YTB1ZVFsUjlod3psMTNIVnVFaXg3T3Z2ajRuQ3hhRjBza05aaWRvOUxSdlpFdzBPQQ?oc=5",
-   "summary": "",
-   "sources": [
-    "L'Essentiel de l'Éco"
-   ],
-   "articles": [
-    {
-     "source": "L'Essentiel de l'Éco",
-     "title": "Mistral AI : l’argent public à tous les étages",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbkVZNWREMkRBTUR6Z21wRFBGUE9qWG13WDAxYXNyeFFPSVQ1aVdWTEl5VVBDS1AwdjlpTVlIa0d2YUl0aUFLOHlFeHZyWW5wczA2YTB1ZVFsUjlod3psMTNIVnVFaXg3T3Z2ajRuQ3hhRjBza05aaWRvOUxSdlpFdzBPQQ?oc=5"
-    }
-   ],
-   "date": "2026-12-29T06:02:04.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4.1
-  },
-  {
-   "id": "charlie-barla-a-amu-nous-voulons-faire-de-la-souverainete-un-objectif-concret",
-   "title": "Charlie Barla : « À AMU, nous voulons faire de la souveraineté un objectif concret »",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aeFFLYTZOSG1kZjlVVERNbndkM0paeDY2TmFfQXliNlBwUnNQR1JFcWFtMmxhWHJhS3lmM0pxVmFXS1gyYU1KMXE2SWxrTG1SNnRJcEUzQVhXbTZkSEs5U2w3ZXdMWUM4M0U5T0dPSTQyUQ?oc=5",
-   "summary": "",
-   "sources": [
-    "Gomet"
-   ],
-   "articles": [
-    {
-     "source": "Gomet",
-     "title": "Charlie Barla : « À AMU, nous voulons faire de la souveraineté un objectif concret »",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aeFFLYTZOSG1kZjlVVERNbndkM0paeDY2TmFfQXliNlBwUnNQR1JFcWFtMmxhWHJhS3lmM0pxVmFXS1gyYU1KMXE2SWxrTG1SNnRJcEUzQVhXbTZkSEs5U2w3ZXdMWUM4M0U5T0dPSTQyUQ?oc=5"
-    }
-   ],
-   "date": "2026-12-28T09:54:00.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
-   "score": 4
+   "score": 4.2
   },
   {
    "id": "essonne-safran-raccorde-un-site-industriel-a-un-reseau-de-chaleur-de-grand-paris",
@@ -622,65 +440,108 @@
    "score": 4
   },
   {
-   "id": "dataiku-l-ia-francaise-confrontee-a-une-nouvelle-cyberattaque",
-   "title": "Dataiku : l’IA française confrontée à une nouvelle cyberattaque",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOE0zYVo5ZjZZdXBBbE1zd2I1c0FndzlWbjdoN01XU0xXLW1Cb21YQ3FacWF0RGhaTXhGdGE1NUVnNDVKby1MT0ZOWlAzUGExNUlwUXBuNkJFZDRWcXhjN2M5ZF9zSlFvODNjeG5VbDN4aUpIdEVsNWllOG1KR3MwZVRGbE9wbktvSVRxcHg0VFE1dUo0?oc=5",
+   "id": "des-entreprises-europeennes-transferent-leur-ia-vers-mistral",
+   "title": "Des entreprises européennes transfèrent leur IA vers Mistral",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFBzRkczQnFKODBuTmJONU9MNng0Z01JcnotblpHT1VjaWxWWTh6bW5DeTZvcVhvOHY0STRpenoxRVJma3BtTkNrQk1uYmxxUmo3WGNmd3B4MV85LVZJOVVaY2lZUmllZjlTT3ZrNVEwU0tLaHg1Ql84REhCQzNldmQyUGYwd19kemVfYkVndndacnF6R3c?oc=5",
    "summary": "",
    "sources": [
-    "Cyberattaque.org"
+    "Brief IA"
    ],
    "articles": [
     {
-     "source": "Cyberattaque.org",
-     "title": "Dataiku : l’IA française confrontée à une nouvelle cyberattaque",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOE0zYVo5ZjZZdXBBbE1zd2I1c0FndzlWbjdoN01XU0xXLW1Cb21YQ3FacWF0RGhaTXhGdGE1NUVnNDVKby1MT0ZOWlAzUGExNUlwUXBuNkJFZDRWcXhjN2M5ZF9zSlFvODNjeG5VbDN4aUpIdEVsNWllOG1KR3MwZVRGbE9wbktvSVRxcHg0VFE1dUo0?oc=5"
+     "source": "Brief IA",
+     "title": "Des entreprises européennes transfèrent leur IA vers Mistral",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFBzRkczQnFKODBuTmJONU9MNng0Z01JcnotblpHT1VjaWxWWTh6bW5DeTZvcVhvOHY0STRpenoxRVJma3BtTkNrQk1uYmxxUmo3WGNmd3B4MV85LVZJOVVaY2lZUmllZjlTT3ZrNVEwU0tLaHg1Ql84REhCQzNldmQyUGYwd19kemVfYkVndndacnF6R3c?oc=5"
     }
    ],
-   "date": "2026-12-28T06:49:23.000Z",
+   "date": "2026-12-29T11:15:19.000Z",
    "categories": [
     "IA"
    ],
    "score": 4
   },
   {
-   "id": "amendes-suez-mistral-ai-les-cyberattaques-de-noel-en-france",
-   "title": "Amendes, Suez, Mistral AI... : les cyberattaques de Noël en France",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdEZjMmFGOUN3RkFFM1I2dUhoZWNyNVVxMXpKSDhaaGJaTjFBYTRmdWp1RWdPakJZZzFqOHFjSC1La3NBNVN1RGtjNk1XOFV5REpMZGZ4U3lVOTZsN2FsV2lEZU1vcXhsd2xhQUVMSUhrYnpUOUxibG9qR2FJb0NEV0RpLUJLVmFJRFloci1SLUwyLWZfdmNPemRWZ2laS3NjX1E?oc=5",
-   "summary": "",
-   "sources": [
-    "Mac4Ever"
-   ],
-   "articles": [
-    {
-     "source": "Mac4Ever",
-     "title": "Amendes, Suez, Mistral AI... : les cyberattaques de Noël en France",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdEZjMmFGOUN3RkFFM1I2dUhoZWNyNVVxMXpKSDhaaGJaTjFBYTRmdWp1RWdPakJZZzFqOHFjSC1La3NBNVN1RGtjNk1XOFV5REpMZGZ4U3lVOTZsN2FsV2lEZU1vcXhsd2xhQUVMSUhrYnpUOUxibG9qR2FJb0NEV0RpLUJLVmFJRFloci1SLUwyLWZfdmNPemRWZ2laS3NjX1E?oc=5"
-    }
-   ],
-   "date": "2026-12-28T08:04:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 4
-  },
-  {
-   "id": "la-prospection-telephonique-b2b-n-est-pas-morte-les-entreprises-ont-simplement-o",
-   "title": "La prospection téléphonique B2B n'est pas morte : les entreprises ont simplement oublié comment parler à leurs prospects",
-   "url": "https://www.maddyness.com/2026/12/28/prospection-telephonique-b2b-conversation-commerciale/",
-   "summary": "",
+   "id": "quand-une-panne-locale-devient-une-crise-systemique",
+   "title": "Quand une panne locale devient une crise systémique",
+   "url": "https://www.maddyness.com/2026/12/29/quand-une-panne-locale-devient-une-crise-systemique/",
+   "summary": "Résilience cyber : les organisations doivent maîtriser les dépendances de leurs outils de sécurité et envisager le déploiement self-hosted.",
+   "image": "https://www.maddyness.com/app/uploads/2026/12/Illus-V5-2026-12-28T193420.199.png",
    "sources": [
     "Maddyness"
    ],
    "articles": [
     {
      "source": "Maddyness",
-     "title": "La prospection téléphonique B2B n'est pas morte : les entreprises ont simplement oublié comment parler à leurs prospects",
-     "url": "https://www.maddyness.com/2026/12/28/prospection-telephonique-b2b-conversation-commerciale/"
+     "title": "Quand une panne locale devient une crise systémique",
+     "url": "https://www.maddyness.com/2026/12/29/quand-une-panne-locale-devient-une-crise-systemique/"
     }
    ],
-   "date": "2026-12-28T08:00:51.000Z",
+   "date": "2026-12-29T08:00:13.000Z",
    "categories": [],
-   "score": 3
+   "score": 3.8
+  },
+  {
+   "id": "le-brief-tech-du-29-decembre-2026-mistral-ai-dans-la-tourmente-byd-defie-tesla-e",
+   "title": "Le Brief Tech du 29 décembre 2026 : Mistral AI dans la tourmente, BYD défie Tesla et Samsung repousse les limites de la photo",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORW9aMlhCNDZkRWh5eGV1Z2xjczhfbU9CNU5LczdmOFlzTk9hRTBuejdxdHRVVG9zbXlOcEMxdnJtU0d0dnhuM2c1VUV6OXE4cmxyWFU0aFdFQmd3cVBjcFNPblZvX3EzLVB3TEhWaUIwaGJSc0RzdnJaQW56cDd6MFdMWm9sc1ZVcDA1a3BfNkhMZGdpWFdjeDZoUDhpUmFGRGYyclFKREd1RUdYV0hQUTRHNTlJUWMwZHFVenduWW14Smt0aVBpMVYzZmgxeHlBbU9oMi14RzE?oc=5",
+   "summary": "",
+   "sources": [
+    "s2pmag"
+   ],
+   "articles": [
+    {
+     "source": "s2pmag",
+     "title": "Le Brief Tech du 29 décembre 2026 : Mistral AI dans la tourmente, BYD défie Tesla et Samsung repousse les limites de la photo",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORW9aMlhCNDZkRWh5eGV1Z2xjczhfbU9CNU5LczdmOFlzTk9hRTBuejdxdHRVVG9zbXlOcEMxdnJtU0d0dnhuM2c1VUV6OXE4cmxyWFU0aFdFQmd3cVBjcFNPblZvX3EzLVB3TEhWaUIwaGJSc0RzdnJaQW56cDd6MFdMWm9sc1ZVcDA1a3BfNkhMZGdpWFdjeDZoUDhpUmFGRGYyclFKREd1RUdYV0hQUTRHNTlJUWMwZHFVenduWW14Smt0aVBpMVYzZmgxeHlBbU9oMi14RzE?oc=5"
+    }
+   ],
+   "date": "2026-12-29T08:43:01.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.8
+  },
+  {
+   "id": "mistral-ai-l-argent-public-a-tous-les-etages",
+   "title": "Mistral AI : l’argent public à tous les étages",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbkVZNWREMkRBTUR6Z21wRFBGUE9qWG13WDAxYXNyeFFPSVQ1aVdWTEl5VVBDS1AwdjlpTVlIa0d2YUl0aUFLOHlFeHZyWW5wczA2YTB1ZVFsUjlod3psMTNIVnVFaXg3T3Z2ajRuQ3hhRjBza05aaWRvOUxSdlpFdzBPQQ?oc=5",
+   "summary": "",
+   "sources": [
+    "L'Essentiel de l'Éco"
+   ],
+   "articles": [
+    {
+     "source": "L'Essentiel de l'Éco",
+     "title": "Mistral AI : l’argent public à tous les étages",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbkVZNWREMkRBTUR6Z21wRFBGUE9qWG13WDAxYXNyeFFPSVQ1aVdWTEl5VVBDS1AwdjlpTVlIa0d2YUl0aUFLOHlFeHZyWW5wczA2YTB1ZVFsUjlod3psMTNIVnVFaXg3T3Z2ajRuQ3hhRjBza05aaWRvOUxSdlpFdzBPQQ?oc=5"
+    }
+   ],
+   "date": "2026-12-29T06:02:04.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.6
+  },
+  {
+   "id": "mistral-pirate-des-fichiers-et-conversations-confies-a-vibe-l-ex-le-chat-ont-pu-",
+   "title": "Mistral piraté : des fichiers et conversations confiés à Vibe, l'ex-Le Chat, ont pu être copiés",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSV80ZmtLNk50aFVkUGJNeXhielBlMWcxV2RwR2g0N2JwYmhWbG4tekpsSEVFZ1hQWDRLTzlLZFlucVlSbXBpT0NRdGhoX0NGR3VYZWpvLWt5cTY3Qzc0RTJrZjZ4TkVKR05jUzlqU09EWnBKcEhOQ2hZVzFCRzhMa2ZqeUlhTnVzeTZDUHN6dVgxUGV2RWl5N1BRUHJtdS1OcHNfNGZ3Mk9vLTNRSUpyZWhWLWtScHd2WlVYUVdiMzVVX0NWYkFhMVU2RWlURk5HSXVnXw?oc=5",
+   "summary": "",
+   "sources": [
+    "TechRadar"
+   ],
+   "articles": [
+    {
+     "source": "TechRadar",
+     "title": "Mistral piraté : des fichiers et conversations confiés à Vibe, l'ex-Le Chat, ont pu être copiés",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSV80ZmtLNk50aFVkUGJNeXhielBlMWcxV2RwR2g0N2JwYmhWbG4tekpsSEVFZ1hQWDRLTzlLZFlucVlSbXBpT0NRdGhoX0NGR3VYZWpvLWt5cTY3Qzc0RTJrZjZ4TkVKR05jUzlqU09EWnBKcEhOQ2hZVzFCRzhMa2ZqeUlhTnVzeTZDUHN6dVgxUGV2RWl5N1BRUHJtdS1OcHNfNGZ3Mk9vLTNRSUpyZWhWLWtScHd2WlVYUVdiMzVVX0NWYkFhMVU2RWlURk5HSXVnXw?oc=5"
+    }
+   ],
+   "date": "2026-12-29T05:55:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.6
   },
   {
    "id": "mistral-ai-pirate-en-novembre-des-clients-prevenus-a-noel-sans-savoir-ce-qui-a-e",
@@ -704,63 +565,63 @@
    "score": 3
   },
   {
-   "id": "piratage-de-mistral-ai-les-entreprises-clientes-pourraient-devoir-changer-leurs-",
-   "title": "Piratage de Mistral AI : les entreprises clientes pourraient devoir changer leurs clés d’accès",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jdFJVcWNBeWIxZ0lGcmkyVXJtaHFsR0FKWkV6OEpSN3BFZU5CNWIyRTJSbi04UFV4UnNMWXRXVlZQWkRSM3Zib0lfOWM0VFlCQ2wzNG5ZMTFhbVhCQUFqSjByaVFNVmZ0V2VwN2E3amNwdGZkaklPcnEwMA?oc=5",
+   "id": "mistral-ai-victime-d-intrusion-focus-sur-les-zones-informatiques-sandbox-ciblees",
+   "title": "Mistral AI victime d’intrusion : focus sur les zones informatiques ’sandbox’ ciblées",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYXRCTVh1Z0Z3S2hQY2Noa1lITnJ4ek96WXpRT0ljOFRTQ1JLZWJqUUhlVHNFY2lIcHotVURHYVVvZGpUNFRtZHdMdTRrSkg5UXZvSXVEU2NuT3k2MENfY3lodHNqZDgxRXVuTEFXLVBYLWtjUGxnSGhfYTJVOUdsUV96ME81MlNpUFVJYjVQaFUwNTNBdHNabTBKa2FEeW90OVExdWMzaUVkaHJESVcw?oc=5",
    "summary": "",
    "sources": [
-    "Économie Matin"
+    "Entrevue.fr"
    ],
    "articles": [
     {
-     "source": "Économie Matin",
-     "title": "Piratage de Mistral AI : les entreprises clientes pourraient devoir changer leurs clés d’accès",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jdFJVcWNBeWIxZ0lGcmkyVXJtaHFsR0FKWkV6OEpSN3BFZU5CNWIyRTJSbi04UFV4UnNMWXRXVlZQWkRSM3Zib0lfOWM0VFlCQ2wzNG5ZMTFhbVhCQUFqSjByaVFNVmZ0V2VwN2E3amNwdGZkaklPcnEwMA?oc=5"
+     "source": "Entrevue.fr",
+     "title": "Mistral AI victime d’intrusion : focus sur les zones informatiques ’sandbox’ ciblées",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYXRCTVh1Z0Z3S2hQY2Noa1lITnJ4ek96WXpRT0ljOFRTQ1JLZWJqUUhlVHNFY2lIcHotVURHYVVvZGpUNFRtZHdMdTRrSkg5UXZvSXVEU2NuT3k2MENfY3lodHNqZDgxRXVuTEFXLVBYLWtjUGxnSGhfYTJVOUdsUV96ME81MlNpUFVJYjVQaFUwNTNBdHNabTBKa2FEeW90OVExdWMzaUVkaHJESVcw?oc=5"
     }
    ],
-   "date": "2026-12-28T05:20:00.000Z",
+   "date": "2026-12-28T10:58:00.000Z",
    "categories": [
     "IA"
    ],
    "score": 3
   },
   {
-   "id": "mistral-5-la-licence-d-une-filiale-se-joue-aussi-dans-les-comptes-du-groupe",
-   "title": "Mistral 5, la licence d’une filiale se joue aussi dans les comptes du groupe",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdGYyaUxNMHpJU0t6ODVjdmVaX1hlYjc3amEwMEF6YWtjRHdIeE9CN1ZZTGJ1emNXNmdGZlhWV25IVVBrakZ5RVNPaXhOSUdDYlBSb2lQR2hxSWxuSmhmaDY1ejBudkd2UTduSkJnQThScDlaa3VFejVxOFB4LVZFSlZVRUoxTkZoNkU2OFNUX0M?oc=5",
+   "id": "mistral-reconnait-ne-pas-avoir-prevu-que-son-petit-modele-nano-serait-aussi-perf",
+   "title": "Mistral reconnaît ne pas avoir prévu que son petit modèle Nano serait aussi performant",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXhWNVpXemtOTHRuSmVtNDB4VXczNFdOU0pDcGgwVFoyaFBHZC1GdXI3TGpsWTBZblNITjdBMUsxSExLeFgwQlZVLUdOQ3BHQ21qZGgwTjk1dW9Ca2lPb0NESFVJcnZESFJvQlJTTVRaN2hEc2dTMEhneUNBaTBHZW9yMmVVSDFTRW1nM1ZiU0NWWDZEajVsLXVKSnN6dUxHZW1CSHdxZXJTU3hWZ21GWThwVWZMNnc1LXlYSXpmaWZGSzA?oc=5",
    "summary": "",
    "sources": [
-    "IT Social"
+    "lefilia.fr"
    ],
    "articles": [
     {
-     "source": "IT Social",
-     "title": "Mistral 5, la licence d’une filiale se joue aussi dans les comptes du groupe",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdGYyaUxNMHpJU0t6ODVjdmVaX1hlYjc3amEwMEF6YWtjRHdIeE9CN1ZZTGJ1emNXNmdGZlhWV25IVVBrakZ5RVNPaXhOSUdDYlBSb2lQR2hxSWxuSmhmaDY1ejBudkd2UTduSkJnQThScDlaa3VFejVxOFB4LVZFSlZVRUoxTkZoNkU2OFNUX0M?oc=5"
+     "source": "lefilia.fr",
+     "title": "Mistral reconnaît ne pas avoir prévu que son petit modèle Nano serait aussi performant",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXhWNVpXemtOTHRuSmVtNDB4VXczNFdOU0pDcGgwVFoyaFBHZC1GdXI3TGpsWTBZblNITjdBMUsxSExLeFgwQlZVLUdOQ3BHQ21qZGgwTjk1dW9Ca2lPb0NESFVJcnZESFJvQlJTTVRaN2hEc2dTMEhneUNBaTBHZW9yMmVVSDFTRW1nM1ZiU0NWWDZEajVsLXVKSnN6dUxHZW1CSHdxZXJTU3hWZ21GWThwVWZMNnc1LXlYSXpmaWZGSzA?oc=5"
     }
    ],
-   "date": "2026-12-28T08:07:15.000Z",
+   "date": "2026-12-28T11:27:09.000Z",
    "categories": [
     "IA"
    ],
    "score": 3
   },
   {
-   "id": "piratage-de-mistral-ai-quels-risques-pour-les-donnees-des-reseaux-electriques",
-   "title": "Piratage de Mistral AI : quels risques pour les données des réseaux électriques ?",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUFc3S2FBYVZoUlFCbXA0WGxtMl90SzhVRlVPOWhiR01kNWRTVDB0R3NNWUxpbnJDT3ZkaDQyQXJZOFZmaGVrdVQ2dU9UaTBFQXM1UWMzQ2doYlZPM0cxczA3dDFWcUFmY1VmbjF0R2VjUEZ3Z1lWV1V1U1lMWWpxS3EyWDFTdkU?oc=5",
+   "id": "mistral-ai-revele-une-fuite-de-donnees-et-demande-aux-utilisateurs-de-renouveler",
+   "title": "Mistral AI révèle une fuite de données et demande aux utilisateurs de renouveler leurs identifiants",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSTlPVDh6TlBFS2VPNU14eHRqdjNVbFVhT19HZExTZndKREhBY2lsNmtvV0RIVWdnZklLVFdoUkMyM05xMXpJMnhuZjZTZTVUT0Q2eHpBNnM2R3NmaXJJTThOeHNUMUJhcDBPZ284bmpyOTBMSlFyd1BJTl8ydGs1OGl4V0s5aFhuUkVWTW5vUFBLZUlwak1Kd1gtNkJvSVE0Wll5OFJiVnNiUmhLQWVib3lxa2p5ankzOEhpOVlHNWxreW16enlnc0pqOA?oc=5",
    "summary": "",
    "sources": [
-    "Les Smartgrids"
+    "news.lavx.hu"
    ],
    "articles": [
     {
-     "source": "Les Smartgrids",
-     "title": "Piratage de Mistral AI : quels risques pour les données des réseaux électriques ?",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUFc3S2FBYVZoUlFCbXA0WGxtMl90SzhVRlVPOWhiR01kNWRTVDB0R3NNWUxpbnJDT3ZkaDQyQXJZOFZmaGVrdVQ2dU9UaTBFQXM1UWMzQ2doYlZPM0cxczA3dDFWcUFmY1VmbjF0R2VjUEZ3Z1lWV1V1U1lMWWpxS3EyWDFTdkU?oc=5"
+     "source": "news.lavx.hu",
+     "title": "Mistral AI révèle une fuite de données et demande aux utilisateurs de renouveler leurs identifiants",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSTlPVDh6TlBFS2VPNU14eHRqdjNVbFVhT19HZExTZndKREhBY2lsNmtvV0RIVWdnZklLVFdoUkMyM05xMXpJMnhuZjZTZTVUT0Q2eHpBNnM2R3NmaXJJTThOeHNUMUJhcDBPZ284bmpyOTBMSlFyd1BJTl8ydGs1OGl4V0s5aFhuUkVWTW5vUFBLZUlwak1Kd1gtNkJvSVE0Wll5OFJiVnNiUmhLQWVib3lxa2p5ankzOEhpOVlHNWxreW16enlnc0pqOA?oc=5"
     }
    ],
-   "date": "2026-12-28T05:50:00.000Z",
+   "date": "2026-12-28T19:45:59.000Z",
    "categories": [
     "IA"
    ],
