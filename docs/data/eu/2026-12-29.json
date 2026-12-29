@@ -1,11 +1,11 @@
 {
  "date": "2026-12-29",
- "generatedAt": "2026-12-29T03:08:06.309Z",
+ "generatedAt": "2026-12-29T16:42:11.379Z",
  "windowHours": 36,
  "counts": {
-  "articles": 4,
-  "raw": 8,
-  "media": 2
+  "articles": 12,
+  "raw": 29,
+  "media": 6
  },
  "scope": "eu",
  "lang": "en",
@@ -23,27 +23,27 @@
   {
    "source": "Financial Times",
    "ok": true,
-   "items": 3
+   "items": 4
   },
   {
    "source": "Google News · Europe scaleup mega round billion",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "items": 0
   },
   {
    "source": "Google News · European startup raises Series",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "items": 18
   },
   {
    "source": "Google News · European unicorn valuation",
    "ok": true,
-   "items": 5
+   "items": 4
   },
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 26
+   "items": 30
   },
   {
    "source": "Sifted",
@@ -58,7 +58,7 @@
   {
    "source": "Tech.eu (via Google News)",
    "ok": true,
-   "items": 1
+   "items": 2
   },
   {
    "source": "TechCrunch Europe",
@@ -91,21 +91,61 @@
    "categories": [
     "Funding"
    ],
-   "score": 17.4
+   "score": 17
   },
   {
-   "id": "malmo-based-crowdster-raises-1-68-million-to-take-its-real-estate-crowdlending-p",
-   "title": "Malmö-based Crowdster raises €1.68 million to take its real estate crowdlending platform across Europe",
-   "url": "https://www.eu-startups.com/2026/12/malmo-based-crowdster-raises-e1-68-million-to-take-its-real-estate-crowdlending-platform-across-europe/",
-   "summary": "Crowdster.eu, a Malmö-based crowdlending platform that finances real estate developments, has raised €1.68 million (SEK 19 million) in pre-Seed funding. In a statement, the company did not name the investors but confirmed that Danish entrepreneur Thomas Rolin spent two years securing the capital. The company is already raising a Seed round. “There were days when […]",
+   "id": "indra-group-s-indramind-to-acquire-madrid-based-graphext-s-tech-assets-to-expand",
+   "title": "Indra Group’s IndraMind to acquire Madrid-based Graphext’s tech assets to expand its agentic AI capabilities",
+   "url": "https://www.eu-startups.com/2026/12/indra-groups-indramind-to-acquire-madrid-based-graphexts-tech-assets-to-expand-its-agentic-ai-capabilities/",
+   "summary": "IndraMind, Indra Group’s sovereign AI business, has agreed to acquire the technological assets of Graphext, a Madrid-based developer of AI-powered data analysis and visualisation tools. This is an asset deal rather than a purchase of the whole company, and the companies have not disclosed the financial terms or completion date. According to the announcement, four […]",
    "sources": [
     "EU-Startups"
    ],
    "articles": [
     {
      "source": "EU-Startups",
+     "title": "Indra Group’s IndraMind to acquire Madrid-based Graphext’s tech assets to expand its agentic AI capabilities",
+     "url": "https://www.eu-startups.com/2026/12/indra-groups-indramind-to-acquire-madrid-based-graphexts-tech-assets-to-expand-its-agentic-ai-capabilities/"
+    }
+   ],
+   "brief": {
+    "essentiel": "IndraMind , Indra Group’s sovereign AI business , has agreed to acquire the technological assets of Graphext , a Madrid-based developer of AI-powered data analysis and visualisation tools.",
+    "points": [
+     "This is an asset deal rather than a purchase of the whole company, and the companies have not disclosed the financial terms or completion date.",
+     "Its platform allows users to explore data without writing code, and it reports more than 13,000 users with over €7 million raised.",
+     "IndraMind was founded in 2024 by Indra Group as an initiative to develop sovereign AI within a cyber-resilient environment.",
+     "In 2025, the group reported sales of €5,457 million, more than 62,000 employees and a commercial presence in over 140 countries."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-29T13:22:38.000Z",
+   "categories": [
+    "M&A & IPOs",
+    "AI",
+    "Policy & ecosystem"
+   ],
+   "score": 12.7
+  },
+  {
+   "id": "malmo-based-crowdster-raises-1-68-million-to-take-its-real-estate-crowdlending-p",
+   "title": "Malmö-based Crowdster raises €1.68 million to take its real estate crowdlending platform across Europe",
+   "url": "https://www.eu-startups.com/2026/12/malmo-based-crowdster-raises-e1-68-million-to-take-its-real-estate-crowdlending-platform-across-europe/",
+   "summary": "Crowdster.eu, a Malmö-based crowdlending platform that finances real estate developments, has raised €1.68 million (SEK 19 million) in pre-Seed funding. In a statement, the company did not name the investors but confirmed that Danish entrepreneur Thomas Rolin spent two years securing the capital. The company is already raising a Seed round. “There were days when […]",
+   "image": "https://www.eu-startups.com/wp-content/uploads/2026/12/Thomas-Rolin-Crowdster.eu_.jpg",
+   "sources": [
+    "EU-Startups",
+    "Dealroom"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
      "title": "Malmö-based Crowdster raises €1.68 million to take its real estate crowdlending platform across Europe",
      "url": "https://www.eu-startups.com/2026/12/malmo-based-crowdster-raises-e1-68-million-to-take-its-real-estate-crowdlending-platform-across-europe/"
+    },
+    {
+     "source": "Dealroom",
+     "title": "Sweden's Crowdster raises $1.8M to scale property crowdlending across Europe",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQWFBQmxwSXNxUVJtNGlhZzZnb24zZFBMSlNKQnU4WTJRam1VYkxlbF90R21maVg1QnZyQUNkaHNZNHR0aTAtTG9uSGFycHN5YWpKcnQ0ZFRHM2ZDekRZUEtoOEZvTXFzR05lY0V5NUZOb05fdkpsQWhPS3pxNC00TU8xZkI4aEtZTFdNUWNQemw2YXhfM2FJUmdLejZNSTVHSGczWU5UTXg0WUhRZWc?oc=5"
     }
    ],
    "brief": {
@@ -132,7 +172,99 @@
     "Funding",
     "Policy & ecosystem"
    ],
-   "score": 9.5
+   "score": 11
+  },
+  {
+   "id": "milan-s-motork-announces-4-625-million-share-issue-meets-key-condition-for-10-mi",
+   "title": "Milan’s MotorK announces €4.625 million share issue, meets key condition for €10 million first tranche of EIB financing",
+   "url": "https://www.eu-startups.com/2026/12/milans-motork-announces-e4-625-million-share-issue-meets-key-condition-for-e10-million-first-tranche-of-eib-financing/",
+   "summary": "MotorK, a Milan-headquartered company helping car dealerships manage sales, marketing, and customer relationships through AI-enabled software, has announced a €4.625 million reserved capital increase, meeting a key criterion for securing financing from the European Investment Bank (EIB). The raise will see 4,625,000 new ordinary shares issued at €1 each. The reserved capital increase comes just […",
+   "image": "https://www.eu-startups.com/wp-content/uploads/2026/01/Untitled-design-29.jpg",
+   "sources": [
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
+     "title": "Milan’s MotorK announces €4.625 million share issue, meets key condition for €10 million first tranche of EIB financing",
+     "url": "https://www.eu-startups.com/2026/12/milans-motork-announces-e4-625-million-share-issue-meets-key-condition-for-e10-million-first-tranche-of-eib-financing/"
+    }
+   ],
+   "brief": {
+    "essentiel": "MotorK , a Milan-headquartered company helping car dealerships manage sales, marketing, and customer relationships through AI-enabled software, has announced a €4.625 million reserved capital increase, meeting a key criterion for securing financing from the European Investment Bank (EIB).",
+    "points": [
+     "The facility was split into three tranches, with the drawing of the first tranche, worth €10 million, dependent on customary conditions, including a reserved capital increase of at least €3 million.",
+     "The company has met the criteria to unlock the first tranche of €10 million and said it plans to use the capital for product development, including research, development of new AI products and helping its product and engineering teams deliver work faster.",
+     "The raise will see 4,625,000 new ordinary shares issued at €1 each.",
+     "Non-executive director Roy Toren is subscribing €220k, while three individuals connected with Anfield Ltd, the firm where he works, are investing a combined €2.28 million."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "€4.625 million"
+     }
+    ]
+   },
+   "date": "2026-12-29T11:43:05.000Z",
+   "categories": [
+    "Funding",
+    "AI"
+   ],
+   "score": 10.6
+  },
+  {
+   "id": "consortium-led-by-founder-milan-daniels-and-omoda-brands-co-ceo-to-take-majority",
+   "title": "Consortium led by founder Milan Daniels and Omoda Brands co-CEO to take majority stake in Amsterdam’s Otrium",
+   "url": "https://www.eu-startups.com/2026/12/consortium-led-by-founder-milan-daniels-and-omoda-brands-co-ceo-to-take-majority-stake-in-amsterdams-otrium/",
+   "summary": "Otrium, an Amsterdam-based online fashion outlet that helps brands sell unsold collections, is set to get a new majority owner after a consortium led by Martijn Hagman (co-CEO of Omoda Brand) and company founder Milan Daniels agreed to acquire a controlling stake. The consortium brings together entrepreneurs and family offices, including Fred Gehring, formerly of […]",
+   "image": "https://www.eu-startups.com/wp-content/uploads/2026/12/Otrium.jpg",
+   "sources": [
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
+     "title": "Consortium led by founder Milan Daniels and Omoda Brands co-CEO to take majority stake in Amsterdam’s Otrium",
+     "url": "https://www.eu-startups.com/2026/12/consortium-led-by-founder-milan-daniels-and-omoda-brands-co-ceo-to-take-majority-stake-in-amsterdams-otrium/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Otrium , an Amsterdam-based online fashion outlet that helps brands sell unsold collections, is set to get a new majority owner after a consortium led by Martijn Hagman (co-CEO of Omoda Brand) and company founder Milan Daniels agreed to acquire a controlling stake.",
+    "points": [
+     "The consortium brings together entrepreneurs and family offices, including Fred Gehring, formerly of Tommy Hilfiger; Angelo Moratti of Angel Capital Management; Victor Knaap of Monks; and Pieter Schoen of Shoe Investments, in cooperation with Dutch Dragons.",
+     "In a statement, Otrium reported annualised transaction volume of €170 million and expects revenue to grow 35% in 2026.",
+     "It r aised €102.3 million in a Series C funding round in 2021.",
+     "Existing backers Index Ventures, BOND, Eight Roads Ventures and Kering will remain shareholders."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-29T09:02:04.000Z",
+   "categories": [
+    "M&A & IPOs",
+    "People"
+   ],
+   "score": 9.4
+  },
+  {
+   "id": "the-most-active-acquirers-of-european-startups-in-2026",
+   "title": "The most active acquirers of European startups in 2026",
+   "url": "https://sifted.eu/articles/the-most-active-acquirers-of-european-startups-in-2026/",
+   "summary": "",
+   "sources": [
+    "Sifted"
+   ],
+   "articles": [
+    {
+     "source": "Sifted",
+     "title": "The most active acquirers of European startups in 2026",
+     "url": "https://sifted.eu/articles/the-most-active-acquirers-of-european-startups-in-2026/"
+    }
+   ],
+   "date": "2026-12-29T05:00:38.000Z",
+   "categories": [
+    "M&A & IPOs"
+   ],
+   "score": 9
   },
   {
    "id": "oslo-based-somebodymakeit-raises-570k-in-total-funding-backed-by-angry-birds-pet",
@@ -170,7 +302,111 @@
     "Funding",
     "AI"
    ],
-   "score": 9.4
+   "score": 9
+  },
+  {
+   "id": "uk-subsea-defencetech-firm-ray-systems-secures-299-4k-via-a-safe-towards-its-2-4",
+   "title": "UK subsea DefenceTech firm Ray Systems secures €299.4k via a SAFE towards its €2.4 million funding target",
+   "url": "https://www.eu-startups.com/2026/12/uk-subsea-defencetech-firm-ray-systems-secures-e299-4k-via-a-safe-towards-its-e2-4-million-funding-target/",
+   "summary": "Ray Systems, a UK-based DefenceTech company developing uncrewed underwater vehicles for maritime defence, has secured €299.4k (£250k) from AIM-quoted investment firm SEED Innovations as part of a funding round targeting €2.4 million (£2 million). SEED invested through a Simple Agreement for Future Equity (SAFE). Venture capital firms Twelve Below and blisce led the SAFE. In […]",
+   "image": "https://www.eu-startups.com/wp-content/uploads/2026/12/Ray-Systems.jpg",
+   "sources": [
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
+     "title": "UK subsea DefenceTech firm Ray Systems secures €299.4k via a SAFE towards its €2.4 million funding target",
+     "url": "https://www.eu-startups.com/2026/12/uk-subsea-defencetech-firm-ray-systems-secures-e299-4k-via-a-safe-towards-its-e2-4-million-funding-target/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Ray Systems , a UK-based DefenceTech company developing uncrewed underwater vehicles for maritime defence, has secured €299.4k (£250k) from AIM-quoted investment firm SEED Innovations as part of a funding round targeting €2.4 million (£2 million).",
+    "points": [
+     "SEED invested through a Simple Agreement for Future Equity (SAFE).",
+     "In an announcement filed with the London Stock Exchange , SEED Innovations said it is funding the investment with existing cash, while Jim Mellon, the Non-Executive Chair of SEED Innovations, is also contributing €120k (£100k) through his company, Galloway Limited, on identical terms.",
+     "Venture capital firms Twelve Below and blisce led the SAFE.",
+     "According to SEED, the SAFE is expected to convert into shares at Ray Systems’ next priced equity round, at a 20% discount and subject to an undisclosed valuation cap."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "€2.4 million"
+     },
+     {
+      "key": "round",
+      "value": "SEED"
+     }
+    ]
+   },
+   "date": "2026-12-29T07:46:58.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 8.3
+  },
+  {
+   "id": "dutch-startup-myhives-raises-750k-for-safety-device",
+   "title": "Dutch startup MyHives raises €750K for safety device",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcTA2V2pXbzFxTzZhYnlNUkxNUEJLeThZZVNVamxEM3lnb2hkT1g1Q3pUZFl3SU1vOHhwTVNIV3gwQlRWWlZfckhvZFNDcVlZNjh0U04wUHJiWmRZV1ZGZ2YyWWdaTXVoWlhTTURXc0UxNUJNREdydlBHLTBXbG4tajRmaC0?oc=5",
+   "summary": "",
+   "sources": [
+    "IO+"
+   ],
+   "articles": [
+    {
+     "source": "IO+",
+     "title": "Dutch startup MyHives raises €750K for safety device",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcTA2V2pXbzFxTzZhYnlNUkxNUEJLeThZZVNVamxEM3lnb2hkT1g1Q3pUZFl3SU1vOHhwTVNIV3gwQlRWWlZfckhvZFNDcVlZNjh0U04wUHJiWmRZV1ZGZ2YyWWdaTXVoWlhTTURXc0UxNUJNREdydlBHLTBXbG4tajRmaC0?oc=5"
+    }
+   ],
+   "date": "2026-12-29T14:11:40.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 7.8
+  },
+  {
+   "id": "spain-s-idph-raises-750k-to-make-gunpowder-base-from-eucalyptus",
+   "title": "Spain's IDPH raises €750K to make gunpowder base from eucalyptus",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWmh2WjdtNzVZQk03WFl1V2IybjhxcGtpbFJMLUxKMG1qcE5QUEtURFFOWEFQajdwNVBxclpjd3hQTkpUd1lWRklqRUJ4RFZ5Y3ZPeUVfdHBOZW00Zy1QdTBkY0VweXZocG5UeG5YYkhhd1JNYVI0TnRNeXQwWlVTY21lWDRtR3AxdnM1Q3NLX2lGaTUtMGhPOXI1S00ydw?oc=5",
+   "summary": "",
+   "sources": [
+    "Dealroom"
+   ],
+   "articles": [
+    {
+     "source": "Dealroom",
+     "title": "Spain's IDPH raises €750K to make gunpowder base from eucalyptus",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWmh2WjdtNzVZQk03WFl1V2IybjhxcGtpbFJMLUxKMG1qcE5QUEtURFFOWEFQajdwNVBxclpjd3hQTkpUd1lWRklqRUJ4RFZ5Y3ZPeUVfdHBOZW00Zy1QdTBkY0VweXZocG5UeG5YYkhhd1JNYVI0TnRNeXQwWlVTY21lWDRtR3AxdnM1Q3NLX2lGaTUtMGhPOXI1S00ydw?oc=5"
+    }
+   ],
+   "date": "2026-12-29T13:16:43.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 7.7
+  },
+  {
+   "id": "raising-seed-round-nordics-2027-data-and-investors",
+   "title": "Raising seed round Nordics 2027: data and investors",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96eFd5NWlocHQzRC1xT2dqUUZLSG00aEdWTXBKZmN1ZERCOHl1Q0pDZ0Z2SlhQYTJPay1iNks2RlJTTzg5QkNzU3I5WE53ZFhNLXFtbU4ybW1FaFZPakhIb3BadWFPY0FqanBYVnc5V2Y?oc=5",
+   "summary": "",
+   "sources": [
+    "Causo.ai"
+   ],
+   "articles": [
+    {
+     "source": "Causo.ai",
+     "title": "Raising seed round Nordics 2027: data and investors",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96eFd5NWlocHQzRC1xT2dqUUZLSG00aEdWTXBKZmN1ZERCOHl1Q0pDZ0Z2SlhQYTJPay1iNks2RlJTTzg5QkNzU3I5WE53ZFhNLXFtbU4ybW1FaFZPakhIb3BadWFPY0FqanBYVnc5V2Y?oc=5"
+    }
+   ],
+   "date": "2026-12-28T14:41:35.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 6
   },
   {
    "id": "opinion-customers-who-love-you-aren-t-proof-of-product-market-fit",
@@ -200,7 +436,7 @@
    },
    "date": "2026-12-28T10:00:22.000Z",
    "categories": [],
-   "score": 2.6
+   "score": 2
   }
  ]
 }
