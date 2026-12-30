@@ -1,11 +1,11 @@
 {
  "date": "2026-12-30",
- "generatedAt": "2026-12-30T16:24:34.734Z",
+ "generatedAt": "2026-12-30T22:52:28.765Z",
  "windowHours": 36,
  "counts": {
-  "articles": 13,
-  "raw": 27,
-  "media": 4
+  "articles": 16,
+  "raw": 23,
+  "media": 8
  },
  "scope": "eu",
  "lang": "en",
@@ -33,7 +33,7 @@
   {
    "source": "Google News · European startup raises Series",
    "ok": true,
-   "items": 12
+   "items": 18
   },
   {
    "source": "Google News · European unicorn valuation",
@@ -43,7 +43,7 @@
   {
    "source": "Google News · UK startup raises funding round",
    "ok": true,
-   "items": 18
+   "items": 16
   },
   {
    "source": "Sifted",
@@ -111,7 +111,79 @@
     "Funding",
     "Policy & ecosystem"
    ],
-   "score": 17.5
+   "score": 16.9
+  },
+  {
+   "id": "bootstrap-europe-has-raised-over-400-million-in-the-past-12-months",
+   "title": "Bootstrap Europe has raised over $400 million in the past 12 months",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaW5wZlp0V1ZOWmp1ZGt0RXhqSjhRSmVsbVJJUEdmbzdjaU9xMzFqblNiNFc1TFA1ZS0taEVRbF93dmd1ZllidHdUN3RkSkhmRi1OX2ZGQ0RaZGZfMVdrSGc0ak0xY1h6bUQ4TXBmLXBzc0I1V05odGt1cmtSSkthVEtMbDQtcnZ6M1haeDJpTVpHRVF3NGlZaE9wWDVHRUEzQmdkNWJ3?oc=5",
+   "summary": "",
+   "sources": [
+    "Startupticker.ch"
+   ],
+   "articles": [
+    {
+     "source": "Startupticker.ch",
+     "title": "Bootstrap Europe has raised over $400 million in the past 12 months",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaW5wZlp0V1ZOWmp1ZGt0RXhqSjhRSmVsbVJJUEdmbzdjaU9xMzFqblNiNFc1TFA1ZS0taEVRbF93dmd1ZllidHdUN3RkSkhmRi1OX2ZGQ0RaZGZfMVdrSGc0ak0xY1h6bUQ4TXBmLXBzc0I1V05odGt1cmtSSkthVEtMbDQtcnZ6M1haeDJpTVpHRVF3NGlZaE9wWDVHRUEzQmdkNWJ3?oc=5"
+    }
+   ],
+   "date": "2026-12-30T16:45:09.000Z",
+   "categories": [
+    "Funding"
+   ],
+   "score": 16.5
+  },
+  {
+   "id": "physical-ai-startup-rerun-reportedly-raises-33-million-as-valuation-nearly-tripl",
+   "title": "Physical AI startup Rerun reportedly raises €33 million as valuation nearly triples",
+   "url": "https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/",
+   "summary": "Stockholm-based AI startup Rerun, which develops data infrastructure for robotics and physical AI, has reportedly raised €33 million (SEK 380 million), bringing its valuation to €151 million (SEK 1.7 billion) – an increase of more than 180% from its previous valuation. While the full list of participating investors remains undisclosed, reporting identifies US venture capital […]",
+   "image": "http://www.eu-startups.com/wp-content/uploads/2026/12/chart-bar-26-1-300x177.png",
+   "sources": [
+    "EU-Startups"
+   ],
+   "articles": [
+    {
+     "source": "EU-Startups",
+     "title": "Physical AI startup Rerun reportedly raises €33 million as valuation nearly triples",
+     "url": "https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/"
+    }
+   ],
+   "brief": {
+    "essentiel": "Stockholm-based AI startup Rerun , which develops data infrastructure for robotics and physical AI, has reportedly raised €33 million (SEK 380 million), bringing its valuation to €151 million (SEK 1.7 billion) – an increase of more than 180% from its previous valuation.",
+    "points": [
+     "Together, these three companies attracted €86 million in 2026, demonstrating investor interest in the data infrastructure underpinning robotics and physical AI.",
+     "As of 30 December, the application remaines under review, with the authority requesting additional documentation and clarification regarding a bank certificate totalling €5.1 million (SEK 57.3 million).",
+     "While the full list of participating investors remains undisclosed, reporting identifies US venture capital firm Spark Capital, an early backer of Anthropic, as a likely major participant, with its partner Natalie Vais joining Rerun’s board.",
+     "The company’s existing investors include Costanoa Ventures, Point Nine, Seedcamp and Sunflower Capital, although their participation in the latest round has not been confirmed."
+    ],
+    "facts": [
+     {
+      "key": "amount",
+      "value": "€33 million"
+     },
+     {
+      "key": "round",
+      "value": "Seed"
+     },
+     {
+      "key": "valuation",
+      "value": "€151 m"
+     },
+     {
+      "key": "investors",
+      "value": "Point Nine"
+     }
+    ]
+   },
+   "date": "2026-12-30T16:25:54.000Z",
+   "categories": [
+    "Funding",
+    "Unicorns & scale-ups",
+    "AI"
+   ],
+   "score": 14.5
   },
   {
    "id": "german-pump-maker-ksb-takes-full-ownership-of-hamburg-based-ai-startup-ai-omatic",
@@ -150,7 +222,29 @@
     "M&A & IPOs",
     "AI"
    ],
-   "score": 14.3
+   "score": 13.8
+  },
+  {
+   "id": "anthropic-s-ipo-raised-nearly-6x-every-european-ipo-of-2026-combined",
+   "title": "Anthropic’s IPO Raised Nearly 6x Every European IPO of 2026 Combined",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSlpGbjNoa2x0YjdtRkt1clBFc0tXQkhKWTRiWExzeUNWMDRxNXFnWVpHQ003Mk9oXzVPbjVDTjZTbF9KTEFZZ1VJQ1V5ZF9QdUQ1QkUwM3BacV9OOHZKU0E3ODJFa0d3TUxwRnBLczRRUGlzZ3VfSkozRlpjQjVVei1sdHozSy1LX25CaG44Q1ljYThvYkItUU8xbWlzYnNUVzh4TDZMXzdOMlhFM0FXN3FLNmlyeExJbC1aT3ZVOXZKNnIyZTdUWjBPYXNWa1JmWFNhZi1BdDZHUTJCUEZZ?oc=5",
+   "summary": "",
+   "sources": [
+    "24/7 Wall St."
+   ],
+   "articles": [
+    {
+     "source": "24/7 Wall St.",
+     "title": "Anthropic’s IPO Raised Nearly 6x Every European IPO of 2026 Combined",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSlpGbjNoa2x0YjdtRkt1clBFc0tXQkhKWTRiWExzeUNWMDRxNXFnWVpHQ003Mk9oXzVPbjVDTjZTbF9KTEFZZ1VJQ1V5ZF9QdUQ1QkUwM3BacV9OOHZKU0E3ODJFa0d3TUxwRnBLczRRUGlzZ3VfSkozRlpjQjVVei1sdHozSy1LX25CaG44Q1ljYThvYkItUU8xbWlzYnNUVzh4TDZMXzdOMlhFM0FXN3FLNmlyeExJbC1aT3ZVOXZKNnIyZTdUWjBPYXNWa1JmWFNhZi1BdDZHUTJCUEZZ?oc=5"
+    }
+   ],
+   "date": "2026-12-30T17:43:00.000Z",
+   "categories": [
+    "Funding",
+    "M&A & IPOs"
+   ],
+   "score": 11.6
   },
   {
    "id": "indra-group-s-indramind-to-acquire-madrid-based-graphext-s-tech-assets-to-expand",
@@ -222,7 +316,7 @@
     "Funding",
     "Policy & ecosystem"
    ],
-   "score": 10.7
+   "score": 10.1
   },
   {
    "id": "milan-s-motork-announces-4-625-million-share-issue-meets-key-condition-for-10-mi",
@@ -301,61 +395,28 @@
    "categories": [
     "Funding"
    ],
-   "score": 8.6
+   "score": 8.1
   },
   {
-   "id": "the-most-active-acquirers-of-european-startups-in-2026",
-   "title": "The most active acquirers of European startups in 2026",
-   "url": "https://sifted.eu/articles/the-most-active-acquirers-of-european-startups-in-2026/",
+   "id": "swedish-fintech-secures-1-6-million-pre-seed-to-expand-real-estate-crowdlending-",
+   "title": "Swedish fintech secures €1.6 million pre-seed to expand real estate crowdlending across Europe - ArcticStartup",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aME5vNHgxclRRdHZlbFUtamhMYWxQZ2I2YVZsalBsT1QtN1lGWGdWb0s4Nlp1anl5WXRtaU5mSnV4SUxuaGRYNXlweTRtY1pxcmR6NTFlZzhTNmRrSGfSAV5BVV95cUxNWjBObzR4MXJUUXR2ZWxVLWpoTGFsUGdiNmFWbGpQbE9ULTdZRlhnVm9LODZadWp5eVl0bWlOZkp1eElMbmhkWDV5cHk0bWNacXJkejUxZWc4UzZka0hn?oc=5",
    "summary": "",
    "sources": [
-    "Sifted"
+    "ArcticStartup"
    ],
    "articles": [
     {
-     "source": "Sifted",
-     "title": "The most active acquirers of European startups in 2026",
-     "url": "https://sifted.eu/articles/the-most-active-acquirers-of-european-startups-in-2026/"
+     "source": "ArcticStartup",
+     "title": "Swedish fintech secures €1.6 million pre-seed to expand real estate crowdlending across Europe - ArcticStartup",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aME5vNHgxclRRdHZlbFUtamhMYWxQZ2I2YVZsalBsT1QtN1lGWGdWb0s4Nlp1anl5WXRtaU5mSnV4SUxuaGRYNXlweTRtY1pxcmR6NTFlZzhTNmRrSGfSAV5BVV95cUxNWjBObzR4MXJUUXR2ZWxVLWpoTGFsUGdiNmFWbGpQbE9ULTdZRlhnVm9LODZadWp5eVl0bWlOZkp1eElMbmhkWDV5cHk0bWNacXJkejUxZWc4UzZka0hn?oc=5"
     }
    ],
-   "date": "2026-12-29T05:00:38.000Z",
+   "date": "2026-12-30T14:03:23.000Z",
    "categories": [
-    "M&A & IPOs"
+    "Funding"
    ],
-   "score": 8
-  },
-  {
-   "id": "consortium-led-by-founder-milan-daniels-and-omoda-brands-co-ceo-to-take-majority",
-   "title": "Consortium led by founder Milan Daniels and Omoda Brands co-CEO to take majority stake in Amsterdam’s Otrium",
-   "url": "https://www.eu-startups.com/2026/12/consortium-led-by-founder-milan-daniels-and-omoda-brands-co-ceo-to-take-majority-stake-in-amsterdams-otrium/",
-   "summary": "Otrium, an Amsterdam-based online fashion outlet that helps brands sell unsold collections, is set to get a new majority owner after a consortium led by Martijn Hagman (co-CEO of Omoda Brand) and company founder Milan Daniels agreed to acquire a controlling stake. The consortium brings together entrepreneurs and family offices, including Fred Gehring, formerly of […]",
-   "image": "https://www.eu-startups.com/wp-content/uploads/2026/12/Otrium.jpg",
-   "sources": [
-    "EU-Startups"
-   ],
-   "articles": [
-    {
-     "source": "EU-Startups",
-     "title": "Consortium led by founder Milan Daniels and Omoda Brands co-CEO to take majority stake in Amsterdam’s Otrium",
-     "url": "https://www.eu-startups.com/2026/12/consortium-led-by-founder-milan-daniels-and-omoda-brands-co-ceo-to-take-majority-stake-in-amsterdams-otrium/"
-    }
-   ],
-   "brief": {
-    "essentiel": "Otrium , an Amsterdam-based online fashion outlet that helps brands sell unsold collections, is set to get a new majority owner after a consortium led by Martijn Hagman (co-CEO of Omoda Brand) and company founder Milan Daniels agreed to acquire a controlling stake.",
-    "points": [
-     "The consortium brings together entrepreneurs and family offices, including Fred Gehring, formerly of Tommy Hilfiger; Angelo Moratti of Angel Capital Management; Victor Knaap of Monks; and Pieter Schoen of Shoe Investments, in cooperation with Dutch Dragons.",
-     "In a statement, Otrium reported annualised transaction volume of €170 million and expects revenue to grow 35% in 2026.",
-     "It r aised €102.3 million in a Series C funding round in 2021.",
-     "Existing backers Index Ventures, BOND, Eight Roads Ventures and Kering will remain shareholders."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-29T09:02:04.000Z",
-   "categories": [
-    "M&A & IPOs",
-    "People"
-   ],
-   "score": 8
+   "score": 7.3
   },
   {
    "id": "ai-predictions-for-2027-experts-weigh-in",
@@ -376,7 +437,7 @@
    "categories": [
     "AI"
    ],
-   "score": 6.7
+   "score": 6.1
   },
   {
    "id": "dutch-startup-myhives-raises-750k-for-safety-device",
@@ -400,25 +461,46 @@
    "score": 6
   },
   {
-   "id": "uk-subsea-defencetech-firm-ray-systems-secures-299-4k-via-a-safe-towards-its-2-4",
-   "title": "UK subsea DefenceTech firm Ray Systems secures €299.4k via a SAFE towards its €2.4 million funding target",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNam43NUxzNTE0VkcyM0RWdTRTZEluaW1TWU9DcklkUG44aE1VUWJzTHUxbFBMOUsyUDlLak5sTG1LaVhNRTNBU1RZVG91Q3h1aUdKcWlSSkdWZFQtZXJWbWVwT3VCV0UtUVdaa0xBX0JoVEsyM2hKVGVlbkJMUk1Lb0R4anp0ZHhwaGluZFVycXREOWZBdll3UzJEeEd6QUZoYjdvRmZIUkRGb2NYbkJxRkczLUtjWDFEMVV1Z1oxQ2h2TVM2bXd1Slc1U3BxbGpUbWM5dk80dGpEUQ?oc=5",
+   "id": "europe-s-ai-champions-are-scaling-without-going-public",
+   "title": "Europe’s AI champions are scaling without going public",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOVjJvXzBHV0h5YVktaVhWTkdHbzJBN295ejRsQTVLbFpaNGM2amQ4bkRycFNSaElrajhkalExT3ZROWJkZDhjZERDUm5aelZDcGR0MFBkMUpGQU1NR0xwQ0ZJc2RaY3BmVTFhWjE3ZHFHejNOYlg5MV96OWc?oc=5",
    "summary": "",
    "sources": [
-    "EU-Startups"
+    "The Next Web"
    ],
    "articles": [
     {
-     "source": "EU-Startups",
-     "title": "UK subsea DefenceTech firm Ray Systems secures €299.4k via a SAFE towards its €2.4 million funding target",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNam43NUxzNTE0VkcyM0RWdTRTZEluaW1TWU9DcklkUG44aE1VUWJzTHUxbFBMOUsyUDlLak5sTG1LaVhNRTNBU1RZVG91Q3h1aUdKcWlSSkdWZFQtZXJWbWVwT3VCV0UtUVdaa0xBX0JoVEsyM2hKVGVlbkJMUk1Lb0R4anp0ZHhwaGluZFVycXREOWZBdll3UzJEeEd6QUZoYjdvRmZIUkRGb2NYbkJxRkczLUtjWDFEMVV1Z1oxQ2h2TVM2bXd1Slc1U3BxbGpUbWM5dk80dGpEUQ?oc=5"
+     "source": "The Next Web",
+     "title": "Europe’s AI champions are scaling without going public",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOVjJvXzBHV0h5YVktaVhWTkdHbzJBN295ejRsQTVLbFpaNGM2amQ4bkRycFNSaElrajhkalExT3ZROWJkZDhjZERDUm5aelZDcGR0MFBkMUpGQU1NR0xwQ0ZJc2RaY3BmVTFhWjE3ZHFHejNOYlg5MV96OWc?oc=5"
     }
    ],
-   "date": "2026-12-29T07:46:58.000Z",
+   "date": "2026-12-30T19:51:46.000Z",
    "categories": [
-    "Funding"
+    "AI"
    ],
-   "score": 6
+   "score": 5.7
+  },
+  {
+   "id": "uk-s-top-8-vc-funds-of-2026-by-fund-size",
+   "title": "UK’s top 8 VC funds of 2026 by fund size",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OUzA0ejQtTm9yb2NHNkdWZnFmNG1KMmVSWHU5Q2xDRkxEZkRhWkRzNHZhX0V6TGdacktyb3QwdGxvM3ctSmcxcDNIZWdjN1dEbUdXWEdLOXpLZzBYbmZJ?oc=5",
+   "summary": "",
+   "sources": [
+    "Tech Funding News"
+   ],
+   "articles": [
+    {
+     "source": "Tech Funding News",
+     "title": "UK’s top 8 VC funds of 2026 by fund size",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OUzA0ejQtTm9yb2NHNkdWZnFmNG1KMmVSWHU5Q2xDRkxEZkRhWkRzNHZhX0V6TGdacktyb3QwdGxvM3ctSmcxcDNIZWdjN1dEbUdXWEdLOXpLZzBYbmZJ?oc=5"
+    }
+   ],
+   "date": "2026-12-30T08:06:33.000Z",
+   "categories": [
+    "Policy & ecosystem"
+   ],
+   "score": 4.8
   },
   {
    "id": "i-could-not-ship-something-that-i-would-not-be-willing-myself-to-stand-behind-sa",
@@ -450,14 +532,13 @@
    "categories": [
     "People"
    ],
-   "score": 4.8
+   "score": 4.2
   },
   {
    "id": "uk-based-system-c-brings-in-carlyle-as-investor-with-cvc-keeping-majority-stake",
    "title": "UK-based System C brings in Carlyle as investor, with CVC keeping majority stake",
    "url": "https://www.eu-startups.com/2026/12/uk-based-system-c-brings-in-carlyle-as-investor-with-cvc-keeping-majority-stake/",
    "summary": "System C, a UK-based provider of health and social care software, has added global investment firm Carlyle as an investor. According to a company statement, Carlyle will provide both debt and equity to support System C’s growth strategy, while CVC Funds, which has backed the company for the past six years, will remain the majority […]",
-   "image": "https://www.eu-startups.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-30T125610.760.jpg",
    "sources": [
     "EU-Startups"
    ],
@@ -480,7 +561,7 @@
    },
    "date": "2026-12-30T07:28:52.000Z",
    "categories": [],
-   "score": 4.3
+   "score": 3.7
   }
  ]
 }
