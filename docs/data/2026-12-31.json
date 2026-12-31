@@ -1,0 +1,707 @@
+{
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T16:38:09.222Z",
+ "windowHours": 36,
+ "counts": {
+  "articles": 26,
+  "raw": 63,
+  "media": 26
+ },
+ "scope": "fr",
+ "lang": "fr",
+ "sources": [
+  {
+   "source": "BFM Tech",
+   "ok": true,
+   "items": 30
+  },
+  {
+   "source": "EU-Startups (France)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "source": "FrenchWeb",
+   "ok": true,
+   "items": 30
+  },
+  {
+   "source": "Google News · \"French Tech\"",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "source": "Google News · Bpifrance startup",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "source": "Google News · licorne française",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "source": "Google News · Mistral AI",
+   "ok": true,
+   "items": 47
+  },
+  {
+   "source": "Google News · startup française levée de fonds",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "source": "Google News · Station F",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "source": "Journal du Net",
+   "ok": true,
+   "items": 60
+  },
+  {
+   "source": "L'Usine Digitale",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "source": "Les Echos (start-up)",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "source": "Maddyness",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "source": "Siècle Digital",
+   "ok": true,
+   "items": 20
+  },
+  {
+   "source": "Sifted",
+   "ok": true,
+   "items": 24
+  },
+  {
+   "source": "TechCrunch (France)",
+   "ok": true,
+   "items": 20
+  }
+ ],
+ "items": [
+  {
+   "id": "google-pirate-ca-toucherait-vos-conversations-gemini-4-et-vos-cles-api",
+   "title": "Google piraté : ça toucherait vos conversations Gemini 4 et vos clés API ?",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSUhJMGpNUDVVWjMxYlJUQklmMVM5Qmt2cDZGZEcxd1hwLVJzVnZ1bFhVZ0dTdTNiZUo4Q05peS1PcS1zZlRJNmxEU1lHVVA0MGdPcmpDNklWVDdwN25zVE1xWnl4Vlh3a2ZFUW1zTzh5cWZNS2REMUl5dWRNNUhiQnk3UWI?oc=5",
+   "summary": "",
+   "sources": [
+    "Kingofgeek",
+    "Mac4Ever",
+    "L'Éclaireur Fnac",
+    "Sika Finance"
+   ],
+   "articles": [
+    {
+     "source": "Kingofgeek",
+     "title": "Google piraté : ça toucherait vos conversations Gemini 4 et vos clés API ?",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSUhJMGpNUDVVWjMxYlJUQklmMVM5Qmt2cDZGZEcxd1hwLVJzVnZ1bFhVZ0dTdTNiZUo4Q05peS1PcS1zZlRJNmxEU1lHVVA0MGdPcmpDNklWVDdwN25zVE1xWnl4Vlh3a2ZFUW1zTzh5cWZNS2REMUl5dWRNNUhiQnk3UWI?oc=5"
+    },
+    {
+     "source": "Mac4Ever",
+     "title": "Google piraté à Noël : les secrets de deux modèles Gemini dérobés !",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ0Z3ZjFGRHVYYzVxaUc0cUxGandNaVl0SG0yMG85VjNEUGNldWlpRzRReGlMUWFYTFg4Z2FXYThYYlBDUUZvNGxGZlVCU3VfYnd1X21hcDJRZU9Ia19VVWFuQjgzdVFod0o1Zy1NMHByXzl4akVRZXRvS1JleU84N3BoVDMzLXExNVV2TW94WG1rRGZrck1PdmRUM3ZuTHhvTTVGZGVYWQ?oc=5"
+    },
+    {
+     "source": "L'Éclaireur Fnac",
+     "title": "Google s’est fait voler du code de Gemini 4 à Noël",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX01aZHFHWXlaaTVhRmN0ZDE1aGV2VmVienZyelB4SXlCQXNtOWVXeXNkdzlfZ2RrY05qeHRaM2E3YWhpMnVWQURUYkExMUdSMXZtT19MOFZlRTRKb2NROWpoUjZhTHpyV2h1Q3FubERPQlZUcFI1UmpSOW9CSTBHanBFODQ1dE5yNXcyWTl1OFdyYUxrZW54TQ?oc=5"
+    },
+    {
+     "source": "Sika Finance",
+     "title": "Cyberattaque : Google confirme le vol de code de deux modèles d'IA Gemini",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSmZnbHc3ZDd6MEpnNkJlTlh4OFAtNmtTbFp0anhFRUdMa3lUWHkwbEVVV1pzZkppcmxZRUhMNnVlTkROVjNpakJWZEZ1WWZMWHhVcHNJeHZRRXY3TDZCbVlHLUhhTWtRSkJIUnpRNGllSEY4S3A2aG5JWi1UR0V3dnlaYmJrMnY2VFBnOGxVWktmZFR3NGRXRzVWOHladUVod1AxV1dsV0xVdnRXX1RqY0VQdw?oc=5"
+    }
+   ],
+   "date": "2026-12-30T06:45:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 13.3
+  },
+  {
+   "id": "reprendre-l-avantage-sur-les-attaquants-la-france-mise-sur-mistral-ai-pour-traqu",
+   "title": "« Reprendre l’avantage sur les attaquants » : la France mise sur Mistral AI pour traquer ses failles de sécurité avec un timing cruel",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPY0VIMER1MDZodUhVaWJDWmtYR3c0S2lWbk5xZGhzQzhPejFJeGk3cmY3MWFtN2hxTlFtQnItcEtndFIzek1KLW5ubzJoUEhjczdGRFJ4d01kMHJmdDJyUkduMTFZQmZfTExya3RESnZmeDE4VFROLTlfY1dUbmtKTHptR0FmWmJtekx1MFBLVENOakczY2Y4RWw3MG9Yb21YWV8zR01KTGJXS1poMFdkRDZfRUdNTmNzS2RIbzNMTlFjVk50OU9wcnlyeWNadEg0QXgzYzBaUmgxWDBfdklrZGNUdldFTUFKMTI5UXBPU2VHSzFXejFGWlg3TVZ2YUpfeFVXaWlTdUhrcjFGVVNrOTRMdGVmZkEzLVhuUzAzNDFLWXZRRUE?oc=5",
+   "summary": "",
+   "sources": [
+    "Frandroid",
+    "EcranMobile",
+    "Le Monde Informatique"
+   ],
+   "articles": [
+    {
+     "source": "Frandroid",
+     "title": "« Reprendre l’avantage sur les attaquants » : la France mise sur Mistral AI pour traquer ses failles de sécurité avec un timing cruel",
+     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPY0VIMER1MDZodUhVaWJDWmtYR3c0S2lWbk5xZGhzQzhPejFJeGk3cmY3MWFtN2hxTlFtQnItcEtndFIzek1KLW5ubzJoUEhjczdGRFJ4d01kMHJmdDJyUkduMTFZQmZfTExya3RESnZmeDE4VFROLTlfY1dUbmtKTHptR0FmWmJtekx1MFBLVENOakczY2Y4RWw3MG9Yb21YWV8zR01KTGJXS1poMFdkRDZfRUdNTmNzS2RIbzNMTlFjVk50OU9wcnlyeWNadEg0QXgzYzBaUmgxWDBfdklrZGNUdldFTUFKMTI5UXBPU2VHSzFXejFGWlg3TVZ2YUpfeFVXaWlTdUhrcjFGVVNrOTRMdGVmZkEzLVhuUzAzNDFLWXZRRUE?oc=5"
+    },
+    {
+     "source": "EcranMobile",
+     "title": "Cyberattaques : Lecornu s’appuie sur Mistral AI pour trouver les failles de l’État",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdGpRdk1oU2xqcUdadkFYMFdVcDhtWkZQU1dzVktIS0RSdWRtWERZSnhFMjNOQkFEMWwtWU5DWmYtUVVHY04xV0lrbk9nWkk0X2V5VGp5RHlnVGpPY3kwYVpIQkhIZy03MFV3TXNWOFVHTjlhOXA2RG5iVHZXUmZKdXJFQlZFSWE1ZEpHSElLZlNhZw?oc=5"
+    },
+    {
+     "source": "Le Monde Informatique",
+     "title": "Cybersécurité : Sébastien Lecornu revoit les priorités informatiques de l'État",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOGluX0QxX2tWTE11NklmRHBwR25vN2Y2Uzd5Q1hOZ0dWekQxdEpIWU9yZ3lhdXNfcTQydkdPeTA1ZjJtWWNMZzFqbFBUaEJzSkU3Nnpjakl5WVNGSnNIODR5TndqOUZrX2RMOTRqZTg0ZmhWN3BCaEdqMXkxRjRweFR2NjZHTWFoZkNHMkY1RzF3eWkydU1jQ0ljSWRUUVljdHA1NHV2ZlB4RHFZcGF6ZmtqRnhZOWVrRVIyckE2cnp0dWVLamxaeTZUbHlmcEstZ1E?oc=5"
+    }
+   ],
+   "date": "2026-12-30T11:53:13.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 11.7
+  },
+  {
+   "id": "le-geant-allemand-des-logiciels-sap-se-renforce-dans-la-planification-d-entrepri",
+   "title": "Le géant allemand des logiciels SAP se renforce dans la planification d'entreprise pilotée par l'IA en mettant la main sur une pépite de la French Tech",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQdlRjYzZjUjBjOUtlTWI3VEo3WWhES08zUmg1eEFOZ3owd2ltSzFKYmJvZzVMZkhsa0RBV09KSl9iajhablIxUmdQanhsMGxHR3NkSkx0NTlNOU9wckVrSVBkWGFxYVBpaEEwQ1NGTk1IYmJfeHlOTXZFbXYyekRVWEZ1QWJMZm1YNHVsbWFFbUFxUTBvUk1hQmtTeGpfam5TbXRkMTRrTTRoN3RacmE3YTYwTGp2ZDBYNzdTZUpqTXh0bWpUZDk0WWU2bkpYR1pEU0FjdGZRUVpyR2pWUjZXcHlWbnNIeWtLZjk2SWQ1QWd6WjRyTVljVFhGeldMWW4zZEstd3VWeV9PVVZ1NFBmNHF4X0FnUGl0OFhQSmtmWHdRNkotdWQzRHoxVU45TTRlWm1lbjdJclJuX2J5alFhVGI3bzc?oc=5",
+   "summary": "",
+   "sources": [
+    "Investir Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Investir Les Echos",
+     "title": "Le géant allemand des logiciels SAP se renforce dans la planification d'entreprise pilotée par l'IA en mettant la main sur une pépite de la French Tech",
+     "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQdlRjYzZjUjBjOUtlTWI3VEo3WWhES08zUmg1eEFOZ3owd2ltSzFKYmJvZzVMZkhsa0RBV09KSl9iajhablIxUmdQanhsMGxHR3NkSkx0NTlNOU9wckVrSVBkWGFxYVBpaEEwQ1NGTk1IYmJfeHlOTXZFbXYyekRVWEZ1QWJMZm1YNHVsbWFFbUFxUTBvUk1hQmtTeGpfam5TbXRkMTRrTTRoN3RacmE3YTYwTGp2ZDBYNzdTZUpqTXh0bWpUZDk0WWU2bkpYR1pEU0FjdGZRUVpyR2pWUjZXcHlWbnNIeWtLZjk2SWQ1QWd6WjRyTVljVFhGeldMWW4zZEstd3VWeV9PVVZ1NFBmNHF4X0FnUGl0OFhQSmtmWHdRNkotdWQzRHoxVU45TTRlWm1lbjdJclJuX2J5alFhVGI3bzc?oc=5"
+    }
+   ],
+   "date": "2026-12-31T12:18:54.000Z",
+   "categories": [
+    "IA",
+    "Politique & écosystème"
+   ],
+   "score": 10.6
+  },
+  {
+   "id": "fusions-acquisitions-pourquoi-les-grandes-entreprises-renouent-avec-les-paris-de",
+   "title": "Fusions-acquisitions : pourquoi les grandes entreprises renouent avec les paris démesurés",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZzNvaG1IbTRJaHFNMzZZSjV4Z2lXbzdPYTF2dmVFbTNQZF9DWUF6di15NE5XbF9WNzNtV08xS2Jzcm00dWNpTGFRZjE0S2NyN1ZvYzU1ZEM5UHFOTC1GVkF1UjZnZWlHamd5TU1tTDRzeHJJTmstMkh1VG5faTQxRFUyUFp4OEktRzFCcEM5c3dfV3dCQm5YSk1BYUtmdFBQVUVMenptX1BSMWlXMEhZdi04VzNTRTJoOHJORkNyeUx4d3NZb2VEemRxazBQQ0lZc1lnVg?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Fusions-acquisitions : pourquoi les grandes entreprises renouent avec les paris démesurés",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZzNvaG1IbTRJaHFNMzZZSjV4Z2lXbzdPYTF2dmVFbTNQZF9DWUF6di15NE5XbF9WNzNtV08xS2Jzcm00dWNpTGFRZjE0S2NyN1ZvYzU1ZEM5UHFOTC1GVkF1UjZnZWlHamd5TU1tTDRzeHJJTmstMkh1VG5faTQxRFUyUFp4OEktRzFCcEM5c3dfV3dCQm5YSk1BYUtmdFBQVUVMenptX1BSMWlXMEhZdi04VzNTRTJoOHJORkNyeUx4d3NZb2VEemRxazBQQ0lZc1lnVg?oc=5"
+    }
+   ],
+   "date": "2026-12-31T14:00:09.000Z",
+   "categories": [
+    "Rachats & IPO"
+   ],
+   "score": 9.8
+  },
+  {
+   "id": "french-tech-kalray-repond-a-l-essor-des-puces-sur-mesure-pour-l-ia-31-12",
+   "title": "French Tech : Kalray répond à l'essor des puces sur mesure pour l'IA - 31/12",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYjV1c1dfcnlzeENGT0ZUUkRRVDhrRDFyOUlOdXp6QnFFajF0a0JFM3BpY3hSTW1jckpPQjRqOWFKSjhzWGk3RkhENDF6N25aRlV6VjlsUDBRYmhhSUFhSmxVeG9WSHJ0MzVMb2g4Skp0dFJjUWluZDhvT2tNMVJGdHBrVUljejFaZFJiczEzMktNV2FWeG9uaUNvMTZtaUxNOTdqSWJQYkoxa1R3cGpFdDM2Z0VLZkU5el9zSlF2YUF5dXNZRFZtaWFmc3lOSzA4aU9USFpvUnZDS1Yxak1aTG1fVWhNMmdhT2RFdFBSWUg?oc=5",
+   "summary": "",
+   "sources": [
+    "BFM"
+   ],
+   "articles": [
+    {
+     "source": "BFM",
+     "title": "French Tech : Kalray répond à l'essor des puces sur mesure pour l'IA - 31/12",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYjV1c1dfcnlzeENGT0ZUUkRRVDhrRDFyOUlOdXp6QnFFajF0a0JFM3BpY3hSTW1jckpPQjRqOWFKSjhzWGk3RkhENDF6N25aRlV6VjlsUDBRYmhhSUFhSmxVeG9WSHJ0MzVMb2g4Skp0dFJjUWluZDhvT2tNMVJGdHBrVUljejFaZFJiczEzMktNV2FWeG9uaUNvMTZtaUxNOTdqSWJQYkoxa1R3cGpFdDM2Z0VLZkU5el9zSlF2YUF5dXNZRFZtaWFmc3lOSzA4aU9USFpvUnZDS1Yxak1aTG1fVWhNMmdhT2RFdFBSWUg?oc=5"
+    }
+   ],
+   "date": "2026-12-31T07:49:14.000Z",
+   "categories": [
+    "IA",
+    "Politique & écosystème"
+   ],
+   "score": 8.3
+  },
+  {
+   "id": "faille-de-securite-mistral-vibe-des-sandboxes-cloud-exposees",
+   "title": "Faille de sécurité Mistral Vibe : des sandboxes cloud exposées",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV0thY3VQWk4yLTloQ2dSZVJWODZaN1hCVnI5T3Jkb2FFN2NnSWxfeGFOcXdWS0otcWM2dXJ4M3NLVk9LTkFfVjl1R25FM1pCajZyazAxcnR1Y0VycDJLTmpUMzZaWmxvSkxnWC0yT0pXM25GN0RBRDJPMUpQd0lOZlIyWG5NaU9UTFZMcHNNMmpUSDg?oc=5",
+   "summary": "",
+   "sources": [
+    "www.e-works.fr",
+    "quasa.io"
+   ],
+   "articles": [
+    {
+     "source": "www.e-works.fr",
+     "title": "Faille de sécurité Mistral Vibe : des sandboxes cloud exposées",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV0thY3VQWk4yLTloQ2dSZVJWODZaN1hCVnI5T3Jkb2FFN2NnSWxfeGFOcXdWS0otcWM2dXJ4M3NLVk9LTkFfVjl1R25FM1pCajZyazAxcnR1Y0VycDJLTmpUMzZaWmxvSkxnWC0yT0pXM25GN0RBRDJPMUpQd0lOZlIyWG5NaU9UTFZMcHNNMmpUSDg?oc=5"
+    },
+    {
+     "source": "quasa.io",
+     "title": "Mistral 5 Nano et Flash en préversion pour les abonnés payants de Vibe",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMl93d3dJblIzdXZ1dnEzOTRFM2xnMXJvaEZTaS1RY0NVTW1FRnlFSDJ5cmhUM3VYMFR3VWRUVmNRb18yUGNKSU9YdlZ0czQySnpBYXNoWUlWdWpXV1ZNTXpKRTZVQkhLWnp3Qk55QWpiakhpYWJ4Y0hvMVRxZXk1NWtadzVXd252eS01QXJzTHQ5TlNjbWdmVw?oc=5"
+    }
+   ],
+   "date": "2026-12-30T17:32:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 7.6
+  },
+  {
+   "id": "pourquoi-la-french-tech-a-du-mal-a-creer-des-championnes-et-comment-y-remedier",
+   "title": "Pourquoi la French Tech a du mal à créer des championnes et comment y remédier",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTy1UWVdYd185RVY5LW5jREtYUU9PR3BlSzBDb3ozc0VCVHRMT1JTRTJDeFROTk5LN3BZLWEtTmpvWEc1N19Bd1FaUkU4czh3c1BuTnNYNkJ4WjcyMlpRX3BFZjJkSHJIdTFqVnpRYndHOFA1ZnlaN0JUYzRVRFJTRjlQLWZSX0d4bjBWNUpZZGJ0b0drclRkcVpvRUx3XzNNUnB2NEpaclZvQV9GbHFNM1RvRGtqTFY5eWpaMUdleFFTZ01mQUp1N3ZZTW9WR09PSE9JMFBOMC1USnRReW1oME5iNUt6SXZmZGRhNTNuSlFaTWM?oc=5",
+   "summary": "",
+   "sources": [
+    "L'Usine Digitale"
+   ],
+   "articles": [
+    {
+     "source": "L'Usine Digitale",
+     "title": "Pourquoi la French Tech a du mal à créer des championnes et comment y remédier",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTy1UWVdYd185RVY5LW5jREtYUU9PR3BlSzBDb3ozc0VCVHRMT1JTRTJDeFROTk5LN3BZLWEtTmpvWEc1N19Bd1FaUkU4czh3c1BuTnNYNkJ4WjcyMlpRX3BFZjJkSHJIdTFqVnpRYndHOFA1ZnlaN0JUYzRVRFJTRjlQLWZSX0d4bjBWNUpZZGJ0b0drclRkcVpvRUx3XzNNUnB2NEpaclZvQV9GbHFNM1RvRGtqTFY5eWpaMUdleFFTZ01mQUp1N3ZZTW9WR09PSE9JMFBOMC1USnRReW1oME5iNUt6SXZmZGRhNTNuSlFaTWM?oc=5"
+    }
+   ],
+   "date": "2026-12-31T06:00:00.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 7.1
+  },
+  {
+   "id": "la-france-fait-face-a-une-vague-de-cyberattaques-sans-precedent-le-premier-minis",
+   "title": "\"La France fait face à une vague de cyberattaques sans précédent\": le Premier ministre prévient qu'il faudra \"accepter des interruptions temporaires\" de sites gouvernementaux et va accélérer dans la cybersécurité",
+   "url": "https://www.bfmtv.com/tech/cybersecurite/la-france-fait-face-a-une-vague-de-cyberattaques-sans-precedent-le-premier-ministre-previent-qu-il-faudra-accepter-des-interruptions-temporaires-de-sites-gouvernementaux-et-va-accelerer-dans-la-cybersecurite_AV-202612300317.html",
+   "summary": "Dans un message publié sur le réseau social X, Sébastien Lecornu a fait part de son intention d'accélérer dans la sécurisation des systèmes à l'heure où les cyberattaques contre la France explosent et que l'intelligence artificielle est un atout de taille pour les hackers.",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ZVUE2g0Qa9yiddwORIPzdJQBZpY=/0x40:768x472/800x0/images/Le-Premier-ministre-Sebastien-Lecornu-s-exprime-devant-les-medias-lors-d-une-conference-de-presse-organisee-a-l-hotel-de-Matignon-a-Paris-le-9-novembre-2026-2383210.jpg",
+   "sources": [
+    "BFM Tech"
+   ],
+   "articles": [
+    {
+     "source": "BFM Tech",
+     "title": "\"La France fait face à une vague de cyberattaques sans précédent\": le Premier ministre prévient qu'il faudra \"accepter des interruptions temporaires\" de sites gouvernementaux et va accélérer dans la cybersécurité",
+     "url": "https://www.bfmtv.com/tech/cybersecurite/la-france-fait-face-a-une-vague-de-cyberattaques-sans-precedent-le-premier-ministre-previent-qu-il-faudra-accepter-des-interruptions-temporaires-de-sites-gouvernementaux-et-va-accelerer-dans-la-cybersecurite_AV-202612300317.html"
+    }
+   ],
+   "brief": {
+    "essentiel": "Dans un message publié sur le réseau social X, Sébastien Lecornu a fait part de son intention d'accélérer dans la sécurisation des systèmes à l'heure où les cyberattaques contre la France explosent et que l'intelligence artificielle est un atout de taille pour les hackers.",
+    "points": [],
+    "facts": []
+   },
+   "date": "2026-12-30T12:26:41.000Z",
+   "categories": [
+    "IA",
+    "Politique & écosystème"
+   ],
+   "score": 7
+  },
+  {
+   "id": "le-gouvernement-francais-s-associe-a-mistral-ai-pour-la-cybersecurite",
+   "title": "Le gouvernement français s'associe à Mistral AI pour la cybersécurité",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYXdUeWhndGtoRXk3bG1xVjJmbG9UbGo5TUNMa3JQdTVEX3dKM1FuYnhsT3FCZHlZdzdST0s0MU9SYUoxQ0NyN0RCWEpwXzNfaU9zRXVXN0FDc0tWQ1pGWHQ5UUJndHprblJTQ2lLR0tsYnpnNnVjVUtlRUFqYWh5TURrZS01clFYQ19VRUFFOWN2Qi10dkxUN0VDbw?oc=5",
+   "summary": "",
+   "sources": [
+    "Head Topics"
+   ],
+   "articles": [
+    {
+     "source": "Head Topics",
+     "title": "Le gouvernement français s'associe à Mistral AI pour la cybersécurité",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYXdUeWhndGtoRXk3bG1xVjJmbG9UbGo5TUNMa3JQdTVEX3dKM1FuYnhsT3FCZHlZdzdST0s0MU9SYUoxQ0NyN0RCWEpwXzNfaU9zRXVXN0FDc0tWQ1pGWHQ5UUJndHprblJTQ2lLR0tsYnpnNnVjVUtlRUFqYWh5TURrZS01clFYQ19VRUFFOWN2Qi10dkxUN0VDbw?oc=5"
+    }
+   ],
+   "date": "2026-12-30T14:35:00.000Z",
+   "categories": [
+    "IA",
+    "Politique & écosystème"
+   ],
+   "score": 7
+  },
+  {
+   "id": "le-site-france-titres-suspendu-a-titre-conservatoire-apres-un-incident-de-securi",
+   "title": "Le site France Titres suspendu \"à titre conservatoire\" après un incident de sécurité avec un vol de données",
+   "url": "https://www.bfmtv.com/tech/cybersecurite/nous-avons-eu-une-intrusion-dans-le-systeme-de-france-titres-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-apres-une-suspicion-de-cyberattaque_AD-202612310225.html",
+   "summary": "L'ensemble des services de France Titres ne sont plus accessibles. Une mesure préventive prise par le ministère de l'Intérieur après avoir eu connaissance d'un incident de sécurité. Une enquête est en cours pour en déterminer l'origine et l'ampleur.",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/37dfmRBT_yQVbegrpX4S2PfEQDo=/0x28:2048x1180/800x0/images/France-Veranne-20-avril-2026-Une-cyberattaque-a-ete-lancee-ce-lundi-20-avril-2026-a-l-Agence-nationale-des-documents-securises-l-ANTS-2273909.jpg",
+   "sources": [
+    "BFM Tech"
+   ],
+   "articles": [
+    {
+     "source": "BFM Tech",
+     "title": "Le site France Titres suspendu \"à titre conservatoire\" après un incident de sécurité avec un vol de données",
+     "url": "https://www.bfmtv.com/tech/cybersecurite/nous-avons-eu-une-intrusion-dans-le-systeme-de-france-titres-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-apres-une-suspicion-de-cyberattaque_AD-202612310225.html"
+    }
+   ],
+   "brief": {
+    "essentiel": "L'ensemble des services de France Titres ne sont plus accessibles.",
+    "points": [
+     "Une mesure préventive prise par le ministère de l'Intérieur après avoir eu connaissance d'un incident de sécurité.",
+     "Une enquête est en cours pour en déterminer l'origine et l'ampleur."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-31T15:36:31.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 6.9
+  },
+  {
+   "id": "des-entreprises-europeennes-misent-sur-mistral-pour-reduire-leur-dependance-a-l-",
+   "title": "Des entreprises européennes misent sur Mistral pour réduire leur dépendance à l'IA américaine",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONVpla1dvTmdvX0xRbEhDcXYzci1LLXhoM0xCSzg2WW1BaExzQ1A5YVBheUdRQ054akVJUHA4a3ItdTZHUXR5QVJGZEhTa1EteWppVDkyTlVheENJME11SWdMRUFEX244YV9NWWI0R2VoOFkyQ3NXZjZpMTQ1ZjJvdkI3Z3lndE5aTkFxUWQ3WE9aSmU4bmtBb0dEVjBzb1pQcTlNQUhaN0MtMWNSbFZZUGlOcGdPeW9xVG5NcmJRck1zbXBBM2l2MU4yMW13djhBUVFaYUVpdDM?oc=5",
+   "summary": "",
+   "sources": [
+    "Le Monde Informatique",
+    "Dosya Haber"
+   ],
+   "articles": [
+    {
+     "source": "Le Monde Informatique",
+     "title": "Des entreprises européennes misent sur Mistral pour réduire leur dépendance à l'IA américaine",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONVpla1dvTmdvX0xRbEhDcXYzci1LLXhoM0xCSzg2WW1BaExzQ1A5YVBheUdRQ054akVJUHA4a3ItdTZHUXR5QVJGZEhTa1EteWppVDkyTlVheENJME11SWdMRUFEX244YV9NWWI0R2VoOFkyQ3NXZjZpMTQ1ZjJvdkI3Z3lndE5aTkFxUWQ3WE9aSmU4bmtBb0dEVjBzb1pQcTlNQUhaN0MtMWNSbFZZUGlOcGdPeW9xVG5NcmJRck1zbXBBM2l2MU4yMW13djhBUVFaYUVpdDM?oc=5"
+    },
+    {
+     "source": "Dosya Haber",
+     "title": "Mistral AI : l'Europe accélère pour réduire sa dépendance américaine",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUjZMMWF4d1JQVXp4X19INFhieUNDNVZ1SEIxQi05MjE4REdMZWZLR3V4THBEUlBua0l4MXltVU5EbTdYU3pYUDQ2WkhNYXZNX0xjOVlHRm1xU2kzZk1IdDc3eFd1aVhETzdDeEU5eVJlUHU4NGUyQ3d0SHR5V1V2X2l6ZDNTZWdiaDVJS1VDQlZDcHA5MnhKR3BBSjJ4UEY5UmRhRDRZZlVYSmo4bGc?oc=5"
+    }
+   ],
+   "date": "2026-12-30T10:03:49.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 6
+  },
+  {
+   "id": "rogo-la-pepite-americaine-qui-met-de-l-ia-dans-la-banque-d-affaires-debarque-a-p",
+   "title": "Rogo, la pépite américaine qui met de l'IA dans la banque d'affaires, débarque à Paris",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSGV1VU5mZS14Zkx6MmFsOVdoRG1CdmVKV3BsTG90QUlXZGdBZWNYZHZ0U25ySmN5M083NldWMFFUa3JBMlB3X2s2UGpJRDlLb1EtMDdDQXhVUHNXcHM4djlybk5JOHR3Q1dHRUNEM2hZcFNQWG15MWNtZThVREVyV3ZWaWpCYktXaTg3Rl9oeWptVXhOeUVvMlZNSUVadlZPY3otaEktUWhITXI2SmFtVEx2eWg0alFnSVh1dkxIMk9GOURMYjc3T2p1WG9pUQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Rogo, la pépite américaine qui met de l'IA dans la banque d'affaires, débarque à Paris",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSGV1VU5mZS14Zkx6MmFsOVdoRG1CdmVKV3BsTG90QUlXZGdBZWNYZHZ0U25ySmN5M083NldWMFFUa3JBMlB3X2s2UGpJRDlLb1EtMDdDQXhVUHNXcHM4djlybk5JOHR3Q1dHRUNEM2hZcFNQWG15MWNtZThVREVyV3ZWaWpCYktXaTg3Rl9oeWptVXhOeUVvMlZNSUVadlZPY3otaEktUWhITXI2SmFtVEx2eWg0alFnSVh1dkxIMk9GOURMYjc3T2p1WG9pUQ?oc=5"
+    }
+   ],
+   "date": "2026-12-30T06:10:31.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 6
+  },
+  {
+   "id": "start-up-ces-quatre-graphiques-qui-montrent-le-renouveau-de-l-ecosysteme-francai",
+   "title": "Start-up : ces quatre graphiques qui montrent le renouveau de l'écosystème français et européen",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZE1CSkhIejNRaDNucWswcE5Ub3JNUDNadnZTb2RGZlJSY1I4bDBfMUJkSEVzSVYxSDNfMnh0R2NiSThSRnRUYnlVVFZEWGpKTGJMTVFscExZbU9MdWk4QVR4TTFSZ2YwVUVYc0Z2NHlVS2EtTVJETlFWZlJORE1ORDlMdVBYSUJ6SndjMlZFRW5aSEpYSkQxdVBGcTcwX3YyemxTaHlSSFFrN29xMXFRczltclVOcmJrQWVPSUYzNERnY1hrSXNjYkxpcFF5QkJDUFNMSk5HRk5BU0Z0?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Start-up : ces quatre graphiques qui montrent le renouveau de l'écosystème français et européen",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZE1CSkhIejNRaDNucWswcE5Ub3JNUDNadnZTb2RGZlJSY1I4bDBfMUJkSEVzSVYxSDNfMnh0R2NiSThSRnRUYnlVVFZEWGpKTGJMTVFscExZbU9MdWk4QVR4TTFSZ2YwVUVYc0Z2NHlVS2EtTVJETlFWZlJORE1ORDlMdVBYSUJ6SndjMlZFRW5aSEpYSkQxdVBGcTcwX3YyemxTaHlSSFFrN29xMXFRczltclVOcmJrQWVPSUYzNERnY1hrSXNjYkxpcFF5QkJDUFNMSk5HRk5BU0Z0?oc=5"
+    }
+   ],
+   "date": "2026-12-31T06:30:08.000Z",
+   "categories": [],
+   "score": 5.2
+  },
+  {
+   "id": "gares-data-centers-tours-dix-grands-chantiers-qui-vont-transformer-l-ile-de-fran",
+   "title": "Gares, data centers, tours : dix grands chantiers qui vont transformer l'Ile-de-France en 2027",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdlVxaXlPYVR5UHU3dVNVODJnTDk0dHB2N1BtZGpma0lDbjU2aUVORjNwRFdWZTVsRGVQcGNUWWdSUlBqdTNYVFJsdnBWak5UMEg2MGk2Nl9DX09zOElFM0RjMHB3aFhjMVBXZ2JETHhUWFIwRlNJN2lLUjNSTjQ5aldnRGhldXZnbHdPM3htQVQ1NHdvdUowUGh5SUZJaV9OSng5MmFxMVAxQk1taGJLWmpFaFNWNWVSNHhxVFhnci02OGJTM2UzYnJSaXdSQWdSdEhxNTc1amFnYmp5WVhJeA?oc=5",
+   "summary": "",
+   "sources": [
+    "Les Echos"
+   ],
+   "articles": [
+    {
+     "source": "Les Echos",
+     "title": "Gares, data centers, tours : dix grands chantiers qui vont transformer l'Ile-de-France en 2027",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdlVxaXlPYVR5UHU3dVNVODJnTDk0dHB2N1BtZGpma0lDbjU2aUVORjNwRFdWZTVsRGVQcGNUWWdSUlBqdTNYVFJsdnBWak5UMEg2MGk2Nl9DX09zOElFM0RjMHB3aFhjMVBXZ2JETHhUWFIwRlNJN2lLUjNSTjQ5aldnRGhldXZnbHdPM3htQVQ1NHdvdUowUGh5SUZJaV9OSng5MmFxMVAxQk1taGJLWmpFaFNWNWVSNHhxVFhnci02OGJTM2UzYnJSaXdSQWdSdEhxNTc1amFnYmp5WVhJeA?oc=5"
+    }
+   ],
+   "date": "2026-12-30T06:00:09.000Z",
+   "categories": [],
+   "score": 5.2
+  },
+  {
+   "id": "le-difficile-retour-sur-terre-des-licornes-de-la-tech-francaise",
+   "title": "Le difficile retour sur terre des licornes de la tech française",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWGhmREktaDZ1am14Y09QWklxOEV6bFh4eWNIVjVTTHJpb0tXOVlpTTNoOWlJaVZia2JCNXdTZWRud3VENzlIdW1lTWRvajFabFQ5QlNyYTFMYTlrZW1oQk1WcVZyTFVtTTRGa2tpQ2phYVlzemtqNUExT0pINWZKMUJrSjg2T3VGR2twak5CR2NkaXlHWHROQWM3RUlOYzFhNm1DZGJYYm1FZE5wMnBCdXpZNFM5LTNfX25FMnJ4R2ktVHI1aTF4QmJBWkM5TlhG?oc=5",
+   "summary": "",
+   "sources": [
+    "Le Monde.fr"
+   ],
+   "articles": [
+    {
+     "source": "Le Monde.fr",
+     "title": "Le difficile retour sur terre des licornes de la tech française",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWGhmREktaDZ1am14Y09QWklxOEV6bFh4eWNIVjVTTHJpb0tXOVlpTTNoOWlJaVZia2JCNXdTZWRud3VENzlIdW1lTWRvajFabFQ5QlNyYTFMYTlrZW1oQk1WcVZyTFVtTTRGa2tpQ2phYVlzemtqNUExT0pINWZKMUJrSjg2T3VGR2twak5CR2NkaXlHWHROQWM3RUlOYzFhNm1DZGJYYm1FZE5wMnBCdXpZNFM5LTNfX25FMnJ4R2ktVHI1aTF4QmJBWkM5TlhG?oc=5"
+    }
+   ],
+   "date": "2026-12-30T05:00:20.000Z",
+   "categories": [
+    "Licornes & scale-ups"
+   ],
+   "score": 5
+  },
+  {
+   "id": "french-tech-powerdot-specialiste-des-bornes-de-recharge-electrique-30-12",
+   "title": "French Tech : PowerDot, spécialiste des bornes de recharge électrique - 30/12",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSmZsNmdiSEd6NmFKemkxdExsSFBvUWtsRFNReEt2dGoyS0lEMnNNb3lIWWxhc2RJSHpxbzNpSFZIWmZvMnVnQXFCQ1JLdG41WjhpbTdDTW0xTURtQldueFRvYXQ2YlMwWWJZeUl6Tm02UHQ5dzNJQ0VHT1NnQ21mcl8tckdtOC1MU0R3MXFVQzd6cThaaHpDSW9hUEc1TEFSaS1ZSzJsZkZIdHQ0OGQzZzVUUkhIVUdkX3Q1UHFwX3YtSGJzWFl6cDlOSTFEanlmNXJJS19EVWEybFBBbkUydGU1WnU3TEJwN1FMeFlYRnNmUQ?oc=5",
+   "summary": "",
+   "sources": [
+    "BFM"
+   ],
+   "articles": [
+    {
+     "source": "BFM",
+     "title": "French Tech : PowerDot, spécialiste des bornes de recharge électrique - 30/12",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSmZsNmdiSEd6NmFKemkxdExsSFBvUWtsRFNReEt2dGoyS0lEMnNNb3lIWWxhc2RJSHpxbzNpSFZIWmZvMnVnQXFCQ1JLdG41WjhpbTdDTW0xTURtQldueFRvYXQ2YlMwWWJZeUl6Tm02UHQ5dzNJQ0VHT1NnQ21mcl8tckdtOC1MU0R3MXFVQzd6cThaaHpDSW9hUEc1TEFSaS1ZSzJsZkZIdHQ0OGQzZzVUUkhIVUdkX3Q1UHFwX3YtSGJzWFl6cDlOSTFEanlmNXJJS19EVWEybFBBbkUydGU1WnU3TEJwN1FMeFlYRnNmUQ?oc=5"
+    }
+   ],
+   "date": "2026-12-30T08:04:42.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 5
+  },
+  {
+   "id": "crunchbase-recense-73-accords-de-rachat-milliardaires",
+   "title": "Crunchbase recense 73 accords de rachat milliardaires",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNE1Cal9YYVBaazd1WGREcW9hNmVTMHZOVE5faVcyWGlYLW1TMlZJT2lJQ1V4RFZaazkyYjNrUUItS0xPZXE3RHZySzEzR0xPZ2F3SE9fWUdrUm4wOUFtTUxkNFJWaHNfNDlTbGtTdnQwcFc3QWVYM1pkZ2hDZTZjZ2lndFNYT3p4UXgtVw?oc=5",
+   "summary": "",
+   "sources": [
+    "Brief IA"
+   ],
+   "articles": [
+    {
+     "source": "Brief IA",
+     "title": "Crunchbase recense 73 accords de rachat milliardaires",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNE1Cal9YYVBaazd1WGREcW9hNmVTMHZOVE5faVcyWGlYLW1TMlZJT2lJQ1V4RFZaazkyYjNrUUItS0xPZXE3RHZySzEzR0xPZ2F3SE9fWUdrUm4wOUFtTUxkNFJWaHNfNDlTbGtTdnQwcFc3QWVYM1pkZ2hDZTZjZ2lndFNYT3p4UXgtVw?oc=5"
+    }
+   ],
+   "date": "2026-12-30T13:17:19.000Z",
+   "categories": [
+    "Rachats & IPO"
+   ],
+   "score": 5
+  },
+  {
+   "id": "licornes-francaises-une-etude-n-en-compte-que-23-pigment-file-vers-sap",
+   "title": "Licornes françaises : une étude n’en compte que 23, Pigment file vers SAP",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZHZpZ1F3X0VGMFJja3FqYkhhS1B6TzhlVGdVX2k0c3dYb2RuNGVVOEFOd00zTjBObHRZak1qNU1oWjg3UmRFZ3NsaDVONzVDRk9WQjUzWFpqdjIxTC1hSm9sLTA5MWZxd3E4SHUxaHdMcVZOYlMzdGtQc0ZENGtHS2Q0TVRxUm40Vm9IcmdzYUpxU2tBWVdhaXVEd1lBUQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Stéphane Larue News"
+   ],
+   "articles": [
+    {
+     "source": "Stéphane Larue News",
+     "title": "Licornes françaises : une étude n’en compte que 23, Pigment file vers SAP",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZHZpZ1F3X0VGMFJja3FqYkhhS1B6TzhlVGdVX2k0c3dYb2RuNGVVOEFOd00zTjBObHRZak1qNU1oWjg3UmRFZ3NsaDVONzVDRk9WQjUzWFpqdjIxTC1hSm9sLTA5MWZxd3E4SHUxaHdMcVZOYlMzdGtQc0ZENGtHS2Q0TVRxUm40Vm9IcmdzYUpxU2tBWVdhaXVEd1lBUQ?oc=5"
+    }
+   ],
+   "date": "2026-12-30T05:09:35.000Z",
+   "categories": [
+    "Licornes & scale-ups"
+   ],
+   "score": 5
+  },
+  {
+   "id": "cyberattaque-chez-mistral-ai-etes-vous-concerne",
+   "title": "Cyberattaque chez Mistral AI : êtes-vous concerné ?",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtQTVKYzNNclVYZzA2czY5YWMtT1VvUHcyN2JUUDVMcWJ3NUdzMjVjbHdMUlF4OGZfdDRyZTRiTVFOTjlILU1tTUIzT2hFYlhIbHBaQTJCc21sM19fMWRyVTNDeVNBUQ?oc=5",
+   "summary": "",
+   "sources": [
+    "IT-Connect"
+   ],
+   "articles": [
+    {
+     "source": "IT-Connect",
+     "title": "Cyberattaque chez Mistral AI : êtes-vous concerné ?",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtQTVKYzNNclVYZzA2czY5YWMtT1VvUHcyN2JUUDVMcWJ3NUdzMjVjbHdMUlF4OGZfdDRyZTRiTVFOTjlILU1tTUIzT2hFYlhIbHBaQTJCc21sM19fMWRyVTNDeVNBUQ?oc=5"
+    }
+   ],
+   "date": "2026-12-31T09:00:00.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.4
+  },
+  {
+   "id": "le-modele-d-ia-marlin-4b-un-petit-modele-open-source-gratuit-ne-necessitant-que-",
+   "title": "Le modèle d'IA Marlin-4B, un petit modèle open source gratuit ne nécessitant que 2,6 Go, atteint une performance de 115 téraflops par seconde, surpassant ainsi les modèles Mistral 24B et Gemma 12B",
+   "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNbnBDNGE4ZXVQUzZvRFZZOG1PMW13VTdKdFJIa1RhSy1QRU82eHMwQ3dzWkFtZm52QUpWb2FQUmhzVC1OYkxPSlZUVkZPdThQM3BzajNlUmtqNWVyU0FUS1NCU25oSzktaVdYZng1WjNvQ3VFLUtRUXNRZjVrR3UxcExSZHQxSDRCN19MSVREOU1xOUk1SFRQX29CRGEtR0p6ak0wT1RtV094QlRTN1ZaZHZpbEc3Y0R3UGxVamdneXo4eUJhVVZCSTNnaDJCZXBRTF9FWU45a1pvbWo5QU5vd1U0YUdGU1B3QVRoQUZfR1hkRURHUURJTnBGTl81MmhjODVTc3pQNzJKWUFYN1BUa3plMnEySDkwSnYxQ1BNRWM3TDJfWGlDUTAxcHBORVJvMF9mWW4zalg5a3BhVXFpTzdmaXZsREJvSG1jNmprU2VFeFRHRncwRXE4WkVjc1V1SW43LTFVUjJ1d2hPeTZVN9IB9gJBVV95cUxOQnpib1lMaHFqdXI2YUpZaWl0bWlLS2pHRXRzc3ZRdld2bi1tZ0dZX3k3RHIwNERKY0EtYUFPbWNrQmZOWDEyU1NVVm1PUGVDR05Fd0xXblVRN2t3YUM0bGVtY0wzc1dFVXc3YWs0cmRSdXZHVjluamZIQjB5OFJQODkycEVjTUpXalpOX1B1ejQwMm1iREtBbHdUZm5KT0hINTRBT0s3ZEx1RllfRERwQTBGSDBWN2Nzd3p6QUgtb01WQ3pBbUNsV0pQQUVwdTJiZzh1ZHIzZEFqN2RIQnVNWm80Y1BKQnNuYXhQWjlvYmx5WkFPUGpsYjUwSVl1TUc5OWRuaDUzQ2o5Q0pmSDRmTlRnUDVzU25KOU5aSm9CRlM2ci13T2pBcmtBLXh6NWs4bTNIVUhaS0FnU01WeUVIb29OWUFFWXdpcWNRb09LWC1CMjYyUkxKczJ0NUpwSTdMdzNVbnRHU3BsaC1TUVh1NHFHaEFfUQ?oc=5",
+   "summary": "",
+   "sources": [
+    "Developpez.com"
+   ],
+   "articles": [
+    {
+     "source": "Developpez.com",
+     "title": "Le modèle d'IA Marlin-4B, un petit modèle open source gratuit ne nécessitant que 2,6 Go, atteint une performance de 115 téraflops par seconde, surpassant ainsi les modèles Mistral 24B et Gemma 12B",
+     "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNbnBDNGE4ZXVQUzZvRFZZOG1PMW13VTdKdFJIa1RhSy1QRU82eHMwQ3dzWkFtZm52QUpWb2FQUmhzVC1OYkxPSlZUVkZPdThQM3BzajNlUmtqNWVyU0FUS1NCU25oSzktaVdYZng1WjNvQ3VFLUtRUXNRZjVrR3UxcExSZHQxSDRCN19MSVREOU1xOUk1SFRQX29CRGEtR0p6ak0wT1RtV094QlRTN1ZaZHZpbEc3Y0R3UGxVamdneXo4eUJhVVZCSTNnaDJCZXBRTF9FWU45a1pvbWo5QU5vd1U0YUdGU1B3QVRoQUZfR1hkRURHUURJTnBGTl81MmhjODVTc3pQNzJKWUFYN1BUa3plMnEySDkwSnYxQ1BNRWM3TDJfWGlDUTAxcHBORVJvMF9mWW4zalg5a3BhVXFpTzdmaXZsREJvSG1jNmprU2VFeFRHRncwRXE4WkVjc1V1SW43LTFVUjJ1d2hPeTZVN9IB9gJBVV95cUxOQnpib1lMaHFqdXI2YUpZaWl0bWlLS2pHRXRzc3ZRdld2bi1tZ0dZX3k3RHIwNERKY0EtYUFPbWNrQmZOWDEyU1NVVm1PUGVDR05Fd0xXblVRN2t3YUM0bGVtY0wzc1dFVXc3YWs0cmRSdXZHVjluamZIQjB5OFJQODkycEVjTUpXalpOX1B1ejQwMm1iREtBbHdUZm5KT0hINTRBT0s3ZEx1RllfRERwQTBGSDBWN2Nzd3p6QUgtb01WQ3pBbUNsV0pQQUVwdTJiZzh1ZHIzZEFqN2RIQnVNWm80Y1BKQnNuYXhQWjlvYmx5WkFPUGpsYjUwSVl1TUc5OWRuaDUzQ2o5Q0pmSDRmTlRnUDVzU25KOU5aSm9CRlM2ci13T2pBcmtBLXh6NWs4bTNIVUhaS0FnU01WeUVIb29OWUFFWXdpcWNRb09LWC1CMjYyUkxKczJ0NUpwSTdMdzNVbnRHU3BsaC1TUVh1NHFHaEFfUQ?oc=5"
+    }
+   ],
+   "date": "2026-12-31T07:38:18.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4.3
+  },
+  {
+   "id": "vague-de-cyberattaques-non-l-etat-n-est-pas-depasse-defend-anne-le-henanff-minis",
+   "title": "Vague de cyberattaques : « Non, l’État n’est pas dépassé », défend Anne Le Hénanff, ministre du Numérique",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObmZlbVJNN0UyUDB6TFRPV0R0RG1BdkFsX0pNdWY0T0lXV2NWc0VYZjdfZmk1V0xZeWNOcV85RnNzNXBsSXlFT1JPaGRadHdBMGh0RDcxNE1QNzJ2cEx2OWQ3TG1FZFBYU1AtTTVUcDVVRmN1LWEyWGg3Z21ubVZIbkUwX2N6SUFWSUxrZ1RRR19Uci1PN3RrelBiX3k5RUp0ZDlTajl1eERvOV9LaWY3SzhBbm9VSEZFelhrQ0lUeWp4WjlBS1hIakZ4QmZMcEMzcW0wZ0o0RFkxQkdOd0N3T3lMWlNqRXVYTEZGdi1XVkFPZHF2VUJZNUJfS1RqQXdVZUE?oc=5",
+   "summary": "",
+   "sources": [
+    "Le Parisien"
+   ],
+   "articles": [
+    {
+     "source": "Le Parisien",
+     "title": "Vague de cyberattaques : « Non, l’État n’est pas dépassé », défend Anne Le Hénanff, ministre du Numérique",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObmZlbVJNN0UyUDB6TFRPV0R0RG1BdkFsX0pNdWY0T0lXV2NWc0VYZjdfZmk1V0xZeWNOcV85RnNzNXBsSXlFT1JPaGRadHdBMGh0RDcxNE1QNzJ2cEx2OWQ3TG1FZFBYU1AtTTVUcDVVRmN1LWEyWGg3Z21ubVZIbkUwX2N6SUFWSUxrZ1RRR19Uci1PN3RrelBiX3k5RUp0ZDlTajl1eERvOV9LaWY3SzhBbm9VSEZFelhrQ0lUeWp4WjlBS1hIakZ4QmZMcEMzcW0wZ0o0RFkxQkdOd0N3T3lMWlNqRXVYTEZGdi1XVkFPZHF2VUJZNUJfS1RqQXdVZUE?oc=5"
+    }
+   ],
+   "date": "2026-12-30T19:33:27.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 4.2
+  },
+  {
+   "id": "veille-ia-du-31-decembre-2026-7-breves",
+   "title": "Veille IA du 31 décembre 2026 : 7 brèves",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TTDk1V2xoZmF2MGRtREs3VVFQazFlSlZHcUxzdk5sSmROMDJLTXhudTVTajZORTA2dy1GeUxPQ2VFcm10WmJ1TXZXcEJxZ1ZraUtB?oc=5",
+   "summary": "",
+   "sources": [
+    "ActuIA"
+   ],
+   "articles": [
+    {
+     "source": "ActuIA",
+     "title": "Veille IA du 31 décembre 2026 : 7 brèves",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TTDk1V2xoZmF2MGRtREs3VVFQazFlSlZHcUxzdk5sSmROMDJLTXhudTVTajZORTA2dy1GeUxPQ2VFcm10WmJ1TXZXcEJxZ1ZraUtB?oc=5"
+    }
+   ],
+   "date": "2026-12-31T05:00:30.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 4
+  },
+  {
+   "id": "les-banques-d-europe-et-d-asie-renforcent-leur-cyberdefense-apres-une-vague-d-at",
+   "title": "Les banques d'Europe et d'Asie renforcent leur cyberdéfense après une vague d'attaques pilotées par l'IA",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGtHRlUySXROSUFTMk9makxqMUtKaEFJQzBjcGFpcFdPMVJ6WHNXbGZ2UTRRbUZIbThnVFBldjVZNVBrRUp2Wkl3aDVsRms5M3VmV1dJZDUxUlZZS2xRR3c0azd3cm56eF9ZcWVBclJhR3ZCUGZELVFKdEtPN0VGN3FqNWtyVDROS3FSbl9DaWd4T29rTmlqRFlocU9qQ3NXWkdUSnpUUQ?oc=5",
+   "summary": "",
+   "sources": [
+    "CEO Economy"
+   ],
+   "articles": [
+    {
+     "source": "CEO Economy",
+     "title": "Les banques d'Europe et d'Asie renforcent leur cyberdéfense après une vague d'attaques pilotées par l'IA",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGtHRlUySXROSUFTMk9makxqMUtKaEFJQzBjcGFpcFdPMVJ6WHNXbGZ2UTRRbUZIbThnVFBldjVZNVBrRUp2Wkl3aDVsRms5M3VmV1dJZDUxUlZZS2xRR3c0azd3cm56eF9ZcWVBclJhR3ZCUGZELVFKdEtPN0VGN3FqNWtyVDROS3FSbl9DaWd4T29rTmlqRFlocU9qQ3NXWkdUSnpUUQ?oc=5"
+    }
+   ],
+   "date": "2026-12-30T19:26:55.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3.2
+  },
+  {
+   "id": "mistral-crash-dynamics-crashtral-modele-de-base-physique",
+   "title": "Mistral Crash Dynamics (Crashtral) : modèle de base physique",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTEE2Qmdsa0VBd29kMWFQdUF3eE9FUmhBOVpSaWdsQXFrMi1mN2cycGJwc3pSeHdNNS1qMGxOek9FNW5TcU9VYnRrdlkwd0Jnd2NlQ2ZSUzB2cXBSVWJv?oc=5",
+   "summary": "",
+   "sources": [
+    "mistral.ai"
+   ],
+   "articles": [
+    {
+     "source": "mistral.ai",
+     "title": "Mistral Crash Dynamics (Crashtral) : modèle de base physique",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTEE2Qmdsa0VBd29kMWFQdUF3eE9FUmhBOVpSaWdsQXFrMi1mN2cycGJwc3pSeHdNNS1qMGxOek9FNW5TcU9VYnRrdlkwd0Jnd2NlQ2ZSUzB2cXBSVWJv?oc=5"
+    }
+   ],
+   "date": "2026-12-30T11:53:24.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
+   "id": "nvidia-arrose-toute-l-ia-mais-la-crise-huang-change-la-donne",
+   "title": "Nvidia arrose toute l’IA, mais la crise Huang change la donne",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdmZFRnk4UUZEbXBORHhiS2RCZUxfbWs2aS1ONjhnWk1qUDdzeGllTThjV1pmcUZXcUZMUVFGbGFJSHo5SXZmblkxOUhxQzRpM1NEUmUtWXY5akxUN00xRDJELXZRWWdDbnBpRnE1clR6clVKZlV4ZVU5Y1ZnWXFEdWVPLXBTWXgtNzVnY0ZsY1J1THkzUDAwNVdubDRYdw?oc=5",
+   "summary": "",
+   "sources": [
+    "Servicesmobiles.fr"
+   ],
+   "articles": [
+    {
+     "source": "Servicesmobiles.fr",
+     "title": "Nvidia arrose toute l’IA, mais la crise Huang change la donne",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdmZFRnk4UUZEbXBORHhiS2RCZUxfbWs2aS1ONjhnWk1qUDdzeGllTThjV1pmcUZXcUZMUVFGbGFJSHo5SXZmblkxOUhxQzRpM1NEUmUtWXY5akxUN00xRDJELXZRWWdDbnBpRnE1clR6clVKZlV4ZVU5Y1ZnWXFEdWVPLXBTWXgtNzVnY0ZsY1J1THkzUDAwNVdubDRYdw?oc=5"
+    }
+   ],
+   "date": "2026-12-30T07:00:53.000Z",
+   "categories": [
+    "IA"
+   ],
+   "score": 3
+  },
+  {
+   "id": "les-sites-web-de-l-assemblee-nationale-et-des-elections-legislatives-victimes-d-",
+   "title": "Les sites web de l'Assemblée nationale et des élections législatives victimes d'un piratage et actuellement inaccessibles",
+   "url": "https://www.bfmtv.com/tech/cybersecurite/les-sites-internet-de-l-assemblee-nationale-et-des-elections-legislatives-victimes-d-un-piratage-et-actuellement-inaccessibles_AN-202612300089.html",
+   "summary": "Les sites web officiels de l'Assemblée nationale et des élections législatives ont tous deux été piratés dans la nuit du 29 au 30 décembre. Ils sont actuellement inaccessibles. Selon le site spécialisé FrenchBreaches, il s'agirait du même hacker que celui ayant revendiqué, quelques heures plus tôt, le vol de 81 millions d'enregistrements du cadastre français.",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/svrRPC8CraJ5cLjL6AO_FnMuvXk=/0x106:2048x1258/800x0/images/L-hemicycle-de-l-Assemblee-nationale-le-14-decembre-2026-2401289.jpg",
+   "sources": [
+    "BFM Tech"
+   ],
+   "articles": [
+    {
+     "source": "BFM Tech",
+     "title": "Les sites web de l'Assemblée nationale et des élections législatives victimes d'un piratage et actuellement inaccessibles",
+     "url": "https://www.bfmtv.com/tech/cybersecurite/les-sites-internet-de-l-assemblee-nationale-et-des-elections-legislatives-victimes-d-un-piratage-et-actuellement-inaccessibles_AN-202612300089.html"
+    }
+   ],
+   "brief": {
+    "essentiel": "Les sites web officiels de l'Assemblée nationale et des élections législatives ont tous deux été piratés dans la nuit du 29 au 30 décembre.",
+    "points": [
+     "Victime d'une cyberattaque, dans la nuit du 29 au 30 décembre, l'Assemblée nationale, par la voix de sa présidente, Yaël Braun-Pivet, annonce qu'elle va porter plainte \"à l'issue des investigations\".",
+     "Selon le site spécialisé FrenchBreaches, il s'agirait du même hacker que celui ayant revendiqué, quelques heures plus tôt, le vol de 81 millions d'enregistrements du cadastre français.",
+     "Une enquête a été ouverte par le parquet de Paris et confiée aux policiers de l'Office anti-cybercriminalité (Ofac)."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-30T06:36:55.000Z",
+   "categories": [],
+   "score": 1.1
+  }
+ ]
+}
