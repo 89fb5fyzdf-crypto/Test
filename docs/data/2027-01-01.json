@@ -1,11 +1,11 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2027-01-01T16:51:45.621Z",
+ "generatedAt": "2027-01-01T22:50:51.747Z",
  "windowHours": 36,
  "counts": {
-  "articles": 26,
-  "raw": 70,
-  "media": 27
+  "articles": 21,
+  "raw": 55,
+  "media": 19
  },
  "scope": "fr",
  "lang": "fr",
@@ -28,7 +28,7 @@
   {
    "source": "Google News · \"French Tech\"",
    "ok": true,
-   "items": 9
+   "items": 7
   },
   {
    "source": "Google News · Bpifrance startup",
@@ -38,12 +38,12 @@
   {
    "source": "Google News · licorne française",
    "ok": true,
-   "items": 5
+   "items": 6
   },
   {
    "source": "Google News · Mistral AI",
    "ok": true,
-   "items": 42
+   "items": 43
   },
   {
    "source": "Google News · startup française levée de fonds",
@@ -93,79 +93,26 @@
  ],
  "items": [
   {
-   "id": "le-site-france-titres-suspendu-a-titre-conservatoire-apres-un-incident-de-securi",
-   "title": "Le site France Titres suspendu \"à titre conservatoire\" après un incident de sécurité avec un vol de données",
-   "url": "https://www.bfmtv.com/tech/cybersecurite/nous-avons-eu-une-intrusion-dans-le-systeme-de-france-titres-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-apres-une-suspicion-de-cyberattaque_AD-202612310225.html",
-   "summary": "L'ensemble des services de France Titres ne sont plus accessibles. Une mesure préventive prise par le ministère de l'Intérieur après avoir eu connaissance d'un incident de sécurité. Une enquête est en cours pour en déterminer l'origine et l'ampleur.",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/37dfmRBT_yQVbegrpX4S2PfEQDo=/0x28:2048x1180/800x0/images/France-Veranne-20-avril-2026-Une-cyberattaque-a-ete-lancee-ce-lundi-20-avril-2026-a-l-Agence-nationale-des-documents-securises-l-ANTS-2273909.jpg",
-   "sources": [
-    "BFM Tech",
-    "Mediaterranee",
-    "FrenchBreaches"
-   ],
-   "articles": [
-    {
-     "source": "BFM Tech",
-     "title": "Le site France Titres suspendu \"à titre conservatoire\" après un incident de sécurité avec un vol de données",
-     "url": "https://www.bfmtv.com/tech/cybersecurite/nous-avons-eu-une-intrusion-dans-le-systeme-de-france-titres-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-apres-une-suspicion-de-cyberattaque_AD-202612310225.html"
-    },
-    {
-     "source": "Mediaterranee",
-     "title": "Le ministère de l’Intérieur admet un possible vol de données chez France Titres",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc0NYeFo0NTY3VERxQXAzR0taZE1QeWZHWXpPSVNEUjh2VHlPMS11d2dpMVRadWdsWVlGYUQ1ZlhZWk9ac3cyS0JMODJsY2c1SDVHeHR6ZDcwQWVzakVPUkxkNHBHZ1VsZ2x0eE10eHBvdjFCUTVnNEF6LXhtek5tNzRuQmREaGRWUlZZeEtUUS1LbHQ2X2w1eVZOMXlaWmNHbDdpQUpoa2tSX3czUXNLcUljZUVnU2I0Uzg4OEdR?oc=5"
-    },
-    {
-     "source": "FrenchBreaches",
-     "title": "France Titres (ANTS) victime d’une cyberattaque, les demandes de permis de conduire suspendues",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT2hHTTgzaHUyNG5PV1Ria2NVd1pLQmNoWmpzQktHRzdWblBnVnlDSTZoS0Fid0ZvM19MMC1saFVaMktZZUJ1WlVxRGpRWi15MzQ1YUdnQnlFM2hDeDNxal9xVXp6QVNjdjFXdS1hYW5fdUNhWXk2TlFnVGdGcVpwNDJtRkNFdw?oc=5"
-    }
-   ],
-   "brief": {
-    "essentiel": "L'ensemble des services de France Titres ne sont plus accessibles.",
-    "points": [
-     "Une mesure préventive prise par le ministère de l'Intérieur après avoir eu connaissance d'un incident de sécurité.",
-     "Une enquête est en cours pour en déterminer l'origine et l'ampleur."
-    ],
-    "facts": []
-   },
-   "date": "2026-12-31T09:32:00.000Z",
-   "categories": [
-    "Politique & écosystème"
-   ],
-   "score": 11.1
-  },
-  {
-   "id": "codestral-25-08-mistral-retire-le-modele-api",
-   "title": "Codestral 25.08 : Mistral retire le modèle API",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS0pYS0RPNmR0MmtPNHVzQVNIR1gxd0xIR09fWHk4V3NjejZJYVhTYjJRZGlYSU4tZVFMenY4Yk43TGd1ZUFtWjhETGFPOVpOcU5wRVExUWtCSG9UTVdEWkpPb04xSlhoSTFYczd0bzBHeldFckJaaDFKR3VUQ1RrQw?oc=5",
+   "id": "le-geant-allemand-des-logiciels-sap-se-renforce-dans-la-planification-d-entrepri",
+   "title": "Le géant allemand des logiciels SAP se renforce dans la planification d'entreprise pilotée par l'IA en mettant la main sur une pépite de la French Tech",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQdlRjYzZjUjBjOUtlTWI3VEo3WWhES08zUmg1eEFOZ3owd2ltSzFKYmJvZzVMZkhsa0RBV09KSl9iajhablIxUmdQanhsMGxHR3NkSkx0NTlNOU9wckVrSVBkWGFxYVBpaEEwQ1NGTk1IYmJfeHlOTXZFbXYyekRVWEZ1QWJMZm1YNHVsbWFFbUFxUTBvUk1hQmtTeGpfam5TbXRkMTRrTTRoN3RacmE3YTYwTGp2ZDBYNzdTZUpqTXh0bWpUZDk0WWU2bkpYR1pEU0FjdGZRUVpyR2pWUjZXcHlWbnNIeWtLZjk2SWQ1QWd6WjRyTVljVFhGeldMWW4zZEstd3VWeV9PVVZ1NFBmNHF4X0FnUGl0OFhQSmtmWHdRNkotdWQzRHoxVU45TTRlWm1lbjdJclJuX2J5alFhVGI3bzc?oc=5",
    "summary": "",
    "sources": [
-    "IT Social",
-    "Kingofgeek",
-    "Afrimag"
+    "Investir Les Echos"
    ],
    "articles": [
     {
-     "source": "IT Social",
-     "title": "Codestral 25.08 : Mistral retire le modèle API",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS0pYS0RPNmR0MmtPNHVzQVNIR1gxd0xIR09fWHk4V3NjejZJYVhTYjJRZGlYSU4tZVFMenY4Yk43TGd1ZUFtWjhETGFPOVpOcU5wRVExUWtCSG9UTVdEWkpPb04xSlhoSTFYczd0bzBHeldFckJaaDFKR3VUQ1RrQw?oc=5"
-    },
-    {
-     "source": "Kingofgeek",
-     "title": "Google piraté : ça toucherait vos conversations Gemini 4 et vos clés API ?",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSUhJMGpNUDVVWjMxYlJUQklmMVM5Qmt2cDZGZEcxd1hwLVJzVnZ1bFhVZ0dTdTNiZUo4Q05peS1PcS1zZlRJNmxEU1lHVVA0MGdPcmpDNklWVDdwN25zVE1xWnl4Vlh3a2ZFUW1zTzh5cWZNS2REMUl5dWRNNUhiQnk3UWI?oc=5"
-    },
-    {
-     "source": "Afrimag",
-     "title": "Cybersécurité : Google victime d’un vol de code Gemini",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdm11ZzNoZXBfdkg0a21FaWZ6dEZta1N2clF0ckhQbUxTdFdDZmQ3d0Y3OVFMMk9IX0wyODlzMFVVelVKcXNLRFJBaFJ0eUJXbFM2QmF4WmdJbWZxQ3ZEWVl0dTlzQUJhNjR3M21wRG5paE1jLURpeDdVazRreWpiN3hRSUl0NUhsdXl3MEJVSzNPUE0?oc=5"
+     "source": "Investir Les Echos",
+     "title": "Le géant allemand des logiciels SAP se renforce dans la planification d'entreprise pilotée par l'IA en mettant la main sur une pépite de la French Tech",
+     "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQdlRjYzZjUjBjOUtlTWI3VEo3WWhES08zUmg1eEFOZ3owd2ltSzFKYmJvZzVMZkhsa0RBV09KSl9iajhablIxUmdQanhsMGxHR3NkSkx0NTlNOU9wckVrSVBkWGFxYVBpaEEwQ1NGTk1IYmJfeHlOTXZFbXYyekRVWEZ1QWJMZm1YNHVsbWFFbUFxUTBvUk1hQmtTeGpfam5TbXRkMTRrTTRoN3RacmE3YTYwTGp2ZDBYNzdTZUpqTXh0bWpUZDk0WWU2bkpYR1pEU0FjdGZRUVpyR2pWUjZXcHlWbnNIeWtLZjk2SWQ1QWd6WjRyTVljVFhGeldMWW4zZEstd3VWeV9PVVZ1NFBmNHF4X0FnUGl0OFhQSmtmWHdRNkotdWQzRHoxVU45TTRlWm1lbjdJclJuX2J5alFhVGI3bzc?oc=5"
     }
    ],
-   "date": "2026-12-31T08:35:27.000Z",
+   "date": "2026-12-31T12:18:54.000Z",
    "categories": [
-    "IA"
+    "IA",
+    "Politique & écosystème"
    ],
-   "score": 10.7
+   "score": 9
   },
   {
    "id": "intrusion-donnees-mistral-ai-vibe-ce-qu-on-sait-au-27-decembre",
@@ -197,28 +144,6 @@
    "date": "2026-12-31T12:24:43.000Z",
    "categories": [
     "IA"
-   ],
-   "score": 9.1
-  },
-  {
-   "id": "le-geant-allemand-des-logiciels-sap-se-renforce-dans-la-planification-d-entrepri",
-   "title": "Le géant allemand des logiciels SAP se renforce dans la planification d'entreprise pilotée par l'IA en mettant la main sur une pépite de la French Tech",
-   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQdlRjYzZjUjBjOUtlTWI3VEo3WWhES08zUmg1eEFOZ3owd2ltSzFKYmJvZzVMZkhsa0RBV09KSl9iajhablIxUmdQanhsMGxHR3NkSkx0NTlNOU9wckVrSVBkWGFxYVBpaEEwQ1NGTk1IYmJfeHlOTXZFbXYyekRVWEZ1QWJMZm1YNHVsbWFFbUFxUTBvUk1hQmtTeGpfam5TbXRkMTRrTTRoN3RacmE3YTYwTGp2ZDBYNzdTZUpqTXh0bWpUZDk0WWU2bkpYR1pEU0FjdGZRUVpyR2pWUjZXcHlWbnNIeWtLZjk2SWQ1QWd6WjRyTVljVFhGeldMWW4zZEstd3VWeV9PVVZ1NFBmNHF4X0FnUGl0OFhQSmtmWHdRNkotdWQzRHoxVU45TTRlWm1lbjdJclJuX2J5alFhVGI3bzc?oc=5",
-   "summary": "",
-   "sources": [
-    "Investir Les Echos"
-   ],
-   "articles": [
-    {
-     "source": "Investir Les Echos",
-     "title": "Le géant allemand des logiciels SAP se renforce dans la planification d'entreprise pilotée par l'IA en mettant la main sur une pépite de la French Tech",
-     "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQdlRjYzZjUjBjOUtlTWI3VEo3WWhES08zUmg1eEFOZ3owd2ltSzFKYmJvZzVMZkhsa0RBV09KSl9iajhablIxUmdQanhsMGxHR3NkSkx0NTlNOU9wckVrSVBkWGFxYVBpaEEwQ1NGTk1IYmJfeHlOTXZFbXYyekRVWEZ1QWJMZm1YNHVsbWFFbUFxUTBvUk1hQmtTeGpfam5TbXRkMTRrTTRoN3RacmE3YTYwTGp2ZDBYNzdTZUpqTXh0bWpUZDk0WWU2bkpYR1pEU0FjdGZRUVpyR2pWUjZXcHlWbnNIeWtLZjk2SWQ1QWd6WjRyTVljVFhGeldMWW4zZEstd3VWeV9PVVZ1NFBmNHF4X0FnUGl0OFhQSmtmWHdRNkotdWQzRHoxVU45TTRlWm1lbjdJclJuX2J5alFhVGI3bzc?oc=5"
-    }
-   ],
-   "date": "2026-12-31T12:18:54.000Z",
-   "categories": [
-    "IA",
-    "Politique & écosystème"
    ],
    "score": 9
   },
@@ -255,6 +180,42 @@
    "score": 9
   },
   {
+   "id": "le-site-france-titres-suspendu-a-titre-conservatoire-apres-un-incident-de-securi",
+   "title": "Le site France Titres suspendu \"à titre conservatoire\" après un incident de sécurité avec un vol de données",
+   "url": "https://www.bfmtv.com/tech/cybersecurite/nous-avons-eu-une-intrusion-dans-le-systeme-de-france-titres-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-apres-une-suspicion-de-cyberattaque_AD-202612310225.html",
+   "summary": "L'ensemble des services de France Titres ne sont plus accessibles. Une mesure préventive prise par le ministère de l'Intérieur après avoir eu connaissance d'un incident de sécurité. Une enquête est en cours pour en déterminer l'origine et l'ampleur.",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/37dfmRBT_yQVbegrpX4S2PfEQDo=/0x28:2048x1180/800x0/images/France-Veranne-20-avril-2026-Une-cyberattaque-a-ete-lancee-ce-lundi-20-avril-2026-a-l-Agence-nationale-des-documents-securises-l-ANTS-2273909.jpg",
+   "sources": [
+    "BFM Tech",
+    "Mediaterranee"
+   ],
+   "articles": [
+    {
+     "source": "BFM Tech",
+     "title": "Le site France Titres suspendu \"à titre conservatoire\" après un incident de sécurité avec un vol de données",
+     "url": "https://www.bfmtv.com/tech/cybersecurite/nous-avons-eu-une-intrusion-dans-le-systeme-de-france-titres-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-apres-une-suspicion-de-cyberattaque_AD-202612310225.html"
+    },
+    {
+     "source": "Mediaterranee",
+     "title": "Le ministère de l’Intérieur admet un possible vol de données chez France Titres",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc0NYeFo0NTY3VERxQXAzR0taZE1QeWZHWXpPSVNEUjh2VHlPMS11d2dpMVRadWdsWVlGYUQ1ZlhZWk9ac3cyS0JMODJsY2c1SDVHeHR6ZDcwQWVzakVPUkxkNHBHZ1VsZ2x0eE10eHBvdjFCUTVnNEF6LXhtek5tNzRuQmREaGRWUlZZeEtUUS1LbHQ2X2w1eVZOMXlaWmNHbDdpQUpoa2tSX3czUXNLcUljZUVnU2I0Uzg4OEdR?oc=5"
+    }
+   ],
+   "brief": {
+    "essentiel": "L'ensemble des services de France Titres ne sont plus accessibles.",
+    "points": [
+     "Une mesure préventive prise par le ministère de l'Intérieur après avoir eu connaissance d'un incident de sécurité.",
+     "Une enquête est en cours pour en déterminer l'origine et l'ampleur."
+    ],
+    "facts": []
+   },
+   "date": "2026-12-31T15:36:31.000Z",
+   "categories": [
+    "Politique & écosystème"
+   ],
+   "score": 8
+  },
+  {
    "id": "fusions-acquisitions-pourquoi-les-grandes-entreprises-renouent-avec-les-paris-de",
    "title": "Fusions-acquisitions : pourquoi les grandes entreprises renouent avec les paris démesurés",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZzNvaG1IbTRJaHFNMzZZSjV4Z2lXbzdPYTF2dmVFbTNQZF9DWUF6di15NE5XbF9WNzNtV08xS2Jzcm00dWNpTGFRZjE0S2NyN1ZvYzU1ZEM5UHFOTC1GVkF1UjZnZWlHamd5TU1tTDRzeHJJTmstMkh1VG5faTQxRFUyUFp4OEktRzFCcEM5c3dfV3dCQm5YSk1BYUtmdFBQVUVMenptX1BSMWlXMEhZdi04VzNTRTJoOHJORkNyeUx4d3NZb2VEemRxazBQQ0lZc1lnVg?oc=5",
@@ -276,103 +237,52 @@
    "score": 8
   },
   {
-   "id": "french-tech-kalray-repond-a-l-essor-des-puces-sur-mesure-pour-l-ia-31-12",
-   "title": "French Tech : Kalray répond à l'essor des puces sur mesure pour l'IA - 31/12",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYjV1c1dfcnlzeENGT0ZUUkRRVDhrRDFyOUlOdXp6QnFFajF0a0JFM3BpY3hSTW1jckpPQjRqOWFKSjhzWGk3RkhENDF6N25aRlV6VjlsUDBRYmhhSUFhSmxVeG9WSHJ0MzVMb2g4Skp0dFJjUWluZDhvT2tNMVJGdHBrVUljejFaZFJiczEzMktNV2FWeG9uaUNvMTZtaUxNOTdqSWJQYkoxa1R3cGpFdDM2Z0VLZkU5el9zSlF2YUF5dXNZRFZtaWFmc3lOSzA4aU9USFpvUnZDS1Yxak1aTG1fVWhNMmdhT2RFdFBSWUg?oc=5",
-   "summary": "",
-   "sources": [
-    "BFM"
-   ],
-   "articles": [
-    {
-     "source": "BFM",
-     "title": "French Tech : Kalray répond à l'essor des puces sur mesure pour l'IA - 31/12",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYjV1c1dfcnlzeENGT0ZUUkRRVDhrRDFyOUlOdXp6QnFFajF0a0JFM3BpY3hSTW1jckpPQjRqOWFKSjhzWGk3RkhENDF6N25aRlV6VjlsUDBRYmhhSUFhSmxVeG9WSHJ0MzVMb2g4Skp0dFJjUWluZDhvT2tNMVJGdHBrVUljejFaZFJiczEzMktNV2FWeG9uaUNvMTZtaUxNOTdqSWJQYkoxa1R3cGpFdDM2Z0VLZkU5el9zSlF2YUF5dXNZRFZtaWFmc3lOSzA4aU9USFpvUnZDS1Yxak1aTG1fVWhNMmdhT2RFdFBSWUg?oc=5"
-    }
-   ],
-   "date": "2026-12-31T07:49:14.000Z",
-   "categories": [
-    "IA",
-    "Politique & écosystème"
-   ],
-   "score": 7
-  },
-  {
-   "id": "reprendre-l-avantage-sur-les-attaquants-la-france-mise-sur-mistral-ai-pour-traqu",
-   "title": "« Reprendre l’avantage sur les attaquants » : la France mise sur Mistral AI pour traquer ses failles de sécurité avec un timing cruel",
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPY0VIMER1MDZodUhVaWJDWmtYR3c0S2lWbk5xZGhzQzhPejFJeGk3cmY3MWFtN2hxTlFtQnItcEtndFIzek1KLW5ubzJoUEhjczdGRFJ4d01kMHJmdDJyUkduMTFZQmZfTExya3RESnZmeDE4VFROLTlfY1dUbmtKTHptR0FmWmJtekx1MFBLVENOakczY2Y4RWw3MG9Yb21YWV8zR01KTGJXS1poMFdkRDZfRUdNTmNzS2RIbzNMTlFjVk50OU9wcnlyeWNadEg0QXgzYzBaUmgxWDBfdklrZGNUdldFTUFKMTI5UXBPU2VHSzFXejFGWlg3TVZ2YUpfeFVXaWlTdUhrcjFGVVNrOTRMdGVmZkEzLVhuUzAzNDFLWXZRRUE?oc=5",
-   "summary": "",
-   "sources": [
-    "Frandroid",
-    "EcranMobile"
-   ],
-   "articles": [
-    {
-     "source": "Frandroid",
-     "title": "« Reprendre l’avantage sur les attaquants » : la France mise sur Mistral AI pour traquer ses failles de sécurité avec un timing cruel",
-     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPY0VIMER1MDZodUhVaWJDWmtYR3c0S2lWbk5xZGhzQzhPejFJeGk3cmY3MWFtN2hxTlFtQnItcEtndFIzek1KLW5ubzJoUEhjczdGRFJ4d01kMHJmdDJyUkduMTFZQmZfTExya3RESnZmeDE4VFROLTlfY1dUbmtKTHptR0FmWmJtekx1MFBLVENOakczY2Y4RWw3MG9Yb21YWV8zR01KTGJXS1poMFdkRDZfRUdNTmNzS2RIbzNMTlFjVk50OU9wcnlyeWNadEg0QXgzYzBaUmgxWDBfdklrZGNUdldFTUFKMTI5UXBPU2VHSzFXejFGWlg3TVZ2YUpfeFVXaWlTdUhrcjFGVVNrOTRMdGVmZkEzLVhuUzAzNDFLWXZRRUE?oc=5"
-    },
-    {
-     "source": "EcranMobile",
-     "title": "Cyberattaques : Lecornu s’appuie sur Mistral AI pour trouver les failles de l’État",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdGpRdk1oU2xqcUdadkFYMFdVcDhtWkZQU1dzVktIS0RSdWRtWERZSnhFMjNOQkFEMWwtWU5DWmYtUVVHY04xV0lrbk9nWkk0X2V5VGp5RHlnVGpPY3kwYVpIQkhIZy03MFV3TXNWOFVHTjlhOXA2RG5iVHZXUmZKdXJFQlZFSWE1ZEpHSElLZlNhZw?oc=5"
-    }
-   ],
-   "date": "2026-12-31T09:00:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 7
-  },
-  {
-   "id": "pea-fortuneo-ne-facture-pas-le-premier-ordre-du-mois-jusqu-a-500-euros",
-   "title": "PEA : Fortuneo ne facture pas le premier ordre du mois jusqu'à 500 euros",
-   "url": "https://www.bfmtv.com/tech/bons-plans/banque-en-ligne/pea-fortuneo-ne-facture-pas-le-premier-ordre-du-mois-jusqu-a-500-euros_AB-202701010030.html",
-   "summary": "Pour booster votre épargne, vous avez décidé de sortir des sentiers battus et des livrets. Dès lors, plusieurs solutions s’offrent à vous. Parmi elles, le PEA est une des favorites des Français. Et avec Fortuneo, il est accessible à tous.",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/kr-4FAkQjKNQLWjNI_x09ogf9Sc=/0x106:2048x1258/800x0/images/Fortuneo-250-euros-offerts-si-vous-ouvrez-un-compte-avant-le-temps-imparti-2062556.jpg",
+   "id": "il-se-distribue-comme-des-petits-pains-le-nouveau-reveil-connecte-amazon-echo-sp",
+   "title": "Il se distribue comme des petits pains : le nouveau réveil connecté Amazon Echo Spot a conquis des milliers de français",
+   "url": "https://www.bfmtv.com/tech/bons-plans/il-se-distribue-comme-des-petits-pains-le-nouveau-reveil-connecte-amazon-echo-spot-a-conquis-des-milliers-de-francais_AB-202701010013.html",
+   "summary": "Il n’est pas nécessaire de dépenser une fortune pour se réveiller en douceur : le réveil connecté Echo Spot vous offre des fonctionnalités intelligentes pour simplifier votre quotidien ainsi que pour vous relaxer et ce, pour moins de 45 euros sur Amazon.",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/tvxVWvo4dr9cvUrZrtVUAQW5kPo=/0x0:1600x900/800x0/images/Il-se-distribue-comme-des-petits-pains-le-nouveau-reveil-connecte-Amazon-Echo-Spot-a-conquis-des-milliers-de-francais-2405548.jpg",
    "sources": [
     "BFM Tech"
    ],
    "articles": [
     {
      "source": "BFM Tech",
-     "title": "PEA : Fortuneo ne facture pas le premier ordre du mois jusqu'à 500 euros",
-     "url": "https://www.bfmtv.com/tech/bons-plans/banque-en-ligne/pea-fortuneo-ne-facture-pas-le-premier-ordre-du-mois-jusqu-a-500-euros_AB-202701010030.html"
+     "title": "Il se distribue comme des petits pains : le nouveau réveil connecté Amazon Echo Spot a conquis des milliers de français",
+     "url": "https://www.bfmtv.com/tech/bons-plans/il-se-distribue-comme-des-petits-pains-le-nouveau-reveil-connecte-amazon-echo-spot-a-conquis-des-milliers-de-francais_AB-202701010013.html"
     }
    ],
    "brief": {
-    "essentiel": "Pour booster votre épargne, vous avez décidé de sortir des sentiers battus et des livrets.",
-    "points": [
-     "Parmi elles, le PEA est une des favorites des Français."
-    ],
+    "essentiel": "Il n’est pas nécessaire de dépenser une fortune pour se réveiller en douceur : le réveil connecté Echo Spot vous offre des fonctionnalités intelligentes pour simplifier votre quotidien ainsi que pour vous relaxer et ce, pour moins de 45 euros sur Amazon.",
+    "points": [],
     "facts": []
    },
-   "date": "2027-01-01T07:38:00.000Z",
+   "date": "2027-01-01T12:53:00.000Z",
    "categories": [
     "Rachats & IPO"
    ],
-   "score": 6.2
+   "score": 7.2
   },
   {
-   "id": "pourquoi-la-french-tech-a-du-mal-a-creer-des-championnes-et-comment-y-remedier",
-   "title": "Pourquoi la French Tech a du mal à créer des championnes et comment y remédier",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTy1UWVdYd185RVY5LW5jREtYUU9PR3BlSzBDb3ozc0VCVHRMT1JTRTJDeFROTk5LN3BZLWEtTmpvWEc1N19Bd1FaUkU4czh3c1BuTnNYNkJ4WjcyMlpRX3BFZjJkSHJIdTFqVnpRYndHOFA1ZnlaN0JUYzRVRFJTRjlQLWZSX0d4bjBWNUpZZGJ0b0drclRkcVpvRUx3XzNNUnB2NEpaclZvQV9GbHFNM1RvRGtqTFY5eWpaMUdleFFTZ01mQUp1N3ZZTW9WR09PSE9JMFBOMC1USnRReW1oME5iNUt6SXZmZGRhNTNuSlFaTWM?oc=5",
+   "id": "cybersecurite-le-plan-du-gouvernement-pour-mieux-proteger-les-francais-en-2027-f",
+   "title": "Cybersécurité : le plan du gouvernement pour mieux protéger les Français en 2027 | FORT & CLAIR",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAxenpob0RyR292VE5sdEdaaHhGMVAwQWpWcU5hb0szQjRkOFRjWFBSVWt2SmIyT1p4SHpN?oc=5",
    "summary": "",
    "sources": [
-    "L'Usine Digitale"
+    "Howl.Link"
    ],
    "articles": [
     {
-     "source": "L'Usine Digitale",
-     "title": "Pourquoi la French Tech a du mal à créer des championnes et comment y remédier",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTy1UWVdYd185RVY5LW5jREtYUU9PR3BlSzBDb3ozc0VCVHRMT1JTRTJDeFROTk5LN3BZLWEtTmpvWEc1N19Bd1FaUkU4czh3c1BuTnNYNkJ4WjcyMlpRX3BFZjJkSHJIdTFqVnpRYndHOFA1ZnlaN0JUYzRVRFJTRjlQLWZSX0d4bjBWNUpZZGJ0b0drclRkcVpvRUx3XzNNUnB2NEpaclZvQV9GbHFNM1RvRGtqTFY5eWpaMUdleFFTZ01mQUp1N3ZZTW9WR09PSE9JMFBOMC1USnRReW1oME5iNUt6SXZmZGRhNTNuSlFaTWM?oc=5"
+     "source": "Howl.Link",
+     "title": "Cybersécurité : le plan du gouvernement pour mieux protéger les Français en 2027 | FORT & CLAIR",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAxenpob0RyR292VE5sdEdaaHhGMVAwQWpWcU5hb0szQjRkOFRjWFBSVWt2SmIyT1p4SHpN?oc=5"
     }
    ],
-   "date": "2026-12-31T06:00:00.000Z",
+   "date": "2027-01-01T13:16:58.000Z",
    "categories": [
     "Politique & écosystème"
    ],
-   "score": 6
+   "score": 6.2
   },
   {
    "id": "paul-francois-fournier-quitte-bpifrance-retour-sur-quatorze-annees-d-action-pour",
@@ -418,25 +328,54 @@
    "score": 6
   },
   {
-   "id": "ia-francaise-4-16-milliards-d-euros-leves-en-2026-dont-72-pour-mistral-ai",
-   "title": "IA française : 4,16 milliards d’euros levés en 2026, dont 72 % pour Mistral AI",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiRThuY3dLNWdNOG1QSktIUWtILUVCUDVySF9PWkJxdU5odkp4c3hMUXhhWG9EM29jZnVRcE9mR01PTjVCamR6SmU5ZGN3Q3lwb3FNdUJtZE5ZUGRWaE9LVV9mUnFMbEpYdGYtSzg5SUphYms0ekQ5NVVYOG0?oc=5",
-   "summary": "",
+   "id": "pea-fortuneo-ne-facture-pas-le-premier-ordre-du-mois-jusqu-a-500-euros",
+   "title": "PEA : Fortuneo ne facture pas le premier ordre du mois jusqu'à 500 euros",
+   "url": "https://www.bfmtv.com/tech/bons-plans/banque-en-ligne/pea-fortuneo-ne-facture-pas-le-premier-ordre-du-mois-jusqu-a-500-euros_AB-202701010030.html",
+   "summary": "Pour booster votre épargne, vous avez décidé de sortir des sentiers battus et des livrets. Dès lors, plusieurs solutions s’offrent à vous. Parmi elles, le PEA est une des favorites des Français. Et avec Fortuneo, il est accessible à tous.",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/kr-4FAkQjKNQLWjNI_x09ogf9Sc=/0x106:2048x1258/800x0/images/Fortuneo-250-euros-offerts-si-vous-ouvrez-un-compte-avant-le-temps-imparti-2062556.jpg",
    "sources": [
-    "Revue économique de France"
+    "BFM Tech"
    ],
    "articles": [
     {
-     "source": "Revue économique de France",
-     "title": "IA française : 4,16 milliards d’euros levés en 2026, dont 72 % pour Mistral AI",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiRThuY3dLNWdNOG1QSktIUWtILUVCUDVySF9PWkJxdU5odkp4c3hMUXhhWG9EM29jZnVRcE9mR01PTjVCamR6SmU5ZGN3Q3lwb3FNdUJtZE5ZUGRWaE9LVV9mUnFMbEpYdGYtSzg5SUphYms0ekQ5NVVYOG0?oc=5"
+     "source": "BFM Tech",
+     "title": "PEA : Fortuneo ne facture pas le premier ordre du mois jusqu'à 500 euros",
+     "url": "https://www.bfmtv.com/tech/bons-plans/banque-en-ligne/pea-fortuneo-ne-facture-pas-le-premier-ordre-du-mois-jusqu-a-500-euros_AB-202701010030.html"
     }
    ],
-   "date": "2026-12-31T19:50:00.000Z",
+   "brief": {
+    "essentiel": "Pour booster votre épargne, vous avez décidé de sortir des sentiers battus et des livrets.",
+    "points": [
+     "Parmi elles, le PEA est une des favorites des Français."
+    ],
+    "facts": []
+   },
+   "date": "2027-01-01T07:38:00.000Z",
+   "categories": [
+    "Rachats & IPO"
+   ],
+   "score": 5.7
+  },
+  {
+   "id": "cyberattaque-chez-mistral-ai-etes-vous-concerne",
+   "title": "Cyberattaque chez Mistral AI : êtes-vous concerné ?",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtQTVKYzNNclVYZzA2czY5YWMtT1VvUHcyN2JUUDVMcWJ3NUdzMjVjbHdMUlF4OGZfdDRyZTRiTVFOTjlILU1tTUIzT2hFYlhIbHBaQTJCc21sM19fMWRyVTNDeVNBUQ?oc=5",
+   "summary": "",
+   "sources": [
+    "IT-Connect"
+   ],
+   "articles": [
+    {
+     "source": "IT-Connect",
+     "title": "Cyberattaque chez Mistral AI : êtes-vous concerné ?",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtQTVKYzNNclVYZzA2czY5YWMtT1VvUHcyN2JUUDVMcWJ3NUdzMjVjbHdMUlF4OGZfdDRyZTRiTVFOTjlILU1tTUIzT2hFYlhIbHBaQTJCc21sM19fMWRyVTNDeVNBUQ?oc=5"
+    }
+   ],
+   "date": "2027-01-01T15:32:00.000Z",
    "categories": [
     "IA"
    ],
-   "score": 4.2
+   "score": 4.4
   },
   {
    "id": "info-bfmtv-nous-sommes-actuellement-infiltres-dans-deux-grands-ministeres-les-re",
@@ -468,41 +407,24 @@
    "score": 4
   },
   {
-   "id": "start-up-ces-quatre-graphiques-qui-montrent-le-renouveau-de-l-ecosysteme-francai",
-   "title": "Start-up : ces quatre graphiques qui montrent le renouveau de l'écosystème français et européen",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZE1CSkhIejNRaDNucWswcE5Ub3JNUDNadnZTb2RGZlJSY1I4bDBfMUJkSEVzSVYxSDNfMnh0R2NiSThSRnRUYnlVVFZEWGpKTGJMTVFscExZbU9MdWk4QVR4TTFSZ2YwVUVYc0Z2NHlVS2EtTVJETlFWZlJORE1ORDlMdVBYSUJ6SndjMlZFRW5aSEpYSkQxdVBGcTcwX3YyemxTaHlSSFFrN29xMXFRczltclVOcmJrQWVPSUYzNERnY1hrSXNjYkxpcFF5QkJDUFNMSk5HRk5BU0Z0?oc=5",
+   "id": "ia-francaise-4-16-milliards-d-euros-leves-en-2026-dont-72-pour-mistral-ai",
+   "title": "IA française : 4,16 milliards d’euros levés en 2026, dont 72 % pour Mistral AI",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiRThuY3dLNWdNOG1QSktIUWtILUVCUDVySF9PWkJxdU5odkp4c3hMUXhhWG9EM29jZnVRcE9mR01PTjVCamR6SmU5ZGN3Q3lwb3FNdUJtZE5ZUGRWaE9LVV9mUnFMbEpYdGYtSzg5SUphYms0ekQ5NVVYOG0?oc=5",
    "summary": "",
    "sources": [
-    "Les Echos"
+    "Revue économique de France"
    ],
    "articles": [
     {
-     "source": "Les Echos",
-     "title": "Start-up : ces quatre graphiques qui montrent le renouveau de l'écosystème français et européen",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZE1CSkhIejNRaDNucWswcE5Ub3JNUDNadnZTb2RGZlJSY1I4bDBfMUJkSEVzSVYxSDNfMnh0R2NiSThSRnRUYnlVVFZEWGpKTGJMTVFscExZbU9MdWk4QVR4TTFSZ2YwVUVYc0Z2NHlVS2EtTVJETlFWZlJORE1ORDlMdVBYSUJ6SndjMlZFRW5aSEpYSkQxdVBGcTcwX3YyemxTaHlSSFFrN29xMXFRczltclVOcmJrQWVPSUYzNERnY1hrSXNjYkxpcFF5QkJDUFNMSk5HRk5BU0Z0?oc=5"
+     "source": "Revue économique de France",
+     "title": "IA française : 4,16 milliards d’euros levés en 2026, dont 72 % pour Mistral AI",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiRThuY3dLNWdNOG1QSktIUWtILUVCUDVySF9PWkJxdU5odkp4c3hMUXhhWG9EM29jZnVRcE9mR01PTjVCamR6SmU5ZGN3Q3lwb3FNdUJtZE5ZUGRWaE9LVV9mUnFMbEpYdGYtSzg5SUphYms0ekQ5NVVYOG0?oc=5"
     }
    ],
-   "date": "2026-12-31T06:30:08.000Z",
-   "categories": [],
-   "score": 4
-  },
-  {
-   "id": "plus-hauts-revenus-ces-villes-et-villages-des-yvelines-dans-le-top-10-d-ile-de-f",
-   "title": "Plus hauts revenus : ces villes et villages des Yvelines dans le Top 10 d'Ile-de-France",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQajdwaWNFcTBrRzdQYUdzX1V6X1h2Z0xPVG01ZXQ0TWFkQVVWekFNV21hVDVic3FuSmo4d2lXOWs5c2lYbmFqOVBCRlRJQVRpSmlyMldEeXg4M3RaVjlaaVNfd0pWR3VrRmNBT1JFOWljdG1fZnRwcWhJcmI5eFFuaVhOcHEwMGN5US1oWGMydkdwUWQySjA3QlROUVlnUDhieDQyUVoyMnBlTkh2V2tJMDZpZE1PcmpVcUhKMVltb2NkelJ5TTRzQXFMYmRGWHczbEhHNlBfbVlQZw?oc=5",
-   "summary": "",
-   "sources": [
-    "Les Echos"
+   "date": "2026-12-31T19:50:00.000Z",
+   "categories": [
+    "IA"
    ],
-   "articles": [
-    {
-     "source": "Les Echos",
-     "title": "Plus hauts revenus : ces villes et villages des Yvelines dans le Top 10 d'Ile-de-France",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQajdwaWNFcTBrRzdQYUdzX1V6X1h2Z0xPVG01ZXQ0TWFkQVVWekFNV21hVDVic3FuSmo4d2lXOWs5c2lYbmFqOVBCRlRJQVRpSmlyMldEeXg4M3RaVjlaaVNfd0pWR3VrRmNBT1JFOWljdG1fZnRwcWhJcmI5eFFuaVhOcHEwMGN5US1oWGMydkdwUWQySjA3QlROUVlnUDhieDQyUVoyMnBlTkh2V2tJMDZpZE1PcmpVcUhKMVltb2NkelJ5TTRzQXFMYmRGWHczbEhHNlBfbVlQZw?oc=5"
-    }
-   ],
-   "date": "2026-12-31T07:00:31.000Z",
-   "categories": [],
    "score": 4
   },
   {
@@ -524,49 +446,7 @@
    "categories": [
     "IA"
    ],
-   "score": 4
-  },
-  {
-   "id": "start-up-europeennes-81-md-attendus-en-2026-tires-par-l-ia-et-la-defense",
-   "title": "Start-up européennes : 81 Md$ attendus en 2026, tirés par l’IA et la défense",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHViR2Q0UHJqWXI4Y0JrUnNKOXdGaDhZMzRNSWV2VHRkSHMtWnV0Uks2WVI0UkI0eUFrbk5Sb25ma19SSVRvM2RxT09TWHhLc2l1bEk3aWx1UXdHNTlXczAxdUFnYkZheW9TUWd4S3c4T2Q3cTFTelpNS3Fwa21nNmlBQ1drQ2UtZWlMd29Uelo3UEM3ZkRr?oc=5",
-   "summary": "",
-   "sources": [
-    "Finyear"
-   ],
-   "articles": [
-    {
-     "source": "Finyear",
-     "title": "Start-up européennes : 81 Md$ attendus en 2026, tirés par l’IA et la défense",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHViR2Q0UHJqWXI4Y0JrUnNKOXdGaDhZMzRNSWV2VHRkSHMtWnV0Uks2WVI0UkI0eUFrbk5Sb25ma19SSVRvM2RxT09TWHhLc2l1bEk3aWx1UXdHNTlXczAxdUFnYkZheW9TUWd4S3c4T2Q3cTFTelpNS3Fwa21nNmlBQ1drQ2UtZWlMd29Uelo3UEM3ZkRr?oc=5"
-    }
-   ],
-   "date": "2026-12-31T19:10:01.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.2
-  },
-  {
-   "id": "tech-et-ia-en-2026-gta-6-iphone-pliant-et-piratages",
-   "title": "Tech et IA en 2026 : GTA 6, iPhone pliant et piratages",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01VXp6cVhBM2tyYWJ1X0dMMk90NThfWHJCZVJvZ0dDNUc4NFZ0N3JrNlhHZDg4TUh1NGpobVFqR3RSXzVON0otM3lqVmlyMHhxMXdCUGRkVVRRTUphcTJwV281VlpMSDVuWnc?oc=5",
-   "summary": "",
-   "sources": [
-    "Stéphane Larue News"
-   ],
-   "articles": [
-    {
-     "source": "Stéphane Larue News",
-     "title": "Tech et IA en 2026 : GTA 6, iPhone pliant et piratages",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01VXp6cVhBM2tyYWJ1X0dMMk90NThfWHJCZVJvZ0dDNUc4NFZ0N3JrNlhHZDg4TUh1NGpobVFqR3RSXzVON0otM3lqVmlyMHhxMXdCUGRkVVRRTUphcTJwV281VlpMSDVuWnc?oc=5"
-    }
-   ],
-   "date": "2026-12-31T19:00:00.000Z",
-   "categories": [
-    "IA"
-   ],
-   "score": 3.2
+   "score": 3.5
   },
   {
    "id": "un-meme-acteur-malveillant-le-parquet-de-paris-sur-la-piste-d-un-seul-hacker-apr",
@@ -595,66 +475,66 @@
    "categories": [
     "Talents & nominations"
    ],
-   "score": 3.1
+   "score": 3
   },
   {
-   "id": "cyberattaque-chez-mistral-ai-etes-vous-concerne",
-   "title": "Cyberattaque chez Mistral AI : êtes-vous concerné ?",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtQTVKYzNNclVYZzA2czY5YWMtT1VvUHcyN2JUUDVMcWJ3NUdzMjVjbHdMUlF4OGZfdDRyZTRiTVFOTjlILU1tTUIzT2hFYlhIbHBaQTJCc21sM19fMWRyVTNDeVNBUQ?oc=5",
+   "id": "start-up-europeennes-81-md-attendus-en-2026-tires-par-l-ia-et-la-defense",
+   "title": "Start-up européennes : 81 Md$ attendus en 2026, tirés par l’IA et la défense",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHViR2Q0UHJqWXI4Y0JrUnNKOXdGaDhZMzRNSWV2VHRkSHMtWnV0Uks2WVI0UkI0eUFrbk5Sb25ma19SSVRvM2RxT09TWHhLc2l1bEk3aWx1UXdHNTlXczAxdUFnYkZheW9TUWd4S3c4T2Q3cTFTelpNS3Fwa21nNmlBQ1drQ2UtZWlMd29Uelo3UEM3ZkRr?oc=5",
    "summary": "",
    "sources": [
-    "IT-Connect"
+    "Finyear"
    ],
    "articles": [
     {
-     "source": "IT-Connect",
-     "title": "Cyberattaque chez Mistral AI : êtes-vous concerné ?",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtQTVKYzNNclVYZzA2czY5YWMtT1VvUHcyN2JUUDVMcWJ3NUdzMjVjbHdMUlF4OGZfdDRyZTRiTVFOTjlILU1tTUIzT2hFYlhIbHBaQTJCc21sM19fMWRyVTNDeVNBUQ?oc=5"
+     "source": "Finyear",
+     "title": "Start-up européennes : 81 Md$ attendus en 2026, tirés par l’IA et la défense",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHViR2Q0UHJqWXI4Y0JrUnNKOXdGaDhZMzRNSWV2VHRkSHMtWnV0Uks2WVI0UkI0eUFrbk5Sb25ma19SSVRvM2RxT09TWHhLc2l1bEk3aWx1UXdHNTlXczAxdUFnYkZheW9TUWd4S3c4T2Q3cTFTelpNS3Fwa21nNmlBQ1drQ2UtZWlMd29Uelo3UEM3ZkRr?oc=5"
     }
    ],
-   "date": "2026-12-31T09:00:00.000Z",
+   "date": "2026-12-31T19:10:01.000Z",
    "categories": [
     "IA"
    ],
    "score": 3
   },
   {
-   "id": "veille-ia-du-31-decembre-2026-7-breves",
-   "title": "Veille IA du 31 décembre 2026 : 7 brèves",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TTDk1V2xoZmF2MGRtREs3VVFQazFlSlZHcUxzdk5sSmROMDJLTXhudTVTajZORTA2dy1GeUxPQ2VFcm10WmJ1TXZXcEJxZ1ZraUtB?oc=5",
+   "id": "mistral-ai-l-etat-mise-sur-l-ia-contre-les-cyberattaques-shorts",
+   "title": "Mistral AI : l’État mise sur l’IA contre les cyberattaques #Shorts",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0lGRkhycEhWZ1JyVFVSMml5MFpTa3V0Y1kzN2NwSnpWUlJuRWRvWnJKM3JkY3c5LUx5VjA3UVZrRmhtaDQxQWNJWlpwZEppUVVxZmtmRk9YU01sNWRyejhmMDFYZ2xvbVdScEJ5eWpNT01jSXRYVFZMdklrUzJjX2tVODBKWFRVZlFqcnAzSzlkWXBSWnVTUXBibGM2MXA0eW4wT0ZGMTRlc0h3QnhN?oc=5",
    "summary": "",
    "sources": [
-    "ActuIA"
+    "EcranMobile"
    ],
    "articles": [
     {
-     "source": "ActuIA",
-     "title": "Veille IA du 31 décembre 2026 : 7 brèves",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TTDk1V2xoZmF2MGRtREs3VVFQazFlSlZHcUxzdk5sSmROMDJLTXhudTVTajZORTA2dy1GeUxPQ2VFcm10WmJ1TXZXcEJxZ1ZraUtB?oc=5"
+     "source": "EcranMobile",
+     "title": "Mistral AI : l’État mise sur l’IA contre les cyberattaques #Shorts",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0lGRkhycEhWZ1JyVFVSMml5MFpTa3V0Y1kzN2NwSnpWUlJuRWRvWnJKM3JkY3c5LUx5VjA3UVZrRmhtaDQxQWNJWlpwZEppUVVxZmtmRk9YU01sNWRyejhmMDFYZ2xvbVdScEJ5eWpNT01jSXRYVFZMdklrUzJjX2tVODBKWFRVZlFqcnAzSzlkWXBSWnVTUXBibGM2MXA0eW4wT0ZGMTRlc0h3QnhN?oc=5"
     }
    ],
-   "date": "2026-12-31T05:00:30.000Z",
+   "date": "2026-12-31T13:06:00.000Z",
    "categories": [
     "IA"
    ],
    "score": 3
   },
   {
-   "id": "le-modele-d-ia-marlin-4b-un-petit-modele-open-source-gratuit-ne-necessitant-que-",
-   "title": "Le modèle d'IA Marlin-4B, un petit modèle open source gratuit ne nécessitant que 2,6 Go, atteint une performance de 115 téraflops par seconde, surpassant ainsi les modèles Mistral 24B et Gemma 12B",
-   "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNbnBDNGE4ZXVQUzZvRFZZOG1PMW13VTdKdFJIa1RhSy1QRU82eHMwQ3dzWkFtZm52QUpWb2FQUmhzVC1OYkxPSlZUVkZPdThQM3BzajNlUmtqNWVyU0FUS1NCU25oSzktaVdYZng1WjNvQ3VFLUtRUXNRZjVrR3UxcExSZHQxSDRCN19MSVREOU1xOUk1SFRQX29CRGEtR0p6ak0wT1RtV094QlRTN1ZaZHZpbEc3Y0R3UGxVamdneXo4eUJhVVZCSTNnaDJCZXBRTF9FWU45a1pvbWo5QU5vd1U0YUdGU1B3QVRoQUZfR1hkRURHUURJTnBGTl81MmhjODVTc3pQNzJKWUFYN1BUa3plMnEySDkwSnYxQ1BNRWM3TDJfWGlDUTAxcHBORVJvMF9mWW4zalg5a3BhVXFpTzdmaXZsREJvSG1jNmprU2VFeFRHRncwRXE4WkVjc1V1SW43LTFVUjJ1d2hPeTZVN9IB9gJBVV95cUxOQnpib1lMaHFqdXI2YUpZaWl0bWlLS2pHRXRzc3ZRdld2bi1tZ0dZX3k3RHIwNERKY0EtYUFPbWNrQmZOWDEyU1NVVm1PUGVDR05Fd0xXblVRN2t3YUM0bGVtY0wzc1dFVXc3YWs0cmRSdXZHVjluamZIQjB5OFJQODkycEVjTUpXalpOX1B1ejQwMm1iREtBbHdUZm5KT0hINTRBT0s3ZEx1RllfRERwQTBGSDBWN2Nzd3p6QUgtb01WQ3pBbUNsV0pQQUVwdTJiZzh1ZHIzZEFqN2RIQnVNWm80Y1BKQnNuYXhQWjlvYmx5WkFPUGpsYjUwSVl1TUc5OWRuaDUzQ2o5Q0pmSDRmTlRnUDVzU25KOU5aSm9CRlM2ci13T2pBcmtBLXh6NWs4bTNIVUhaS0FnU01WeUVIb29OWUFFWXdpcWNRb09LWC1CMjYyUkxKczJ0NUpwSTdMdzNVbnRHU3BsaC1TUVh1NHFHaEFfUQ?oc=5",
+   "id": "tech-et-ia-en-2026-gta-6-iphone-pliant-et-piratages",
+   "title": "Tech et IA en 2026 : GTA 6, iPhone pliant et piratages",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01VXp6cVhBM2tyYWJ1X0dMMk90NThfWHJCZVJvZ0dDNUc4NFZ0N3JrNlhHZDg4TUh1NGpobVFqR3RSXzVON0otM3lqVmlyMHhxMXdCUGRkVVRRTUphcTJwV281VlpMSDVuWnc?oc=5",
    "summary": "",
    "sources": [
-    "Developpez.com"
+    "Stéphane Larue News"
    ],
    "articles": [
     {
-     "source": "Developpez.com",
-     "title": "Le modèle d'IA Marlin-4B, un petit modèle open source gratuit ne nécessitant que 2,6 Go, atteint une performance de 115 téraflops par seconde, surpassant ainsi les modèles Mistral 24B et Gemma 12B",
-     "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNbnBDNGE4ZXVQUzZvRFZZOG1PMW13VTdKdFJIa1RhSy1QRU82eHMwQ3dzWkFtZm52QUpWb2FQUmhzVC1OYkxPSlZUVkZPdThQM3BzajNlUmtqNWVyU0FUS1NCU25oSzktaVdYZng1WjNvQ3VFLUtRUXNRZjVrR3UxcExSZHQxSDRCN19MSVREOU1xOUk1SFRQX29CRGEtR0p6ak0wT1RtV094QlRTN1ZaZHZpbEc3Y0R3UGxVamdneXo4eUJhVVZCSTNnaDJCZXBRTF9FWU45a1pvbWo5QU5vd1U0YUdGU1B3QVRoQUZfR1hkRURHUURJTnBGTl81MmhjODVTc3pQNzJKWUFYN1BUa3plMnEySDkwSnYxQ1BNRWM3TDJfWGlDUTAxcHBORVJvMF9mWW4zalg5a3BhVXFpTzdmaXZsREJvSG1jNmprU2VFeFRHRncwRXE4WkVjc1V1SW43LTFVUjJ1d2hPeTZVN9IB9gJBVV95cUxOQnpib1lMaHFqdXI2YUpZaWl0bWlLS2pHRXRzc3ZRdld2bi1tZ0dZX3k3RHIwNERKY0EtYUFPbWNrQmZOWDEyU1NVVm1PUGVDR05Fd0xXblVRN2t3YUM0bGVtY0wzc1dFVXc3YWs0cmRSdXZHVjluamZIQjB5OFJQODkycEVjTUpXalpOX1B1ejQwMm1iREtBbHdUZm5KT0hINTRBT0s3ZEx1RllfRERwQTBGSDBWN2Nzd3p6QUgtb01WQ3pBbUNsV0pQQUVwdTJiZzh1ZHIzZEFqN2RIQnVNWm80Y1BKQnNuYXhQWjlvYmx5WkFPUGpsYjUwSVl1TUc5OWRuaDUzQ2o5Q0pmSDRmTlRnUDVzU25KOU5aSm9CRlM2ci13T2pBcmtBLXh6NWs4bTNIVUhaS0FnU01WeUVIb29OWUFFWXdpcWNRb09LWC1CMjYyUkxKczJ0NUpwSTdMdzNVbnRHU3BsaC1TUVh1NHFHaEFfUQ?oc=5"
+     "source": "Stéphane Larue News",
+     "title": "Tech et IA en 2026 : GTA 6, iPhone pliant et piratages",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01VXp6cVhBM2tyYWJ1X0dMMk90NThfWHJCZVJvZ0dDNUc4NFZ0N3JrNlhHZDg4TUh1NGpobVFqR3RSXzVON0otM3lqVmlyMHhxMXdCUGRkVVRRTUphcTJwV281VlpMSDVuWnc?oc=5"
     }
    ],
-   "date": "2026-12-31T07:38:18.000Z",
+   "date": "2026-12-31T19:00:00.000Z",
    "categories": [
     "IA"
    ],
@@ -698,7 +578,7 @@
    ],
    "date": "2027-01-01T08:07:20.000Z",
    "categories": [],
-   "score": 2.3
+   "score": 1.8
   },
   {
    "id": "internet-les-cyberattaques-visant-les-services-de-l-etat-seraient-le-fait-d-un-m",
@@ -717,7 +597,7 @@
    ],
    "date": "2026-12-31T14:57:39.000Z",
    "categories": [],
-   "score": 1.2
+   "score": 1
   }
  ]
 }
